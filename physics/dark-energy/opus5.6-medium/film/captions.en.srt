@@ -1,0 +1,415 @@
+1
+00:00:01,600 --> 00:00:03,087
+Throw a ball into the air.
+
+2
+00:00:03,387 --> 00:00:05,685
+It slows down, it stops, and it falls.
+
+3
+00:00:06,585 --> 00:00:09,248
+Now imagine a ball that
+slows down, and then,
+
+4
+00:00:09,248 --> 00:00:12,444
+high up, with nothing touching
+it, starts to speed up.
+
+5
+00:00:12,744 --> 00:00:14,447
+You would want to know
+what was pushing it.
+
+6
+00:00:14,947 --> 00:00:17,166
+The whole universe has done exactly that.
+
+7
+00:00:21,366 --> 00:00:26,184
+Ever since the Big Bang, space has been
+stretching, carrying the galaxies apart.
+
+8
+00:00:26,484 --> 00:00:29,304
+But everything in the universe
+pulls on everything else.
+
+9
+00:00:29,604 --> 00:00:31,756
+So the stretching ought
+to be slowing down.
+
+10
+00:00:32,156 --> 00:00:34,489
+In nineteen ninety-eight,
+two teams checked.
+
+11
+00:00:34,789 --> 00:00:38,759
+They used exploding stars that all
+reach nearly the same brightness,
+
+12
+00:00:38,759 --> 00:00:41,619
+so the fainter one looks,
+the farther away it is.
+
+13
+00:00:42,019 --> 00:00:43,638
+The distant ones were too faint.
+
+14
+00:00:43,938 --> 00:00:46,087
+They were farther away than
+they should have been.
+
+15
+00:00:46,387 --> 00:00:47,840
+The stretching was speeding up.
+
+16
+00:00:48,240 --> 00:00:50,490
+Whatever is behind it was given a name:
+
+17
+00:00:50,790 --> 00:00:51,675
+dark energy.
+
+18
+00:00:52,475 --> 00:00:53,444
+What could do that?
+
+19
+00:00:53,744 --> 00:00:55,169
+Picture a box of space.
+
+20
+00:00:55,469 --> 00:00:56,609
+It holds some matter.
+
+21
+00:00:56,909 --> 00:00:59,692
+And it holds dark energy,
+drawn here as a glow.
+
+22
+00:00:59,992 --> 00:01:01,338
+Now let space stretch.
+
+23
+00:01:01,638 --> 00:01:04,198
+The same matter is spread
+through a bigger box,
+
+24
+00:01:04,198 --> 00:01:06,650
+so it gets thinner, and
+its pull gets weaker.
+
+25
+00:01:06,950 --> 00:01:09,812
+But dark energy seems to
+come with space itself.
+
+26
+00:01:10,112 --> 00:01:11,920
+More space, more dark energy.
+
+27
+00:01:12,220 --> 00:01:13,408
+It does not thin out.
+
+28
+00:01:13,708 --> 00:01:16,062
+And in Einstein's theory of gravity,
+
+29
+00:01:16,062 --> 00:01:19,398
+energy that refuses to thin
+out pushes space apart.
+
+30
+00:01:20,098 --> 00:01:21,573
+It is astonishingly weak.
+
+31
+00:01:21,873 --> 00:01:25,038
+All the dark energy inside
+a ball of space as big as
+
+32
+00:01:25,038 --> 00:01:28,385
+the Earth weighs about as
+much as a few grains of sand.
+
+33
+00:01:28,685 --> 00:01:30,395
+But there is a great deal of space.
+
+34
+00:01:30,695 --> 00:01:35,153
+Add it all up, and dark energy is about
+seventy percent of everything there is.
+
+35
+00:01:35,853 --> 00:01:38,453
+So the history of the
+universe is a tug of war.
+
+36
+00:01:38,753 --> 00:01:42,387
+For more than seven billion years,
+matter was packed close together.
+
+37
+00:01:42,687 --> 00:01:45,169
+Its pull was winning, and
+the stretching slowed.
+
+38
+00:01:45,469 --> 00:01:48,021
+But matter kept thinning,
+and the push did not.
+
+39
+00:01:48,321 --> 00:01:51,217
+Roughly six billion years
+ago, the push took over.
+
+40
+00:01:52,017 --> 00:01:55,276
+Now for the question astronomers
+are arguing about today.
+
+41
+00:01:55,576 --> 00:01:57,122
+Is the push really constant?
+
+42
+00:01:57,422 --> 00:02:01,058
+If it is simply a property of
+empty space, it can never change.
+
+43
+00:02:01,358 --> 00:02:05,879
+To find out, you have to measure how fast
+the universe was growing at every age.
+
+44
+00:02:06,179 --> 00:02:08,042
+And nature left us a ruler.
+
+45
+00:02:08,342 --> 00:02:09,824
+Sound waves in the hot,
+
+46
+00:02:09,824 --> 00:02:12,981
+young universe left galaxies
+slightly more likely
+
+47
+00:02:12,981 --> 00:02:16,331
+to sit about five hundred
+million light years apart.
+
+48
+00:02:16,631 --> 00:02:19,035
+A telescope in Arizona, called DESI,
+
+49
+00:02:19,035 --> 00:02:23,175
+has mapped more than forty-seven
+million galaxies and quasars.
+
+50
+00:02:23,475 --> 00:02:26,270
+The deeper it looks, the
+further back in time it sees.
+
+51
+00:02:26,570 --> 00:02:30,694
+And at each age, the size of that ruler
+shows how much space has stretched.
+
+52
+00:02:31,294 --> 00:02:33,615
+Combine the ruler with exploding stars,
+
+53
+00:02:33,615 --> 00:02:37,424
+and with the oldest light in the
+sky, and something odd appears.
+
+54
+00:02:37,724 --> 00:02:39,623
+A constant push would be a flat line.
+
+55
+00:02:39,923 --> 00:02:41,396
+The best fit is not flat.
+
+56
+00:02:41,696 --> 00:02:44,320
+It peaks between four and
+five billion years ago,
+
+57
+00:02:44,320 --> 00:02:46,087
+about when the Earth was forming.
+
+58
+00:02:46,386 --> 00:02:48,887
+Since then, the dark energy in each box of
+
+59
+00:02:48,887 --> 00:02:51,329
+space has slipped by about eight percent.
+
+60
+00:02:52,029 --> 00:02:53,661
+Is that real, or just luck?
+
+61
+00:02:53,961 --> 00:02:55,723
+If the push were truly constant,
+
+62
+00:02:55,723 --> 00:02:58,752
+how often would chance alone
+fake a result this strong?
+
+63
+00:02:59,052 --> 00:03:00,767
+In early twenty twenty-five,
+
+64
+00:03:00,767 --> 00:03:04,626
+the most striking answer was one
+time in thirty-seven thousand.
+
+65
+00:03:04,926 --> 00:03:07,671
+Then astronomers rechecked
+the exploding stars,
+
+66
+00:03:07,671 --> 00:03:09,715
+and it became one in seven hundred.
+
+67
+00:03:10,015 --> 00:03:11,311
+In twenty twenty-six,
+
+68
+00:03:11,311 --> 00:03:14,951
+a fuller analysis made it one
+in three hundred and seventy.
+
+69
+00:03:15,351 --> 00:03:19,081
+To claim a discovery, physicists
+want less than one in a million.
+
+70
+00:03:19,381 --> 00:03:20,473
+So this is a hint.
+
+71
+00:03:20,773 --> 00:03:22,164
+It is not a discovery.
+
+72
+00:03:22,964 --> 00:03:24,351
+But look at what is at stake.
+
+73
+00:03:24,651 --> 00:03:27,464
+Here are two futures,
+seen from our own galaxy.
+
+74
+00:03:27,764 --> 00:03:29,692
+On the left, the push stays constant.
+
+75
+00:03:29,992 --> 00:03:32,097
+On the right, it fades away to nothing.
+
+76
+00:03:32,397 --> 00:03:33,517
+Let the clock run.
+
+77
+00:03:34,117 --> 00:03:36,722
+On the left, space
+stretches faster and faster.
+
+78
+00:03:37,022 --> 00:03:40,794
+One by one, the other galaxies
+turn red, and fade from sight.
+
+79
+00:03:41,094 --> 00:03:45,687
+In a hundred and fifty billion years,
+astronomers would see a single galaxy,
+
+80
+00:03:45,687 --> 00:03:49,616
+their own, and perhaps no sign
+that there was ever anything else.
+
+81
+00:03:50,116 --> 00:03:52,512
+On the right, the stretching
+slows down again.
+
+82
+00:03:52,812 --> 00:03:55,965
+The other galaxies grow distant,
+but they are still there.
+
+83
+00:03:56,465 --> 00:03:59,287
+And if the push faded so
+far that it became a pull,
+
+84
+00:03:59,287 --> 00:04:03,436
+the stretching would stop, and everything
+would come falling back together.
+
+85
+00:04:04,336 --> 00:04:06,629
+So, here is dark energy in one breath.
+
+86
+00:04:06,929 --> 00:04:09,991
+As space grows, matter thins
+out, and its pull fades.
+
+87
+00:04:10,291 --> 00:04:12,864
+The push hardly thins at
+all, so the push won.
+
+88
+00:04:13,264 --> 00:04:17,282
+The first results from the full map
+are expected in twenty twenty-seven.
+
+89
+00:04:17,582 --> 00:04:20,663
+For now, the ball is still
+climbing, and still speeding up.
+
+90
+00:04:21,063 --> 00:04:22,280
+And for the first time,
+
+91
+00:04:22,280 --> 00:04:25,509
+we have a hint that whatever is
+pushing it may be letting go.

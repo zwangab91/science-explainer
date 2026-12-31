@@ -27,7 +27,7 @@ if want render; then
   # Two timelines (see BUILD.md), each drawn in four parts at once. The part boundaries are those of the original.
   p=(); for i in 0 1 2 3; do node shot.mjs v2 video $((6944*i/4)) $((6944*(i+1)/4)) r/p$i.mp4 & p+=($!); done; for q in "${p[@]}"; do wait $q; done
   p=(); for i in 0 1 2 3; do node shot.mjs new video $((4362+1485*i/4)) $((4362+1485*(i+1)/4)) r/n$i.mp4 & p+=($!); done; for q in "${p[@]}"; do wait $q; done
-  for k in p n; do printf "file '%s'\n" $k{0,1,2,3}.mp4 > r/$k.txt; ffmpeg -y -loglevel error -f concat -safe 0 -i r/$k.txt -c copy r/$k.mp4; done
+  for k in p n; do printf "file '%s'\n" ${k}{0,1,2,3}.mp4 > r/$k.txt; ffmpeg -y -loglevel error -f concat -safe 0 -i r/$k.txt -c copy r/$k.mp4; done
 fi
 
 if want encode; then

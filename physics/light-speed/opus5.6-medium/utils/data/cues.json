@@ -1,0 +1,285 @@
+{
+"cues": [
+{
+"id": "h1",
+"text": "In the movies, this is what flying near light speed looks like. Stars, streaking past your window.",
+"scene": "holly",
+"start": 0.8,
+"end": 6.88
+},
+{
+"id": "h2",
+"text": "It's wrong.",
+"scene": "holly",
+"start": 7.58,
+"end": 8.397
+},
+{
+"id": "h3",
+"text": "The real view is far stranger.",
+"scene": "tease",
+"start": 9.697,
+"end": 11.58
+},
+{
+"id": "h4",
+"text": "Stars that were behind you slide around to the front. The whole sky changes color.",
+"scene": "tease",
+"start": 12.08,
+"end": 17.028
+},
+{
+"id": "h5",
+"text": "And at the very end, the brightest light in your window doesn't come from any star at all.",
+"scene": "tease",
+"start": 17.428,
+"end": 22.308
+},
+{
+"id": "s1",
+"text": "So let's take the trip.",
+"scene": "park",
+"start": 27.908,
+"end": 29.278
+},
+{
+"id": "s2",
+"text": "One rule first. Nothing with mass can ever reach light speed. But you can get as close as you like. So we'll keep adding nines, and watch the window.",
+"scene": "park",
+"start": 29.778,
+"end": 39.197
+},
+{
+"id": "s3",
+"text": "This is the sky with the engines off. Real stars, in their real places. Straight ahead is Orion, the hunter.",
+"scene": "park",
+"start": 39.997,
+"end": 47.525
+},
+{
+"id": "a1",
+"text": "Now, half the speed of light.",
+"scene": "half",
+"start": 48.525,
+"end": 50.231
+},
+{
+"id": "a2",
+"text": "Look at Orion. It's shrinking, as if you were falling backward. But you're racing toward it.",
+"scene": "half",
+"start": 51.831,
+"end": 57.472
+},
+{
+"id": "a3",
+"text": "At ninety percent, the Big Dipper swings into view. A moment ago it was off to your side. You never turned your head.",
+"scene": "ninety",
+"start": 58.472,
+"end": 65.352
+},
+{
+"id": "a4",
+"text": "And at ninety-nine point nine, here comes the Scorpion. That one was behind you.",
+"scene": "n999",
+"start": 66.552,
+"end": 71.478
+},
+{
+"id": "r1",
+"text": "Why would that happen? You already know this one.",
+"scene": "rain",
+"start": 73.478,
+"end": 76.034
+},
+{
+"id": "r2",
+"text": "Stand still in the rain, and it falls straight down.",
+"scene": "rain",
+"start": 76.534,
+"end": 79.309
+},
+{
+"id": "r3",
+"text": "Start running, and it hits you in the face.",
+"scene": "rain",
+"start": 80.309,
+"end": 82.53
+},
+{
+"id": "r4",
+"text": "The rain didn't change. You did.",
+"scene": "rain",
+"start": 83.73,
+"end": 85.804
+},
+{
+"id": "r5",
+"text": "Starlight is a kind of rain, falling on you from every side. The faster you fly into it, the more of it arrives from straight ahead.",
+"scene": "diag",
+"start": 86.704,
+"end": 95.165
+},
+{
+"id": "c1",
+"text": "Now bring it down to Earth. Imagine light were slow, so slow that you could chase it down this street.",
+"scene": "city",
+"start": 96.765,
+"end": 102.869
+},
+{
+"id": "c2",
+"text": "Every building has blue windows on the side facing you, and orange windows on its back.",
+"scene": "city",
+"start": 103.669,
+"end": 109.161
+},
+{
+"id": "c3",
+"text": "Hit the gas.",
+"scene": "city",
+"start": 109.861,
+"end": 110.814
+},
+{
+"id": "c4",
+"text": "The buildings ahead seem to leap away. And at the edges, orange. Those are the backs of buildings you've already passed.",
+"scene": "city",
+"start": 112.414,
+"end": 119.599
+},
+{
+"id": "c5",
+"text": "You are looking forward, and seeing behind you.",
+"scene": "city",
+"start": 120.199,
+"end": 122.774
+},
+{
+"id": "d1",
+"text": "So far, we've left out color. Light is a wave. Fly into it, and the crests hit you faster. To your eyes, that's bluer light.",
+"scene": "wave",
+"start": 124.774,
+"end": 133.002
+},
+{
+"id": "d2",
+"text": "Fly away from it, and the crests arrive slower. That's redder light.",
+"scene": "wave",
+"start": 133.602,
+"end": 137.655
+},
+{
+"id": "d3",
+"text": "So the sky in front turns blue-white. And the sky behind you reddens, then fades to black. Its light is still arriving, but stretched too far for your eyes to see.",
+"scene": "split",
+"start": 138.855,
+"end": 149.564
+},
+{
+"id": "n1",
+"text": "Now keep adding nines.",
+"scene": "dark",
+"start": 151.164,
+"end": 152.656
+},
+{
+"id": "n2",
+"text": "The starlight ahead gets pushed past blue. Past violet. Into ultraviolet, then X-rays, where your eyes can't follow.",
+"scene": "dark",
+"start": 154.056,
+"end": 161.875
+},
+{
+"id": "n3",
+"text": "The stars crowd into one small knot, dead ahead, and start to fade. Everywhere else you look is black.",
+"scene": "dark",
+"start": 162.775,
+"end": 169.111
+},
+{
+"id": "n4",
+"text": "But the knot doesn't die. It starts to glow again.",
+"scene": "dust",
+"start": 170.911,
+"end": 173.794
+},
+{
+"id": "n5",
+"text": "That isn't starlight. It's cold dust, drifting between the stars, just twenty degrees above absolute zero. It has always been glowing, in far infrared that no eye can see. Your speed has pushed that glow into view.",
+"scene": "dust",
+"start": 175.394,
+"end": 189.872
+},
+{
+"id": "b1",
+"text": "And then, shining through the dust... this.",
+"scene": "cmb",
+"start": 191.872,
+"end": 194.502
+},
+{
+"id": "b2",
+"text": "It isn't a star, and it isn't dust. It's the afterglow of the Big Bang, the oldest light we can see.",
+"scene": "cmb",
+"start": 197.302,
+"end": 203.652
+},
+{
+"id": "b3",
+"text": "It's all around you right now, in every direction. But the expanding universe has stretched it into faint microwaves that no eye can see. Unless you fly into it this fast.",
+"scene": "cmb",
+"start": 204.452,
+"end": 215.344
+},
+{
+"id": "b4",
+"text": "Then it lights up, almost as hot as the surface of the Sun. A tiny sun, made of light from the infant universe.",
+"scene": "cmb",
+"start": 216.144,
+"end": 223.462
+},
+{
+"id": "z1",
+"text": "So what about exactly light speed?",
+"scene": "zero",
+"start": 225.862,
+"end": 227.866
+},
+{
+"id": "z2",
+"text": "The faster you go, the less time the trip takes on your own watch. A thousand years of travel, by Earth's clocks, becomes four hundred and thirty-six... then a hundred and forty-one... then just one.",
+"scene": "zero",
+"start": 228.566,
+"end": 241.009
+},
+{
+"id": "z3",
+"text": "Push all the way to light speed, and that number falls to zero. No time to blink. No time to look. Relativity gives light itself no point of view. There is no view, because there is no moment to have one.",
+"scene": "zero",
+"start": 241.809,
+"end": 255.324
+},
+{
+"id": "e1",
+"text": "So if a friend ever asks, tell them this.",
+"scene": "end",
+"start": 257.324,
+"end": 259.746
+},
+{
+"id": "e2",
+"text": "The sky rushes to the front. It turns blue. It shrinks to a point.",
+"scene": "end",
+"start": 260.246,
+"end": 264.546
+},
+{
+"id": "e3",
+"text": "And in that point, brighter than everything else, is the oldest light we can see.",
+"scene": "end",
+"start": 265.246,
+"end": 269.951
+}
+],
+"total": 278.4511666666666
+}

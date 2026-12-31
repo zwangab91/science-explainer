@@ -15,7 +15,7 @@ Each topic has a folder, and inside it one folder per way of making the film. `o
 
 | Film | Length | Independent fact-check | Watch | Rebuild |
 |---|---|---|---|---|
-| [Moving at the Speed of Light](light-speed/opus5.6-medium) | 4:42 | [corrected](light-speed/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/light-speed/opus5.6-medium/light-speed.mp4) | code only so far |
+| [Moving at the Speed of Light](light-speed/opus5.6-medium) | 4:42 | [corrected](light-speed/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/light-speed/opus5.6-medium/light-speed.mp4) | [package](light-speed/opus5.6-medium/utils/README.md) |
 | [The Twin Paradox](twin-paradox/opus5.6-medium) | 4:30 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/twin-paradox/opus5.6-medium/twin-paradox.mp4) | [package](twin-paradox/opus5.6-medium/utils/README.md) |
 | [Time Dilation](muon-time-dilation/opus5.6-medium) | 3:57 | [corrected](muon-time-dilation/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/muon-time-dilation/opus5.6-medium/muon-time-dilation.mp4) | code only so far |
 | [The Relativity of Simultaneity](simultaneity/opus5.6-medium) | 3:40 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/simultaneity/opus5.6-medium/simultaneity.mp4) | code only so far |
@@ -84,6 +84,8 @@ Each topic has a folder, and inside it one folder per way of making the film. `o
 |---|---|---|---|---|
 | [The First Three Minutes](first-three-minutes/opus5.6-medium) | 4:13 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/first-three-minutes/opus5.6-medium/first-three-minutes.mp4) | code only so far |
 | [The Big Bang's Afterglow](cmb-afterglow/opus5.6-medium) | 4:02 | [corrected](cmb-afterglow/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/cmb-afterglow/opus5.6-medium/cmb-afterglow.mp4) | code only so far |
+| [The Expanding Universe](expanding-universe/opus5.6-medium) | 4:15 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/expanding-universe/opus5.6-medium/expanding-universe.mp4) | [package](expanding-universe/opus5.6-medium/utils/README.md) |
+| [Dark Energy](dark-energy/opus5.6-medium) | 4:30 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/dark-energy/opus5.6-medium/dark-energy.mp4) | [package](dark-energy/opus5.6-medium/utils/README.md) |
 | [Quantum Fluctuations](quantum-fluctuations/opus5.6-medium) | 4:26 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-fluctuations/opus5.6-medium/quantum-fluctuations.mp4) | [package](quantum-fluctuations/opus5.6-medium/utils/README.md) |
 | [The Casimir Effect](casimir-effect/opus5.6-medium) | 4:43 | [corrected](casimir-effect/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/casimir-effect/opus5.6-medium/casimir-effect.mp4) | [package](casimir-effect/opus5.6-medium/utils/README.md) |
 

@@ -12,7 +12,7 @@ This repository holds everything behind each film: the research, the exact promp
 
 | Film | Length | Independent fact-check | Watch | Rebuild |
 |---|---|---|---|---|
-| [Moving at the Speed of Light](physics/light-speed/opus5.6-medium) | 4:42 | [corrected](physics/light-speed/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/light-speed/opus5.6-medium/light-speed.mp4) | code only so far |
+| [Moving at the Speed of Light](physics/light-speed/opus5.6-medium) | 4:42 | [corrected](physics/light-speed/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/light-speed/opus5.6-medium/light-speed.mp4) | [package](physics/light-speed/opus5.6-medium/utils/README.md) |
 | [The Twin Paradox](physics/twin-paradox/opus5.6-medium) | 4:30 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/twin-paradox/opus5.6-medium/twin-paradox.mp4) | [package](physics/twin-paradox/opus5.6-medium/utils/README.md) |
 | [Time Dilation](physics/muon-time-dilation/opus5.6-medium) | 3:57 | [corrected](physics/muon-time-dilation/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/muon-time-dilation/opus5.6-medium/muon-time-dilation.mp4) | code only so far |
 | [The Relativity of Simultaneity](physics/simultaneity/opus5.6-medium) | 3:40 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/simultaneity/opus5.6-medium/simultaneity.mp4) | code only so far |
@@ -81,6 +81,8 @@ This repository holds everything behind each film: the research, the exact promp
 |---|---|---|---|---|
 | [The First Three Minutes](physics/first-three-minutes/opus5.6-medium) | 4:13 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/first-three-minutes/opus5.6-medium/first-three-minutes.mp4) | code only so far |
 | [The Big Bang's Afterglow](physics/cmb-afterglow/opus5.6-medium) | 4:02 | [corrected](physics/cmb-afterglow/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/cmb-afterglow/opus5.6-medium/cmb-afterglow.mp4) | code only so far |
+| [The Expanding Universe](physics/expanding-universe/opus5.6-medium) | 4:15 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/expanding-universe/opus5.6-medium/expanding-universe.mp4) | [package](physics/expanding-universe/opus5.6-medium/utils/README.md) |
+| [Dark Energy](physics/dark-energy/opus5.6-medium) | 4:30 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/dark-energy/opus5.6-medium/dark-energy.mp4) | [package](physics/dark-energy/opus5.6-medium/utils/README.md) |
 | [Quantum Fluctuations](physics/quantum-fluctuations/opus5.6-medium) | 4:26 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-fluctuations/opus5.6-medium/quantum-fluctuations.mp4) | [package](physics/quantum-fluctuations/opus5.6-medium/utils/README.md) |
 | [The Casimir Effect](physics/casimir-effect/opus5.6-medium) | 4:43 | [corrected](physics/casimir-effect/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/casimir-effect/opus5.6-medium/casimir-effect.mp4) | [package](physics/casimir-effect/opus5.6-medium/utils/README.md) |
 
@@ -136,6 +138,6 @@ Also here:
 
 ## Numbers
 
-- 64 films are published here. 33 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $561 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 66 films are published here. 33 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $579 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026.

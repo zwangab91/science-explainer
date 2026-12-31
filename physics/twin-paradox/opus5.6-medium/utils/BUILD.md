@@ -79,7 +79,15 @@ Closer checks against the original working files:
 - `REMAKE=1`: the whole narration, `cues.json`, `events.json`, the mix, the final sound and the captions are all byte for byte the original.
 - `STEP=encode`, given the original part files: picture and sound streams identical to the published film (same MD5 of both streams).
 
-The whole film was not drawn again from start to finish, and the apt steps of `setup.sh` were not run.
+## Full rebuild on another machine
+
+On 31 December 2026 this package was unpacked on a second machine (Ubuntu 24.04, 4 cores, Intel Xeon at 2.1 GHz) and the whole film was built from it, starting with `setup.sh` and its apt steps. The drawing took about 15 minutes.
+
+- The sound stream is identical to the published film (same MD5).
+- 7,772 of the 8,117 frames are identical pixel for pixel.
+- The other 345 frames are visually the same (lowest SSIM 0.992). They follow the first gap listed below, which changes how they are compressed.
+
+That run found a mistake in the join step of `build.sh`, which is corrected here.
 
 ## Known gaps
 

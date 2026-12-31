@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-13 of 64 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+16 of 66 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -33,6 +33,7 @@ Each `BUILD.md` lists what its maker tested and the known gaps.
 
 ## Films with a package
 
+- [Moving at the Speed of Light](../light-speed/opus5.6-medium/utils/README.md)
 - [The Twin Paradox](../twin-paradox/opus5.6-medium/utils/README.md)
 - [Gravitational Waves](../gravitational-waves/opus5.6-medium/utils/README.md)
 - [Falling Into a Black Hole](../black-hole-horizon/opus5.6-medium/utils/README.md)
@@ -41,6 +42,8 @@ Each `BUILD.md` lists what its maker tested and the known gaps.
 - [Antimatter](../antimatter/opus5.6-medium/utils/README.md)
 - [Fission and Fusion](../fission-and-fusion/opus5.6-medium/utils/README.md)
 - [Parity Violation](../parity/opus5.6-medium/utils/README.md)
+- [The Expanding Universe](../expanding-universe/opus5.6-medium/utils/README.md)
+- [Dark Energy](../dark-energy/opus5.6-medium/utils/README.md)
 - [Quantum Fluctuations](../quantum-fluctuations/opus5.6-medium/utils/README.md)
 - [The Casimir Effect](../casimir-effect/opus5.6-medium/utils/README.md)
 - [What If You Were an Atom?](../atom-film/opus5.6-medium/utils/README.md)
