@@ -1,5 +1,5 @@
-import re
-s=open('PROJECT_FILES/emc2/source/plates/tea.py').read()
+import re,os
+s=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'tea.py')).read()
 i=s.index('# balance'); j=s.index('def light('); k=s.index('cam(*SH[SHOT])')
 head=s[:i]; mid=s[j:k]
 mid=mid.replace("for s in(-1,1):\n    o=light((s*2.7","for s in():\n    o=light((s*2.7").replace("light((-9,1.5,7),(0,0,2.2),3.2,1500","light((-7,-1.5,6.5),(0,0,.9),2.2,800").replace("light((7,6,6),(0,0,2.5),2.5,1500","light((7,6,5),(0,0,1),2.2,1100").replace("light((1,-9,9),(0,0,2),5,230","light((1.5,-9,7),(0,0,1),4,130")

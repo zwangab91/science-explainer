@@ -1,8 +1,8 @@
 # re-voice line 20 only and place it in the same slot, so every other cue keeps its time
-import json,numpy as np,soundfile as sf
+import os,json,numpy as np,soundfile as sf
 from kokoro_onnx import Kokoro
 from script import S
-M='/root/m/';k=Kokoro(M+'kokoro-v1.0.onnx',M+'voices-v1.0.bin')
+M=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../models/');k=Kokoro(M+'kokoro-v1.0.onnx',M+'voices-v1.0.bin')
 v,sr=sf.read('v1/vo.wav',dtype='float32');J=json.load(open('v1/timeline.json'));l=J['lines'][20]
 def mk(sp):
     a,_=k.create(S[20][1],voice='af_heart',speed=sp,lang='en-us');n=np.where(np.abs(a)>.01)[0];return a[max(0,n[0]-600):n[-1]+1800]

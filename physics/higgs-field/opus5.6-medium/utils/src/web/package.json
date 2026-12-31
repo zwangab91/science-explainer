@@ -1,5 +1,5 @@
 {
-  "name": "web",
+  "name": "higgs-field",
   "version": "1.0.0","type":"module",
   "description": "",
   "main": "index.js",
@@ -13,7 +13,6 @@
     "@fontsource/fraunces": "^6.0.3",
     "@fontsource/inter": "^6.0.2",
     "playwright-core": "^1.66.1",
-    "puppeteer-core": "^26.3.0",
     "three": "^0.188.0"
   }
 }
