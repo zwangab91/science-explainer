@@ -1,0 +1,572 @@
+{
+"dur": 247.076,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 1.6,
+"t1": 3.088,
+"text": "Let's drop you into the Sun."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 3.788,
+"t1": 8.102,
+"text": "We'll give you a suit that can't burn, and a visor dark enough to look straight at it."
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 8.702,
+"t1": 9.636,
+"text": "Now, let go."
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 14.236,
+"t1": 19.199,
+"text": "If you started from rest, as far out as the Earth, the fall would take sixty-five days."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 19.539,
+"t1": 20.541,
+"text": "The Sun grows."
+},
+{
+"id": "b1",
+"i": 2,
+"t0": 20.881,
+"t1": 22.086,
+"text": "And it isn't yellow."
+},
+{
+"id": "b1",
+"i": 3,
+"t0": 22.426,
+"t1": 24.443,
+"text": "Seen from space, the Sun is white."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 25.343,
+"t1": 28.901,
+"text": "Near the end, you fall through its outer atmosphere, the corona."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 29.241,
+"t1": 31.541,
+"text": "The gas here is over a million degrees."
+},
+{
+"id": "b2",
+"i": 2,
+"t0": 31.881,
+"t1": 34.606,
+"text": "But it is so thin that it hardly heats you at all."
+},
+{
+"id": "b2",
+"i": 3,
+"t0": 34.946,
+"t1": 37.981,
+"text": "A NASA spacecraft flies through it, again and again."
+},
+{
+"id": "b2",
+"i": 4,
+"t0": 38.321,
+"t1": 39.946,
+"text": "What would cook you is the sunlight."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 40.946,
+"t1": 42.207,
+"text": "And then, the surface."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 42.547,
+"t1": 44.038,
+"text": "It looks like a pot at a simmer."
+},
+{
+"id": "c1",
+"i": 2,
+"t0": 44.378,
+"t1": 48.696,
+"text": "Each of these cells is hot gas, rising, cooling, and sinking back."
+},
+{
+"id": "c1",
+"i": 3,
+"t0": 49.036,
+"t1": 51.752,
+"text": "A typical one is about as wide as Texas."
+},
+{
+"id": "c1",
+"i": 4,
+"t0": 52.092,
+"t1": 53.902,
+"text": "And it's gone in about ten minutes."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 54.802,
+"t1": 57.995,
+"text": "You are coming in at more than two million kilometers an hour."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 58.335,
+"t1": 59.813,
+"text": "So you brace for impact."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 62.113,
+"t1": 62.773,
+"text": "Nothing."
+},
+{
+"id": "c3",
+"i": 1,
+"t0": 63.773,
+"t1": 65.12,
+"text": "There is nothing to hit."
+},
+{
+"id": "c3",
+"i": 2,
+"t0": 65.46,
+"t1": 69.005,
+"text": "The gas here is thousands of times thinner than the air you breathe."
+},
+{
+"id": "c4",
+"i": 0,
+"t0": 69.605,
+"t1": 71.108,
+"text": "The Sun has no surface."
+},
+{
+"id": "c4",
+"i": 1,
+"t0": 71.448,
+"t1": 73.123,
+"text": "It is a ball of glowing fog."
+},
+{
+"id": "c4",
+"i": 2,
+"t0": 73.463,
+"t1": 77.854,
+"text": "What looked like an edge is just the depth where the fog gets too thick to see through."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 78.854,
+"t1": 79.979,
+"text": "Hold out your hand."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 80.979,
+"t1": 83.42,
+"text": "Within three seconds of falling in, it's gone."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 83.76,
+"t1": 86.917,
+"text": "The fog is now so thick that it hides your own fingers."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 87.717,
+"t1": 89.402,
+"text": "Every direction looks the same."
+},
+{
+"id": "d3",
+"i": 1,
+"t0": 89.742,
+"t1": 90.628,
+"text": "No shapes."
+},
+{
+"id": "d3",
+"i": 2,
+"t0": 90.968,
+"t1": 91.94,
+"text": "No shadows."
+},
+{
+"id": "d3",
+"i": 3,
+"t0": 92.28,
+"t1": 94.363,
+"text": "Just light, growing brighter, and bluer."
+},
+{
+"id": "d3",
+"i": 4,
+"t0": 94.703,
+"t1": 98.978,
+"text": "Deeper still, most of it becomes X-rays, which your eyes can't see at all."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 100.078,
+"t1": 101.171,
+"text": "Now, a surprise."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 101.511,
+"t1": 103.051,
+"text": "You would not sink to the center."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 103.391,
+"t1": 106.075,
+"text": "The deeper you go, the harder the gas is squeezed."
+},
+{
+"id": "e1",
+"i": 3,
+"t0": 106.415,
+"t1": 109.174,
+"text": "Almost halfway in, it is as dense as you are."
+},
+{
+"id": "e1",
+"i": 4,
+"t0": 109.514,
+"t1": 111.458,
+"text": "So you float, like a cork in water."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 112.358,
+"t1": 115.736,
+"text": "A ball of iron would float too, two thirds of the way down."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 116.076,
+"t1": 120.371,
+"text": "Even gold, if it could stay solid, would stop three quarters of the way in."
+},
+{
+"id": "e3",
+"i": 0,
+"t0": 121.171,
+"t1": 123.288,
+"text": "So we'll have to drag you the rest of the way."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 124.588,
+"t1": 125.383,
+"text": "The center."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 125.723,
+"t1": 127.253,
+"text": "Fifteen million degrees."
+},
+{
+"id": "f1",
+"i": 2,
+"t0": 127.593,
+"t1": 130.952,
+"text": "One liter of this gas weighs a hundred and fifty kilograms."
+},
+{
+"id": "f1",
+"i": 3,
+"t0": 131.292,
+"t1": 132.362,
+"text": "But you weigh nothing."
+},
+{
+"id": "f1",
+"i": 4,
+"t0": 132.701,
+"t1": 136.819,
+"text": "The Sun is pulling on you from every side at once, and it all cancels out."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 137.619,
+"t1": 139.32,
+"text": "This is where sunshine begins."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 139.66,
+"t1": 141.801,
+"text": "Hydrogen is fusing into helium."
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 142.141,
+"t1": 144.215,
+"text": "You might expect an endless explosion."
+},
+{
+"id": "f2",
+"i": 3,
+"t0": 144.555,
+"t1": 148.101,
+"text": "But a piece of the core as big as you makes less than twenty watts."
+},
+{
+"id": "f2",
+"i": 4,
+"t0": 148.441,
+"t1": 150.71,
+"text": "Your own body gives off about a hundred."
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 151.51,
+"t1": 154.092,
+"text": "The Sun isn't bright because it burns fiercely."
+},
+{
+"id": "f3",
+"i": 1,
+"t0": 154.432,
+"t1": 156.221,
+"text": "It's bright because it is enormous."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 157.221,
+"t1": 158.826,
+"text": "So how does the light get out?"
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 159.166,
+"t1": 160.369,
+"text": "Follow one flash."
+},
+{
+"id": "g1",
+"i": 2,
+"t0": 160.709,
+"t1": 163.935,
+"text": "It goes less than a tenth of a millimeter, and hits something."
+},
+{
+"id": "g1",
+"i": 3,
+"t0": 164.275,
+"t1": 166.362,
+"text": "Off it goes, in a random direction."
+},
+{
+"id": "g1",
+"i": 4,
+"t0": 166.702,
+"t1": 167.407,
+"text": "And again."
+},
+{
+"id": "g1",
+"i": 5,
+"t0": 167.747,
+"t1": 168.451,
+"text": "And again."
+},
+{
+"id": "g1",
+"i": 6,
+"t0": 168.791,
+"t1": 170.757,
+"text": "It has no idea which way is out."
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 171.557,
+"t1": 175.26,
+"text": "In a straight line, light would leave the Sun in just over two seconds."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 175.6,
+"t1": 178.858,
+"text": "Zigzagging like this, it takes tens of thousands of years."
+},
+{
+"id": "g3",
+"i": 0,
+"t0": 180.058,
+"t1": 182.184,
+"text": "And no single ray makes the whole trip."
+},
+{
+"id": "g3",
+"i": 1,
+"t0": 182.524,
+"t1": 183.411,
+"text": "It's a relay."
+},
+{
+"id": "g3",
+"i": 2,
+"t0": 183.751,
+"t1": 187.254,
+"text": "The gas swallows light, and gives out new light, over and over."
+},
+{
+"id": "g3",
+"i": 3,
+"t0": 187.594,
+"t1": 192.636,
+"text": "One X-ray from the center ends up as thousands of rays of ordinary sunlight."
+},
+{
+"id": "g4",
+"i": 0,
+"t0": 193.336,
+"t1": 196.288,
+"text": "All that time, the gas holds on to most of the heat."
+},
+{
+"id": "g4",
+"i": 1,
+"t0": 196.628,
+"t1": 198.76,
+"text": "So the energy itself takes far longer."
+},
+{
+"id": "g4",
+"i": 2,
+"t0": 199.1,
+"t1": 200.625,
+"text": "Tens of millions of years."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 201.725,
+"t1": 203.735,
+"text": "How can anyone know what happens in there?"
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 204.075,
+"t1": 207.175,
+"text": "Because fusion also makes something that doesn't zigzag."
+},
+{
+"id": "h1",
+"i": 2,
+"t0": 207.515,
+"t1": 208.425,
+"text": "Neutrinos."
+},
+{
+"id": "h1",
+"i": 3,
+"t0": 208.765,
+"t1": 211.286,
+"text": "They fly straight out, as if the Sun weren't there."
+},
+{
+"id": "h2",
+"i": 0,
+"t0": 211.886,
+"t1": 213.951,
+"text": "Eight minutes later, they reach the Earth."
+},
+{
+"id": "h2",
+"i": 1,
+"t0": 214.291,
+"t1": 217.465,
+"text": "Tens of billions pass through your thumbnail every second."
+},
+{
+"id": "h2",
+"i": 2,
+"t0": 217.805,
+"t1": 222.73,
+"text": "Deep under a mountain in Japan, this giant tank of water catches about twenty a day."
+},
+{
+"id": "h2",
+"i": 3,
+"t0": 223.07,
+"t1": 226.672,
+"text": "They are how we know that the center of the Sun is burning right now."
+},
+{
+"id": "i1",
+"i": 0,
+"t0": 227.872,
+"t1": 230.743,
+"text": "So the next time you feel the Sun on your face, remember."
+},
+{
+"id": "i1",
+"i": 1,
+"t0": 231.083,
+"t1": 233.264,
+"text": "That light left the Sun eight minutes ago."
+},
+{
+"id": "i1",
+"i": 2,
+"t0": 233.604,
+"t1": 238.031,
+"text": "But its energy set out from the center long before there was anyone to feel it."
+},
+{
+"id": "i2",
+"i": 0,
+"t0": 238.931,
+"t1": 241.076,
+"text": "And it had to find its way out through the fog."
+}
+]
+}

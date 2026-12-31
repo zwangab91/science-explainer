@@ -1,7 +1,7 @@
 """First-principles numbers for 'What If You Fell Into the Sun?' from Model S (Christensen-Dalsgaard et al. 1996)."""
 import numpy as np,re,json
 from scipy.integrate import cumulative_trapezoid as ct, trapezoid as tz
-s=open('/root/ref/ms/fgong').read().split('\n')
+s=open('../models/fgong.l5bi.d.15c').read().split('\n')
 nn,ic,iv,iver=map(int,s[4].split())
 v=[float(l[i:i+16]) for l in s[5:] for i in range(0,len(l.rstrip()),16) if l[i:i+16].strip()]
 g=v[:ic];m=np.array(v[ic:ic+nn*iv]).reshape(nn,iv)[::-1]
@@ -9,7 +9,7 @@ G,c,a,sb,k,mu_=6.674e-8,2.998e10,7.5657e-15,5.6704e-5,1.3807e-16,1.6605e-24
 M,R,L=g[0],g[1],g[2]
 r=m[:,0];T=m[:,2];P=m[:,3];rho=m[:,4];Lr=m[:,6];kap=m[:,7];eps=m[:,8];q=np.exp(m[:,1])*M
 q[0]=0;l=1/(kap*rho)
-np.savez('/root/sun/model.npz',r=r/R,T=T,P=P,rho=rho,l=l,q=q/M,L=Lr/L,kap=kap,eps=eps)
+np.savez('model.npz',r=r/R,T=T,P=P,rho=rho,l=l,q=q/M,L=Lr/L,kap=kap,eps=eps)
 if __name__=='__main__':
     at=lambda x,y:np.interp(x*R,r,y)
     print('M,R,L',M,R,L,'n',nn)

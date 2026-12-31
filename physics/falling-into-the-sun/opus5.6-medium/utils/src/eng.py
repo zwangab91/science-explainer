@@ -1,4 +1,4 @@
-import numpy as np,moderngl,json
+import numpy as np,moderngl,json,os as _o
 from PIL import Image,ImageDraw,ImageFont
 W,H=1920,1080
 ctx=moderngl.create_context(standalone=True,backend='egl')
@@ -118,6 +118,6 @@ def kf(t,*k): # smooth keyframes (t,v)...
         if t<ts[i+1]: return vs[i]+(vs[i+1]-vs[i])*ss(ts[i],ts[i+1],t)
     return vs[-1]
 CY=np.array([.16,.72,1.]);AM=np.array([1.,.50,.10]);GR=np.array([.05,1.,.22]);tCY=(.50,.86,1.);tAM=(1.,.74,.38);tW=(.93,.95,.98);tG=(.62,.67,.74)
-_C=json.load(open('cues.json'));DUR=_C['dur'];C={}
+_C=json.load(open(_o.environ.get('CUES','cues.json')));DUR=_C['dur'];C={}
 for c in _C['cues']: C[(c['id'],c['i'])]=(c['t0'],c['t1'])
 def q(id,i=0,e=0): return C[(id,i)][e]

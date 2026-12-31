@@ -29,7 +29,7 @@ L=[
 ]
 if __name__=='__main__':
     from kokoro_onnx import Kokoro;from kokoro_onnx.tokenizer import Tokenizer
-    T=Tokenizer();k=Kokoro("/root/kok/kokoro-v1.0.onnx","/root/kok/voices-v1.0.bin");sr=24000;t=1.6;out=[np.zeros(int(t*sr))];cues=[]
+    T=Tokenizer();k=Kokoro("../models/kokoro-v1.0.onnx","../models/voices-v1.0.bin");sr=24000;t=1.6;out=[np.zeros(int(t*sr))];cues=[]
     for id,tx,gap in L:
         ss=re.split(r'(?<=[.?!]) ',tx)
         for i,p in enumerate(ss):

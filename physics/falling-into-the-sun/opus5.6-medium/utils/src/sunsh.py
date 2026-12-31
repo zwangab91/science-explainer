@@ -67,4 +67,4 @@ if __name__=='__main__':
         t=time.time();sun(z,c,fv,3.3,e,co,spot=(-9000,24000));finish(1);im=read();print(z,time.time()-t);ims.append(Image.fromarray(im).resize((960,540)))
     S=Image.new('RGB',(1920,2160))
     for i,m in enumerate(ims): S.paste(m,(i%2*960,i//2*540))
-    S.save('/tmp/s.png')
+    S.save('cache/s.png')

@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-50 of 77 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+51 of 77 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -85,6 +85,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - [What If You Were an Electron?](../electron-film/opus5.6-medium/utils/README.md)
 - [What If You Were a Molecule?](../molecule/opus5.6-medium/utils/README.md)
 - [What If You Were a Proton in a Collider?](../collider-proton/opus5.6-medium/utils/README.md)
+- [What If You Fell Into the Sun?](../falling-into-the-sun/opus5.6-medium/utils/README.md)
 - [Magnets and Phase Transitions](../magnets/opus5.6-medium/utils/README.md)
 - [Renormalization](../renormalization/opus5.6-medium/utils/README.md)
 - [Maxwell's Demon](../maxwells-demon/opus5.6-medium/utils/README.md)

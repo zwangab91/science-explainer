@@ -38,4 +38,4 @@ for f in range(F):
     z=gf(z,1.1,mode='wrap');O[f]=z
 O-=O.mean();O/=O.std();np.save("cache/gran.npy",O.astype("f2"));print(O.min(),O.max())
 from PIL import Image
-Image.fromarray(np.uint8(np.clip(150+45*np.hstack([O[0],O[20]]).astype('f4'),0,255))).save('/tmp/gran.png')
+Image.fromarray(np.uint8(np.clip(150+45*np.hstack([O[0],O[20]]).astype('f4'),0,255))).save('cache/gran.png')
