@@ -1,0 +1,47 @@
+1. Does a bigger swing run later? One metronome on a fixed table, given a push:
+steady swing 44.9 deg, push +0 deg -> after 60 ticks: +0.0 ms (+ = late)
+steady swing 44.9 deg, push +5 deg -> after 60 ticks: +33.2 ms (+ = late)
+steady swing 44.9 deg, push -5 deg -> after 60 ticks: -31.0 ms (+ = late)
+steady swing 44.9 deg, push -10 deg -> after 60 ticks: -59.2 ms (+ = late)
+
+2. 24 metronomes, other random starts (R = 1 means perfect step). Columns: seed, R at 30 s and at 60 s, rolling board / fixed board
+  2   rolling 0.995 1.000   fixed 0.315 0.303 
+  3   rolling 0.992 1.000   fixed 0.241 0.156 
+  4   rolling 0.990 1.000   fixed 0.348 0.285 
+  5   rolling 0.992 1.000   fixed 0.183 0.069 
+  6   rolling 0.992 1.000   fixed 0.224 0.189 
+  7   rolling 0.995 1.000   fixed 0.178 0.081 
+  8   rolling 0.992 1.000   fixed 0.172 0.106 
+  9   rolling 0.991 1.000   fixed 0.303 0.361 
+
+3. Two metronomes starting almost opposite (170 degrees):
+t    0.0 R 0.087 amp 45.0-45.1 x -0.00mm dphi -170
+t    4.0 R 0.133 amp 42.6-47.1 x -1.70mm dphi -165
+t    8.0 R 0.303 amp 37.8-49.3 x -0.80mm dphi -145
+t   12.0 R 0.633 amp 32.6-52.8 x -2.76mm dphi -101
+t   16.0 R 0.980 amp 28.1-52.6 x -1.29mm dphi -23
+t   20.0 R 0.943 amp 41.0-45.4 x 0.35mm dphi 39
+t   24.0 R 0.987 amp 38.5-48.2 x -3.07mm dphi 19
+t   28.0 R 0.992 amp 43.3-47.0 x -2.84mm dphi -14
+t   32.0 R 0.997 amp 42.1-46.1 x 0.58mm dphi -8
+t   36.0 R 0.999 amp 42.5-44.2 x -1.55mm dphi 6
+t   40.0 R 0.999 amp 43.5-45.1 x -3.75mm dphi 4
+t   44.0 R 1.000 amp 43.9-44.6 x -0.27mm dphi -2
+t   48.0 R 1.000 amp 44.9-45.5 x 0.02mm dphi -2
+
+4. Two clocks with equal-time pendulums on a heavy, lossy frame (180 degrees = exactly opposite), started 30, 90 and 5 degrees apart:
+  0.0 min dphi  -30 frame 0.0000 mm
+ 10.0 min dphi  167 frame 0.0015 mm
+ 20.0 min dphi  179 frame -0.0002 mm
+ 30.0 min dphi  179 frame -0.0005 mm
+
+  0.0 min dphi  -90 frame 0.0000 mm
+ 10.0 min dphi  175 frame -0.0013 mm
+ 20.0 min dphi  179 frame -0.0005 mm
+ 30.0 min dphi  179 frame -0.0005 mm
+
+  0.0 min dphi   -5 frame 0.0000 mm
+ 10.0 min dphi  -97 frame 0.0303 mm
+ 20.0 min dphi  179 frame -0.0010 mm
+ 30.0 min dphi  179 frame -0.0005 mm
+

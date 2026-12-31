@@ -1,0 +1,16 @@
+time of one swing against a tiny swing: 20 deg 1.0077, 50 deg 1.0498, ratio 1.0418
+metronome swings: 49 against 40 deg: 1.59% longer; 45 against 50: 0.94%, over 60 ticks at 200 a minute 170 ms
+with Huygens' plates: 20 deg 1.0000, 50 deg 1.0000
+1,000 fireflies; (whole crowd, own neighbours) every 10 s, 1 = perfect:
+  film shape, nudge 0.01: (0.18, 0.7) (0.18, 0.65) (0.12, 0.69) | course: [(0.01, 0.55), (0.02, 0.66), (0.13, 0.69), (0.18, 0.7)]
+  film shape, nudge 0.02: (0.39, 0.93) (0.48, 0.95) (0.28, 0.94) | course: [(0.22, 0.85), (0.2, 0.91), (0.29, 0.93), (0.39, 0.93)]
+  film shape, nudge 0.055: (0.96, 0.99) (0.83, 0.99) (0.77, 0.99) | course: [(0.76, 0.97), (0.85, 0.99), (0.92, 0.98), (0.96, 0.99)]
+  preprint shape, nudge 0.01: (0.28, 0.77) (0.23, 0.78) (0.14, 0.75) | course: [(0.07, 0.63), (0.07, 0.72), (0.18, 0.74), (0.28, 0.77)]
+  preprint shape, nudge 0.02: (0.58, 0.96) (0.32, 0.93) (0.51, 0.96) | course: [(0.39, 0.88), (0.37, 0.92), (0.5, 0.96), (0.58, 0.96)]
+  preprint shape, nudge 0.055: (0.98, 1.0) (0.9, 0.99) (0.82, 0.99) | course: [(0.93, 0.99), (0.97, 0.99), (0.97, 0.99), (0.98, 1.0)]
+  abrupt shape, nudge 0.01: (0.05, 0.35) (0.11, 0.39) (0.12, 0.4) | course: [(0.03, 0.28), (0.07, 0.34), (0.12, 0.37), (0.05, 0.35)]
+  abrupt shape, nudge 0.02: (0.27, 0.75) (0.19, 0.71) (0.14, 0.74) | course: [(0.03, 0.44), (0.19, 0.6), (0.2, 0.7), (0.27, 0.75)]
+  abrupt shape, nudge 0.055: (0.54, 0.9) (0.57, 0.89) (0.52, 0.89) | course: [(0.25, 0.69), (0.37, 0.8), (0.54, 0.88), (0.54, 0.9)]
+  preprint shape, every second flash ignored: [(0.53, 0.91), (0.67, 0.96), (0.85, 0.98), (0.9, 0.99)]
+  no nudge: [(0.02, 0.21), (0.01, 0.21), (0.01, 0.2), (0.01, 0.21)]
+  preprint shape, each sees 7 of the whole crowd: 0.98 0.98 1.0 0.99 

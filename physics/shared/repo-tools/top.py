@@ -7,7 +7,7 @@ G=[('Relativity',['light-speed','twin-paradox','muon-time-dilation','simultaneit
 ('Particles and forces',['standard-model','feynman-diagrams','higgs-field','antimatter','why-there-is-something','fission-and-fusion','asymptotic-freedom','parity','half-life','neutrino-oscillation']),
 ('The universe and empty space',['first-three-minutes','cosmic-inflation','cmb-afterglow','where-elements-come-from','dead-stars','expanding-universe','olbers-paradox','dark-energy','dark-matter','quantum-fluctuations','casimir-effect']),
 ('What would I see?',['atom-film','electron-film','molecule','neutrino','collider-proton','neutron-star-surface','falling-into-the-sun','shrinking']),
-('Matter, symmetry and mathematics',['magnets','renormalization','quantum-hall-effect','transistor','entropy','maxwells-demon','brownian-motion','chaos','foucaults-pendulum','least-action','hammer-and-feather','symmetry','gradient-and-curl','maxwells-equations','fourier-transform','what-is-a-bit','nash-equilibrium'])]
+('Matter, symmetry and mathematics',['magnets','renormalization','quantum-hall-effect','transistor','entropy','maxwells-demon','brownian-motion','chaos','foucaults-pendulum','synchronization','least-action','hammer-and-feather','symmetry','gradient-and-curl','maxwells-equations','fourier-transform','what-is-a-bit','nash-equilibrium'])]
 assert sorted(sum([b for a,b in G],[]))==sorted(M)
 RBH=json.load(open('/tmp/w/rbhost.json')); TST=json.load(open('/tmp/w/tested.json')) if os.path.exists('/tmp/w/tested.json') else {}
 def table(pre):
@@ -101,7 +101,7 @@ Data, images and tools by other people that were used to make the films. Each fi
 
 ## Tools
 
-three.js, Blender, headless Chromium, FFmpeg, NumPy, SciPy, Pillow, OpenCV, Astropy, healpy, Pythia 8, and the Kokoro synthetic voice. Fonts come from the Fontsource packages (Inter, Fraunces, Cormorant Garamond, Jost, Spectral, Old Standard TT) and DejaVu.
+three.js, Blender, headless Chromium, FFmpeg, NumPy, SciPy, Pillow, OpenCV, Astropy, healpy, Pythia 8, and the Kokoro synthetic voice. Fonts come from the Fontsource packages (Inter, Fraunces, Cormorant Garamond, Jost, Spectral, Old Standard TT, Instrument Serif) and DejaVu.
 
 Music and sound effects were synthesised for the films, except that the opening of Gravitational Waves is made from the published LIGO signal.
 
@@ -168,7 +168,7 @@ export PATH="$PWD/node-v22.24.0-linux-x64/bin:$PATH"
 ## What "exactly" means
 
 - **On the same type of processor with the pinned tools**, the parts that were drawn again came out identical to the originals, byte for byte, unless a film's `BUILD.md` says otherwise.
-- **The last step, compressing the sound to AAC,** can come out very slightly different with Ubuntu's own ffmpeg 6.1.1, because the films were made with a slightly different build of that version. In the one film measured (Falling Into a Black Hole) the difference was about 45 dB quieter than the sound. The uncompressed mix isn't affected. To get the exact published sound, copy it from the film: `ffmpeg -i film.mp4 -map 0:a -c copy sound.m4a`
+- **The last step, compressing the sound to AAC,** can come out very slightly different with Ubuntu's own ffmpeg 6.1.1, because the films were made with a slightly different build of that version. In the two films tested, the picture came out identical and only this differed; the measured difference was about 45 dB quieter than the sound. The uncompressed mix isn't affected. To get the exact published sound, copy it from the film: `ffmpeg -i film.mp4 -map 0:a -c copy sound.m4a`
 - **On another type of processor**, some calculations round differently in the last digit. The film looks and sounds the same, but its checksum differs.
 - **Compare the picture and sound streams, not the whole file.** Copying a film into storage can add a small tag to the file. This command gives comparable checksums: `ffmpeg -i film.mp4 -map 0 -c copy -f streamhash -hash md5 -`
 - **The text that the AI wrote is not repeatable.** Giving the same prompts to the model again would produce a different script and different code. What is repeatable is the step from the published code to the film.

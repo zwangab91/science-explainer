@@ -8,7 +8,7 @@ calculated in `sound/mix.py`. Scene times follow the spoken lines, through `soun
 
 ## Commands
 
-On Ubuntu 24.04, x86_64, with node 22 installed:
+On Ubuntu 24.04, x86_64 (`setup.sh` fetches node 22 if it is not there):
 
     bash setup.sh             # pinned tools and downloads, each checked by SHA-256
     bash build.sh             # makes michelson-morley.mp4 and captions.srt
@@ -27,7 +27,7 @@ Times are for 4 cores of an Intel Xeon at 2.1 GHz.
 | Voice (REMAKE=1) | `narration.py` | `sound/voice.wav`, `sound/timeline.json` | the whole sound step takes about 2 min |
 | Music and mix (REMAKE=1) | `mix.py`, then ffmpeg for gain and limiter | `sound/mix.wav`, `work/final.wav` | |
 | Captions | `captions.py` | `captions.srt` | under 1 s |
-| Pictures | `render.mjs video`, four pieces at a time | `work/*.mp4` | about 15 to 20 min |
+| Pictures | `render.mjs video`, four pieces at a time | `work/*.mp4` | about 90 min (measured in the full rebuild below) |
 | Join and encode | the ffmpeg commands of the encode step | `michelson-morley.mp4` | about 4 min |
 
 The film has 6,154 frames at 24 per second (4:16), 1920 x 1080.
@@ -79,6 +79,8 @@ Closer checks against the original working files:
 - On another processor the 3D drawing, the voice model or the encoder may differ in the last digit, which nobody would see.
 - The published file carries extra provenance information added on upload, so compare pictures and sound, not file checksums.
 - `voice.wav` stores the time it was written in its header, so its checksum changes. The sound in it does not.
+- The compressed (AAC) sound depends on the build of ffmpeg, even at the same version, so the published AAC is included as `audio/final-mix.m4a` and used by default.
+  `REMAKE=1` encodes the new sound instead.
 - The packages are pinned, but Python itself is whatever `python3` is on your machine (3.13 when the film was made).
 
 Nothing needed to make the film is missing from this package, apart from the public downloads that `setup.sh` fetches.
@@ -87,7 +89,13 @@ Nothing needed to make the film is missing from this package, apart from the pub
 
 - Nothing is missing.
 
+## Full rebuild on another system
+
+On 31 December 2026 the whole film was made from this package on an empty Ubuntu 24.04 system: `setup.sh` with its apt steps, then `REMAKE=1 bash build.sh`.
+The remade sound mix and all 6,154 frames of the compressed picture are identical to the published film (picture MD5 as above). The AAC sound differed slightly,
+because Ubuntu's build of ffmpeg is not the one the film was made with. With the published AAC file, now included, a repeated encode step
+gave both streams identical. The processor was of a similar type (Intel Xeon).
+
 ## Not yet tested
 
-- The other 23 pieces were not drawn again in full. Four of the six test frames above come from them.
-- The apt steps of `setup.sh`, and a rebuild on a different machine.
+- Another type of processor.

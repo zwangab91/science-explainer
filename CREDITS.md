@@ -29,7 +29,7 @@ Data, images and tools by other people that were used to make the films. Each fi
 
 ## Tools
 
-three.js, Blender, headless Chromium, FFmpeg, NumPy, SciPy, Pillow, OpenCV, Astropy, healpy, Pythia 8, and the Kokoro synthetic voice. Fonts come from the Fontsource packages (Inter, Fraunces, Cormorant Garamond, Jost, Spectral, Old Standard TT) and DejaVu.
+three.js, Blender, headless Chromium, FFmpeg, NumPy, SciPy, Pillow, OpenCV, Astropy, healpy, Pythia 8, and the Kokoro synthetic voice. Fonts come from the Fontsource packages (Inter, Fraunces, Cormorant Garamond, Jost, Spectral, Old Standard TT, Instrument Serif) and DejaVu.
 
 Music and sound effects were synthesised for the films, except that the opening of Gravitational Waves is made from the published LIGO signal.
 

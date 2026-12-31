@@ -1,0 +1,7 @@
+# Fact-check calculations: synchronization
+Written by the fact-checker (Claude, Opus 5.6), separate from the film's own code. Needs Python 3 with numpy (and scipy for one script) and g++. PATH is the film's unpacked `src` folder, the one that holds `web/sim`.
+
+- `metronomes.cpp`: own simulation of metronomes on a rolling board. Run `g++ -O3 -o metronomes metronomes.cpp && ./metronomes` (about 25 seconds). Result: 24 metronomes fall into step in all eight new random starts; never with the board held still; never when big and small swings take equal time. Output in `metronomes-result.txt`.
+- `recalculation.py`: swing times, Huygens' curved plates, and 1,000 fireflies with the film's rule, the preprint's fitted curve and a more abrupt one. Run `python3 -I recalculation.py`. Result: 50 against 20 degrees takes 4.2% longer; no difference between the plates; the crowd falls into step with the first two rules. Output in `recalculation-result.txt`.
+- `film_data.py`: reads the film's saved motion. Run `python3 -I film_data.py PATH`. Result: agreement 0.70 when the voice says "What a racket", 0.99 at 28 s; fast metronome 123 ticks against 100 or 101. Output in `film_data-result.txt`.
+- `clicks.py`: compares the finished sound with the simulated ticks. Run `ffmpeg -i FILM.mp4 -t 40 -vn -ac 1 -ar 16000 sound.wav`, then `python3 -I clicks.py PATH sound.wav`. Result: no time shift. Output in `clicks-result.txt`.

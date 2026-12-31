@@ -1,0 +1,331 @@
+1
+00:00:00,900 --> 00:00:05,542
+Twenty-four metronomes, all set to the same speed, and all started at random.
+
+2
+00:00:10,742 --> 00:00:11,738
+What a racket.
+
+3
+00:00:11,738 --> 00:00:12,379
+Now wait.
+
+4
+00:00:12,379 --> 00:00:14,514
+Nobody is going to touch them.
+
+5
+00:00:24,014 --> 00:00:25,719
+Half a minute later, one beat.
+
+6
+00:00:28,319 --> 00:00:29,730
+There are no wires.
+
+7
+00:00:29,730 --> 00:00:30,547
+No magnets.
+
+8
+00:00:30,547 --> 00:00:31,290
+No leader.
+
+9
+00:00:31,290 --> 00:00:33,964
+So why do metronomes fall into step?
+
+10
+00:00:34,864 --> 00:00:35,707
+Here's a clue.
+
+11
+00:00:35,707 --> 00:00:38,838
+Take away the cans under the board, and start again.
+
+12
+00:00:40,438 --> 00:00:42,487
+Ten minutes later, still a racket.
+
+13
+00:00:42,487 --> 00:00:45,079
+So the secret isn't only in the metronomes.
+
+14
+00:00:45,079 --> 00:00:46,164
+It's in the board.
+
+15
+00:00:47,064 --> 00:00:48,082
+Look inside one.
+
+16
+00:00:48,082 --> 00:00:50,437
+Below the pivot hides a heavy weight.
+
+17
+00:00:50,437 --> 00:00:53,428
+The rod you normally see is just its other end.
+
+18
+00:00:54,128 --> 00:00:55,245
+Now watch the board.
+
+19
+00:00:55,245 --> 00:00:58,092
+When the weight swings right, the board rolls left.
+
+20
+00:00:58,092 --> 00:01:00,493
+When it swings left, the board rolls right.
+
+21
+00:01:01,193 --> 00:01:03,209
+So put a second metronome on the same
+
+22
+00:01:03,209 --> 00:01:05,771
+board, and it feels every shove from the first.
+
+23
+00:01:05,771 --> 00:01:08,387
+And the first feels every shove from the second.
+
+24
+00:01:08,387 --> 00:01:10,294
+They're talking, through the floor.
+
+25
+00:01:11,194 --> 00:01:13,220
+Say one of them is a little ahead.
+
+26
+00:01:13,220 --> 00:01:15,962
+The way the timing works out, the moving board
+
+27
+00:01:15,962 --> 00:01:19,002
+pushes the one in front along, and its swing grows.
+
+28
+00:01:19,002 --> 00:01:22,101
+It holds the one behind back, and its swing shrinks.
+
+29
+00:01:22,901 --> 00:01:24,067
+And here is the key.
+
+30
+00:01:24,067 --> 00:01:26,516
+A big swing takes longer than a small one.
+
+31
+00:01:29,916 --> 00:01:31,367
+It's only a few percent.
+
+32
+00:01:31,367 --> 00:01:32,878
+But look at what it does.
+
+33
+00:01:32,878 --> 00:01:36,202
+The one in front has the bigger swing, so it runs slow.
+
+34
+00:01:36,202 --> 00:01:39,467
+The one behind has the smaller swing, so it runs fast.
+
+35
+00:01:39,467 --> 00:01:40,615
+And the gap closes.
+
+36
+00:01:42,215 --> 00:01:46,512
+Once they're in step, the board pushes them both the same way at the same time.
+
+37
+00:01:46,512 --> 00:01:48,198
+Neither one gains on the other.
+
+38
+00:01:49,098 --> 00:01:52,536
+With twenty-four of them, the effect grows like a snowball.
+
+39
+00:01:52,536 --> 00:01:55,683
+At first the shoves come at random, and mostly cancel.
+
+40
+00:01:55,683 --> 00:01:57,023
+The board just shivers.
+
+41
+00:01:57,423 --> 00:01:59,014
+Then a few happen to line up.
+
+42
+00:01:59,014 --> 00:02:01,427
+The board starts to move with them, and that
+
+43
+00:02:01,427 --> 00:02:04,061
+pulls in a few more, which moves the board more.
+
+44
+00:02:04,061 --> 00:02:06,913
+Until the whole crowd is pulling on every straggler.
+
+45
+00:02:07,713 --> 00:02:08,754
+There are limits.
+
+46
+00:02:08,754 --> 00:02:12,858
+Set one metronome much faster than the rest, and it never joins in.
+
+47
+00:02:13,858 --> 00:02:15,853
+The first person known to notice
+
+48
+00:02:15,853 --> 00:02:19,033
+this was Christiaan Huygens, in sixteen sixty-five.
+
+49
+00:02:19,033 --> 00:02:21,278
+Stuck in his room for a few days, he
+
+50
+00:02:21,278 --> 00:02:24,770
+was watching two pendulum clocks that hung side by side.
+
+51
+00:02:25,270 --> 00:02:29,749
+However he started them, within half an hour they were swinging in perfect time.
+
+52
+00:02:29,749 --> 00:02:31,261
+But in opposite directions.
+
+53
+00:02:31,261 --> 00:02:33,333
+He called it an odd kind of sympathy.
+
+54
+00:02:34,033 --> 00:02:34,844
+Why opposite?
+
+55
+00:02:34,844 --> 00:02:37,716
+He had built his clocks so that big swings and
+
+56
+00:02:37,716 --> 00:02:41,086
+small swings take the same time, so our trick is gone.
+
+57
+00:02:41,086 --> 00:02:42,522
+Something else decides.
+
+58
+00:02:42,922 --> 00:02:45,492
+Swinging together would rock the heavy frame
+
+59
+00:02:45,492 --> 00:02:48,179
+that holds them, and that drains their energy.
+
+60
+00:02:48,179 --> 00:02:50,574
+Swinging opposite, the two shoves cancel.
+
+61
+00:02:50,574 --> 00:02:53,612
+The frame stays still, and almost nothing is wasted.
+
+62
+00:02:54,712 --> 00:02:56,704
+And you don't even need a board.
+
+63
+00:02:56,704 --> 00:02:59,195
+In a swamp forest in South Carolina, for
+
+64
+00:02:59,195 --> 00:03:02,370
+a few weeks each spring, fireflies flash in unison.
+
+65
+00:03:02,370 --> 00:03:04,238
+What they share isn't a floor.
+
+66
+00:03:04,238 --> 00:03:04,923
+It's light.
+
+67
+00:03:05,723 --> 00:03:07,971
+Scientists took them one at a time into
+
+68
+00:03:07,971 --> 00:03:10,622
+a dark tent, and showed them a blinking light.
+
+69
+00:03:10,622 --> 00:03:14,598
+When it blinked just before the firefly was due, the firefly hurried.
+
+70
+00:03:14,598 --> 00:03:18,229
+When it blinked just after, the firefly waited a little longer.
+
+71
+00:03:19,029 --> 00:03:23,010
+Now give that one rule to a thousand simulated fireflies, each
+
+72
+00:03:23,010 --> 00:03:26,349
+seeing only a few of its neighbors, and let them go.
+
+73
+00:03:35,349 --> 00:03:38,020
+Something like this is happening in your chest.
+
+74
+00:03:38,020 --> 00:03:41,601
+Each heartbeat starts in a cluster of about ten thousand cells.
+
+75
+00:03:41,601 --> 00:03:43,136
+Many can beat on their own.
+
+76
+00:03:43,136 --> 00:03:46,319
+But they nudge their neighbors, and so they beat as one.
+
+77
+00:03:47,319 --> 00:03:49,235
+So, why do things fall into step?
+
+78
+00:03:49,235 --> 00:03:50,686
+It takes two ingredients.
+
+79
+00:03:50,686 --> 00:03:52,834
+Things that each keep their own beat.
+
+80
+00:03:52,834 --> 00:03:55,679
+And something that lets each one feel the others.
+
+81
+00:03:56,479 --> 00:03:57,268
+No leader.
+
+82
+00:03:57,268 --> 00:03:57,898
+No plan.
+
+83
+00:03:57,898 --> 00:04:00,816
+Just a lot of tiny nudges, adding up.

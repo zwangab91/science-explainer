@@ -20,4 +20,5 @@ Everything else in the film (boats, river, trees, interferometer, light waves, s
 | chrome-linux64.zip | draws every frame | https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.112/linux64/chrome-linux64.zip | `6b10f4a9d82f26bff4c2ad4884f3ff955245de7cd8c9ec0745eee485fdd2f4eb` | Google Chrome terms | no, `setup.sh` fetches it |
 | narration.flac | the recorded voice (24-bit copy, for listening) | this folder | `5c13cd2abd72718c8618d60e9cd610777be16dbc85dc8439f424ee48c79402e3` | made for this film | yes, `audio/` |
 | final-mix.flac | the finished sound, used by `build.sh` | this folder | `29fadb3c4276bb3e453f57967a079f2aa2b992eb52339a2e981259fe1461eec1` | made for this film | yes, `audio/` |
+| final-mix.m4a | the same sound as compressed in the published film, used by `build.sh` | this folder | `d4809367d91ea66d15abeaaee496eba9ed586dd754bc7e3c9c0092a89ade1ccd` | made for this film | yes, `audio/` |
 | timeline_first_cut.json | start times of the lines kept from the first cut | this folder | `7e32962764a10882de0ee466c5691e4086142c7fa124e7bd3ae885fa71afa165` | made for this film | yes, `sound/` |

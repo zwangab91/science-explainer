@@ -1,0 +1,41 @@
+24 metronomes on the rolling board. time since start | film time | agreement R | swing degrees | board travel mm | tick spread, thousandths of a second
+  0.1 |  -3.9 | 0.215 | 44 to 48 | 0.1 | 96
+  4.0 |   0.0 | 0.311 | 38 to 52 | 1.9 | 123
+  6.0 |   2.0 | 0.424 | 32 to 55 | 2.7 | 85
+  8.0 |   4.0 | 0.526 | 30 to 59 | 3.4 | 56
+ 10.0 |   6.0 | 0.599 | 22 to 59 | 3.7 | 33
+ 12.0 |   8.0 | 0.607 | 19 to 54 | 3.8 | 27
+ 14.7 |  10.7 | 0.705 | 29 to 60 | 4.2 | 44
+ 16.0 |  12.0 | 0.784 | 32 to 64 | 4.5 | 45
+ 18.0 |  14.0 | 0.896 | 28 to 62 | 5.1 | 36
+ 20.0 |  16.0 | 0.959 | 27 to 64 | 5.6 | 30
+ 24.0 |  20.0 | 0.970 | 31 to 50 | 5.8 | 27
+ 28.0 |  24.0 | 0.992 | 33 to 49 | 6.0 | 13
+ 30.0 |  26.0 | 0.991 | 39 to 50 | 6.0 | 15
+ 35.0 |  31.0 | 0.998 | 39 to 50 | 6.1 | 8
+ 60.0 |  56.0 | 1.000 | 43 to 47 | 6.1 | 5
+board held still f R from 0.192 to 0.217
+board held still f10 R from 0.062 to 0.094
+one set 25% faster: ticks in 30 s 123 others [100, 101]
+  extra swings of the fast one against the crowd in 30 s: 11.38
+two metronomes: time | leader minus follower, degrees | swing leader, follower
+   0 |   51.8 | 45, 46
+   1 |   49.0 | 46, 43
+   2 |   46.1 | 49, 41
+   3 |   39.4 | 49, 41
+   4 |   28.4 | 49, 40
+   5 |   20.6 | 47, 39
+   6 |   11.4 | 49, 40
+   7 |    1.6 | 48, 40
+   8 |   -5.3 | 46, 40
+  10 |  -13.2 | 45, 43
+  12 |  -15.0 | 44, 45
+  16 |   -4.9 | 43, 46
+  24 |    3.9 | 45, 44
+  30 |   -0.9 | 45, 44
+one metronome: board travel 5.0 mm; weight against board, correlation of positions -1.000 (below zero = opposite ways)
+fireflies: number 1000 mean gap between flashes 0.739 s
+  t 1: agreement 0.01  t 3: agreement 0.02  t 5: agreement 0.04  t 6.5: agreement 0.17  t 8: agreement 0.63  t 10: agreement 0.81  t 12: agreement 0.92  t 14: agreement 0.94  t 16: agreement 0.94  t 20: agreement 0.94  t 25: agreement 0.93
+heart cells agreement each second: [0.01 0.01 0.01 0.01 0.01 0.02 0.08 0.32 0.54 0.7  0.81 0.88 0.93 0.96
+ 0.98 0.99]
+clocks: correlation of the two pendulums at the start 0.86, after 30 minutes -1.00; frame travel at the start 0.1521 mm, after 30 min 0.00108 mm

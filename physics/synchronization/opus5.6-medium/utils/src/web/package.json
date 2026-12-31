@@ -1,0 +1,1 @@
+{"name":"web","version":"1.0.0","type":"module","license":"ISC","dependencies":{"three":"0.180.0","playwright-core":"1.66.1","@fontsource/instrument-serif":"^5.0.0","@fontsource/inter":"^5.0.0"}}

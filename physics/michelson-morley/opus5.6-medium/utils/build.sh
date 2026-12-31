@@ -9,6 +9,7 @@ set -euo pipefail
 cd "$(dirname "$(readlink -f "$0")")"; ROOT=$PWD
 export CHROME=${CHROME:-$ROOT/chrome-linux64/chrome} FONTCONFIG_FILE=$ROOT/fonts/fonts.conf
 PY=${PY:-$ROOT/venv/bin/python}; STEP=${STEP:-all}; REMAKE=${REMAKE:-}; JOBS=${JOBS:-4}; mkdir -p work
+[ ! -d "$ROOT/node-v22.24.0-linux-x64" ] || export PATH="$ROOT/node-v22.24.0-linux-x64/bin:$PATH" # node fetched by setup.sh
 want(){ [ "$STEP" = all ] || [ "$STEP" = "$1" ]; }
 
 if want sound; then cd "$ROOT/sound"
@@ -37,6 +38,8 @@ if want encode; then cd work
   # 1. the whole film with the first opening
   { echo "file 'first0.mp4'"; for ((f=240;f<6154;f+=240)); do printf "file 'p%05d.mp4'\n" $f; done; } > all.txt
   ffmpeg -y -loglevel error -f concat -safe 0 -i all.txt -i final.wav -map 0:v -map 1:a $X -c:a aac -b:a 256k -shortest -movflags +faststart whole.mp4
+  #    The published AAC sound is included, because other builds of ffmpeg give slightly different AAC bytes. REMAKE=1 uses the new sound.
+  SND=../audio/final-mix.m4a; [ -z "$REMAKE" ] || SND=whole.mp4
   # 2. the opening shot with the topic title: 129 frames, up to the key frame at 5.375 s
   printf "file 'title%s.mp4'\n" 0 60 120 180 > title.txt
   ffmpeg -y -loglevel error -f concat -safe 0 -i title.txt -c copy title.mp4
@@ -44,7 +47,7 @@ if want encode; then cd work
   # 3. put it in front of the rest, without encoding again
   ffmpeg -y -loglevel error -ss 5.375 -i whole.mp4 -an -c copy -avoid_negative_ts make_zero tail.mp4
   printf "file head.mp4\nfile tail.mp4\n" > join.txt
-  ffmpeg -y -loglevel error -f concat -safe 0 -i join.txt -i whole.mp4 -map 0:v -map 1:a -c copy -movflags +faststart ../michelson-morley.mp4
+  ffmpeg -y -loglevel error -f concat -safe 0 -i join.txt -i "$SND" -map 0:v -map 1:a -c copy -movflags +faststart ../michelson-morley.mp4
   cd "$ROOT"; n=$(ffprobe -v error -select_streams v -count_packets -show_entries stream=nb_read_packets -of csv=p=0 michelson-morley.mp4)
   [ "$n" = 6154 ] || { echo "expected 6154 frames, got $n: the key frame at 5.375 s may have moved, see BUILD.md"; exit 1; }
 fi

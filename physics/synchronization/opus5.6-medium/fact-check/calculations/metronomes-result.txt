@@ -1,0 +1,43 @@
+1. 24 metronomes, board free to roll, eight new random starts: agreement at 30 s, 60 s (1 = perfect); board travel mm early and late
+   start 1: 0.854 0.999  travel 0.3 to 5.1  stopped 0
+   start 2: 0.983 1.000  travel 0.6 to 5.1  stopped 0
+   start 3: 0.955 1.000  travel 0.5 to 5.1  stopped 0
+   start 4: 0.985 1.000  travel 1.1 to 5.1  stopped 0
+   start 5: 0.995 1.000  travel 1.3 to 5.1  stopped 0
+   start 6: 0.998 1.000  travel 1.4 to 5.1  stopped 0
+   start 7: 0.977 1.000  travel 1.5 to 5.1  stopped 0
+   start 8: 0.783 1.000  travel 0.3 to 5.1  stopped 0
+2. same, board held still, after 5 minutes
+   start 1: 0.180 0.303 0.256
+   start 2: 0.200 0.316 0.130
+   start 3: 0.134 0.167 0.100
+   start 4: 0.325 0.359 0.349
+3. same, rolling board, but big and small swings made equally fast (the film's 'key' removed), after 30 s, 60 s, 5 min
+   start 1: 0.067 0.033 0.033  stopped 0
+   start 2: 0.048 0.081 0.016  stopped 0
+   start 3: 0.049 0.044 0.033  stopped 0
+   start 4: 0.095 0.043 0.049  stopped 0
+   start 5: 0.036 0.005 0.006  stopped 0
+   start 6: 0.038 0.076 0.029  stopped 0
+4. two metronomes, one 52 degrees ahead
+    1 s: gap   49.2 deg, swing 46 and 43
+    2 s: gap   46.8 deg, swing 49 and 41
+    3 s: gap   40.8 deg, swing 49 and 41
+    4 s: gap   30.6 deg, swing 49 and 40
+    5 s: gap   23.7 deg, swing 47 and 39
+    6 s: gap   15.1 deg, swing 49 and 40
+    7 s: gap    5.4 deg, swing 48 and 40
+    8 s: gap   -1.4 deg, swing 46 and 40
+   12 s: gap  -14.1 deg, swing 45 and 44
+   16 s: gap   -7.1 deg, swing 43 and 46
+   20 s: gap    1.6 deg, swing 43 and 44
+   24 s: gap    4.0 deg, swing 45 and 45
+   28 s: gap    1.5 deg, swing 45 and 44
+   32 s: gap   -0.8 deg, swing 44 and 43
+5. heavier boards (kg): agreement at 30 s, 60 s, 5 min
+   0.8: 0.854 0.999 1.000
+   2.0: 0.728 0.998 0.999
+   5.0: 0.462 0.940 0.997
+   20.0: 0.185 0.399 0.959
+6. step half as long, start 1:
+   0.854 0.999

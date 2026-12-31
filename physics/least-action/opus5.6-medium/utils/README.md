@@ -1,13 +1,23 @@
-# Utility scripts for "Least Action"
+# Rebuild "Least Action"
 
-The code used for the calculations, narration, pictures, sound and final edit. It is published as it was used, as a record: it expects the folders and tools of the cloud machine it ran on, so paths need changing before it runs elsewhere. `PROJECT_FILES` stands for the shared storage folder.
+Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-## Files left out
+1. Download [least-action-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/least-action/opus5.6-medium/least-action-rebuild.tar.gz) (80 MB, SHA-256 `b21271e772c1c249e1bee9c08373f10290bf3f6f4b818d694b8ea12c771925ed`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+2. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 
-Fonts, 3D models, textures, caches and rendered images are not included, either because they belong to other people or because the scripts make them. See [CREDITS](../../../../CREDITS.md).
+[INPUTS.md](INPUTS.md) lists every outside file with its source and licence, including those that are fetched rather than shared. The exact tool versions are in [versions.txt](versions.txt). General notes are in [Rebuilding a film](../../../shared/REBUILDING.md).
+
+## Files that are only in the download
 
 | File | Kind | Size | SHA-256 (first 16) |
 |---|---|---|---|
+| `inputs.sha256` | other | 1 kB | `9fd54a47b91dc8db` |
+| `audio/final-mix.flac` | other | 21,797 kB | `c5ef5bd2872bd5d0` |
+| `audio/final-mix.m4a` | other | 7,802 kB | `3b78c0551f8d8ec4` |
+| `audio/narration.flac` | other | 5,309 kB | `96b05ea2b8bbda94` |
 | `plates/fish.exr` | rendered picture data | 1,690 kB | `793cef4bc7ab825c` |
 | `plates/mirror.exr` | rendered picture data | 2,719 kB | `1246e65bb0416b40` |
-| `plates/pond.exr` | rendered picture data | 72,523 kB | `76e6ad977921f11f` |
+| `plates/pond.exr` | rendered picture data | 40,213 kB | `11d6a3be93eb62c6` |
+| `fonts/InterDisplay-Light.otf` | other | 602 kB | `15ffcace125a2efd` |
+| `fonts/InterDisplay-Medium.otf` | other | 618 kB | `cf438d4cd4979fda` |
+| `fonts/InterDisplay-Regular.otf` | other | 603 kB | `42263268dce7a121` |

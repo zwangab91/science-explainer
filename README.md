@@ -120,7 +120,8 @@ This repository holds everything behind each film: the research, the exact promp
 | [Brownian Motion](physics/brownian-motion/opus5.6-medium) | 3:59 | [corrected](physics/brownian-motion/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/brownian-motion/opus5.6-medium/brownian-motion.mp4) | [package](physics/brownian-motion/opus5.6-medium/utils/README.md) |
 | [Chaos](physics/chaos/opus5.6-medium) | 4:29 | [corrected](physics/chaos/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/chaos/opus5.6-medium/chaos.mp4) | [package](physics/chaos/opus5.6-medium/utils/README.md) |
 | [Foucault's Pendulum](physics/foucaults-pendulum/opus5.6-medium) | 3:42 | [corrected](physics/foucaults-pendulum/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/foucaults-pendulum/opus5.6-medium/foucaults-pendulum.mp4) | [package](physics/foucaults-pendulum/opus5.6-medium/utils/README.md) |
-| [Least Action](physics/least-action/opus5.6-medium) | 3:52 | [corrected](physics/least-action/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/least-action/opus5.6-medium/least-action.mp4) | code only so far |
+| [Synchronization](physics/synchronization/opus5.6-medium) | 4:05 | [corrected](physics/synchronization/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/synchronization/opus5.6-medium/synchronization.mp4) | [package](physics/synchronization/opus5.6-medium/utils/README.md) |
+| [Least Action](physics/least-action/opus5.6-medium) | 3:52 | [corrected](physics/least-action/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/least-action/opus5.6-medium/least-action.mp4) | [package](physics/least-action/opus5.6-medium/utils/README.md) |
 | [The Hammer and the Feather](physics/hammer-and-feather/opus5.6-medium) | 3:33 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/hammer-and-feather/opus5.6-medium/hammer-and-feather.mp4) | [package](physics/hammer-and-feather/opus5.6-medium/utils/README.md) |
 | [Symmetry and Generalized Symmetries](physics/symmetry/opus5.6-medium) | 4:11 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/symmetry/opus5.6-medium/symmetry.mp4) | [package](physics/symmetry/opus5.6-medium/utils/README.md) |
 | [Gradient and Curl](physics/gradient-and-curl/opus5.6-medium) | 3:47 | [corrected](physics/gradient-and-curl/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/gradient-and-curl/opus5.6-medium/gradient-and-curl.mp4) | [package](physics/gradient-and-curl/opus5.6-medium/utils/README.md) |
@@ -154,6 +155,6 @@ Also here:
 
 ## Numbers
 
-- 81 films are published here. 47 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $754 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 82 films are published here. 48 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $765 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026.
