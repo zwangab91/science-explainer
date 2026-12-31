@@ -1,0 +1,565 @@
+{
+"dur": 246.58270833333333,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 5.2,
+"t1": 8.617,
+"text": "This is a sliver of silicon, the stuff of computer chips."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 8.957,
+"t1": 11.921,
+"text": "Up close, it is full of flaws, and no two are alike."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 12.521,
+"t1": 22.894,
+"text": "One night in February, nineteen eighty, Klaus von Klitzing had one like it in a huge magnet, chilled to near absolute zero, and measured its electrical resistance."
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 23.494,
+"t1": 26.832,
+"text": "He found one special number, divided by a whole number."
+},
+{
+"id": "a3",
+"i": 1,
+"t0": 27.172,
+"t1": 28.767,
+"text": "Never anything in between."
+},
+{
+"id": "a4",
+"i": 0,
+"t0": 29.467,
+"t1": 32.565,
+"text": "Labs have since tried other chips, and other materials."
+},
+{
+"id": "a4",
+"i": 1,
+"t0": 32.905,
+"t1": 35.068,
+"text": "They get the same number, to ten digits."
+},
+{
+"id": "a5",
+"i": 0,
+"t0": 35.768,
+"t1": 38.263,
+"text": "How can something so messy count so perfectly?"
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 39.563,
+"t1": 41.21,
+"text": "Start with something ordinary."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 41.55,
+"t1": 44.733,
+"text": "Send electrons along a strip, and switch on a magnet."
+},
+{
+"id": "b1",
+"i": 2,
+"t0": 45.073,
+"t1": 48.066,
+"text": "It bends their paths, so they pile up along one edge."
+},
+{
+"id": "b1",
+"i": 3,
+"t0": 48.406,
+"t1": 50.917,
+"text": "And that pile makes a voltage across the strip."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 51.717,
+"t1": 52.507,
+"text": "So ask:"
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 53.057,
+"t1": 55.938,
+"text": "for each volt across, how much current flows along?"
+},
+{
+"id": "b2",
+"i": 2,
+"t0": 56.278,
+"t1": 59.908,
+"text": "Add more electrons, and the answer should climb in a smooth ramp."
+},
+{
+"id": "b3",
+"i": 0,
+"t0": 60.708,
+"t1": 64.679,
+"text": "But with a strong enough magnet, and deep cold, it climbs a staircase."
+},
+{
+"id": "b3",
+"i": 1,
+"t0": 65.019,
+"t1": 65.541,
+"text": "One."
+},
+{
+"id": "b3",
+"i": 2,
+"t0": 66.091,
+"t1": 66.65,
+"text": "Two."
+},
+{
+"id": "b3",
+"i": 3,
+"t0": 67.2,
+"t1": 67.819,
+"text": "Three."
+},
+{
+"id": "b3",
+"i": 4,
+"t0": 68.369,
+"t1": 68.955,
+"text": "Four."
+},
+{
+"id": "b3",
+"i": 5,
+"t0": 69.505,
+"t1": 70.847,
+"text": "And every step is flat."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 72.647,
+"t1": 73.491,
+"text": "Why steps?"
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 74.041,
+"t1": 78.291,
+"text": "In a magnet this strong, electrons in the middle of the chip can't get anywhere."
+},
+{
+"id": "c1",
+"i": 2,
+"t0": 78.631,
+"t1": 80.615,
+"text": "Their paths are bent into tiny loops."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 81.215,
+"t1": 83.929,
+"text": "But at the edge, there is no room to finish a loop."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 84.269,
+"t1": 86.048,
+"text": "They hit the wall, and hop along it."
+},
+{
+"id": "c2",
+"i": 2,
+"t0": 86.388,
+"t1": 87.57,
+"text": "And only one way."
+},
+{
+"id": "c2",
+"i": 3,
+"t0": 87.91,
+"t1": 90.378,
+"text": "To the right on this edge, to the left on the other."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 91.878,
+"t1": 93.748,
+"text": "And electrons are also waves."
+},
+{
+"id": "c3",
+"i": 1,
+"t0": 94.088,
+"t1": 97.819,
+"text": "Only certain wave patterns fit, so the edge holds whole lanes."
+},
+{
+"id": "c3",
+"i": 2,
+"t0": 98.159,
+"t1": 99.878,
+"text": "One lane, or two, or three."
+},
+{
+"id": "c3",
+"i": 3,
+"t0": 100.218,
+"t1": 101.378,
+"text": "Never half a lane."
+},
+{
+"id": "c4",
+"i": 0,
+"t0": 102.278,
+"t1": 105.297,
+"text": "Each lane carries exactly the same current per volt."
+},
+{
+"id": "c4",
+"i": 1,
+"t0": 105.637,
+"t1": 108.081,
+"text": "Where electrons move fast, they are spread out."
+},
+{
+"id": "c4",
+"i": 2,
+"t0": 108.421,
+"t1": 110.71,
+"text": "Where they move slowly, they are packed together."
+},
+{
+"id": "c4",
+"i": 3,
+"t0": 111.05,
+"t1": 112.556,
+"text": "It evens out perfectly."
+},
+{
+"id": "c5",
+"i": 0,
+"t0": 113.356,
+"t1": 116.981,
+"text": "So that special number is simply the resistance of one lane."
+},
+{
+"id": "c5",
+"i": 1,
+"t0": 117.321,
+"t1": 119.078,
+"text": "Two lanes, divide by two."
+},
+{
+"id": "c5",
+"i": 2,
+"t0": 119.418,
+"t1": 121.296,
+"text": "Three lanes, divide by three."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 122.496,
+"t1": 123.741,
+"text": "But what about the flaws?"
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 124.081,
+"t1": 128.126,
+"text": "In an ordinary wire, an electron can hit a flaw, and bounce back."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 129.426,
+"t1": 131.88,
+"text": "Here, there is no lane to bounce back into."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 132.22,
+"t1": 135.875,
+"text": "The only one going the other way is on the far side of the chip."
+},
+{
+"id": "d2",
+"i": 2,
+"t0": 136.215,
+"t1": 138.968,
+"text": "So the wave slips around the flaw, and carries on."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 142.568,
+"t1": 143.9,
+"text": "The flaws even help."
+},
+{
+"id": "d3",
+"i": 1,
+"t0": 144.24,
+"t1": 149.825,
+"text": "Add a few more electrons, and they get trapped, circling the hills and hollows that the flaws make."
+},
+{
+"id": "d3",
+"i": 2,
+"t0": 150.165,
+"t1": 151.676,
+"text": "They carry nothing across."
+},
+{
+"id": "d3",
+"i": 3,
+"t0": 152.016,
+"t1": 154.732,
+"text": "So the reading stays put, and the step is flat."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 156.332,
+"t1": 157.705,
+"text": "But is it exactly whole?"
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 158.045,
+"t1": 160.356,
+"text": "Mathematicians know numbers like this."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 160.696,
+"t1": 162.117,
+"text": "A doughnut has one hole."
+},
+{
+"id": "e1",
+"i": 3,
+"t0": 162.457,
+"t1": 163.249,
+"text": "Squash it."
+},
+{
+"id": "e1",
+"i": 4,
+"t0": 163.799,
+"t1": 164.568,
+"text": "Stretch it."
+},
+{
+"id": "e1",
+"i": 5,
+"t0": 165.118,
+"t1": 166.602,
+"text": "Turn it into a coffee mug."
+},
+{
+"id": "e1",
+"i": 6,
+"t0": 166.942,
+"t1": 168.531,
+"text": "Still one hole, in the handle."
+},
+{
+"id": "e1",
+"i": 7,
+"t0": 168.871,
+"t1": 170.547,
+"text": "You can never have one and a half."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 171.547,
+"t1": 177.821,
+"text": "In nineteen eighty-two, David Thouless and three colleagues found that the number in the chip is just as stubborn."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 178.161,
+"t1": 179.45,
+"text": "But it doesn't count holes."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 179.79,
+"t1": 182.233,
+"text": "It counts twists, in the electrons' waves."
+},
+{
+"id": "e3",
+"i": 0,
+"t0": 183.033,
+"t1": 186.216,
+"text": "Picture a ribbon, gold on one side, blue on the other."
+},
+{
+"id": "e3",
+"i": 1,
+"t0": 186.556,
+"t1": 189.015,
+"text": "To join the ends, gold has to meet gold."
+},
+{
+"id": "e3",
+"i": 2,
+"t0": 189.355,
+"t1": 191.643,
+"text": "So the number of full turns has to be whole."
+},
+{
+"id": "e4",
+"i": 0,
+"t0": 192.343,
+"t1": 193.226,
+"text": "Now bend it."
+},
+{
+"id": "e4",
+"i": 1,
+"t0": 193.566,
+"t1": 194.297,
+"text": "Crumple it."
+},
+{
+"id": "e4",
+"i": 2,
+"t0": 194.847,
+"t1": 196.117,
+"text": "The number can't change."
+},
+{
+"id": "e4",
+"i": 3,
+"t0": 196.457,
+"t1": 198.264,
+"text": "And that is all the flaws can do:"
+},
+{
+"id": "e4",
+"i": 4,
+"t0": 198.604,
+"t1": 199.623,
+"text": "crumple the ribbon."
+},
+{
+"id": "e5",
+"i": 0,
+"t0": 201.123,
+"t1": 203.329,
+"text": "To get from one to two, you have to cut it."
+},
+{
+"id": "e5",
+"i": 1,
+"t0": 206.929,
+"t1": 209.284,
+"text": "In the chip, that is the jump between steps."
+},
+{
+"id": "e5",
+"i": 2,
+"t0": 209.624,
+"t1": 213.319,
+"text": "For a moment, the trapped electrons link up, right across the middle."
+},
+{
+"id": "e5",
+"i": 3,
+"t0": 213.659,
+"t1": 214.99,
+"text": "And a new lane opens."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 217.19,
+"t1": 220.473,
+"text": "Today, measurement labs use this effect to set the ohm."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 220.813,
+"t1": 222.694,
+"text": "It even helps to weigh the kilogram."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 223.294,
+"t1": 228.595,
+"text": "And in the very cleanest chips, some fractions show up too, when electrons act as a team."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 228.935,
+"t1": 230.429,
+"text": "That is a story of its own."
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 231.529,
+"t1": 232.854,
+"text": "So, why a whole number?"
+},
+{
+"id": "f3",
+"i": 1,
+"t0": 233.194,
+"t1": 235.317,
+"text": "Because the chip isn't measuring how much."
+},
+{
+"id": "f3",
+"i": 2,
+"t0": 235.657,
+"t1": 237.076,
+"text": "It is counting how many."
+},
+{
+"id": "f4",
+"i": 0,
+"t0": 237.976,
+"t1": 239.45,
+"text": "Dirt can spoil a measurement."
+},
+{
+"id": "f4",
+"i": 1,
+"t0": 239.79,
+"t1": 241.083,
+"text": "It can't spoil a count."
+}
+]
+}
