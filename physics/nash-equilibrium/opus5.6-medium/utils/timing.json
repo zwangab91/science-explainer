@@ -1,0 +1,281 @@
+{
+"dur": 241.27025,
+"cues": [
+{
+"id": "a0",
+"text": "",
+"s": 0,
+"e": 0.0
+},
+{
+"id": "a1",
+"text": "On Earth Day, 1990, New York City closed Forty-second Street, a street that was always jammed.",
+"s": 1.2,
+"e": 7.6367
+},
+{
+"id": "a2",
+"text": "Many predicted gridlock.",
+"s": 8.381,
+"e": 9.8782
+},
+{
+"id": "a3",
+"text": "Instead, traffic flow actually improved.",
+"s": 10.308,
+"e": 12.7538
+},
+{
+"id": "a4",
+"text": "So how can taking a road away make the drive faster?",
+"s": 13.957,
+"e": 16.81
+},
+{
+"id": "a5",
+"text": "The answer is one of the most useful ideas of the last hundred years. It helps explain traffic jams, price wars, and penalty kicks.",
+"s": 17.61,
+"e": 25.963
+},
+{
+"id": "a6",
+"text": "It's called a Nash equilibrium.",
+"s": 26.363,
+"e": 28.07
+},
+{
+"id": "b1",
+"text": "Let's build a toy city. Every morning, four thousand people drive from home to downtown.",
+"s": 30.07,
+"e": 35.4294
+},
+{
+"id": "b2",
+"text": "They have two choices. The north route starts with a narrow bridge, then joins a highway.",
+"s": 36.078,
+"e": 41.229
+},
+{
+"id": "b3",
+"text": "The south route is the reverse. Highway first, then a narrow bridge.",
+"s": 41.529,
+"e": 45.521
+},
+{
+"id": "b4",
+"text": "The highway is long, but wide. It always takes forty-five minutes.",
+"s": 46.021,
+"e": 49.881
+},
+{
+"id": "b5",
+"text": "The bridge is short, but it clogs. Every hundred cars adds one minute.",
+"s": 50.181,
+"e": 54.28
+},
+{
+"id": "c1",
+"text": "Suppose everybody goes north. The bridge is jammed, and the trip takes eighty-five minutes.",
+"s": 55.08,
+"e": 60.377
+},
+{
+"id": "c2",
+"text": "But the south route is wide open. So people start to switch.",
+"s": 60.777,
+"e": 64.308
+},
+{
+"id": "c3",
+"text": "And they keep switching, until both routes take the same time. Sixty-five minutes.",
+"s": 64.608,
+"e": 69.294
+},
+{
+"id": "c4",
+"text": "Now freeze everything, and pick one driver.",
+"s": 70.294,
+"e": 72.812
+},
+{
+"id": "c5",
+"text": "Would this driver be better off on the other route?",
+"s": 73.312,
+"e": 75.818
+},
+{
+"id": "c6",
+"text": "No. They'd just add one more car to the other bridge, and arrive a fraction of a second later.",
+"s": 76.318,
+"e": 81.44
+},
+{
+"id": "c7",
+"text": "And the same is true for every single car.",
+"s": 81.94,
+"e": 84.15
+},
+{
+"id": "c8",
+"text": "Nobody can do better by changing only their own choice. That is a Nash equilibrium.",
+"s": 84.65,
+"e": 89.893
+},
+{
+"id": "c9",
+"text": "Nobody planned it. Nobody is in charge. It holds, because no one has a reason to move.",
+"s": 90.793,
+"e": 96.332
+},
+{
+"id": "d1",
+"text": "Now the mayor gives the city a gift. A brand new shortcut, linking the two narrow bridges. It's so fast, we'll count it as zero minutes.",
+"s": 97.332,
+"e": 105.9707
+},
+{
+"id": "d2",
+"text": "The first driver to try it skips both highways, and gets to work in forty minutes, instead of sixty-five.",
+"s": 106.518,
+"e": 112.64
+},
+{
+"id": "d3",
+"text": "So the next driver takes it. And the next.",
+"s": 113.04,
+"e": 115.465
+},
+{
+"id": "d4",
+"text": "Each one is making a smart choice. But each one also adds a car to both bridges, and slows down everybody else.",
+"s": 115.765,
+"e": 122.577
+},
+{
+"id": "d5",
+"text": "In the end, all four thousand take the shortcut. And the trip now takes eighty minutes.",
+"s": 123.077,
+"e": 127.764
+},
+{
+"id": "d6",
+"text": "Everyone is worse off than before the road was built.",
+"s": 128.464,
+"e": 131.312
+},
+{
+"id": "d7",
+"text": "So why not just go back? Because if you go back alone, your trip takes eighty-five.",
+"s": 131.812,
+"e": 136.407
+},
+{
+"id": "d8",
+"text": "This is a Nash equilibrium too. Everybody is being smart, and everybody is stuck.",
+"s": 137.007,
+"e": 142.055
+},
+{
+"id": "d9",
+"text": "Stable doesn't mean good. It only means that no one can fix it alone.",
+"s": 142.655,
+"e": 146.827
+},
+{
+"id": "e1",
+"text": "Now, close the shortcut.",
+"s": 147.727,
+"e": 149.211
+},
+{
+"id": "e2",
+"text": "The cars spread out again, and everyone gets fifteen minutes back.",
+"s": 150.011,
+"e": 153.487
+},
+{
+"id": "e3",
+"text": "So losing a road can speed up a city. It's called Braess's paradox. It may be what happened in New York, though one day isn't proof.",
+"s": 153.887,
+"e": 161.7432
+},
+{
+"id": "f1",
+"text": "Once you see it, you find it everywhere. Why does everyone in your country drive on the same side of the road?",
+"s": 162.7432,
+"e": 168.7272
+},
+{
+"id": "f2",
+"text": "Not because that side is better. Because everyone else does.",
+"s": 169.0272,
+"e": 172.2832
+},
+{
+"id": "f3",
+"text": "Left works. Right works. Both are equilibria. But to get from one to the other, everyone has to jump together.",
+"s": 172.7832,
+"e": 179.7403
+},
+{
+"id": "f4",
+"text": "In 1967, Sweden did exactly that. Early one Sunday morning, traffic across the country stopped, changed sides, and drove on.",
+"s": 180.1402,
+"e": 189.0515
+},
+{
+"id": "g1",
+"text": "And sometimes, the stable choice is to be unpredictable.",
+"s": 189.9515,
+"e": 193.2405
+},
+{
+"id": "g2",
+"text": "If a striker always shoots left, the keeper's best reply is to dive that way.",
+"s": 193.5405,
+"e": 198.0774
+},
+{
+"id": "g3",
+"text": "So the only balance is a mix, tuned so that neither side can gain by changing it.",
+"s": 198.5774,
+"e": 203.4131
+},
+{
+"id": "g4",
+"text": "In 1950, a twenty-one-year-old named John Nash proved that every game with a limited number of players and choices has at least one of these balance points, as long as mixing is allowed.",
+"s": 203.9131,
+"e": 215.8661
+},
+{
+"id": "h1",
+"text": "So here's how to tell a friend.",
+"s": 216.8661,
+"e": 218.4331
+},
+{
+"id": "h2",
+"text": "A Nash equilibrium is when everyone looks at what everyone else is doing, and thinks: given that, I'll stay put.",
+"s": 218.7331,
+"e": 225.2341
+},
+{
+"id": "h3",
+"text": "It isn't always fair. It isn't always good. It's just where nobody gains by moving alone.",
+"s": 225.8341,
+"e": 231.3032
+},
+{
+"id": "h4",
+"text": "And if you don't like where you're stuck, don't ask for better drivers.",
+"s": 232.0032,
+"e": 235.2992
+},
+{
+"id": "h5",
+"text": "Change the roads.",
+"s": 235.7492,
+"e": 236.7702
+}
+]
+}

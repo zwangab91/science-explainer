@@ -1,0 +1,18 @@
+{
+ "v_mean": 599.920040695425,
+ "accel": 51775.59798483147,
+ "accel_g": 5277.838734437458,
+ "deflect_mm_mean": 0.15535764036140465,
+ "deflect_mm_at_mean_v": 0.08811391065215778,
+ "split_peak_mm": 0.11785074626865671,
+ "classical_peak_mm": -0.001253731343283604,
+ "line_centre_dip_quantum": 0.1074747872573232,
+ "classic_dip": 0.9839925973836162,
+ "surface_speed_c_solid_classical_radius": 171.29741206972724,
+ "shell": 102.77844724183636,
+ "with sqrt3": 296.6958209098298,
+ "at 1e-18 m": 482698.9774712844,
+ "radius_needed_for_c_fm": 482.6989774712844,
+ "EdH_deg_per_s_0.3mm_wire": 13.109239911399627,
+ "larmor_GHz_0.1T": 2.7991711402128527
+}

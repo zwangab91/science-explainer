@@ -1,0 +1,38 @@
+h1|0.8|These two are twins. Born on the same morning.
+h2|0.3|Since they last hugged, Ben has had ten birthdays.
+h3|0.5|Ada has had six.
+h4|0.6|Nobody miscounted. No clock was broken. Ada really is four years younger than her own twin.
+h5|0.5|And all she did was take a trip.
+t1|3.4|Here's the trip. A star, four light years away.
+t2|0.3|Ada flies there at eighty percent of the speed of light, turns around, and comes straight home. Ben stays put.
+t3|0.4|On Earth, the journey takes ten years. On Ada's ship, it takes six.
+t4|0.5|How can one trip take two different amounts of time?
+c1|0.7|Picture the simplest clock imaginable. A flash of light, bouncing between two mirrors. Every bounce is a tick.
+c2|0.4|Now put that clock on Ada's ship, and watch it from Earth. The mirrors are moving, so the light has to travel on a slant. That's a longer path.
+c3|0.4|And light can't hurry to make up for it. Everyone always measures the same speed of light. So a longer path means a slower tick.
+c4|0.4|Measured from Earth, five years pass for Ben, while only three pass for Ada.
+p1|0.8|But here's the trouble. Motion is relative.
+p2|0.3|Out of Ada's window, her ship is standing still, and it's the Earth that's rushing away.
+p3|0.3|So Ben measures Ada's clock running slow. Ada measures Ben's clock running slow. And while they coast apart, they're both right.
+p4|0.4|But when they stand side by side again, they can't both be the younger one. So what breaks the tie?
+f1|0.8|Let's not argue. Let's count. On every birthday, each twin sends the other a flash of light.
+m1|0.5|Here's the whole journey on one map. Across is distance. Up is time.
+m2|0.3|Ben stays home, so his path goes straight up. Ada's path goes out, and comes back.
+m3|0.4|On the way out, clocks run slow, and every flash has to chase someone who's getting farther away. So Ada sees only one of Ben's flashes in three years. And Ben sees Ada's flashes just as slowly. Perfectly fair.
+m4|0.5|Then Ada turns around. For her, everything changes at once. Now she's flying into Ben's flashes, and they arrive three every year.
+m5|0.4|But Ben can't see that turn yet. The news has to cross four light years of space. So he keeps getting the slow flashes until year nine. Then the rest arrive in a rush.
+m6|0.4|Now count. Ada received ten birthdays from Ben. Ben received six from Ada. And both of them agree.
+g1|0.8|So what broke the tie? The turn. Ada has to swing around, and she feels it. Everything on board is thrown forward. Ben feels no change at all.
+g2|0.5|But the turn didn't damage her clock. It put a corner in her path.
+x1|0.7330|But wait. Why draw the map around Ben? Put Ada in the middle instead, and wouldn't she be the straight line, and Ben the bent one?
+x2|0.4|Let's try. Ride along with Ada on the way out, and her first half stands straight up. But then she turns, so her path still has a corner. Ben's never does.
+x3|0.4|Ride along on the way home instead, and it's the same. The corner is always hers. And the count of flashes is always ten to six.
+x4|0.5|To keep Ada straight the whole way, you'd have to glue two different maps together at the turn. And the seam skips more than six years of Ben's life.
+g3|0.6|Think of two roads between the same two towns. Drive the longer one, and your car shows more miles. Nobody calls that a paradox.
+g4|0.5|A clock is like that. It measures the length of your own path through space and time.
+g5|0.4|With one beautiful twist. On this map, the straight path takes the most time. Every detour through space makes your trip through time shorter.
+r1|0.8|And this really happens. In nineteen seventy one, atomic clocks were flown around the world on ordinary airliners. They came home out of step with the clocks that stayed, by about as much as Einstein's theories predict, once you count both speed and gravity.
+r2|0.5|And at CERN, tiny particles called muons raced around and around a ring, at almost the speed of light. They lived nearly thirty times longer than muons at rest.
+e1|0.9|So here's what to tell a friend. There is no single clock for the whole universe. Everyone carries their own.
+e2|0.5|Ben went straight through time. Ada took a detour through space. Same goodbye. Same reunion. Ten years for him. Six years for her.
+e3|1.0|Welcome home, little sister.

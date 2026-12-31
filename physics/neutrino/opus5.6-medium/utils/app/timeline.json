@@ -1,0 +1,194 @@
+{
+"dur": 236.8,
+"lines": [
+{
+"i": 0,
+"scene": "hand",
+"text": "Hold your hand up to the Sun. You feel light. You feel warmth.",
+"t0": 1.6,
+"t1": 5.018
+},
+{
+"i": 1,
+"scene": "hand",
+"text": "But something else is arriving too. Every second, about sixty billion invisible particles go in through the tip of your thumb, and straight out the other side.",
+"t0": 5.518,
+"t1": 14.871
+},
+{
+"i": 2,
+"scene": "hand",
+"text": "They're called neutrinos. They've been doing this your whole life, and you've never felt a single one.",
+"t0": 15.571,
+"t1": 20.871
+},
+{
+"i": 3,
+"scene": "title",
+"text": "So what would the world be like, if you were one of them?",
+"t0": 21.771,
+"t1": 24.454
+},
+{
+"i": 4,
+"scene": "birth",
+"text": "You're born in the center of the Sun, at fifteen million degrees. Two protons slam together and stick. One of them turns into a neutron. And out you fly.",
+"t0": 28.054,
+"t1": 37.826
+},
+{
+"i": 5,
+"scene": "sun",
+"text": "The light made down here has a terrible time getting out. It's knocked about in every direction, its energy soaks into the gas, and that energy takes about thirty million years to reach the surface.",
+"t0": 39.126,
+"t1": 50.819
+},
+{
+"i": 6,
+"scene": "sun2",
+"text": "You take two seconds.",
+"t0": 51.519,
+"t1": 52.806
+},
+{
+"i": 7,
+"scene": "trip",
+"text": "Then it's eight minutes across empty space, at almost exactly the speed of light. So close to it, that on your own clock, the whole trip lasts less than a thousandth of a second.",
+"t0": 55.406,
+"t1": 65.859
+},
+{
+"i": 8,
+"scene": "dive",
+"text": "And now there's a planet in the way. You're heading straight for solid rock. Brace yourself.",
+"t0": 66.659,
+"t1": 71.736
+},
+{
+"i": 9,
+"scene": "under",
+"text": "Nothing. No bump. No slowing down. You're inside the Earth, and it feels like you never left empty space.",
+"t0": 73.236,
+"t1": 79.549
+},
+{
+"i": 10,
+"scene": "race",
+"text": "It isn't just that you're tiny. An electron is tiny too. But send one into the same rock, with the same energy, and it stops in less than a millimeter.",
+"t0": 80.549,
+"t1": 89.868
+},
+{
+"i": 11,
+"scene": "why",
+"text": "The difference is electric charge. Charged particles push and pull on each other, and that's what makes solid things feel solid. An electron feels every atom it passes.",
+"t0": 90.768,
+"t1": 101.29
+},
+{
+"i": 12,
+"scene": "why",
+"text": "You have no charge. So atoms can't push on you, and light can't touch you. You wouldn't just feel nothing. You'd see nothing.",
+"t0": 101.79,
+"t1": 108.66
+},
+{
+"i": 13,
+"scene": "weak",
+"text": "Apart from the faint pull of gravity, only one force can reach you here. It's called the weak force, and its range is hundreds of times smaller than a single proton.",
+"t0": 109.56,
+"t1": 119.478
+},
+{
+"i": 14,
+"scene": "weak",
+"text": "To feel anything at all, you'd need an almost impossibly lucky hit.",
+"t0": 119.978,
+"t1": 123.924
+},
+{
+"i": 15,
+"scene": "earth",
+"text": "So on you go. Through the crust, the mantle, the liquid iron core, and out the other side. The whole planet, in less than a twentieth of a second.",
+"t0": 124.824,
+"t1": 133.498
+},
+{
+"i": 16,
+"scene": "earth",
+"text": "Remember the sixty billion going through your thumb? Send them all through the middle of the Earth, and only about three would even get nudged.",
+"t0": 134.298,
+"t1": 141.897
+},
+{
+"i": 17,
+"scene": "lead",
+"text": "To get a fifty-fifty chance of being knocked off course, you'd need a wall of solid lead, stretching about as far as the nearest star.",
+"t0": 142.897,
+"t1": 150.565
+},
+{
+"i": 18,
+"scene": "bed",
+"text": "On this side of the planet, it's midnight. The Sun is under the floor. And you come up through the bed, and through someone fast asleep.",
+"t0": 151.665,
+"t1": 159.121
+},
+{
+"i": 19,
+"scene": "bed",
+"text": "Hundreds of trillions of you do that, every second. And a few times a week, one of you gives a single particle in their body a tiny knock. They never wake up.",
+"t0": 159.621,
+"t1": 168.817
+},
+{
+"i": 20,
+"scene": "tank",
+"text": "So how does anyone know you exist? They build something enormous, and they wait. Under a mountain in Japan, fifty thousand tons of water sit in the dark, watched by eleven thousand golden eyes.",
+"t0": 169.817,
+"t1": 182.319
+},
+{
+"i": 21,
+"scene": "ring",
+"text": "Now and then, one of the Sun's most energetic neutrinos hits an electron in the water, hard enough to make a cone of blue light. It lands on the wall as a faint ring. They catch about twenty a day.",
+"t0": 183.019,
+"t1": 195.148
+},
+{
+"i": 22,
+"scene": "photo",
+"text": "And each ring points roughly back to where its neutrino came from. So collect tens of thousands of them, and slowly, a picture appears.",
+"t0": 195.848,
+"t1": 203.986
+},
+{
+"i": 23,
+"scene": "photo",
+"text": "That's the Sun. Seen from underground, even at night, straight through the Earth.",
+"t0": 205.186,
+"t1": 209.509
+},
+{
+"i": 24,
+"scene": "end",
+"text": "As for you, you're long gone. Out between the stars, and most likely, you'll never touch anything again.",
+"t0": 211.109,
+"t1": 216.99
+},
+{
+"i": 25,
+"scene": "end",
+"text": "So that's life as a neutrino. A wall is only a wall if it can push on you. Nothing here can push on you. So a whole planet might as well not be there.",
+"t0": 217.89,
+"t1": 226.94
+},
+{
+"i": 26,
+"scene": "hand2",
+"text": "And in the time it took to say that, another half a trillion of them went through your thumb.",
+"t0": 227.84,
+"t1": 232.599
+}
+]
+}

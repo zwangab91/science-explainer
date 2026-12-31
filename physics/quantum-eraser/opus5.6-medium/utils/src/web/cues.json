@@ -1,0 +1,210 @@
+{
+"total": 273.6969583333334,
+"cues": {
+"h1": [
+4.6,
+9.063,
+"These dots are particles of light. Each one hit this screen, and left its mark."
+],
+"h2": [
+9.563,
+11.217,
+"No pattern. Just a blur."
+],
+"h3": [
+12.217,
+16.981,
+"A few billionths of a second later, somewhere else in the room, each one's twin is measured."
+],
+"h4": [
+17.581,
+20.882,
+"Use the twins' results to pick out some of the dots, and look."
+],
+"h5": [
+23.082,
+25.376,
+"Stripes. In dots that had already landed."
+],
+"h6": [
+26.176,
+29.159,
+"So did the future just reach back, and change the past?"
+],
+"a1": [
+30.659,
+37.313,
+"Start with the stripes. Send light through two narrow slits, one particle at a time. One photon at a time."
+],
+"a2": [
+38.113,
+46.246,
+"Each photon lands as a single dot. But together, the dots build stripes, because each photon's two possible routes interfere."
+],
+"a3": [
+47.246,
+53.047,
+"Now record which slit it used. Any trace will do. And the stripes are gone. All you get is a blur."
+],
+"a4": [
+54.047,
+59.4,
+"So physicists asked a mischievous question. What if you make that record, and then erase it?"
+],
+"b1": [
+60.6,
+63.826,
+"In the year two thousand, a team in Maryland published this."
+],
+"b2": [
+64.526,
+69.968,
+"Behind the slits sits a crystal. Now and then, it turns one photon into two. Twins."
+],
+"b3": [
+70.968,
+74.993,
+"The first twin goes straight to the screen. The second takes a longer road."
+],
+"b4": [
+75.993,
+82.49,
+"And that second twin is the record. Its route is tied to the slit. This route for left. That one for right."
+],
+"b5": [
+83.39,
+87.078,
+"So on the screen, no stripes. Even if nobody ever checks."
+],
+"b6": [
+88.178,
+95.242,
+"Now the second twin reaches a half mirror. Half the time it bounces off, half the time it goes through. It's pure chance."
+],
+"b7": [
+95.942,
+103.246,
+"If it bounces off, it ends in one of these two detectors. One means left. The other means right. The record is read."
+],
+"b8": [
+104.146,
+112.416,
+"If it goes through, both routes meet at one last half mirror, and get mixed. Now a click could have come from either slit. The record is erased."
+],
+"b9": [
+113.316,
+116.726,
+"And all of this happens after its twin has already hit the screen."
+],
+"c1": [
+118.026,
+124.128,
+"So run it. The dots land first. Then the second twins report in, and every dot gets a label."
+],
+"c2": [
+125.528,
+128.234,
+"Take the dots whose twins said left. A blur."
+],
+"c3": [
+129.134,
+130.252,
+"Right. A blur."
+],
+"c4": [
+131.152,
+133.171,
+"Now the ones whose twins were erased."
+],
+"c5": [
+134.771,
+138.868,
+"Stripes. As if each dot had known what was about to happen to its twin."
+],
+"d1": [
+140.268,
+148.121,
+"But here's the part that often gets left out. That last mirror has two exits. So there are two erased detectors, and two piles."
+],
+"d2": [
+149.121,
+155.429,
+"The other pile has stripes too. But they're shifted. Its bright bands sit exactly in the first one's gaps."
+],
+"d3": [
+156.429,
+158.9,
+"Put the two together, and they fill each other in."
+],
+"d4": [
+161.1,
+167.975,
+"Back to the blur. So the stripes never came back to the screen. The twins only told us which dots to put in which pile."
+],
+"e1": [
+169.275,
+174.048,
+"You might say, fine. Then erase every twin. Now do stripes show up on the screen?"
+],
+"e2": [
+175.048,
+179.177,
+"No. Erase all of them, or none of them. The screen shows the same blur."
+],
+"e3": [
+180.177,
+189.505,
+"And nobody can choose which exit a twin takes. So you can't use this to send a message to the past. The stripes only appear once you compare the two lists."
+],
+"f1": [
+190.705,
+198.036,
+"In fact, you can tell the whole story forwards. Say a dot lands here, where the first pattern is bright, and the second is dark."
+],
+"f2": [
+198.836,
+208.398,
+"From then on, if its twin gets erased, it will leave by the first exit. Land here instead, and it will leave by the second. In between, it's a toss up."
+],
+"f3": [
+209.398,
+211.937,
+"Told this way, nothing has to run backwards."
+],
+"g1": [
+213.337,
+224.885,
+"Then physicists stretched the idea across the sea, between two of the Canary Islands. One photon stayed on La Palma. Its twin flew a hundred and forty-four kilometers, to Tenerife."
+],
+"g2": [
+225.785,
+234.034,
+"Whether to erase was picked at random, after the first photon had been measured, and too far away for even light to carry the news in time."
+],
+"g3": [
+234.934,
+244.934,
+"The results still matched. And at that distance, which came first isn't even a fixed fact. Fly past at nearly the speed of light, and the second twin was measured first."
+],
+"i1": [
+246.234,
+255.525,
+"So what's strange here isn't time. It's the link. Two photons that share one quantum state, so their results fit together, however far apart they are."
+],
+"i2": [
+256.725,
+262.324,
+"So, if a friend asks. The eraser doesn't change a single dot. It tells you how to sort them."
+],
+"i3": [
+263.324,
+265.975,
+"Some piles are just a blur. Some have stripes."
+],
+"i4": [
+266.975,
+269.197,
+"And the past stays exactly where it landed."
+]
+}
+}

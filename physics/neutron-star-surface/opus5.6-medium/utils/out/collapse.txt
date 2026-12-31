@@ -1,0 +1,3 @@
+smallest self-supporting star (Buchdahl): 9.30 km across; sky half-angle 50.3 deg, 18.1% of the sky
+ground falling from rest there: sky half-angle at the horizon 81.8 deg
+fall time on the ground clock: 10.8 microseconds

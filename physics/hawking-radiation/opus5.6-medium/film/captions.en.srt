@@ -1,0 +1,323 @@
+1
+00:00:00,900 --> 00:00:03,715
+Nothing gets out of a black hole. Not even light.
+
+2
+00:00:07,516 --> 00:00:11,980
+So in 1974, Stephen Hawking got a shock. He did a calculation,
+
+3
+00:00:11,980 --> 00:00:14,428
+and it said that black holes glow.
+
+4
+00:00:14,928 --> 00:00:17,018
+At first, he didn't believe it himself.
+
+5
+00:00:17,518 --> 00:00:21,248
+But if it's true, then every black hole, left alone for long enough,
+
+6
+00:00:21,248 --> 00:00:21,742
+will die.
+
+7
+00:00:22,642 --> 00:00:26,333
+To see why, start with the emptiest thing there is. Empty space.
+
+8
+00:00:26,733 --> 00:00:29,464
+Think of it as a lake, on a perfectly still night.
+
+9
+00:00:30,064 --> 00:00:33,859
+Quantum physics says this lake can never go completely flat.
+
+10
+00:00:33,859 --> 00:00:38,161
+Even in total emptiness, there's a faint restlessness. Tiny ripples,
+
+11
+00:00:38,161 --> 00:00:41,008
+in light, and in every other field of nature.
+
+12
+00:00:41,508 --> 00:00:43,513
+Normally, nothing comes of them.
+
+13
+00:00:43,513 --> 00:00:46,270
+This is already the calmest the lake can be,
+
+14
+00:00:46,270 --> 00:00:50,532
+so it has no energy to give away. That's why empty space looks dark.
+
+15
+00:00:51,332 --> 00:00:53,294
+But now, open a hole in the lake.
+
+16
+00:00:54,894 --> 00:00:57,847
+Near a black hole, gravity acts like a current.
+
+17
+00:00:57,847 --> 00:01:01,806
+It's as if space itself were pouring inward, faster and faster.
+
+18
+00:01:02,306 --> 00:01:06,211
+Light is like a ripple, trying to swim out against that current.
+
+19
+00:01:06,211 --> 00:01:07,981
+Far away, it gets out easily.
+
+20
+00:01:08,681 --> 00:01:12,317
+But at this line, the current runs exactly as fast as light.
+
+21
+00:01:12,317 --> 00:01:15,044
+That's the edge of the black hole. Inside it,
+
+22
+00:01:15,044 --> 00:01:16,681
+every ripple is swept down.
+
+23
+00:01:17,781 --> 00:01:21,088
+So what happens to a ripple that's sitting right across the line?
+
+24
+00:01:21,887 --> 00:01:24,620
+It gets torn apart. The inner half goes down.
+
+25
+00:01:24,620 --> 00:01:28,325
+The outer half crawls away, and as it climbs, it's stretched,
+
+26
+00:01:28,325 --> 00:01:29,418
+longer and longer.
+
+27
+00:01:30,318 --> 00:01:34,363
+Now the two halves can never meet again, and the lake can't settle.
+
+28
+00:01:34,363 --> 00:01:37,382
+What was only restlessness has become a real wave,
+
+29
+00:01:37,382 --> 00:01:39,193
+rolling off into the distance.
+
+30
+00:01:39,693 --> 00:01:44,109
+A real wave of light, carrying real energy. That's Hawking radiation.
+
+31
+00:01:45,309 --> 00:01:47,591
+And that answers the obvious question.
+
+32
+00:01:47,591 --> 00:01:51,374
+If nothing gets out of a black hole, how does the glow get out?
+
+33
+00:01:51,374 --> 00:01:55,037
+It was never inside. It comes from the space around the hole.
+
+34
+00:01:56,337 --> 00:01:58,348
+You may have heard another story.
+
+35
+00:01:58,348 --> 00:02:01,640
+A pair of particles pops up at the edge. One falls in,
+
+36
+00:02:01,640 --> 00:02:02,737
+and one gets away.
+
+37
+00:02:03,237 --> 00:02:05,010
+Hawking offered that picture too.
+
+38
+00:02:05,010 --> 00:02:07,696
+But he warned people not to take it too literally.
+
+39
+00:02:08,496 --> 00:02:10,696
+Because this isn't a spark at the edge.
+
+40
+00:02:10,696 --> 00:02:15,322
+A typical wave of this light is about seven times wider than the whole black hole.
+
+41
+00:02:16,622 --> 00:02:19,454
+But energy is never free. Somebody has to pay,
+
+42
+00:02:19,454 --> 00:02:20,932
+and it's the black hole.
+
+43
+00:02:21,332 --> 00:02:24,209
+The half that went down carries negative energy.
+
+44
+00:02:24,209 --> 00:02:27,626
+Think of it as a debt. So with every wave that gets away,
+
+45
+00:02:27,626 --> 00:02:30,803
+the hole gets a little lighter, and a little smaller.
+
+46
+00:02:32,004 --> 00:02:33,562
+How long does that take?
+
+47
+00:02:33,562 --> 00:02:37,200
+A black hole as heavy as the sun would be absurdly cold.
+
+48
+00:02:37,200 --> 00:02:40,707
+Just sixty billionths of a degree above absolute zero.
+
+49
+00:02:41,508 --> 00:02:43,804
+Space today is much warmer than that.
+
+50
+00:02:43,804 --> 00:02:47,465
+It's still filled with the faint afterglow of the Big Bang.
+
+51
+00:02:47,465 --> 00:02:51,623
+So for now, a black hole like that takes in more than it gives out.
+
+52
+00:02:51,623 --> 00:02:52,430
+It's growing.
+
+53
+00:02:53,330 --> 00:02:56,864
+It can only start to shrink when the universe is far older,
+
+54
+00:02:56,864 --> 00:02:59,858
+and far colder. And then it needs this many years.
+
+55
+00:03:02,758 --> 00:03:05,716
+But here's the twist. The smaller a black hole gets,
+
+56
+00:03:05,716 --> 00:03:09,585
+the hotter it glows. And the hotter it glows, the faster it shrinks.
+
+57
+00:03:10,085 --> 00:03:12,325
+So let's speed up time, and move in close.
+
+58
+00:03:13,525 --> 00:03:16,851
+By the time it glows red, it's smaller than a bacterium,
+
+59
+00:03:16,851 --> 00:03:19,584
+but it still weighs as much as a big asteroid.
+
+60
+00:03:20,184 --> 00:03:23,554
+Then white. Then blue. Then x-rays, and gamma rays.
+
+61
+00:03:24,154 --> 00:03:25,908
+And in its very last second,
+
+62
+00:03:25,908 --> 00:03:30,291
+more than a thousand tons of black hole turn into light and particles.
+
+63
+00:03:30,291 --> 00:03:33,861
+That's the energy of about thirty million hydrogen bombs.
+
+64
+00:03:36,561 --> 00:03:38,844
+And then, as far as we can tell, it's gone.
+
+65
+00:03:40,344 --> 00:03:42,326
+Has anyone seen this? Not yet.
+
+66
+00:03:42,326 --> 00:03:45,234
+The black holes we know of are far too cold.
+
+67
+00:03:45,234 --> 00:03:49,595
+Telescopes have searched the sky for the final flash of tiny ones,
+
+68
+00:03:49,595 --> 00:03:51,842
+and so far, they've found nothing.
+
+69
+00:03:52,742 --> 00:03:56,196
+But the idea has passed a test in the lab. In 2019,
+
+70
+00:03:56,196 --> 00:04:00,328
+physicists made a cloud of cold atoms flow faster than sound,
+
+71
+00:04:00,328 --> 00:04:02,428
+so sound couldn't get back out.
+
+72
+00:04:02,828 --> 00:04:06,475
+It's not a real black hole, but it has the same kind of edge.
+
+73
+00:04:06,475 --> 00:04:08,687
+And from that edge came a faint hiss,
+
+74
+00:04:08,687 --> 00:04:11,617
+at just the temperature Hawking's math predicted.
+
+75
+00:04:12,917 --> 00:04:16,458
+So if a friend asks whether a black hole can die, tell them this.
+
+76
+00:04:16,858 --> 00:04:19,139
+Empty space is never perfectly still.
+
+77
+00:04:19,139 --> 00:04:22,161
+The edge of a black hole tears its ripples apart,
+
+78
+00:04:22,161 --> 00:04:24,688
+and half of each one gets away, as light.
+
+79
+00:04:24,688 --> 00:04:28,080
+The black hole pays for that light with its own weight.
+
+80
+00:04:28,680 --> 00:04:29,628
+Wait long enough,
+
+81
+00:04:29,628 --> 00:04:33,309
+and even the darkest thing in the universe fades away, into light.

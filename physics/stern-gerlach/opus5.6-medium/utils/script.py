@@ -1,0 +1,35 @@
+# (scene, text, gap after)
+S=[
+("hook","Every electron in your body has something called spin. It never speeds up. It never slows down. It can never stop.",.7),
+("hook","And yet, nothing is actually turning.",1.1),
+("hook","One famous clue was a thin beam of silver, that split in two.",3.7),
+("lab","Frankfurt, Germany, nineteen twenty-one. Otto Stern and Walther Gerlach heat silver in a small oven, until atoms fly off. Narrow slits trim them into a beam, thinner than a hair.",.5),
+("lab","The beam skims past a magnet, and lands on a glass plate.",.9),
+("mag","The magnet has an odd shape. One side is a sharp ridge. The other is a groove. So the field is much stronger near the ridge.",.7),
+("force","Now, every silver atom is itself a tiny magnet. In an even field, the pull on one end cancels the pull on the other.",.6),
+("force","But here, the end nearer the ridge feels more. Point up, and the atom is pulled up. Point down, and it's pushed down. Lie sideways, and it goes straight through.",.8),
+("sort","So this magnet sorts atoms by which way they point. And atoms from an oven point every which way.",.4),
+("sort","So on the glass, you'd expect a smear.",2.0),
+("plate","When they first looked, they saw nothing at all. But Stern smoked cheap cigars, full of sulfur. And as he leaned in, the story goes, the smoke slowly turned the silver black. And there it was: a trace of the beam.",1.4),
+("plate","They sharpened the beam. Then, one night in February, nineteen twenty-two, Gerlach saw it. | Two lines. With a gap in the middle.",1.5),
+("two","It was as if every atom pointed fully up, or fully down. Never in between.",1.2),
+("turn","Were they just made that way? Then turn the magnet on its side. Now the beam splits left and right. Two again. Tilt it any way you like. Always two.",1.2),
+("chain","It gets stranger. Keep only the atoms that went up, and send them through a second magnet. They all go up again. Fine.",.6),
+("chain","Now turn that second magnet sideways. Half go left. Half go right.",.7),
+("chain2","Keep only the right ones, and ask again. Up, or down? These atoms all said up, a moment ago.",1.2),
+("chain2","Now half of them say down.",1.6),
+("chain2","Asking about left and right wiped out the answer about up and down. An atom can't hold both answers at once.",1.1),
+("atom","So what is this thing, with only two answers? Stern and Gerlach thought it was an electron's orbit. It wasn't. In silver, forty-six of the forty-seven electrons cancel out. What's left is the magnetism built into just one.",.8),
+("ball","In nineteen twenty-five, two young physicists, George Uhlenbeck and Samuel Goudsmit, made a bold guess. The electron must be spinning, like a tiny ball.",.6),
+("ball","But do the math. For a ball the size they had in mind, the surface would have to move more than a hundred times faster than light. And nothing can.",.7),
+("ball2","And a ball can spin faster, or slower, or stop. An electron can't. Every electron has exactly the same spin, always.",.9),
+("rod","So is spin just a word? No. Hang a thin iron wire on a thread, and flip the spins of the electrons inside it.",1.0),
+("rod","The whole wire starts to turn.",2.0),
+("rod","So the twist is real. There's just no little ball doing the twisting. An electron simply has it, the way it has electric charge.",1.0),
+("use","It's why a magnet sticks to your fridge: countless electron spins, lined up. And it's how an M R I scan sees inside you, by tipping the spins in your body's hydrogen.",1.1),
+("end","So if a friend asks you what spin is, tell them this. It's a twist that's built in, and never runs down.",.6),
+("end","And whichever way you measure an electron's spin, you only ever get one of two answers.",4.5),
+]
+# start times kept from the first cut, so that unchanged scenes keep their frames
+PIN={3:19.608,4:31.967,**{}}
+FIX=[('dʒˈɜːlætʃ','ɡˈɛɹlɑːk'),('wˈɔlðɚ','vˈɑːltɚ')]

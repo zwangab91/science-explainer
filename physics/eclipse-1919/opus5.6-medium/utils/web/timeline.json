@@ -1,0 +1,236 @@
+{
+"dur": 257.0380833333333,
+"lines": [
+{
+"i": 0,
+"scene": "land",
+"text": "On the twenty-ninth of May, nineteen nineteen, the Moon slid across the Sun, and day turned into night.",
+"t0": 0.7,
+"t1": 6.669
+},
+{
+"i": 1,
+"scene": "land2",
+"text": "Around the black disk, a few stars came out. And every one of them was in the wrong place.",
+"t0": 7.169,
+"t1": 12.354
+},
+{
+"i": 2,
+"scene": "land2",
+"text": "Only by a hair. But that tiny error made Albert Einstein the most famous scientist in the world.",
+"t0": 13.054,
+"t1": 19.227
+},
+{
+"i": 3,
+"scene": "ball",
+"text": "It began with a simple question. Throw a ball, and gravity bends its path. Does gravity bend light, too?",
+"t0": 23.627,
+"t1": 30.15
+},
+{
+"i": 4,
+"scene": "bend",
+"text": "There were three possible answers. Maybe light feels nothing, and a ray passing the Sun goes perfectly straight.",
+"t0": 30.85,
+"t1": 37.457
+},
+{
+"i": 5,
+"scene": "bend",
+"text": "Or maybe light falls, just like the ball. Then, by Isaac Newton's laws, a ray that skims the Sun should bend, very slightly.",
+"t0": 37.957,
+"t1": 46.054
+},
+{
+"i": 6,
+"scene": "sheet",
+"text": "But in nineteen fifteen, Einstein said there's more. The Sun also curves space itself. And that doubles the bend.",
+"t0": 46.654,
+"t1": 53.767
+},
+{
+"i": 7,
+"scene": "three",
+"text": "Zero. Half. Or the full amount. Only nature could say which was right.",
+"t0": 54.567,
+"t1": 58.973
+},
+{
+"i": 8,
+"scene": "coin",
+"text": "But even the full amount is tiny. It's the width of a coin, seen from almost three kilometers away.",
+"t0": 59.773,
+"t1": 65.942
+},
+{
+"i": 9,
+"scene": "glare",
+"text": "And there's a bigger problem. To see it, you need stars right beside the Sun. And the Sun drowns them out.",
+"t0": 66.742,
+"t1": 72.921
+},
+{
+"i": 10,
+"scene": "glare",
+"text": "Unless the Moon gets in the way.",
+"t0": 73.521,
+"t1": 75.21
+},
+{
+"i": 11,
+"scene": "sim",
+"text": "So here's the trick. Photograph the same stars twice. Once at night, with the Sun somewhere else in the sky.",
+"t0": 76.51,
+"t1": 83.164
+},
+{
+"i": 12,
+"scene": "sim",
+"text": "And once with the Sun right in front of them, covered by the Moon.",
+"t0": 83.964,
+"t1": 87.337
+},
+{
+"i": 13,
+"scene": "sim",
+"text": "If Einstein is right, the stars should all seem to spread outward. The closer to the Sun, the bigger the shift.",
+"t0": 88.237,
+"t1": 94.647
+},
+{
+"i": 14,
+"scene": "why",
+"text": "But why outward, if the light bends inward? Because when the light reaches us, we look straight back along it.",
+"t0": 96.247,
+"t1": 102.268
+},
+{
+"i": 15,
+"scene": "why",
+"text": "And that line points a little farther from the Sun. So that's where we see the star.",
+"t0": 102.768,
+"t1": 106.969
+},
+{
+"i": 16,
+"scene": "globe",
+"text": "In nineteen nineteen, the sky was generous. The Sun would be eclipsed right in front of a cluster of bright stars, called the Hyades.",
+"t0": 108.169,
+"t1": 116.1
+},
+{
+"i": 17,
+"scene": "globe",
+"text": "So Britain sent out two teams. One went to Sobral, in Brazil. The other, led by Arthur Eddington, went to the island of Principe, off West Africa.",
+"t0": 116.6,
+"t1": 126.574
+},
+{
+"i": 18,
+"scene": "rain",
+"text": "On Principe, it poured that morning. When the big moment came, Eddington was photographing through clouds. Of his sixteen pictures, only two showed enough stars to use.",
+"t0": 127.274,
+"t1": 137.906
+},
+{
+"i": 19,
+"scene": "tubes",
+"text": "In Sobral, the sky cleared just in time. But the main telescope lost its focus, probably because sunlight had warmed its mirror. Its pictures came out blurred.",
+"t0": 138.606,
+"t1": 148.973
+},
+{
+"i": 20,
+"scene": "tubes2",
+"text": "What saved the day was the backup. A small lens, just four inches wide. It caught seven sharp pictures, of seven stars.",
+"t0": 149.573,
+"t1": 157.381
+},
+{
+"i": 21,
+"scene": "plate",
+"text": "Back in England, they compared the eclipse pictures with the night ones, and measured. On the glass, the biggest shift was less than half the width of a human hair.",
+"t0": 158.281,
+"t1": 167.361
+},
+{
+"i": 22,
+"scene": "graph",
+"text": "Here are those seven stars. If light went straight, they'd all sit on zero. If it only fell, they'd follow this lower curve. And this one is Einstein's.",
+"t0": 168.361,
+"t1": 177.483
+},
+{
+"i": 23,
+"scene": "graph",
+"text": "The stars sided with Einstein.",
+"t0": 178.683,
+"t1": 180.56
+},
+{
+"i": 24,
+"scene": "scale",
+"text": "But what about the blurred telescope? It had actually pointed to the lower number. The astronomers set it aside, and people have argued about that ever since.",
+"t0": 182.16,
+"t1": 191.214
+},
+{
+"i": 25,
+"scene": "scale",
+"text": "So in nineteen seventy-nine, those same pictures were measured again, with a modern machine. This time, they leaned toward Einstein, too.",
+"t0": 191.714,
+"t1": 200.049
+},
+{
+"i": 26,
+"scene": "scale",
+"text": "And today, radio telescopes have confirmed his number to about one part in ten thousand.",
+"t0": 200.549,
+"t1": 206.231
+},
+{
+"i": 27,
+"scene": "news",
+"text": "When the result was announced that November, the headline in London read: Revolution in science.",
+"t0": 207.231,
+"t1": 212.891
+},
+{
+"i": 28,
+"scene": "news",
+"text": "Just a year after the war with Germany, British astronomers had backed a physicist in Berlin. And Einstein was famous almost overnight.",
+"t0": 213.391,
+"t1": 221.8
+},
+{
+"i": 29,
+"scene": "lens",
+"text": "Today, we see the same bending all over the sky. When one galaxy lines up behind another, its light can wrap into a ring.",
+"t0": 222.7,
+"t1": 230.549
+},
+{
+"i": 30,
+"scene": "end",
+"text": "So if a friend asks how a few stars made Einstein famous, tell them this.",
+"t0": 231.749,
+"t1": 236.135
+},
+{
+"i": 31,
+"scene": "end",
+"text": "The Sun bends the light that passes it, so stars beside it seem to shift outward. Einstein said by how much. And during an eclipse, astronomers checked.",
+"t0": 236.635,
+"t1": 246.409
+},
+{
+"i": 32,
+"scene": "end2",
+"text": "The stars had never moved. Their light had just taken a curved road to reach us.",
+"t0": 247.409,
+"t1": 252.038
+}
+]
+}

@@ -1,0 +1,167 @@
+[
+[
+"land",
+"On the twenty-ninth of May, nineteen nineteen, the Moon slid across the Sun, and day turned into night.",
+0.5
+],
+[
+"land2",
+"Around the black disk, a few stars came out. And every one of them was in the wrong place.",
+0.7
+],
+[
+"land2",
+"Only by a hair. But that tiny error made Albert Einstein the most famous scientist in the world.",
+4.4
+],
+[
+"ball",
+"It began with a simple question. Throw a ball, and gravity bends its path. Does gravity bend light, too?",
+0.7
+],
+[
+"bend",
+"There were three possible answers. Maybe light feels nothing, and a ray passing the Sun goes perfectly straight.",
+0.5
+],
+[
+"bend",
+"Or maybe light falls, just like the ball. Then, by Isaac Newton's laws, a ray that skims the Sun should bend, very slightly.",
+0.6
+],
+[
+"sheet",
+"But in nineteen fifteen, Einstein said there's more. The Sun also curves space itself. And that doubles the bend.",
+0.8
+],
+[
+"three",
+"Zero. Half. Or the full amount. Only nature could say which was right.",
+0.8
+],
+[
+"coin",
+"But even the full amount is tiny. It's the width of a coin, seen from almost three kilometers away.",
+0.8
+],
+[
+"glare",
+"And there's a bigger problem. To see it, you need stars right beside the Sun. And the Sun drowns them out.",
+0.6
+],
+[
+"glare",
+"Unless the Moon gets in the way.",
+1.3
+],
+[
+"sim",
+"So here's the trick. Photograph the same stars twice. Once at night, with the Sun somewhere else in the sky.",
+0.8
+],
+[
+"sim",
+"And once with the Sun right in front of them, covered by the Moon.",
+0.9
+],
+[
+"sim",
+"If Einstein is right, the stars should all seem to spread outward. The closer to the Sun, the bigger the shift.",
+1.6
+],
+[
+"why",
+"But why outward, if the light bends inward? Because when the light reaches us, we look straight back along it.",
+0.5
+],
+[
+"why",
+"And that line points a little farther from the Sun. So that's where we see the star.",
+1.2
+],
+[
+"globe",
+"In nineteen nineteen, the sky was generous. The Sun would be eclipsed right in front of a cluster of bright stars, called the Hyades.",
+0.5
+],
+[
+"globe",
+"So Britain sent out two teams. One went to Sobral, in Brazil. The other, led by Arthur Eddington, went to the island of Principe, off West Africa.",
+0.7
+],
+[
+"rain",
+"On Principe, it poured that morning. When the big moment came, Eddington was photographing through clouds. Of his sixteen pictures, only two showed enough stars to use.",
+0.7
+],
+[
+"tubes",
+"In Sobral, the sky cleared just in time. But the main telescope lost its focus, probably because sunlight had warmed its mirror. Its pictures came out blurred.",
+0.6
+],
+[
+"tubes2",
+"What saved the day was the backup. A small lens, just four inches wide. It caught seven sharp pictures, of seven stars.",
+0.9
+],
+[
+"plate",
+"Back in England, they compared the eclipse pictures with the night ones, and measured. On the glass, the biggest shift was less than half the width of a human hair.",
+1.0
+],
+[
+"graph",
+"Here are those seven stars. If light went straight, they'd all sit on zero. If it only fell, they'd follow this lower curve. And this one is Einstein's.",
+1.2
+],
+[
+"graph",
+"The stars sided with Einstein.",
+1.6
+],
+[
+"scale",
+"But what about the blurred telescope? It had actually pointed to the lower number. The astronomers set it aside, and people have argued about that ever since.",
+0.5
+],
+[
+"scale",
+"So in nineteen seventy-nine, those same pictures were measured again, with a modern machine. This time, they leaned toward Einstein, too.",
+0.5
+],
+[
+"scale",
+"And today, radio telescopes have confirmed his number to about one part in ten thousand.",
+1.0
+],
+[
+"news",
+"When the result was announced that November, the headline in London read: Revolution in science.",
+0.5
+],
+[
+"news",
+"Just a year after the war with Germany, British astronomers had backed a physicist in Berlin. And Einstein was famous almost overnight.",
+0.9
+],
+[
+"lens",
+"Today, we see the same bending all over the sky. When one galaxy lines up behind another, its light can wrap into a ring.",
+1.2
+],
+[
+"end",
+"So if a friend asks how a few stars made Einstein famous, tell them this.",
+0.5
+],
+[
+"end",
+"The Sun bends the light that passes it, so stars beside it seem to shift outward. Einstein said by how much. And during an eclipse, astronomers checked.",
+1.0
+],
+[
+"end2",
+"The stars had never moved. Their light had just taken a curved road to reach us.",
+5.0
+]
+]

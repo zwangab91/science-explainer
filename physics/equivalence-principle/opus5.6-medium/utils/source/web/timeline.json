@@ -1,0 +1,222 @@
+{
+"dur": 255.5001666666667,
+"lines": [
+{
+"i": 0,
+"scene": "hook",
+"text": "Watch the balloon.",
+"t0": 0.9,
+"t1": 1.927
+},
+{
+"i": 1,
+"scene": "hook",
+"text": "When this car pulls away, everything inside it gets thrown backward. The charm on the mirror swings back. Your head sinks into the seat.",
+"t0": 3.227,
+"t1": 11.214
+},
+{
+"i": 2,
+"scene": "hook",
+"text": "But the balloon goes forward.",
+"t0": 11.564,
+"t1": 13.02
+},
+{
+"i": 3,
+"scene": "hook",
+"text": "It isn't a trick. You can try it yourself. And the reason is one of the deepest ideas in physics.",
+"t0": 14.22,
+"t1": 20.082
+},
+{
+"i": 4,
+"scene": "why",
+"text": "Start with why a balloon goes up at all. Gravity pulls down on the air. Air is heavier than helium, so the air sinks beneath the balloon, and squeezes it upward.",
+"t0": 23.682,
+"t1": 33.531
+},
+{
+"i": 5,
+"scene": "why",
+"text": "So a balloon is really an arrow. It always points the opposite way to down.",
+"t0": 33.931,
+"t1": 38.32
+},
+{
+"i": 6,
+"scene": "why",
+"text": "Now the car speeds up. And to everything inside, that feels exactly like a second gravity, pulling backward.",
+"t0": 39.12,
+"t1": 45.803
+},
+{
+"i": 7,
+"scene": "why",
+"text": "Put the two together, and down has moved. The charm hangs toward the new down. The balloon floats toward the new up.",
+"t0": 46.303,
+"t1": 53.015
+},
+{
+"i": 8,
+"scene": "hill",
+"text": "Now tilt the picture, until down is down again.",
+"t0": 53.915,
+"t1": 56.679
+},
+{
+"i": 9,
+"scene": "hill",
+"text": "It looks just like a car parked on a hill. The same lean. The same balloon. Cover the windows, and you'd have a hard time saying which car you were in.",
+"t0": 58.279,
+"t1": 67.253
+},
+{
+"i": 10,
+"scene": "sim",
+"text": "Flight simulators use this. They can't really race down a runway. So they tip the cabin back, and your body feels a takeoff.",
+"t0": 68.053,
+"t1": 75.199
+},
+{
+"i": 11,
+"scene": "sim",
+"text": "That is the equivalence principle. Speeding up feels just like gravity. Not only to you. To everything.",
+"t0": 75.999,
+"t1": 82.423
+},
+{
+"i": 12,
+"scene": "lift",
+"text": "So if speeding up can add gravity, can it also take gravity away?",
+"t0": 83.823,
+"t1": 87.767
+},
+{
+"i": 13,
+"scene": "lift",
+"text": "Here is a lift, with a balloon, a candle, and an apple. Now, cut the cable.",
+"t0": 88.367,
+"t1": 92.643
+},
+{
+"i": 14,
+"scene": "lift",
+"text": "The apple floats. The balloon forgets which way is up. And the flame, which is only tall because hot air rises, shrinks to a small blue dome.",
+"t0": 94.843,
+"t1": 103.665
+},
+{
+"i": 15,
+"scene": "lift",
+"text": "Nothing in here can feel any gravity. But the gravity hasn't gone anywhere. Everything is simply falling together.",
+"t0": 104.465,
+"t1": 111.1
+},
+{
+"i": 16,
+"scene": "orbit",
+"text": "That's the real reason astronauts float. Up at the space station, gravity is still almost ninety percent as strong as it is on the ground.",
+"t0": 112.001,
+"t1": 120.573
+},
+{
+"i": 17,
+"scene": "orbit",
+"text": "The station is falling, too. It's just moving sideways so fast that the Earth curves away beneath it. So it falls, and falls, and never lands.",
+"t0": 121.073,
+"t1": 129.797
+},
+{
+"i": 18,
+"scene": "test",
+"text": "But this only works if everything falls in exactly the same way. If the apple fell even slightly faster than the candle, it would drift to the floor, and give the game away.",
+"t0": 130.797,
+"t1": 140.86
+},
+{
+"i": 19,
+"scene": "test",
+"text": "So a French satellite put it to the test. It let two metals, titanium and platinum, fall around the Earth, and watched for any difference.",
+"t0": 141.46,
+"t1": 149.484
+},
+{
+"i": 20,
+"scene": "test",
+"text": "It found none. If they had fallen all the way from here to the Sun, they would have arrived within about a centimetre of each other.",
+"t0": 149.984,
+"t1": 156.89
+},
+{
+"i": 21,
+"scene": "light",
+"text": "Then Einstein took a bold step. If you can't tell the two apart, then whatever happens in a rocket that's speeding up must happen in gravity, too. Even to light.",
+"t0": 158.065,
+"t1": 167.578
+},
+{
+"i": 22,
+"scene": "light",
+"text": "Shine a light across the rocket. While the light is crossing, the floor is rushing up. So the light lands a little lower. From the inside, the beam bends.",
+"t0": 167.976,
+"t1": 176.983
+},
+{
+"i": 23,
+"scene": "light",
+"text": "So gravity must bend light. And it does. Across a room, the drop is smaller than a proton. But starlight bends enough, passing the Sun, for astronomers to measure.",
+"t0": 177.683,
+"t1": 188.035
+},
+{
+"i": 24,
+"scene": "time",
+"text": "It even happens to time. Put a flashing clock at the top of the rocket. The floor rushes up to meet each flash. So down here, the flashes arrive faster than they were sent.",
+"t0": 189.035,
+"t1": 199.693
+},
+{
+"i": 25,
+"scene": "time",
+"text": "From the floor, the clock at the top runs fast. So on Earth, higher clocks must run fast, too. That has been measured. When you stand up, your head ages slightly faster than your feet.",
+"t0": 200.293,
+"t1": 211.046
+},
+{
+"i": 26,
+"scene": "tide",
+"text": "There is one catch. The room has to be small. In a falling room as wide as a country, two apples would slowly drift together, because each one falls toward the centre of the Earth.",
+"t0": 212.246,
+"t1": 223.164
+},
+{
+"i": 27,
+"scene": "tide",
+"text": "That leftover is the one part of gravity that falling can't hide. Einstein saw it as the curving of space and time.",
+"t0": 223.664,
+"t1": 230.79
+},
+{
+"i": 28,
+"scene": "end",
+"text": "So here is how to explain it to a friend. Speeding up feels like gravity. Falling feels like floating. And from inside a small, sealed room, you can't tell which is which.",
+"t0": 231.99,
+"t1": 242.903
+},
+{
+"i": 29,
+"scene": "end",
+"text": "And the next time a car pulls away with a balloon inside, watch it. It isn't going the wrong way.",
+"t0": 243.703,
+"t1": 249.211
+},
+{
+"i": 30,
+"scene": "end",
+"text": "It knows exactly which way is up.",
+"t0": 249.711,
+"t1": 251.5
+}
+]
+}

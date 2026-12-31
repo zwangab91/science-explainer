@@ -1,0 +1,147 @@
+[
+[
+"tea1",
+"Here are two cups of tea. Same cups, same water, sealed tight. One is cold. One is hot.",
+1.2
+],
+[
+"tea1",
+"Put them on a perfect balance, and the hot one weighs more.",
+0.7
+],
+[
+"tea1",
+"Nothing was added. Not one extra molecule. So what got heavier?",
+1.3
+],
+[
+"title",
+"The answer is the most famous equation in the world. And you can work out where it comes from, with nothing but a box and some light.",
+3.6
+],
+[
+"box",
+"Picture an empty box, with mirrors at both ends. Trap a flash of light inside.",
+0.7
+],
+[
+"box",
+"Light has no mass. It just bounces, tapping one mirror, then the other. The taps are equal, so they cancel.",
+0.6
+],
+[
+"box",
+"Now push the box, so it keeps speeding up.",
+1.5
+],
+[
+"box",
+"While the light flies toward the back, the back mirror speeds up to meet it. So it hits harder.",
+1.4
+],
+[
+"box",
+"While the light flies toward the front, the front mirror speeds away. So it hits softer.",
+1.4
+],
+[
+"box",
+"The taps don't cancel any more. What's left over pushes back against you.",
+1.2
+],
+[
+"box",
+"The box has become harder to get moving. And that's what mass is: how hard a thing is to get moving.",
+0.9
+],
+[
+"eq",
+"How much mass has it gained? Work it out, and you get the energy of the light, divided by the speed of light squared.",
+0.8
+],
+[
+"eq",
+"Turn that around, and there it is. E equals m c squared.",
+0.6
+],
+[
+"mol",
+"And it isn't special to light. Trap any kind of energy inside a thing, and the thing gets heavier. In hot tea, it's the energy of molecules, jostling harder.",
+0.9
+],
+[
+"cells",
+"So how much heavier is the tea? The speed of light is enormous, and you divide by it twice. The heat in this cup weighs less than a billionth of a gram. About as much as nine red blood cells.",
+0.8
+],
+[
+"cells",
+"No wonder nobody noticed.",
+0.6
+],
+[
+"clip",
+"But go the other way, and you multiply. A paper clip weighs about a gram. That's as much energy as two thousand American homes use in electricity in a year.",
+1.2
+],
+[
+"clip2",
+"So why can't you power your house with paper clips? Because that energy is locked deep inside the atoms. Even fire sets free less than a billionth of it.",
+0.7
+],
+[
+"sun",
+"The Sun does far better. In its core, hydrogen fuses into helium. And the helium weighs a little less than the hydrogen that made it.",
+0.9
+],
+[
+"sun2",
+"The missing mass leaves as sunlight. Every second, the Sun shines away four million tons of itself.",
+0.6
+],
+[
+"sun2",
+"It's so big that in four and a half billion years, that has cost it less than a thousandth of its mass.",
+0.6
+],
+[
+"check",
+"Has anyone checked? Yes. In 2005, physicists compared atoms that had swallowed a neutron with the pieces that went in. The atoms came out slightly too light. And a flash of gamma rays had carried off the difference.",
+0.9
+],
+[
+"check",
+"The missing mass and the escaping energy matched, to better than one part in a million.",
+0.5
+],
+[
+"you",
+"Now, the strangest part. Step on a scale. Almost all of your weight is protons and neutrons. And those are made of quarks.",
+1.0
+],
+[
+"proton",
+"But the quarks' own masses add up to only about one percent. The rest is energy. Quarks racing around, and the fields that hold them in.",
+0.7
+],
+[
+"proton",
+"So you are like that box of light. Most of what you weigh is energy that can't get out.",
+0.8
+],
+[
+"tea2",
+"That's what the equation says. Mass isn't something separate that turns into energy. Mass is the energy a thing holds, while it's sitting still.",
+1.0
+],
+[
+"tea2",
+"So let the hot cup cool. The warmth drifts away, and the extra weight goes with it.",
+0.8
+],
+[
+"tea2",
+"Hot tea is heavier than cold tea. Because energy weighs something.",
+1.2
+]
+]

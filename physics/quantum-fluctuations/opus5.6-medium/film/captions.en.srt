@@ -1,0 +1,324 @@
+1
+00:00:01,200 --> 00:00:03,996
+This is the emptiest box anyone could ever build.
+
+2
+00:00:04,496 --> 00:00:05,745
+We pumped out the air.
+
+3
+00:00:05,745 --> 00:00:07,562
+We blocked every speck of light.
+
+4
+00:00:07,562 --> 00:00:09,038
+We took away all the heat.
+
+5
+00:00:09,638 --> 00:00:11,323
+There is nothing left inside.
+
+6
+00:00:12,223 --> 00:00:14,009
+So... why is the needle moving?
+
+7
+00:00:15,609 --> 00:00:18,867
+What you're seeing is called a quantum fluctuation.
+
+8
+00:00:18,867 --> 00:00:21,742
+And it may be the reason that galaxies exist.
+
+9
+00:00:21,742 --> 00:00:22,253
+And you.
+
+10
+00:00:25,853 --> 00:00:27,733
+Start with a marble in a bowl.
+
+11
+00:00:27,733 --> 00:00:29,488
+Let it roll, and it settles.
+
+12
+00:00:29,488 --> 00:00:33,437
+At the bottom, and, as far as anyone can tell, perfectly still.
+
+13
+00:00:34,236 --> 00:00:38,636
+Now shrink that marble down to a single atom, as cold as it can get.
+
+14
+00:00:38,636 --> 00:00:40,578
+And something strange happens.
+
+15
+00:00:40,578 --> 00:00:41,613
+It can't settle.
+
+16
+00:00:42,513 --> 00:00:44,112
+Because nature has a rule.
+
+17
+00:00:44,112 --> 00:00:47,125
+The more tightly you pin down where something is,
+
+18
+00:00:47,125 --> 00:00:49,339
+the less settled its motion becomes.
+
+19
+00:00:49,339 --> 00:00:51,492
+Squeeze one, and the other spreads.
+
+20
+00:00:52,392 --> 00:00:55,501
+So, exactly at the bottom, and exactly still?
+
+21
+00:00:55,501 --> 00:00:56,331
+Not allowed.
+
+22
+00:00:56,331 --> 00:01:01,513
+The calmest it can ever be is this: a small, soft cloud of possible places.
+
+23
+00:01:02,513 --> 00:01:05,224
+Now, here's the part most people get wrong.
+
+24
+00:01:05,224 --> 00:01:08,439
+The marble isn't secretly rattling around in there.
+
+25
+00:01:08,439 --> 00:01:10,331
+The cloud is perfectly steady.
+
+26
+00:01:10,331 --> 00:01:13,420
+What changes is the answer you get when you look.
+
+27
+00:01:14,020 --> 00:01:15,588
+Look once, and it's here.
+
+28
+00:01:15,588 --> 00:01:18,975
+Set it up again, exactly the same way, and it's there.
+
+29
+00:01:18,975 --> 00:01:20,292
+And again. And again.
+
+30
+00:01:21,592 --> 00:01:23,645
+Same setup. Different answers.
+
+31
+00:01:23,645 --> 00:01:26,314
+That spread is the quantum fluctuation.
+
+32
+00:01:27,714 --> 00:01:29,942
+You can see its effect in a bottle.
+
+33
+00:01:29,942 --> 00:01:34,079
+Cool almost anything far enough, and its atoms lock into a solid.
+
+34
+00:01:34,579 --> 00:01:35,558
+But not helium.
+
+35
+00:01:35,558 --> 00:01:40,973
+At everyday pressure, take away all the heat you possibly can, and it stays liquid.
+
+36
+00:01:40,973 --> 00:01:43,844
+Its atoms are so light, and so loosely held,
+
+37
+00:01:43,844 --> 00:01:47,954
+that this quantum spread helps keep them from locking in place.
+
+38
+00:01:49,254 --> 00:01:51,819
+But a bottle of helium has something in it.
+
+39
+00:01:51,819 --> 00:01:54,085
+Our box was empty. So what was moving?
+
+40
+00:01:54,985 --> 00:01:57,334
+Well, empty space isn't quite empty.
+
+41
+00:01:57,334 --> 00:02:00,531
+It's filled with fields, like the electric field,
+
+42
+00:02:00,531 --> 00:02:02,880
+the thing that light is a ripple in.
+
+43
+00:02:02,880 --> 00:02:05,555
+Picture a marble at every point in space,
+
+44
+00:02:05,555 --> 00:02:08,622
+each one tied to its neighbors by tiny springs.
+
+45
+00:02:08,622 --> 00:02:12,928
+Every ripple of that net behaves just like our marble in its bowl.
+
+46
+00:02:13,628 --> 00:02:18,115
+Take away all the light, and the whole field drops to its calmest state.
+
+47
+00:02:18,115 --> 00:02:20,171
+But the calmest state isn't zero.
+
+48
+00:02:20,171 --> 00:02:20,981
+It's a cloud.
+
+49
+00:02:21,681 --> 00:02:24,894
+So measure the field in tiny patches of an empty box,
+
+50
+00:02:24,894 --> 00:02:27,926
+and you get a little up here, a little down there.
+
+51
+00:02:27,926 --> 00:02:30,715
+And a different landscape every time you look.
+
+52
+00:02:31,515 --> 00:02:34,422
+And the smaller the patch you measure, the wilder it gets.
+
+53
+00:02:36,022 --> 00:02:41,027
+You may have heard that particles pop in and out of nothing, on borrowed energy.
+
+54
+00:02:41,027 --> 00:02:43,404
+That's a cartoon. Nothing is borrowed.
+
+55
+00:02:43,404 --> 00:02:47,158
+This is already the lowest energy that empty space can have.
+
+56
+00:02:47,158 --> 00:02:50,098
+Which also means you can't run a machine on it.
+
+57
+00:02:51,298 --> 00:02:52,842
+But you can measure it.
+
+58
+00:02:52,842 --> 00:02:56,668
+In twenty fifteen, a team in Germany sampled it directly,
+
+59
+00:02:56,668 --> 00:02:59,152
+with ultrafast pulses of laser light.
+
+60
+00:02:59,152 --> 00:03:03,515
+And LIGO, which listens for black holes and dead stars colliding,
+
+61
+00:03:03,515 --> 00:03:09,020
+is so sensitive that the jitter of empty space can drown out the faintest signals.
+
+62
+00:03:09,520 --> 00:03:11,755
+So its engineers squeeze the vacuum.
+
+63
+00:03:11,755 --> 00:03:15,665
+Less jitter in the part they need, more in the part they don't.
+
+64
+00:03:15,665 --> 00:03:20,196
+And they can catch up to sixty-five percent more neutron star collisions.
+
+65
+00:03:21,796 --> 00:03:23,760
+Now, the biggest idea of all.
+
+66
+00:03:23,760 --> 00:03:26,267
+In the first instant of the universe,
+
+67
+00:03:26,267 --> 00:03:30,805
+our leading theory says, space itself stretched, unimaginably fast.
+
+68
+00:03:31,405 --> 00:03:34,542
+Tiny fluctuations were pulled across the whole sky.
+
+69
+00:03:34,542 --> 00:03:39,277
+We can still see what looks like their imprint, in the oldest light there is.
+
+70
+00:03:39,277 --> 00:03:44,013
+Spots a little warmer, a little cooler, by a few parts in a hundred thousand.
+
+71
+00:03:44,713 --> 00:03:49,252
+Those spots mark where there was slightly more matter, or slightly less.
+
+72
+00:03:49,252 --> 00:03:51,963
+Then gravity had billions of years to work.
+
+73
+00:03:51,963 --> 00:03:55,493
+The denser places pulled in more, and grew into threads.
+
+74
+00:03:55,493 --> 00:03:57,952
+And along the threads, galaxies formed.
+
+75
+00:03:59,352 --> 00:04:04,451
+If that theory is right, every galaxy in the sky began as a quantum fluctuation.
+
+76
+00:04:06,451 --> 00:04:08,902
+So when a friend asks, tell them this.
+
+77
+00:04:08,902 --> 00:04:10,901
+Nothing can be perfectly still.
+
+78
+00:04:10,901 --> 00:04:12,578
+Not a marble. Not an atom.
+
+79
+00:04:12,578 --> 00:04:13,932
+Not even empty space.
+
+80
+00:04:14,632 --> 00:04:18,535
+Even in the calmest state there is, there's always a spread in the answers.
+
+81
+00:04:19,535 --> 00:04:21,046
+That's why the needle moves.
+

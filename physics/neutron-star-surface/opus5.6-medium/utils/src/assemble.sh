@@ -1,0 +1,2 @@
+cd /home/user/ns/out; ls seg/*.mp4 | sed "s#^#file '#;s#\$#'#" > list.txt; wc -l < list.txt
+ffmpeg -v error -y -f concat -safe 0 -i list.txt -i mix.wav -map 0:v -map 1:a -c:v libx264 -preset fast -crf 19.5 -maxrate 14M -bufsize 28M -pix_fmt yuv420p -color_primaries bt709 -color_trc bt709 -colorspace bt709 -c:a aac -aac_coder fast -b:a 256k -shortest -movflags +faststart "../deliver/Standing on a Neutron Star.mp4"

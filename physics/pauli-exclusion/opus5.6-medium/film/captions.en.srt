@@ -1,0 +1,379 @@
+1
+00:00:01,200 --> 00:00:04,222
+This is a gold ring. It
+was this size yesterday.
+
+2
+00:00:04,222 --> 00:00:06,678
+It'll be this size in a thousand years.
+
+3
+00:00:07,378 --> 00:00:09,366
+But something has to hold it open.
+
+4
+00:00:09,366 --> 00:00:13,401
+Because inside, every atom is being
+pulled in, toward its own center.
+
+5
+00:00:14,101 --> 00:00:16,291
+One rule of nature stops the fall.
+
+6
+00:00:16,291 --> 00:00:18,610
+So, imagine we switch that rule off.
+
+7
+00:00:21,210 --> 00:00:23,957
+Every atom shrinks about a hundredfold.
+
+8
+00:00:23,957 --> 00:00:26,845
+And that tiny ring lets go of at least as
+
+9
+00:00:26,845 --> 00:00:29,874
+much energy as one
+point eight tons of TNT.
+
+10
+00:00:34,178 --> 00:00:37,376
+So let's switch it back
+on, and go inside the gold.
+
+11
+00:00:37,376 --> 00:00:38,756
+Down to a single atom.
+
+12
+00:00:40,356 --> 00:00:44,805
+In the middle is a tiny nucleus,
+with seventy-nine positive charges.
+
+13
+00:00:44,805 --> 00:00:48,993
+Around it, seventy-nine electrons,
+all pulled toward the middle.
+
+14
+00:00:49,593 --> 00:00:53,653
+The closest spot has the lowest
+energy, like the bottom of a bowl.
+
+15
+00:00:53,653 --> 00:00:56,667
+So why don't all seventy-nine
+just pile in there?
+
+16
+00:00:57,667 --> 00:01:02,792
+In 1925, a twenty-four-year-old
+named Wolfgang Pauli found the rule.
+
+17
+00:01:02,792 --> 00:01:06,334
+No two electrons can ever
+be in the same state.
+
+18
+00:01:07,134 --> 00:01:10,412
+Think of a state as a seat.
+One electron per seat.
+
+19
+00:01:10,412 --> 00:01:11,527
+No sharing. Ever.
+
+20
+00:01:12,627 --> 00:01:15,791
+Watch what that does.
+Hydrogen has one electron.
+
+21
+00:01:15,791 --> 00:01:18,889
+It takes the best seat,
+closest to the nucleus.
+
+22
+00:01:19,689 --> 00:01:20,723
+Helium has two.
+
+23
+00:01:20,723 --> 00:01:24,169
+Electrons have a property
+called spin, up or down.
+
+24
+00:01:24,169 --> 00:01:26,306
+Different spin, different seat.
+
+25
+00:01:26,306 --> 00:01:28,374
+So both fit in the same cloud.
+
+26
+00:01:28,374 --> 00:01:30,235
+And now this layer is full.
+
+27
+00:01:31,135 --> 00:01:32,198
+Lithium has three.
+
+28
+00:01:32,198 --> 00:01:35,268
+And for the third one,
+there's nothing left in here.
+
+29
+00:01:35,268 --> 00:01:37,393
+The lowest free seat is farther out.
+
+30
+00:01:38,593 --> 00:01:40,394
+So the atom grows a new layer.
+
+31
+00:01:40,394 --> 00:01:43,816
+Fill that up, and the next
+electron has to start another.
+
+32
+00:01:45,416 --> 00:01:47,129
+That's the periodic table.
+
+33
+00:01:47,129 --> 00:01:49,699
+Each new row is a new layer opening up.
+
+34
+00:01:49,699 --> 00:01:52,993
+And what an atom does,
+whether it burns, or rusts,
+
+35
+00:01:52,993 --> 00:01:56,815
+or just sits there, comes mostly
+from its outermost seats.
+
+36
+00:01:58,015 --> 00:02:00,479
+Now play it again, with
+the rule switched off.
+
+37
+00:02:01,479 --> 00:02:04,792
+Every electron drops into
+the lowest seat. No layers.
+
+38
+00:02:04,792 --> 00:02:07,793
+And the bigger the nucleus,
+the harder it pulls.
+
+39
+00:02:07,793 --> 00:02:10,169
+So the atoms get smaller, and smaller.
+
+40
+00:02:11,169 --> 00:02:14,525
+With the rule, gold is about
+twice as wide as hydrogen.
+
+41
+00:02:14,525 --> 00:02:16,599
+Without it, you can barely see it.
+
+42
+00:02:18,199 --> 00:02:20,275
+But why can't two electrons share?
+
+43
+00:02:20,275 --> 00:02:23,756
+Electrons do repel each other,
+but that's not the reason.
+
+44
+00:02:23,756 --> 00:02:26,198
+This isn't a push at all. It's stranger.
+
+45
+00:02:26,998 --> 00:02:29,388
+All electrons are perfectly identical.
+
+46
+00:02:29,388 --> 00:02:33,853
+So take two of them, and draw the
+single wave that describes them both.
+
+47
+00:02:35,053 --> 00:02:36,755
+Now let them trade places.
+
+48
+00:02:36,755 --> 00:02:39,963
+For electrons, the wave
+always flips upside down.
+
+49
+00:02:39,963 --> 00:02:43,563
+The hill is now a valley,
+and the valley is now a hill.
+
+50
+00:02:44,563 --> 00:02:47,056
+So what if both were in the same state?
+
+51
+00:02:47,056 --> 00:02:51,596
+Then trading places changes nothing,
+and the wave has to stay the same.
+
+52
+00:02:51,596 --> 00:02:53,130
+But it also has to flip.
+
+53
+00:02:54,030 --> 00:02:57,619
+There's only one wave that
+equals its own upside-down.
+
+54
+00:02:57,619 --> 00:03:01,009
+A flat one. No wave at all.
+It simply can't happen.
+
+55
+00:03:02,409 --> 00:03:03,425
+Why do they flip?
+
+56
+00:03:03,425 --> 00:03:07,012
+That comes out of relativity
+and quantum mechanics together.
+
+57
+00:03:07,012 --> 00:03:10,659
+Even Richard Feynman said he
+had no simple way to explain it.
+
+58
+00:03:11,559 --> 00:03:13,364
+Light doesn't follow this rule.
+
+59
+00:03:13,364 --> 00:03:15,984
+Particles of light are
+happy to share a seat.
+
+60
+00:03:15,984 --> 00:03:18,895
+Pile enough of them into
+one, and you get a laser.
+
+61
+00:03:20,095 --> 00:03:22,570
+But electrons? Under a mountain in Italy,
+
+62
+00:03:22,570 --> 00:03:26,736
+physicists have watched for years
+for one electron to break the rule.
+
+63
+00:03:26,736 --> 00:03:28,064
+They've never seen it.
+
+64
+00:03:29,364 --> 00:03:30,632
+So, back to the ring.
+
+65
+00:03:30,632 --> 00:03:34,314
+In a metal, the outer electrons
+roam through the whole piece.
+
+66
+00:03:34,314 --> 00:03:35,883
+But they still need seats.
+
+67
+00:03:35,883 --> 00:03:38,660
+Two in the lowest, two
+in the next, and on up.
+
+68
+00:03:39,360 --> 00:03:40,347
+Now squeeze it.
+
+69
+00:03:40,347 --> 00:03:44,096
+Every wave gets shorter, so
+every seat costs more energy.
+
+70
+00:03:44,096 --> 00:03:48,042
+And nobody can move down, because
+the seats below are taken.
+
+71
+00:03:48,742 --> 00:03:53,352
+So the metal pushes back, with something
+like two hundred thousand atmospheres.
+
+72
+00:03:53,352 --> 00:03:55,919
+The electric pull holds
+it in, just as hard.
+
+73
+00:03:55,919 --> 00:03:59,187
+And where the two balance,
+that's the size of your ring.
+
+74
+00:04:00,687 --> 00:04:02,470
+The same rule holds up stars.
+
+75
+00:04:02,470 --> 00:04:04,315
+When the Sun runs out of fuel,
+
+76
+00:04:04,315 --> 00:04:08,681
+gravity will crush its core into a
+ball not much bigger than the Earth.
+
+77
+00:04:09,481 --> 00:04:12,068
+And there, it stops. Not because it's hot.
+
+78
+00:04:12,068 --> 00:04:15,025
+Because its electrons have
+run out of low seats.
+
+79
+00:04:16,625 --> 00:04:19,917
+So if a friend asks you why
+things don't just collapse,
+
+80
+00:04:19,917 --> 00:04:22,610
+it's not because atoms
+are hard little balls.
+
+81
+00:04:23,110 --> 00:04:25,944
+It's because no two
+electrons can share a seat.
+
+82
+00:04:25,944 --> 00:04:28,959
+So they stack up, layer on
+layer, all the way out.
+
+83
+00:04:29,859 --> 00:04:32,519
+And that stack is the
+ring. The floor. And you.

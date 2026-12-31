@@ -1,0 +1,205 @@
+{
+"total": 254.445875,
+"cues": {
+"h1": [
+5.0,
+7.683,
+"This dot is a single electron, hitting a screen."
+],
+"h2": [
+8.583,
+11.697,
+"Here's another. And another. They seem to land anywhere."
+],
+"h3": [
+12.697,
+13.82,
+"But keep watching."
+],
+"h4": [
+18.02,
+22.813,
+"Stripes. Bands where electrons pile up, and bands where almost none will land."
+],
+"h5": [
+23.413,
+29.893,
+"Now the strange part. Every one of these electrons crossed the machine alone. So what told it where not to go?"
+],
+"a1": [
+31.393,
+35.969,
+"The setup is simple. A wall with two narrow slits. Behind it, a screen."
+],
+"a2": [
+36.769,
+39.59,
+"First, throw something ordinary. Little pellets."
+],
+"a3": [
+41.19,
+47.008,
+"Each one goes through one slit or the other, and they pile up in two bands. One behind each slit."
+],
+"a4": [
+48.208,
+53.129,
+"Now try water. A wave goes through both slits at once, and spreads out from each."
+],
+"a5": [
+54.529,
+60.752,
+"Where two crests meet, the water heaves. Where a crest meets a trough, they cancel, and it stays almost flat."
+],
+"a6": [
+61.652,
+67.762,
+"So along the screen you get strong, calm, strong, calm. Stripes. That's what overlapping waves do."
+],
+"b1": [
+68.962,
+74.802,
+"Electrons make stripes too. But each one arrives like a pellet. One whole dot, in one place."
+],
+"b2": [
+75.602,
+84.822,
+"So maybe they jostle each other on the way, like people in a crowd? Physicists checked. They thinned out the beam until every electron travelled alone."
+],
+"b3": [
+85.622,
+96.258,
+"In one experiment, in Nebraska, about one electron a second reached the detector. And the next one was, on average, more than fourteen thousand kilometers behind."
+],
+"b4": [
+97.181,
+99.685,
+"After two hours, the stripes were there anyway."
+],
+"c1": [
+101.085,
+106.828,
+"So let's set a trap. Pick one of the dark bands, where almost nothing lands. And cover one slit."
+],
+"c2": [
+107.628,
+109.337,
+"Now electrons do land there."
+],
+"c3": [
+111.537,
+113.024,
+"Uncover the second slit."
+],
+"c4": [
+113.924,
+115.119,
+"And they all but stop."
+],
+"c5": [
+116.919,
+122.062,
+"Think about that. We gave every electron an extra way to get there, and fewer arrived."
+],
+"c6": [
+122.862,
+127.481,
+"If each one simply went through one slit, why would it matter that the other was open?"
+],
+"d1": [
+128.881,
+137.354,
+"Here's the answer quantum physics gives. What crosses the gap is not a tiny ball. It's a wave. And that wave goes through both slits."
+],
+"d2": [
+138.354,
+141.735,
+"The two parts overlap. Here they add up. Here they cancel."
+],
+"d3": [
+142.635,
+149.106,
+"So the electron isn't interfering with other electrons. Its two possible routes are interfering with each other."
+],
+"d4": [
+150.206,
+157.636,
+"But this is a wave of chance. Where it's strong, the electron is likely to turn up. Where it cancels, it almost never will."
+],
+"d5": [
+158.536,
+162.526,
+"Then it reaches the screen. And you find one electron, in one place."
+],
+"d6": [
+163.826,
+168.463,
+"Which place? Nobody can predict it. Only the odds. And the odds are striped."
+],
+"e1": [
+170.063,
+173.283,
+"So let's catch it in the act. Put a detector at the slits."
+],
+"e2": [
+174.283,
+179.328,
+"Now you always find a whole electron, at one slit or the other. Never half at each."
+],
+"e3": [
+180.228,
+181.46,
+"And the stripes are gone."
+],
+"e4": [
+183.06,
+186.288,
+"Not because someone is watching. The room can be empty."
+],
+"e5": [
+186.888,
+198.712,
+"And it isn't just that the detector gives it a knock. In nineteen ninety-eight, physicists marked the paths of atoms so gently that the push was far too small to matter. The stripes vanished anyway."
+],
+"e6": [
+199.612,
+207.133,
+"What counts is the trace. If anything, anywhere, carries a record of which way it went, the two routes no longer interfere."
+],
+"e7": [
+207.933,
+211.154,
+"Make the trace fainter, and the stripes come partly back."
+],
+"f1": [
+212.554,
+223.161,
+"And it isn't only electrons. In twenty twenty-six, physicists reported a close cousin of this experiment, done with clumps of metal. Seven thousand atoms in each."
+],
+"f2": [
+224.161,
+228.902,
+"What is that wave, really? Physicists still argue. But they agree on what you'll see."
+],
+"g1": [
+230.302,
+238.02,
+"So, if a friend asks. An electron always lands in one place. But its chances depend on every way it could have got there."
+],
+"g2": [
+238.72,
+243.988,
+"Leave both ways open, and they interfere. Leave a trace of the way it took, and they don't."
+],
+"g3": [
+245.488,
+247.426,
+"One electron. Two ways through."
+],
+"g4": [
+248.226,
+249.946,
+"That's all the stripes ever needed."
+]
+}
+}

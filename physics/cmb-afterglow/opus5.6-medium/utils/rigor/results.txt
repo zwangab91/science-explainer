@@ -1,0 +1,36 @@
+CAMB: age 13.797 Gyr zstar 1089.9 rstar 144.4 Mpc
+t(z*) = 371771 yr  T(z*) = 2973 K stretch 1090.9074451321874
+comoving distance to last scattering 45.2 Gly; it was then 41.5 Mly away
+own Peebles model: z(xe=.5)=1273, z(tau=1)=1091
+visibility peak z=1079
+68% of photons last scattered between z 952 and 1145 = 342-467 kyr
+z 1500 t 216 kyr T 4091 K xe 0.955 mean free path 2.6e+03 ly
+z 1200 t 316 kyr T 3273 K xe 0.325 mean free path 1.49e+04 ly
+z 1090 t 372 kyr T 2974 K xe 0.131 mean free path 4.91e+04 ly
+z 1000 t 430 kyr T 2728 K xe 0.0481 mean free path 1.74e+05 ly
+z 800 t 622 kyr T 2183 K xe 0.0035 mean free path 4.66e+06 ly
+photons per cm3 410.7 ; hits on 1 cm2 (all sky one side) 3.08e+12 /s
+fraction of photons below 10 GHz: 0.0061  on a 150 cm2 palm: 2.8e+12 /s
+fraction of photons below 30 GHz: 0.0485  on a 150 cm2 palm: 2.2e+13 /s
+fraction of photons below 50 GHz: 0.1191  on a 150 cm2 palm: 5.5e+13 /s
+peak wavelength then 0.97 um, now 1.06 mm; 7.35 cm was then 67 um
+FIRAS vs Planck 2.725K max diff 0.11% of peak; max error bar /peak (first 34) 7.3e-05
+photo at 18.89636195395951 hours in an 80-year life
+T 6000 z 2200 t 0.111 Myr luminance 2.19e+09 cd/m2 rgb/Y [1.08 0.98 0.95]
+T 4500 z 1650 t 0.183 Myr luminance 5.17e+08 cd/m2 rgb/Y [1.29 0.95 0.65]
+T 3500 z 1283 t 0.282 Myr luminance 1.02e+08 cd/m2 rgb/Y [1.55 0.9  0.4 ]
+T 2970 z 1089 t 0.372 Myr luminance 2.78e+07 cd/m2 rgb/Y [1.77 0.85 0.26]
+T 2500 z 916 t 0.497 Myr luminance 5.63e+06 cd/m2 rgb/Y [2.04 0.78 0.14]
+T 2000 z 733 t 0.719 Myr luminance 4.65e+05 cd/m2 rgb/Y [2.47 0.66 0.02]
+T 1500 z 549 t 1.15 Myr luminance 7.77e+03 cd/m2 rgb/Y [ 3.17  0.46 -0.07]
+T 1200 z 439 t 1.65 Myr luminance 140 cd/m2 rgb/Y [ 3.79  0.28 -0.09]
+T 1000 z 366 t 2.2 Myr luminance 2.71 cd/m2 rgb/Y [ 4.31  0.13 -0.1 ]
+T 800 z 293 t 3.14 Myr luminance 0.00816 cd/m2 rgb/Y [ 4.85 -0.04 -0.09]
+T 700 z 256 t 3.87 Myr luminance 0.000139 cd/m2 rgb/Y [ 5.06 -0.1  -0.09]
+T 600 z 219 t 4.92 Myr luminance 6.68e-07 cd/m2 rgb/Y [ 5.12 -0.11 -0.09]
+comoving radius seen at age t: []
+z 10 age 0.47 Gyr: afterglow shell comoving radius 13.83 Gly
+z 3 age 2.14 Gyr: afterglow shell comoving radius 24.02 Gly
+z 1 age 5.84 Gyr: afterglow shell comoving radius 34.15 Gly
+z 0.5 age 8.58 Gyr: afterglow shell comoving radius 38.88 Gly
+z 0 age 13.80 Gyr: afterglow shell comoving radius 45.25 Gly

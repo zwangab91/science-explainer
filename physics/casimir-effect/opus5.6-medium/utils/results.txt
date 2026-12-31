@@ -1,0 +1,22 @@
+1) ENERGY PER AREA E(a) = (hbar c pi^2/4a^3) [ 1/2 F(0) + sum_{n>=1} F(n) - int F dn ],  F(n)=int_{n^2}^inf sqrt(u) f(k/kc) du
+  cutoff exp(-x) ['L=2: 0.96484', 'L=4: 0.99111', 'L=8: 0.99777'] -> 1 means bracket = -1/180 (Euler-Maclaurin, F'''(0) = -4)
+  cutoff exp(-x^2) ['L=2: 1.07905', 'L=4: 1.01829', 'L=8: 1.00449'] -> 1 means bracket = -1/180 (Euler-Maclaurin, F'''(0) = -4)
+  cutoff exp(-x)(1+x) ['L=2: 1.03407', 'L=4: 1.00882', 'L=8: 1.00223'] -> 1 means bracket = -1/180 (Euler-Maclaurin, F'''(0) = -4)
+   E=-pi^2 hbar c/(720 a^3), P=-dE/da => pi^2 hbar c/(240 a^4)
+2) One polarization, waves straight across the gap (1D), mirror amplitude reflectivity r
+   inside/outside pressure: at a resonance 9.53, midway between 0.105; average over one period 1.0000
+   weighted net (g-1), cutoff ->0: [np.float64(-0.54434), np.float64(-0.54675), np.float64(-0.54742)] exact (rotated axis): -0.54755 negative = plates pushed together
+3) LIFSHITZ, gold: Drude 8.9 eV, 35.7 meV + six interband oscillators (Decca et al. 2007)
+   oscillator check: sum g/w^2 = 6.3176 (published 6.3175)
+   ideal limit check at 100 nm: 1.000000
+   (free electrons only: ratio 0.079) a=    10 nm ideal 1.3e+05 Pa  gold 1.55e+04 Pa  ratio 0.119  gold in A4 sheets 1.98e+04, atm 0.153
+   (free electrons only: ratio 0.142) a=    20 nm ideal 8126 Pa  gold 1563 Pa  ratio 0.192  gold in A4 sheets 1.99e+03, atm 0.0154
+   (free electrons only: ratio 0.437) a=   100 nm ideal 13 Pa  gold 6.034 Pa  ratio 0.464  gold in A4 sheets 7.69, atm 5.96e-05
+   (free electrons only: ratio 0.791) a=   500 nm ideal 0.0208 Pa  gold 0.01645 Pa  ratio 0.791  gold in A4 sheets 0.021, atm 1.62e-07
+   (free electrons only: ratio 0.878) a=  1000 nm ideal 0.0013 Pa  gold 0.00114 Pa  ratio 0.877  gold in A4 sheets 0.00145, atm 1.12e-08
+   (free electrons only: ratio 0.947) a=  3000 nm ideal 1.605e-05 Pa  gold 1.52e-05 Pa  ratio 0.947  gold in A4 sheets 1.94e-05, atm 1.5e-10
+   exponent for gold between 100 and 50 nm: force ratio 11.3
+4) sheet of 80 g/m2 paper 0.7845 Pa; ideal 100 nm = 16.57 sheets; 10 nm = 1.28 atm; 100 um = 1.3001257732443651e-11 Pa
+   gravity between two gold sheets 0.001 mm thick: 1.56e-13 Pa
+   gravity between two gold sheets 1.0 mm thick: 1.56e-07 Pa
+   1 cm2 plates: gap where ideal Casimir = gravity (1 mm gold): 9.6 um

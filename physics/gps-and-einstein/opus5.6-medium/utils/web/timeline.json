@@ -1,0 +1,201 @@
+{
+"dur": 245.57,
+"lines": [
+{
+"i": 0,
+"scene": "car",
+"text": "Your phone knows where you are by listening to clocks in space. And up there, time runs faster than it does for you.",
+"t0": 1.2,
+"t1": 7.552
+},
+{
+"i": 1,
+"scene": "car2",
+"text": "So people say, switch off Einstein, and by tomorrow your blue dot would be more than ten kilometers away.",
+"t0": 8.252,
+"t1": 14.542
+},
+{
+"i": 2,
+"scene": "car3",
+"text": "It's a great line. But it isn't what would happen. The truth is stranger, and better.",
+"t0": 15.442,
+"t1": 19.869
+},
+{
+"i": 3,
+"scene": "sats",
+"text": "About thirty satellites circle high above you, each carrying atomic clocks. And what they do, all day long, is call out the time.",
+"t0": 24.069,
+"t1": 31.873
+},
+{
+"i": 4,
+"scene": "pulse",
+"text": "That call travels at the speed of light, thirty centimeters every billionth of a second. So the older the time you hear, the farther away the satellite.",
+"t0": 32.473,
+"t1": 40.837
+},
+{
+"i": 5,
+"scene": "rings",
+"text": "One satellite puts you somewhere on a ring around the Earth. Two rings cross in two places. A third ring, and only one spot fits.",
+"t0": 41.537,
+"t1": 49.582
+},
+{
+"i": 6,
+"scene": "rings2",
+"text": "But look how fussy this is. If a clock is wrong by just one millionth of a second, that distance is wrong by three hundred meters.",
+"t0": 50.582,
+"t1": 58.4
+},
+{
+"i": 7,
+"scene": "speed",
+"text": "And Einstein says those clocks can't keep time with yours, for two reasons. First, moving clocks run slow. The satellites do almost four kilometers a second, and that costs them seven millionths of a second a day.",
+"t0": 59.3,
+"t1": 72.164
+},
+{
+"i": 8,
+"scene": "height",
+"text": "Second, clocks run faster where gravity is weaker. High up there, they gain about forty-six.",
+"t0": 72.764,
+"t1": 78.239
+},
+{
+"i": 9,
+"scene": "height2",
+"text": "Add it up, and they pull ahead of us by nearly thirty-nine millionths of a second, every single day.",
+"t0": 78.739,
+"t1": 84.151
+},
+{
+"i": 10,
+"scene": "lab",
+"text": "In nineteen seventy-seven, not everyone was convinced. So when engineers launched a new atomic clock, they built in a correction they could switch on later, if Einstein turned out to be right.",
+"t0": 85.251,
+"t1": 96.632
+},
+{
+"i": 11,
+"scene": "lab2",
+"text": "For about twenty days, they left it off, and watched. Einstein predicted thirty-eight point six millionths of a second a day.",
+"t0": 97.232,
+"t1": 104.357
+},
+{
+"i": 12,
+"scene": "lab3",
+"text": "The clock in orbit gained thirty-eight point two.",
+"t0": 104.857,
+"t1": 107.272
+},
+{
+"i": 13,
+"scene": "lab4",
+"text": "They flipped the switch.",
+"t0": 108.172,
+"t1": 109.287
+},
+{
+"i": 14,
+"scene": "claim",
+"text": "In thirty-nine millionths of a second, light covers more than eleven kilometers. That's where the famous claim comes from. So why wouldn't your dot move?",
+"t0": 110.887,
+"t1": 119.413
+},
+{
+"i": 15,
+"scene": "xtal",
+"text": "Because the worst clock in the whole system is the one in your hand. The little crystal in a phone can drift that much in about a minute.",
+"t0": 120.413,
+"t1": 127.882
+},
+{
+"i": 16,
+"scene": "solve",
+"text": "So your phone never trusts it. It listens to a fourth satellite, and asks: what time must it really be, for all these lines to meet in one place?",
+"t0": 128.382,
+"t1": 137.317
+},
+{
+"i": 17,
+"scene": "shift",
+"text": "Now make every satellite's clock wrong by the same amount. All the distances shrink together. Your phone blames its own clock, slides it over, and the lines meet again.",
+"t0": 138.917,
+"t1": 148.974
+},
+{
+"i": 18,
+"scene": "shift2",
+"text": "In the same place. After a whole day, your dot has moved by about the width of your hand.",
+"t0": 149.474,
+"t1": 154.449
+},
+{
+"i": 19,
+"scene": "time",
+"text": "But something did break: the time. Power grids, banks, and phone networks set their clocks by GPS. It promises the time to within thirty billionths of a second. It would break that promise in just over a minute.",
+"t0": 155.649,
+"t1": 168.305
+},
+{
+"i": 20,
+"scene": "ecc",
+"text": "And one part of Einstein really does move your dot. The orbits aren't perfect circles. When a satellite dips closer to Earth, its clock slows down. When it climbs away, its clock speeds up.",
+"t0": 169.305,
+"t1": 180.776
+},
+{
+"i": 21,
+"scene": "ecc2",
+"text": "Each satellite does this on its own schedule. So the error isn't shared, and your phone can't blame its own clock.",
+"t0": 181.276,
+"t1": 187.716
+},
+{
+"i": 22,
+"scene": "street",
+"text": "Ignore it, and your dot would wander around by five or six meters, and sometimes more than ten.",
+"t0": 188.516,
+"t1": 194.073
+},
+{
+"i": 23,
+"scene": "street2",
+"text": "So GPS receivers have a line of Einstein's math built in, correcting every satellite, one by one.",
+"t0": 195.273,
+"t1": 201.727
+},
+{
+"i": 24,
+"scene": "clean",
+"text": "And the part all the satellites share? That's fixed before launch. Each clock is set to tick very slightly slow on the ground, so that once it's up there, it ticks just right.",
+"t0": 202.527,
+"t1": 212.354
+},
+{
+"i": 25,
+"scene": "light",
+"text": "And underneath it all is Einstein's simplest idea. You can only turn time into distance because light always travels at the same speed, no matter how fast the satellite is moving.",
+"t0": 213.354,
+"t1": 224.77
+},
+{
+"i": 26,
+"scene": "end",
+"text": "So, without Einstein, would you be lost? Not by ten kilometers. More like the wrong side of the street, on a clock that slips a little further every day.",
+"t0": 225.77,
+"t1": 234.279
+},
+{
+"i": 27,
+"scene": "end2",
+"text": "But every time that blue dot finds you, it's because someone remembered that time itself runs differently up there.",
+"t0": 235.079,
+"t1": 241.069
+}
+]
+}

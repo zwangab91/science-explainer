@@ -1,0 +1,411 @@
+1
+00:00:05,400 --> 00:00:06,681
+This is a star.
+
+2
+00:00:06,681 --> 00:00:10,532
+It is about two hundred and forty trillion kilometers away.
+
+3
+00:00:10,532 --> 00:00:14,753
+Nobody has ever been there, and nobody has ever touched a piece of one.
+
+4
+00:00:15,151 --> 00:00:22,217
+In eighteen thirty-five, the philosopher Auguste Comte wrote that we would never be able to find out what the stars are made of.
+
+5
+00:00:22,718 --> 00:00:25,225
+It was a perfectly reasonable thing to say.
+
+6
+00:00:25,225 --> 00:00:26,402
+And it was wrong.
+
+7
+00:00:26,402 --> 00:00:29,176
+The answer was already here, written in the light.
+
+8
+00:00:30,876 --> 00:00:32,534
+Start with the nearest star.
+
+9
+00:00:32,534 --> 00:00:37,863
+Let a thin beam of sunlight pass through a glass prism, and it opens up into its colors.
+
+10
+00:00:38,564 --> 00:00:39,826
+It looks smooth.
+
+11
+00:00:39,826 --> 00:00:41,984
+But stretch it out, and look closer.
+
+12
+00:00:43,685 --> 00:00:45,080
+It is full of gaps.
+
+13
+00:00:45,081 --> 00:00:47,195
+Thousands of thin, dark lines.
+
+14
+00:00:47,195 --> 00:00:50,229
+Exact colors where some of the sunlight is missing.
+
+15
+00:00:50,729 --> 00:00:54,552
+In eighteen fourteen, Joseph Fraunhofer began to map them.
+
+16
+00:00:54,552 --> 00:00:56,565
+He counted more than five hundred.
+
+17
+00:00:56,566 --> 00:00:58,208
+Nobody knew what they were.
+
+18
+00:00:59,009 --> 00:01:00,956
+The first clue came from a flame.
+
+19
+00:01:00,957 --> 00:01:03,725
+Sprinkle in a little salt, and it burns yellow.
+
+20
+00:01:04,426 --> 00:01:06,060
+Now spread out that light.
+
+21
+00:01:06,061 --> 00:01:07,542
+You don't get a rainbow.
+
+22
+00:01:07,542 --> 00:01:12,012
+You get two thin yellow lines, side by side, and almost nothing else.
+
+23
+00:01:12,412 --> 00:01:15,450
+That is sodium, one of the two elements in salt.
+
+24
+00:01:15,450 --> 00:01:17,905
+And sodium always gives this same pair.
+
+25
+00:01:18,406 --> 00:01:20,438
+Other elements give other lines.
+
+26
+00:01:20,438 --> 00:01:21,531
+Hydrogen.
+
+27
+00:01:21,531 --> 00:01:22,488
+Helium.
+
+28
+00:01:22,489 --> 00:01:23,427
+Neon.
+
+29
+00:01:23,427 --> 00:01:24,319
+Iron.
+
+30
+00:01:24,918 --> 00:01:26,750
+No two elements are alike.
+
+31
+00:01:26,751 --> 00:01:28,980
+It is a bar code, written in color.
+
+32
+00:01:29,680 --> 00:01:33,301
+Now hold the bar code of salt up against the light of the Sun.
+
+33
+00:01:34,602 --> 00:01:35,643
+They match.
+
+34
+00:01:35,643 --> 00:01:37,361
+There is sodium in the Sun.
+
+35
+00:01:37,861 --> 00:01:41,109
+Gustav Kirchhoff worked that out in eighteen fifty-nine.
+
+36
+00:01:41,109 --> 00:01:43,213
+Comte had been dead for just two years.
+
+37
+00:01:44,213 --> 00:01:46,420
+But why would an atom have a bar code?
+
+38
+00:01:46,420 --> 00:01:49,125
+Look inside the simplest one, hydrogen.
+
+39
+00:01:49,125 --> 00:01:51,762
+One electron, held by one proton.
+
+40
+00:01:52,162 --> 00:01:54,757
+That electron can't have just any energy.
+
+41
+00:01:54,757 --> 00:01:56,203
+Think of a staircase.
+
+42
+00:01:56,203 --> 00:01:58,688
+You can stand on this step, or on that one.
+
+43
+00:01:58,688 --> 00:02:00,322
+But never in between.
+
+44
+00:02:00,822 --> 00:02:06,617
+When the electron drops to a lower step, the atom gives off the lost energy as a flash of light.
+
+45
+00:02:06,617 --> 00:02:08,890
+And the size of the drop sets the color.
+
+46
+00:02:09,189 --> 00:02:10,967
+A small drop: red.
+
+47
+00:02:11,567 --> 00:02:13,404
+A bigger drop: blue-green.
+
+48
+00:02:14,003 --> 00:02:15,721
+Bigger still: violet.
+
+49
+00:02:16,420 --> 00:02:17,921
+Only certain steps.
+
+50
+00:02:17,921 --> 00:02:19,681
+So only certain drops.
+
+51
+00:02:19,681 --> 00:02:21,418
+So only certain colors.
+
+52
+00:02:22,217 --> 00:02:23,606
+Why steps at all?
+
+53
+00:02:23,606 --> 00:02:26,878
+Because an electron in an atom behaves like a wave.
+
+54
+00:02:26,878 --> 00:02:29,528
+And a trapped wave is like a guitar string.
+
+55
+00:02:29,528 --> 00:02:32,057
+It can ring in one loop, or two, or three.
+
+56
+00:02:32,057 --> 00:02:33,677
+But never two and a half.
+
+57
+00:02:34,176 --> 00:02:38,371
+Every element has its own nucleus, and its own number of electrons.
+
+58
+00:02:38,371 --> 00:02:40,852
+So every element has its own staircase.
+
+59
+00:02:41,752 --> 00:02:43,913
+Then why are the Sun's lines dark?
+
+60
+00:02:43,913 --> 00:02:45,750
+Run the staircase backwards.
+
+61
+00:02:46,050 --> 00:02:50,066
+Light of exactly the right color can lift an electron up a step.
+
+62
+00:02:50,066 --> 00:02:51,599
+The atom swallows it.
+
+63
+00:02:51,599 --> 00:02:53,621
+Every other color sails past.
+
+64
+00:02:54,221 --> 00:02:56,953
+Deep down, the Sun shines in every color.
+
+65
+00:02:56,953 --> 00:03:00,604
+On its way out, that light crosses a layer of cooler gas.
+
+66
+00:03:00,604 --> 00:03:03,243
+And each kind of atom takes out its own colors.
+
+67
+00:03:03,643 --> 00:03:05,887
+But don't the atoms give that light back?
+
+68
+00:03:05,887 --> 00:03:06,758
+Yes.
+
+69
+00:03:06,758 --> 00:03:10,372
+But they send it in every direction, even back into the Sun.
+
+70
+00:03:10,372 --> 00:03:12,737
+So less of that color ever reaches you.
+
+71
+00:03:12,737 --> 00:03:14,336
+And you see a dark line.
+
+72
+00:03:15,336 --> 00:03:16,877
+So now we could read.
+
+73
+00:03:16,877 --> 00:03:21,070
+And in eighteen sixty-eight, astronomers found a word that nobody knew.
+
+74
+00:03:21,070 --> 00:03:23,438
+A yellow line, at the edge of the Sun.
+
+75
+00:03:23,438 --> 00:03:26,130
+Close to sodium's pair, but not the same.
+
+76
+00:03:26,629 --> 00:03:28,298
+It matched nothing on Earth.
+
+77
+00:03:28,298 --> 00:03:31,882
+So they named it after the Greek word for the Sun, helios.
+
+78
+00:03:31,882 --> 00:03:32,838
+Helium.
+
+79
+00:03:33,239 --> 00:03:36,695
+It was twenty-seven years before anyone held some in a bottle.
+
+80
+00:03:37,495 --> 00:03:43,102
+Then, in nineteen twenty-five, Cecilia Payne worked out how to turn the lines into amounts.
+
+81
+00:03:43,102 --> 00:03:46,300
+Her numbers said that stars are almost all hydrogen.
+
+82
+00:03:46,699 --> 00:03:50,341
+A leading astronomer told her that was clearly impossible.
+
+83
+00:03:50,341 --> 00:03:51,493
+She was right.
+
+84
+00:03:52,294 --> 00:03:54,015
+Here is the modern count.
+
+85
+00:03:54,015 --> 00:03:56,289
+Take a thousand atoms from the Sun.
+
+86
+00:03:56,289 --> 00:03:59,201
+About nine hundred and twenty are hydrogen.
+
+87
+00:03:59,201 --> 00:04:00,868
+Nearly eighty are helium.
+
+88
+00:04:00,868 --> 00:04:05,358
+And everything else, all the iron, the oxygen, the carbon, is about one.
+
+89
+00:04:06,557 --> 00:04:07,741
+So, your turn.
+
+90
+00:04:07,741 --> 00:04:09,402
+Remember that first star?
+
+91
+00:04:09,402 --> 00:04:10,775
+This is its light.
+
+92
+00:04:11,375 --> 00:04:12,941
+Look at the dark lines.
+
+93
+00:04:12,941 --> 00:04:13,987
+One red.
+
+94
+00:04:13,987 --> 00:04:15,252
+One blue-green.
+
+95
+00:04:15,252 --> 00:04:17,120
+Then violet, and violet.
+
+96
+00:04:17,120 --> 00:04:18,762
+You have seen these before.
+
+97
+00:04:20,661 --> 00:04:21,754
+Hydrogen.
+
+98
+00:04:23,053 --> 00:04:25,437
+Every element has its own staircase.
+
+99
+00:04:25,437 --> 00:04:27,261
+Every drop is one color.
+
+100
+00:04:27,261 --> 00:04:29,192
+And the colors spell out its name.
+
+101
+00:04:29,692 --> 00:04:31,850
+Nobody has ever been to a star.
+
+102
+00:04:31,850 --> 00:04:33,257
+We didn't have to go.
+
+103
+00:04:33,257 --> 00:04:36,290
+They have been telling us what they are made of, all along.

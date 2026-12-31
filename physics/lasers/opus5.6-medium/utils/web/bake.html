@@ -1,0 +1,38 @@
+<!doctype html><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script><script type="module">
+import * as THREE from 'three';import {FBXLoader} from 'three/addons/loaders/FBXLoader.js';
+const L=new FBXLoader();window.out={};const F=32;
+for(let v=0;v<8;v++){
+ const g=v<4?'f':'m',o=await L.loadAsync(`/a/p${v}.fbx`);const ms=[];o.traverse(m=>{if(m.isSkinnedMesh)ms.push(m)});
+ const w=(await L.loadAsync(`/a/${g}_walk.fbx`)).animations[0],id=(await L.loadAsync(`/a/${g}_idle.fbx`)).animations[0];
+ const mx=new THREE.AnimationMixer(o);const bone=k=>{let r;o.traverse(b=>{if(b.isBone&&b.name.includes(k)&&!r)r=b});return r};
+ let a=mx.clipAction(w);a.setLoop(THREE.LoopOnce);a.clampWhenFinished=true;a.play();const pv=bone('Pelvis'),lf=bone('L_Foot'),rf=bone('R_Foot')||bone('RFoot'),hd=bone('R_Hand')||bone('RHand');
+ if(v==0){const n=[];o.traverse(b=>b.isBone&&n.push(b.name));console.log(n.join(' ').slice(0,900))}
+ const P=b=>{const q=new THREE.Vector3();b.getWorldPosition(q);return q};const ua=bone('R_UpperArm'),fa=bone('R_Forearm');
+ const aim=(b,c,d)=>{const p=P(b),q=P(c),v0=q.sub(p).normalize(),v1=new THREE.Vector3(...d).normalize();const R=new THREE.Quaternion().setFromUnitVectors(v0,v1),W=b.getWorldQuaternion(new THREE.Quaternion()),Pw=b.parent.getWorldQuaternion(new THREE.Quaternion());b.quaternion.copy(Pw.invert().multiply(R).multiply(W));o.updateMatrixWorld(true)};
+ const at=t=>{if(a.isRunning()||a.paused){a.paused=false;a.enabled=true}mx.setTime(t);o.updateMatrixWorld(true);aim(ua,fa,[-.22,-.9,.38]);aim(fa,hd,[.02,.12,.99])};
+ const N=Math.round(w.duration*60),tr=[];for(let i=0;i<N;i++){at(i/60);const p=P(pv),l=P(lf||pv),r=P(rf||pv);tr.push([p.x,p.y,p.z,l.x-p.x,l.y-p.y,l.z-p.z,r.x-p.x,r.y-p.y,r.z-p.z])}
+ const i0=0;let best=1e9,T=w.duration*60;if(0)for(let k=45;k<90&&i0+k<N;k++){let e=0;for(let j=3;j<9;j++)e+=(tr[i0][j]-tr[i0+k][j])**2+(tr[i0+5]?.[j]-(tr[i0+k+5]||tr[i0+k])[j])**2;if(e<best){best=e;T=k}}
+ at(0);const s0=P(pv).toArray();at(w.duration);const s1=P(pv).toArray();const dir=[s1[0]-s0[0],s1[1]-s0[1],s1[2]-s0[2]];
+ console.log(v,'dur',w.duration,'T',T/60,'err',best,'step',dir,'pelvis',s0.slice(0,3));
+ const n=ms.reduce((a,m)=>a+(m.geometry.index?m.geometry.index.count:m.geometry.attributes.position.count),0);
+ const pos=new Float32Array(n*3*(F+1)),nor=new Float32Array(n*3*(F+1)),uv=new Float32Array(n*2),hand=[];
+ for(let f=0;f<=F;f++){let dx=0,dz=0,dy=0;
+  if(f==F){a.stop();const b=mx.clipAction(id);b.play();at(.5);const p=P(pv);dx=p.x;dz=p.z;}
+  else{const u=f/F;at(i0/60+u*T/60);dx=s0[0]+dir[0]*u;dz=s0[2]+dir[2]*u}
+  let c=0;const q=new THREE.Vector3();const h=P(hd);hand.push([h.x-dx,h.y,h.z-dz]);
+  for(const m of ms){m.skeleton.update();const G=m.geometry,ix=G.index,ct=ix?ix.count:G.attributes.position.count;const mats=Array.isArray(m.material)?m.material:[m.material];
+   const gi=i=>{if(!Array.isArray(m.material))return 0;for(const r of G.groups)if(i>=r.start&&i<r.start+r.count)return r.materialIndex;return 0};
+   for(let i=0;i<ct;i++){const k=ix?ix.getX(i):i;q.fromBufferAttribute(G.attributes.position,k);m.applyBoneTransform(k,q);q.applyMatrix4(m.matrixWorld);const j=(f*n+c)*3;pos[j]=q.x-dx;pos[j+1]=q.y;pos[j+2]=q.z-dz;
+    if(f==0){const nm=mats[gi(i)].name;const s=/opac/i.test(nm)?2:/head/i.test(nm)?1:0;let U=G.attributes.uv.getX(k);U-=Math.floor(U);let V=G.attributes.uv.getY(k);V-=Math.floor(V);uv[c*2]=(s+.002+U*.996)/3;uv[c*2+1]=V}
+    c++}}
+  // smooth normals by welding positions
+  const W=new Map(),A=new THREE.Vector3(),B=new THREE.Vector3(),C=new THREE.Vector3();const key=new Array(n);
+  for(let i=0;i<n;i+=3){const j=(f*n+i)*3;A.fromArray(pos,j);B.fromArray(pos,j+3);C.fromArray(pos,j+6);const nn=B.clone().sub(A).cross(C.clone().sub(A));for(let e=0;e<3;e++){const jj=j+e*3,K=Math.round(pos[jj]*20)+','+Math.round(pos[jj+1]*20)+','+Math.round(pos[jj+2]*20);key[i+e]=K;const z=W.get(K);if(z)z.add(nn);else W.set(K,nn.clone())}}
+  for(let i=0;i<n;i++){const z=W.get(key[i]).clone().normalize();z.toArray(nor,(f*n+i)*3)}
+ }
+ const b64=x=>{const u=new Uint8Array(x.buffer);let s='';for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode(...u.subarray(i,i+32768));return btoa(s)};
+ // scale to metres
+ let mny=1e9,mxy=-1e9;for(let i=0;i<n;i++){mny=Math.min(mny,pos[i*3+1]);mxy=Math.max(mxy,pos[i*3+1])}
+ out[v]={n,T:T/60,dir,hand,h:[mny,mxy],pos:b64(pos),nor:b64(nor),uv:b64(uv)};console.log(v,'tris',n/3,'h',mny,mxy)
+}
+window.ready=true;</script>

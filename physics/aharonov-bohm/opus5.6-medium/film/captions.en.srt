@@ -1,0 +1,415 @@
+1
+00:00:05,000 --> 00:00:06,634
+This coil is a magnet.
+
+2
+00:00:06,694 --> 00:00:09,590
+When it's on, its field stays locked inside.
+
+3
+00:00:09,990 --> 00:00:12,592
+An electron goes past, on the outside.
+
+4
+00:00:12,652 --> 00:00:14,376
+There is no field out here.
+
+5
+00:00:14,436 --> 00:00:15,918
+Nothing pushes it.
+
+6
+00:00:15,978 --> 00:00:17,374
+Nothing pulls it.
+
+7
+00:00:17,874 --> 00:00:20,125
+So the magnet should make no difference.
+
+8
+00:00:20,725 --> 00:00:23,887
+But switch it on, and watch where
+the electrons land.
+
+9
+00:00:27,187 --> 00:00:28,915
+The field never touched them.
+
+10
+00:00:28,975 --> 00:00:30,431
+So how did they know?
+
+11
+00:00:31,731 --> 00:00:34,458
+First, how do you lock up a magnetic field?
+
+12
+00:00:34,518 --> 00:00:36,436
+An ordinary magnet can't.
+
+13
+00:00:36,496 --> 00:00:40,126
+Its field spills out, and every
+compass nearby feels it.
+
+14
+00:00:40,726 --> 00:00:44,190
+So wind a wire into a coil, and run
+a current through it.
+
+15
+00:00:44,250 --> 00:00:45,949
+Then make the coil longer.
+
+16
+00:00:46,009 --> 00:00:47,070
+And longer.
+
+17
+00:00:47,130 --> 00:00:49,232
+Outside, the field fades away.
+
+18
+00:00:49,292 --> 00:00:51,090
+Inside, it stays strong.
+
+19
+00:00:51,790 --> 00:00:53,875
+The compasses swing back to north.
+
+20
+00:00:53,935 --> 00:00:56,843
+As far as they can tell, there
+is no magnet here.
+
+21
+00:00:57,843 --> 00:00:59,386
+Now, the electrons.
+
+22
+00:00:59,446 --> 00:01:02,726
+Fire them one at a time at a wall
+with two openings.
+
+23
+00:01:03,326 --> 00:01:05,555
+Each one lands as a single dot.
+
+24
+00:01:05,615 --> 00:01:08,075
+But thousands of dots build up stripes.
+
+25
+00:01:09,175 --> 00:01:12,122
+That is because an electron travels as a wave.
+
+26
+00:01:12,182 --> 00:01:16,834
+The wave goes through both openings, and the
+two halves meet on the far side.
+
+27
+00:01:17,134 --> 00:01:19,880
+Where crest meets crest, electrons land.
+
+28
+00:01:19,940 --> 00:01:21,941
+Where crest meets trough, they don't.
+
+29
+00:01:22,941 --> 00:01:24,277
+Here is the trick.
+
+30
+00:01:24,337 --> 00:01:27,806
+Hide the coil just behind the wall,
+between the openings.
+
+31
+00:01:27,866 --> 00:01:31,297
+The wave passes on both sides of
+it, but never gets in.
+
+32
+00:01:31,897 --> 00:01:33,090
+Magnet off.
+
+33
+00:01:34,090 --> 00:01:35,226
+Magnet on.
+
+34
+00:01:35,286 --> 00:01:37,151
+The stripes slide sideways.
+
+35
+00:01:39,051 --> 00:01:40,353
+And look closely.
+
+36
+00:01:40,413 --> 00:01:43,248
+The patch of light, as a whole,
+stays where it was.
+
+37
+00:01:43,308 --> 00:01:45,220
+A push would have moved all of it.
+
+38
+00:01:45,280 --> 00:01:47,834
+Here, only the stripes inside it move.
+
+39
+00:01:48,534 --> 00:01:51,971
+Turn the magnet up, and they keep
+sliding, until each stripe
+
+40
+00:01:51,971 --> 00:01:54,734
+sits exactly where its neighbor used to be.
+
+41
+00:01:54,794 --> 00:01:57,344
+And the pattern looks as if the magnet were off.
+
+42
+00:01:58,844 --> 00:02:00,948
+So what is reaching the electron?
+
+43
+00:02:01,008 --> 00:02:02,248
+Not the field.
+
+44
+00:02:02,308 --> 00:02:06,567
+But physicists also use a second
+quantity, to calculate fields.
+
+45
+00:02:06,627 --> 00:02:08,380
+It is called the potential.
+
+46
+00:02:08,440 --> 00:02:10,370
+And it does not stop at the coil.
+
+47
+00:02:10,430 --> 00:02:14,136
+It swirls around the outside, even
+where the field is zero.
+
+48
+00:02:14,636 --> 00:02:18,402
+For generations, it was treated as
+a mathematical tool.
+
+49
+00:02:18,462 --> 00:02:20,195
+Handy, but not real.
+
+50
+00:02:20,995 --> 00:02:24,386
+Now picture each half of the wave
+carrying a little arrow.
+
+51
+00:02:24,446 --> 00:02:27,842
+It turns as the wave travels, like
+the hand of a clock.
+
+52
+00:02:27,902 --> 00:02:29,630
+Pointing up is a crest.
+
+53
+00:02:29,690 --> 00:02:31,459
+Pointing down is a trough.
+
+54
+00:02:31,959 --> 00:02:35,986
+With the magnet off, both arrows reach the
+middle of the screen in step.
+
+55
+00:02:36,886 --> 00:02:38,054
+Switch it on.
+
+56
+00:02:38,114 --> 00:02:41,807
+One way around the coil, the arrow
+gets turned a little extra.
+
+57
+00:02:41,867 --> 00:02:43,642
+The other way, a little less.
+
+58
+00:02:43,702 --> 00:02:46,181
+So when they meet, they no longer agree.
+
+59
+00:02:46,681 --> 00:02:49,857
+A crest now meets a trough, where
+crests used to meet.
+
+60
+00:02:49,917 --> 00:02:51,676
+And the stripes have to move.
+
+61
+00:02:52,876 --> 00:02:57,002
+But how can going around something matter, if
+there is nothing along the way?
+
+62
+00:02:57,062 --> 00:02:58,510
+Try it with paper.
+
+63
+00:02:58,910 --> 00:03:01,080
+Cut out a wedge, and close the gap.
+
+64
+00:03:01,140 --> 00:03:02,390
+You get a cone.
+
+65
+00:03:02,450 --> 00:03:06,665
+But away from the tip, it is still just
+flat paper, gently rolled.
+
+66
+00:03:07,265 --> 00:03:10,728
+Now send two ants around the
+tip, one on each side.
+
+67
+00:03:10,788 --> 00:03:13,484
+Each carries an arrow, and never turns it.
+
+68
+00:03:14,784 --> 00:03:17,678
+And yet, when they meet, their arrows disagree.
+
+69
+00:03:17,738 --> 00:03:20,827
+By exactly the angle of the wedge you cut out.
+
+70
+00:03:21,527 --> 00:03:23,302
+Neither ant touched the tip.
+
+71
+00:03:23,362 --> 00:03:26,139
+But between them, they went all
+the way around it.
+
+72
+00:03:26,199 --> 00:03:30,394
+In the same way, the electron's wave goes
+all the way around the magnet.
+
+73
+00:03:31,494 --> 00:03:36,352
+Yakir Aharonov and David Bohm made this
+case in nineteen fifty-nine.
+
+74
+00:03:36,412 --> 00:03:41,212
+Two others had published the idea ten years
+earlier, and hardly anyone noticed.
+
+75
+00:03:41,612 --> 00:03:43,607
+Experiments soon found the shift.
+
+76
+00:03:43,667 --> 00:03:45,552
+But doubters had a fair point.
+
+77
+00:03:45,612 --> 00:03:47,143
+Real magnets leak.
+
+78
+00:03:47,743 --> 00:03:52,569
+So, in nineteen eighty-six, Akira
+Tonomura's team in Japan made a magnet
+
+79
+00:03:52,569 --> 00:03:56,824
+shaped like a ring, a few
+thousandths of a millimeter wide.
+
+80
+00:03:56,884 --> 00:04:00,369
+They sealed it in a superconductor,
+to keep the field in.
+
+81
+00:04:00,429 --> 00:04:03,689
+And coated that with copper, to
+keep the electrons out.
+
+82
+00:04:04,289 --> 00:04:06,819
+Then they sent an electron wave past it.
+
+83
+00:04:06,879 --> 00:04:08,458
+Some went through the hole.
+
+84
+00:04:08,518 --> 00:04:10,355
+Some went around the outside.
+
+85
+00:04:10,415 --> 00:04:13,575
+If only the field mattered, the
+stripes would line up.
+
+86
+00:04:14,775 --> 00:04:15,871
+They didn't.
+
+87
+00:04:15,931 --> 00:04:19,889
+In the hole, every stripe sat halfway
+between the stripes outside.
+
+88
+00:04:21,589 --> 00:04:23,038
+So what does it mean?
+
+89
+00:04:23,098 --> 00:04:25,184
+Physicists still argue about that.
+
+90
+00:04:25,244 --> 00:04:27,275
+Maybe the potential is real.
+
+91
+00:04:27,335 --> 00:04:29,552
+Maybe the magnet acts at a distance.
+
+92
+00:04:29,612 --> 00:04:31,442
+Maybe it is something subtler.
+
+93
+00:04:32,042 --> 00:04:34,099
+But the result is not in doubt.
+
+94
+00:04:34,159 --> 00:04:39,833
+Where an electron can land is not decided only by
+the pushes it feels along the way.
+
+95
+00:04:40,833 --> 00:04:42,273
+Nothing touched it.
+
+96
+00:04:42,333 --> 00:04:44,094
+All it did was go around.

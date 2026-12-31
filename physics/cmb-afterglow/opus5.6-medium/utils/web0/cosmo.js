@@ -1,0 +1,7 @@
+// flat LCDM + radiation (Planck 2018): age, conformal time, black-body colour
+const Om=.3153,Or=9.1e-5,OL=1-Om-Or,H=977.8/67.36;const N=6000,la0=Math.log(1e-5);const A=[],Tm=[],Et=[];{let t=0,e=0,pa=0,pf=0,pg=0;for(let i=0;i<=N;i++){const a=Math.exp(la0*(1-i/N)),h=Math.sqrt(Om/a**3+Or/a**4+OL),f=1/(a*h),g=1/(a*a*h);if(i){t+=(f+pf)/2*(a-pa);e+=(g+pg)/2*(a-pa)}else{t=a*a/2/Math.sqrt(Or);e=a/Math.sqrt(Or)}A.push(a);Tm.push(t*H);Et.push(e*H);pa=a;pf=f;pg=g}}
+const ip=(X,Y,x)=>{let l=0,h=X.length-1;if(x<=X[0])return Y[0]*x/X[0];if(x>=X[h])return Y[h]+(Y[h]-Y[h-1])/(X[h]-X[h-1])*(x-X[h]);while(h-l>1){const m=(l+h)>>1;X[m]>x?h=m:l=m}return Y[l]+(Y[h]-Y[l])*(x-X[l])/(X[h]-X[l])};
+export const age=a=>ip(A,Tm,a),eta=a=>ip(A,Et,a),aOfEta=e=>ip(Et,A,e),aOfAge=g=>ip(Tm,A,g),T0=2.7255;export const etaRec=eta(1/1090.9);
+export function ageText(g){const y=g*1e9;if(y>=1e9)return (y/1e9).toFixed(1)+' billion years';if(y>=1e7)return Math.round(y/1e7)*10+' million years';if(y>=1e6)return (y/1e6).toFixed(1)+' million years';return (Math.round(y/1e4)*1e4).toLocaleString('en-US')+' years'}
+let BB=null;export async function loadBB(){if(!BB)BB=await(await fetch('/bb.json')).json()}
+export function bb(T){const B=BB;let i=0;const t=Math.min(B[0][0],Math.max(B.at(-1)[0],T));while(i<B.length-2&&B[i+1][0]>t)i++;const f=(B[i][0]-t)/(B[i][0]-B[i+1][0]);const L=Math.log10(B[i][1])*(1-f)+Math.log10(B[i+1][1])*f;const c=[2,3,4].map(k=>Math.max(0,B[i][k]*(1-f)+B[i+1][k]*f));return{logL:T<600?-7:L,c}}

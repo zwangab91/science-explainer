@@ -1,0 +1,11 @@
+Bob arrow = half-turned original: max error 7.771561172376096e-16
+each answer 1/4, and four arrows cancel: max error 3.0531133177191805e-16
+after correction equals original: max error 7.771561172376096e-16
+opposite arrows left on Alice particles [0. 0. 0.] [0. 0. 0.]
+half-turn x arrows left on Alice particles [0. 0. 0.] [0. 0. 0.]
+half-turn y arrows left on Alice particles [0. 0. 0.] [0. 0. 0.]
+half-turn z arrows left on Alice particles [0. 0. 0.] [0. 0. 0.]
+entangled pair opposite on every line: max error 6.661338147750939e-16
+measure and phone fidelity 0.6666917158539539
+bits 1.4e+28 years at 1e12 bit/s 443599493.02915084
+mean Earth-Mars 1.6927693960698293 AU 14.078339874763753 light-min

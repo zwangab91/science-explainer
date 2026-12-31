@@ -1,0 +1,229 @@
+{
+"dur": 242.4260833333333,
+"lines": [
+{
+"i": 0,
+"scene": "horn",
+"text": "New Jersey, 1964. Two radio astronomers have a giant metal ear, pointed at the sky.",
+"t0": 0.7,
+"t1": 7.45
+},
+{
+"i": 1,
+"scene": "horn",
+"text": "And it will not stop hissing.",
+"t0": 7.95,
+"t1": 9.427
+},
+{
+"i": 2,
+"scene": "sky",
+"text": "They swept it across the sky. The hiss was everywhere. They checked by day, by night, through the seasons. It never changed.",
+"t0": 10.627,
+"t1": 17.785
+},
+{
+"i": 3,
+"scene": "city",
+"text": "They aimed it at New York City. It wasn't New York.",
+"t0": 18.385,
+"t1": 21.334
+},
+{
+"i": 4,
+"scene": "pig",
+"text": "Then they looked inside the horn, and found two pigeons, and a lot of what pigeons leave behind.",
+"t0": 22.134,
+"t1": 27.687
+},
+{
+"i": 5,
+"scene": "pig2",
+"text": "So they mailed the pigeons away, and scrubbed the antenna clean. Two days later, the pigeons flew back.",
+"t0": 28.387,
+"t1": 34.302
+},
+{
+"i": 6,
+"scene": "pig2",
+"text": "And the hiss had never left.",
+"t0": 35.222,
+"t1": 36.724
+},
+{
+"i": 7,
+"scene": "horn2",
+"text": "What Arno Penzias and Robert Wilson had found was the oldest light we can see.",
+"t0": 37.824,
+"t1": 42.473
+},
+{
+"i": 8,
+"scene": "horn2",
+"text": "Less than thirty miles away, a team at Princeton was building a receiver to search for it. When Penzias phoned them, Robert Dicke hung up, and told his team: Boys, we've been scooped.",
+"t0": 43.073,
+"t1": 54.164
+},
+{
+"i": 9,
+"scene": "rew",
+"text": "To find out where it came from, let's run the universe backward.",
+"t0": 54.8,
+"t1": 58.238
+},
+{
+"i": 10,
+"scene": "rew",
+"text": "Today, space is expanding, and galaxies are drifting apart. So in the past, everything was closer together.",
+"t0": 58.938,
+"t1": 65.758
+},
+{
+"i": 11,
+"scene": "rew",
+"text": "Go back far enough, and there are no galaxies. No stars. Just thin gas, squeezed tighter and tighter. And squeezing makes it hot.",
+"t0": 66.258,
+"t1": 74.356
+},
+{
+"i": 12,
+"scene": "glow",
+"text": "At first, everything is black. Then, a dull red. Then all of space is glowing orange, like the wire in a light bulb.",
+"t0": 75.256,
+"t1": 82.812
+},
+{
+"i": 13,
+"scene": "wall",
+"text": "And here, we hit a wall. We can't see any further back, because the universe has turned into a glowing fog.",
+"t0": 83.712,
+"t1": 89.894
+},
+{
+"i": 14,
+"scene": "micro",
+"text": "Why fog? Hydrogen is one proton and one electron. But in this heat, they can't stay together. And a free electron knocks light off course.",
+"t0": 90.794,
+"t1": 99.972
+},
+{
+"i": 15,
+"scene": "micro",
+"text": "So light can't get anywhere. It bounces from electron to electron, like headlights in a mist.",
+"t0": 100.572,
+"t1": 106.408
+},
+{
+"i": 16,
+"scene": "micro2",
+"text": "Now let time run forward. Space expands, and the gas cools. At about three hundred and eighty thousand years, the electrons settle down with the protons, and form atoms.",
+"t0": 107.308,
+"t1": 118.465
+},
+{
+"i": 17,
+"scene": "micro2",
+"text": "The fog clears. And the light flies free.",
+"t0": 119.165,
+"t1": 121.624
+},
+{
+"i": 18,
+"scene": "shell",
+"text": "But wait. That was almost fourteen billion years ago. Shouldn't that light be long gone?",
+"t0": 123.624,
+"t1": 128.52
+},
+{
+"i": 19,
+"scene": "shell",
+"text": "It would be, if the Big Bang had happened in one place. But it happened everywhere. All of space was filled with glowing fog, and it cleared everywhere, at about the same time.",
+"t0": 129.32,
+"t1": 139.511
+},
+{
+"i": 20,
+"scene": "shell",
+"text": "So put us here, in the middle of our own view. Light from the fog nearby went past us long ago. Light from farther away took longer.",
+"t0": 140.311,
+"t1": 148.252
+},
+{
+"i": 21,
+"scene": "shell",
+"text": "And the light arriving today started so far away that it has been on its way ever since. Tomorrow, we'll get light from a little farther still.",
+"t0": 148.752,
+"t1": 157.004
+},
+{
+"i": 22,
+"scene": "shell",
+"text": "That's why the hiss never stops. And that's why it comes from every direction.",
+"t0": 157.604,
+"t1": 161.905
+},
+{
+"i": 23,
+"scene": "wave",
+"text": "So why isn't the night sky orange? Because as space stretched, the light stretched with it, about eleven hundred times.",
+"t0": 163.105,
+"t1": 169.854
+},
+{
+"i": 24,
+"scene": "wave",
+"text": "Orange light became infrared, and then microwaves. Far too long for your eyes. Just right for a radio antenna.",
+"t0": 170.554,
+"t1": 178.01
+},
+{
+"i": 25,
+"scene": "firas",
+"text": "Is that really what it is? A satellite called COBE checked. The line is what a cooled-down glow should look like. The dots are what it measured.",
+"t0": 179.01,
+"t1": 187.367
+},
+{
+"i": 26,
+"scene": "map",
+"text": "Later, the Planck satellite mapped the glow over the whole sky. This is the real map. The colors show tiny differences, just a few parts in a hundred thousand.",
+"t0": 189.167,
+"t1": 199.348
+},
+{
+"i": 27,
+"scene": "web",
+"text": "But those differences mattered. Slightly denser spots pulled in more matter, and over billions of years, they grew into galaxies. Into stars. Into us.",
+"t0": 200.148,
+"t1": 209.803
+},
+{
+"i": 28,
+"scene": "map2",
+"text": "If the universe were eighty years old, this would be a picture from the day it was born.",
+"t0": 210.803,
+"t1": 215.436
+},
+{
+"i": 29,
+"scene": "hand",
+"text": "So go outside, and hold out your hand. Every second, trillions of particles of that light land on it.",
+"t0": 216.636,
+"t1": 222.879
+},
+{
+"i": 30,
+"scene": "end",
+"text": "And if a friend asks, tell them this. The young universe was so hot that all of space glowed. That glow has been stretching and cooling ever since. And it's still arriving, from every direction.",
+"t0": 223.579,
+"t1": 235.249
+},
+{
+"i": 31,
+"scene": "end2",
+"text": "It was never the pigeons.",
+"t0": 236.549,
+"t1": 237.926
+}
+]
+}

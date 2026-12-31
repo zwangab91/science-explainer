@@ -1,0 +1,14 @@
+orbit radius 26559.71 altitude 20181.573 speed 3873.9786549267787 period h 11.96584775409984
+height part us/day 45.7873095843187 speed part (inertial frame) -7.21367858647114 net 38.57363099784756 x1e-10 4.4645406247508745 km/day 11.564083650829712
+ground spin already in W0; factory MHz 10.229999995432776
+signed check: numeric minus formula, max ns 3.910804057032308e-09 quarter orbit after perigee -47.41015102251312
+PRN7 e 0.02071094513 wobble ns -47.42031661015189 47.42031661024507 formula 47.42031661551802 m 14.216253275723595
+control (no error) m [0.00193 0.00023 0.00033] sats 9
+1 days common only: E,N,U m [-0.071  0.1    0.213] receiver clock us 38.57296715057648
+7 days common only: E,N,U m [-0.497  0.682  1.448] receiver clock us 270.0108880306294
+30 days common only: E,N,U m [-2.144  2.93   6.218] receiver clock us 1157.1894670735908
+365 days common only: E,N,U m [-26.073  35.693  75.691] receiver clock us 14079.138397741723
+1 day, phone trusts own clock: km [-2.67424737  2.72029593 15.29810831] size 15.766538196928142
+eccentric term ignored over a day: horizontal mean/95/max 5.615992758466473 9.927495971528653 13.259995096072313 vertical max 32.365856062189835 3D max 33.550062075513914
+all relativity ignored, day 2, no uploads: horiz mean/max 5.6757204792709315 13.188524012004914 vert max 32.68834038735307
+radius spread km 26558.68806769801 26561.003168593812 speed 3873.9672507611

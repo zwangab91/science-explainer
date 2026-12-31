@@ -1,0 +1,323 @@
+{
+"dur": 266.1814166666667,
+"cues": [
+{
+"id": "a0",
+"text": "",
+"s": 0,
+"e": 0.0
+},
+{
+"id": "a1",
+"text": "Two friends are about to play a game that they can't always win.",
+"s": 1.0,
+"e": 4.348
+},
+{
+"id": "a2",
+"text": "One is on Earth. The other is on the Moon.",
+"s": 4.748,
+"e": 6.995
+},
+{
+"id": "a3",
+"text": "Their answers have to line up. But they can't call, they can't signal. There just isn't time.",
+"s": 7.445,
+"e": 12.662
+},
+{
+"id": "a4",
+"text": "Logic says they can never expect to win more than seventy-five percent of the rounds.",
+"s": 13.162,
+"e": 17.863
+},
+{
+"id": "a5",
+"text": "Nature can beat that.",
+"s": 18.463,
+"e": 19.812
+},
+{
+"id": "a6",
+"text": "This is entanglement. And the theorem that showed how strange it really is.",
+"s": 20.512,
+"e": 24.792
+},
+{
+"id": "b1",
+"text": "Here's the game. Each player has a lamp. Every round, it lights up blue, or red, completely at random.",
+"s": 27.092,
+"e": 33.361
+},
+{
+"id": "b2",
+"text": "Each player answers with an arrow. Up, or down.",
+"s": 33.761,
+"e": 36.648
+},
+{
+"id": "b3",
+"text": "To win, their arrows have to match. With one exception.",
+"s": 37.148,
+"e": 40.258
+},
+{
+"id": "b4",
+"text": "If both lamps are red, the arrows have to be different.",
+"s": 40.658,
+"e": 43.665
+},
+{
+"id": "b5",
+"text": "They can plan together for years beforehand. But once the lamps come on, they get one second to answer. And even light needs more than a second to cross.",
+"s": 44.365,
+"e": 53.16
+},
+{
+"id": "b6",
+"text": "So neither one can know what the other one saw.",
+"s": 53.56,
+"e": 55.916
+},
+{
+"id": "c1",
+"text": "What's a good plan? Easy. Always answer up.",
+"s": 56.716,
+"e": 59.393
+},
+{
+"id": "c2",
+"text": "There are four ways the lamps can light. Up and up wins three of them. It only loses when both are red.",
+"s": 59.793,
+"e": 65.753
+},
+{
+"id": "c3",
+"text": "Three out of four. Seventy-five percent.",
+"s": 66.053,
+"e": 68.491
+},
+{
+"id": "c4",
+"text": "Could a smarter plan win all four?",
+"s": 69.091,
+"e": 70.819
+},
+{
+"id": "c5",
+"text": "A plan is just four arrows, chosen in advance. Alice on blue. Alice on red. Bob on blue. Bob on red.",
+"s": 71.319,
+"e": 78.471
+},
+{
+"id": "c6",
+"text": "Say Alice goes up on blue. Then both of Bob's arrows have to match hers.",
+"s": 78.971,
+"e": 83.295
+},
+{
+"id": "c7",
+"text": "Alice on red has to match Bob on blue. So that's up, too.",
+"s": 83.695,
+"e": 87.177
+},
+{
+"id": "c8",
+"text": "But red and red have to be different. And they're not.",
+"s": 87.677,
+"e": 90.572
+},
+{
+"id": "c9",
+"text": "Flip any arrow you like. Some link is always broken.",
+"s": 91.272,
+"e": 94.428
+},
+{
+"id": "c10",
+"text": "There are only sixteen possible plans, and not one wins all four. Rolling dice doesn't help. That just picks one of these plans at random.",
+"s": 95.128,
+"e": 103.609
+},
+{
+"id": "c11",
+"text": "Seventy-five percent is a wall.",
+"s": 104.009,
+"e": 105.908
+},
+{
+"id": "d1",
+"text": "Now give each player one particle, from an entangled pair.",
+"s": 107.008,
+"e": 110.354
+},
+{
+"id": "d2",
+"text": "Each detector can point in any direction you choose, and the particle gives one of two answers. Up, or down.",
+"s": 110.854,
+"e": 117.543
+},
+{
+"id": "d3",
+"text": "On its own, each particle is a coin toss. Fifty fifty.",
+"s": 117.943,
+"e": 121.532
+},
+{
+"id": "d4",
+"text": "But point both detectors the same way, and the answers match. Every single time.",
+"s": 122.032,
+"e": 126.738
+},
+{
+"id": "d5",
+"text": "Now tilt one of them. At forty-five degrees apart, they still match eighty-five percent of the time.",
+"s": 127.438,
+"e": 133.242
+},
+{
+"id": "d6",
+"text": "At a hundred and thirty-five, only fifteen percent.",
+"s": 133.642,
+"e": 136.534
+},
+{
+"id": "d7",
+"text": "And that is exactly what our players need.",
+"s": 137.134,
+"e": 139.445
+},
+{
+"id": "e1",
+"text": "Alice points her detector this way for blue, and this way for red. Bob points his here, and here.",
+"s": 140.145,
+"e": 145.904
+},
+{
+"id": "e2",
+"text": "Three of the four combinations are just forty-five degrees apart. Those are the ones that should match.",
+"s": 146.304,
+"e": 152.092
+},
+{
+"id": "e3",
+"text": "But red and red are a hundred and thirty-five degrees apart. So those usually differ.",
+"s": 152.492,
+"e": 157.39
+},
+{
+"id": "e4",
+"text": "Every combination wins eighty-five percent of the time.",
+"s": 157.79,
+"e": 160.865
+},
+{
+"id": "f1",
+"text": "Let's play ten thousand rounds.",
+"s": 161.565,
+"e": 163.344
+},
+{
+"id": "f2",
+"text": "The best possible plan settles at seventy-five.",
+"s": 164.244,
+"e": 166.911
+},
+{
+"id": "f3",
+"text": "The entangled pair sails right over the wall.",
+"s": 167.411,
+"e": 169.872
+},
+{
+"id": "f4",
+"text": "Eighty-five is the most that quantum physics allows.",
+"s": 170.772,
+"e": 173.54
+},
+{
+"id": "g1",
+"text": "So what's going on? Maybe the particles secretly agreed on every answer before they left.",
+"s": 174.34,
+"e": 179.483
+},
+{
+"id": "g2",
+"text": "But that's just a plan. And if the questions are truly random, no plan beats seventy-five.",
+"s": 179.883,
+"e": 185.375
+},
+{
+"id": "g3",
+"text": "That is Bell's theorem. John Bell found the first version in 1964.",
+"s": 185.725,
+"e": 190.389
+},
+{
+"id": "g4",
+"text": "Then could Alice use hers to message Bob? Look at Bob's answers alone. They're coin tosses, no matter what Alice does.",
+"s": 191.089,
+"e": 197.973
+},
+{
+"id": "g5",
+"text": "The pattern only appears when you bring the two lists together. So nobody can use it to send even a single word.",
+"s": 198.346,
+"e": 204.656
+},
+{
+"id": "h1",
+"text": "And experiments like this are real. In 2015, in the Dutch city of Delft, physicists entangled two electrons more than a kilometer apart, and finished each round before light could cross between them.",
+"s": 205.556,
+"e": 217.817
+},
+{
+"id": "h2",
+"text": "They played two hundred and forty-five rounds. The electrons won a hundred and ninety-six. Eighty percent.",
+"s": 218.217,
+"e": 224.535
+},
+{
+"id": "h3",
+"text": "Could that be luck? About a four percent chance. So, in 2023, a team in Zurich played more than a million rounds. They beat the wall again. And this time, the chance of luck was a decimal point, followed by more than a hundred zeros.",
+"s": 225.035,
+"e": 239.571
+},
+{
+"id": "i1",
+"text": "So here's how to tell a friend.",
+"s": 240.471,
+"e": 242.038
+},
+{
+"id": "i2",
+"text": "Entangled particles aren't just carrying answers they agreed on in advance. And they can't be used to send messages.",
+"s": 242.338,
+"e": 249.224
+},
+{
+"id": "i3",
+"text": "Yet far apart, they line up more often than any plan could.",
+"s": 249.624,
+"e": 252.825
+},
+{
+"id": "i4",
+"text": "What that says about reality, physicists still debate. But not the score.",
+"s": 253.525,
+"e": 257.594
+},
+{
+"id": "i5",
+"text": "A plan can win seventy-five.",
+"s": 258.294,
+"e": 260.038
+},
+{
+"id": "i6",
+"text": "Nature wins eighty-five.",
+"s": 260.488,
+"e": 261.981
+}
+]
+}

@@ -1,0 +1,331 @@
+1
+00:00:00,900 --> 00:00:02,225
+Two bolts of lightning.
+
+2
+00:00:03,125 --> 00:00:04,796
+Did they strike at the same moment?
+
+3
+00:00:05,296 --> 00:00:07,407
+Maya, on the platform, says yes.
+
+4
+00:00:07,407 --> 00:00:08,529
+Exactly together.
+
+5
+00:00:08,929 --> 00:00:10,582
+Leo, on the train, says no.
+
+6
+00:00:10,582 --> 00:00:12,235
+The front one struck first.
+
+7
+00:00:12,735 --> 00:00:14,544
+Both of them measured carefully.
+
+8
+00:00:14,544 --> 00:00:16,070
+And both of them are right.
+
+9
+00:00:20,670 --> 00:00:23,842
+Let's slow the world down, until even light has to crawl.
+
+10
+00:00:23,842 --> 00:00:25,622
+The rain hangs still in the air.
+
+11
+00:00:26,122 --> 00:00:28,260
+One bolt hits the back of the train.
+
+12
+00:00:28,260 --> 00:00:29,388
+One hits the front.
+
+13
+00:00:29,388 --> 00:00:31,467
+Each leaves a burn on the platform.
+
+14
+00:00:32,167 --> 00:00:33,843
+Light spreads out from both.
+
+15
+00:00:33,843 --> 00:00:37,136
+And Maya is standing exactly halfway between the burns.
+
+16
+00:00:37,136 --> 00:00:39,232
+The two flashes reach her together.
+
+17
+00:00:40,132 --> 00:00:41,231
+Equal distances.
+
+18
+00:00:41,231 --> 00:00:42,056
+Equal speed.
+
+19
+00:00:42,056 --> 00:00:45,423
+So for Maya, the bolts struck at the same moment.
+
+20
+00:00:46,623 --> 00:00:50,478
+But Leo is riding forward, at sixty percent of the speed of light.
+
+21
+00:00:50,478 --> 00:00:52,523
+He runs into the front flash early.
+
+22
+00:00:52,523 --> 00:00:54,392
+The back flash has to chase him.
+
+23
+00:00:54,992 --> 00:00:56,691
+Well, of course, you might say.
+
+24
+00:00:56,691 --> 00:00:58,225
+He moved toward one of them.
+
+25
+00:00:58,225 --> 00:00:59,321
+That's just a delay.
+
+26
+00:00:59,321 --> 00:01:02,171
+It doesn't mean the bolts struck at different times.
+
+27
+00:01:02,771 --> 00:01:05,380
+And if these were baseballs, you'd be right.
+
+28
+00:01:05,380 --> 00:01:07,456
+The front ball comes at Leo faster.
+
+29
+00:01:07,456 --> 00:01:09,057
+The back ball comes slower.
+
+30
+00:01:09,057 --> 00:01:12,082
+He does the math, and gets the same answer as Maya.
+
+31
+00:01:12,082 --> 00:01:13,031
+Thrown together.
+
+32
+00:01:13,631 --> 00:01:15,542
+But light doesn't work like that.
+
+33
+00:01:15,542 --> 00:01:18,320
+Everyone who measures light gets the same speed.
+
+34
+00:01:18,320 --> 00:01:19,652
+Even on a moving train.
+
+35
+00:01:20,852 --> 00:01:22,232
+So let's ride with Leo.
+
+36
+00:01:22,232 --> 00:01:24,451
+In here, the train is standing still.
+
+37
+00:01:24,451 --> 00:01:26,611
+It's the platform that's rushing by.
+
+38
+00:01:27,111 --> 00:01:29,528
+He's exactly in the middle of the train.
+
+39
+00:01:29,528 --> 00:01:30,978
+Both bolts hit its ends.
+
+40
+00:01:30,978 --> 00:01:34,543
+So both flashes cross the same distance, at the same speed.
+
+41
+00:01:35,243 --> 00:01:37,533
+And yet, the front flash gets to him first.
+
+42
+00:01:38,233 --> 00:01:40,288
+There's only one way that can happen.
+
+43
+00:01:40,288 --> 00:01:41,844
+The front bolt struck first.
+
+44
+00:01:42,344 --> 00:01:43,873
+It wasn't just seen first.
+
+45
+00:01:43,873 --> 00:01:44,931
+It happened first.
+
+46
+00:01:44,931 --> 00:01:48,636
+Leo has already allowed for the time the light spent traveling.
+
+47
+00:01:49,436 --> 00:01:53,048
+And notice, he agrees that Maya got both flashes together.
+
+48
+00:01:53,048 --> 00:01:56,162
+In his view, she was rushing toward the later one.
+
+49
+00:01:56,162 --> 00:01:57,159
+Every fact fits.
+
+50
+00:01:57,159 --> 00:01:59,027
+Only the word now has changed.
+
+51
+00:02:00,227 --> 00:02:01,793
+Here's a way to picture it.
+
+52
+00:02:01,793 --> 00:02:05,970
+Film the station from above, and stack up the frames, later ones on top.
+
+53
+00:02:05,970 --> 00:02:08,348
+This block holds everything that happens.
+
+54
+00:02:09,048 --> 00:02:12,398
+Maya's now is a flat slice, rising through the block.
+
+55
+00:02:12,398 --> 00:02:14,294
+It touches both bolts at once.
+
+56
+00:02:15,294 --> 00:02:17,037
+Leo's now is a tilted slice.
+
+57
+00:02:17,037 --> 00:02:20,584
+It touches the front bolt first, and the back bolt later.
+
+58
+00:02:21,584 --> 00:02:24,962
+And someone riding the other way tilts it the other way.
+
+59
+00:02:24,962 --> 00:02:27,133
+For them, the back bolt comes first.
+
+60
+00:02:27,133 --> 00:02:29,244
+Nobody's slice is the official one.
+
+61
+00:02:30,444 --> 00:02:33,364
+So could someone see an effect before its cause?
+
+62
+00:02:33,364 --> 00:02:33,546
+No.
+
+63
+00:02:33,546 --> 00:02:36,223
+A bolt strikes, then its light reaches Maya.
+
+64
+00:02:36,223 --> 00:02:40,664
+Tilt the slice as far as nature allows, and the strike still comes first.
+
+65
+00:02:41,464 --> 00:02:45,932
+Only events too far apart for light to connect them can ever trade places.
+
+66
+00:02:47,132 --> 00:02:50,862
+We never notice, because at everyday speeds, the tilt is tiny.
+
+67
+00:02:50,862 --> 00:02:55,193
+For an airliner crossing America, it's about ten billionths of a second.
+
+68
+00:02:55,693 --> 00:02:56,543
+But it's real.
+
+69
+00:02:56,543 --> 00:02:59,638
+Use light signals to set clocks around the spinning
+
+70
+00:02:59,638 --> 00:03:03,280
+equator, one after another, and the last clock will disagree
+
+71
+00:03:03,280 --> 00:03:06,497
+with the first by two hundred billionths of a second.
+
+72
+00:03:06,497 --> 00:03:08,196
+GPS has to correct for this.
+
+73
+00:03:09,196 --> 00:03:11,211
+And the tilt adds up with distance.
+
+74
+00:03:11,211 --> 00:03:14,895
+The Andromeda galaxy is two and a half million light years away.
+
+75
+00:03:14,895 --> 00:03:17,716
+Sit on a bench, while a friend strolls toward it.
+
+76
+00:03:17,716 --> 00:03:20,076
+Your nows over there are four days apart.
+
+77
+00:03:21,476 --> 00:03:23,427
+So here's what to tell a friend.
+
+78
+00:03:23,427 --> 00:03:25,743
+Light has the same speed for everyone.
+
+79
+00:03:25,743 --> 00:03:28,608
+The price is, now is not the same for everyone.
+
+80
+00:03:29,408 --> 00:03:32,816
+There is no single now, sweeping across the universe.
+
+81
+00:03:32,816 --> 00:03:33,781
+There's Maya's.
+
+82
+00:03:33,781 --> 00:03:34,681
+There's Leo's.
+
+83
+00:03:34,681 --> 00:03:35,839
+And there's yours.

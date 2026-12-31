@@ -1,0 +1,1 @@
+cd ~/film/web; rm -rf ../prev; IFS=' ' read -ra T <<< "$1"; for k in 0 1 2 3; do l=""; for ((i=k;i<${#T[@]};i+=4)); do l="$l,${T[i]}"; done; node render.mjs out=../prev w=${2:-960} list=${l#,} & done | grep -E "ERR|LOG|timeout"; wait

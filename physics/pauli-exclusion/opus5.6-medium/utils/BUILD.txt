@@ -1,0 +1,1 @@
+ring.so: g++ -O3 -march=native -ffast-math -fopenmp -shared -fPIC ring.cpp -o ring.so ; pip: kokoro-onnx soundfile skia-python opencv-python-headless scipy numba pyoidn ; apt: libegl1 ; npm: @fontsource/inter @fontsource/fraunces three-globe ; after assemble.py: ffmpeg -b:v 8500k -maxrate 20M to shrink

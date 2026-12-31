@@ -1,0 +1,215 @@
+1
+00:00:01,000 --> 00:00:05,788
+Right now, inside this cup of tea, something is being hit from every side.
+
+2
+00:00:05,788 --> 00:00:07,923
+Trillions of times, every second.
+
+3
+00:00:08,424 --> 00:00:13,245
+It never rests. It never touches the ground. And it has no idea that it's wet.
+
+4
+00:00:13,945 --> 00:00:15,103
+Let's make it you.
+
+5
+00:00:16,703 --> 00:00:21,596
+To get there, we have to zoom in. Ten times closer. Then ten times again.
+
+6
+00:00:21,596 --> 00:00:22,736
+Eight times over.
+
+7
+00:00:23,206 --> 00:00:25,663
+On the way down, you pass light itself.
+
+8
+00:00:25,663 --> 00:00:31,082
+One wave of visible light is about two thousand times longer than you are about to be.
+
+9
+00:00:31,582 --> 00:00:36,053
+So down here there is no colour, and nothing to see in the usual sense.
+
+10
+00:00:36,053 --> 00:00:43,988
+What you're about to watch is a computer simulation of the forces between molecules, painted so that human eyes can follow it.
+
+11
+00:00:45,388 --> 00:00:50,545
+This is you. One oxygen. Two hydrogens. A single molecule of water.
+
+12
+00:00:51,445 --> 00:00:55,364
+And you're lopsided. Your two hydrogens are slightly positive.
+
+13
+00:00:55,364 --> 00:00:57,324
+Your back is slightly negative.
+
+14
+00:00:57,324 --> 00:01:02,193
+So your hydrogens work like hands, and they reach for other molecules' backs.
+
+15
+00:01:02,893 --> 00:01:05,361
+Remember that grip. It is half of this story.
+
+16
+00:01:06,661 --> 00:01:08,056
+Now, open your eyes.
+
+17
+00:01:10,656 --> 00:01:13,393
+This is what tea looks like from the inside.
+
+18
+00:01:13,393 --> 00:01:17,252
+It's a crowd, with no room to fall, and nobody standing still.
+
+19
+00:01:18,052 --> 00:01:24,479
+On average, you're moving at about six hundred and fifty metres a second, nearly twice the speed of sound in air.
+
+20
+00:01:24,479 --> 00:01:25,617
+And you get nowhere.
+
+21
+00:01:25,617 --> 00:01:28,917
+Before you've crossed your own width, you hit a neighbour.
+
+22
+00:01:29,617 --> 00:01:33,694
+You grab one. Within about a trillionth of a second, you're torn loose.
+
+23
+00:01:33,694 --> 00:01:34,843
+So you grab another.
+
+24
+00:01:36,043 --> 00:01:38,834
+This shaking has a measure. We call it temperature.
+
+25
+00:01:39,734 --> 00:01:42,289
+A single molecule is never hot or cold.
+
+26
+00:01:42,289 --> 00:01:45,697
+Hotter just means the whole crowd is shaking harder.
+
+27
+00:01:45,697 --> 00:01:48,253
+And that's the other half of the story.
+
+28
+00:01:49,753 --> 00:01:52,948
+Now you drift up to the surface. Above you, nothing.
+
+29
+00:01:52,948 --> 00:01:56,267
+Below you, everyone, and they're all still holding on.
+
+30
+00:01:57,167 --> 00:01:59,461
+Most of the time, they pull you back.
+
+31
+00:01:59,461 --> 00:02:02,314
+But every collision shares out speed unevenly.
+
+32
+00:02:02,314 --> 00:02:06,718
+And once in a while, a fast neighbour gives you exactly the right kick.
+
+33
+00:02:09,118 --> 00:02:10,496
+You just evaporated.
+
+34
+00:02:11,696 --> 00:02:16,511
+And notice who gets to leave. Only the ones that were handed enough energy.
+
+35
+00:02:16,511 --> 00:02:19,272
+So the crowd left behind has a little less.
+
+36
+00:02:19,272 --> 00:02:23,638
+That is how evaporation cools your tea, and why blowing on it helps.
+
+37
+00:02:24,938 --> 00:02:26,628
+And now, suddenly, there's room.
+
+38
+00:02:28,428 --> 00:02:34,025
+You're in the air. The next molecule is typically about ten body lengths away.
+
+39
+00:02:34,025 --> 00:02:38,187
+Nitrogen, mostly. Some oxygen. Nobody holds on to anybody.
+
+40
+00:02:38,987 --> 00:02:43,048
+You fly dead straight, for a few hundred body lengths. Then, hit.
+
+41
+00:02:43,048 --> 00:02:47,109
+New direction. And that still happens billions of times a second.
+
+42
+00:02:48,609 --> 00:02:51,459
+Until you meet a cold window, on a winter's night.
+
+43
+00:02:52,659 --> 00:02:55,094
+Its surface has a loose, restless skin.
+
+44
+00:02:55,094 --> 00:02:58,715
+But underneath, the shaking is too weak to break the grip.
+
+45
+00:02:58,715 --> 00:03:01,338
+One of your hands catches. Then the other.
+
+46
+00:03:02,738 --> 00:03:04,975
+More molecules land on top of you.
+
+47
+00:03:04,975 --> 00:03:09,319
+And everyone's hands settle at the same angles, into rings of six.
+
+48
+00:03:10,119 --> 00:03:15,276
+This is ice. Look closely. It's still shaking. Just not hard enough to let go.
+
+49
+00:03:17,076 --> 00:03:18,344
+So, what did you see?
+
+50
+00:03:19,044 --> 00:03:21,920
+You never saw wet. You never saw hot, or hard.
+
+51
+00:03:21,920 --> 00:03:26,298
+You saw neighbours, how hard they shake, and how tightly they hold on.
+
+52
+00:03:27,198 --> 00:03:31,296
+When the shaking wins, that's a gas. When the grip wins, that's a solid.
+
+53
+00:03:31,296 --> 00:03:34,485
+And when it's too close to call, that's your cup of tea.
+
+54
+00:03:35,685 --> 00:03:40,563
+Same molecule, every time. You never changed. Only the fight around you did.

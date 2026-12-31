@@ -1,0 +1,488 @@
+{
+"dur": 246.87516666666667,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 1.8,
+"t1": 4.509,
+"text": "These two worlds are mirror images of each other."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 4.889,
+"t1": 6.198,
+"text": "One of them is real."
+},
+{
+"id": "a1",
+"i": 2,
+"t0": 6.578,
+"t1": 8.029,
+"text": "The other cannot exist."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 8.729,
+"t1": 10.16,
+"text": "Can you tell which is which?"
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 11.76,
+"t1": 15.487,
+"text": "For most of history, physicists would have told you that nobody can."
+},
+{
+"id": "a3",
+"i": 1,
+"t0": 15.867,
+"t1": 21.707,
+"text": "Then, in December 1956, a thin layer of frozen cobalt gave the answer."
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 26.307,
+"t1": 27.954,
+"text": "Start with something ordinary."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 28.334,
+"t1": 31.215,
+"text": "Put a mirror next to the world, and left becomes right."
+},
+{
+"id": "b1",
+"i": 2,
+"t0": 31.595,
+"t1": 33.173,
+"text": "Planets circle the other way."
+},
+{
+"id": "b1",
+"i": 3,
+"t0": 33.553,
+"t1": 35.052,
+"text": "Clock hands turn backward."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 35.652,
+"t1": 37.56,
+"text": "But nothing in there looks impossible."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 37.94,
+"t1": 41.45,
+"text": "You could build that backward clock, and it would run perfectly well."
+},
+{
+"id": "b3",
+"i": 0,
+"t0": 42.15,
+"t1": 44.189,
+"text": "So physicists trusted a simple rule."
+},
+{
+"id": "b3",
+"i": 1,
+"t0": 44.569,
+"t1": 47.779,
+"text": "If something can happen, its mirror image can happen too."
+},
+{
+"id": "b3",
+"i": 2,
+"t0": 48.159,
+"t1": 50.24,
+"text": "They called it conservation of parity."
+},
+{
+"id": "b3",
+"i": 3,
+"t0": 50.62,
+"t1": 52.545,
+"text": "And it seemed too obvious to question."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 53.845,
+"t1": 54.91,
+"text": "Then came a puzzle."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 55.29,
+"t1": 61.082,
+"text": "Two particles turned up with the same mass, and the same lifetime, as far as anyone could measure."
+},
+{
+"id": "c1",
+"i": 2,
+"t0": 61.462,
+"t1": 62.725,
+"text": "They looked like twins."
+},
+{
+"id": "c1",
+"i": 3,
+"t0": 63.105,
+"t1": 66.652,
+"text": "But one broke into two pieces, and the other broke into three."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 67.252,
+"t1": 70.475,
+"text": "By the mirror rule, a single particle could not do both."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 70.855,
+"t1": 72.956,
+"text": "So, were these two different particles?"
+},
+{
+"id": "c2",
+"i": 2,
+"t0": 73.336,
+"t1": 74.553,
+"text": "Or was the rule wrong?"
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 75.553,
+"t1": 80.876,
+"text": "In 1956, Tsung-Dao Lee and Chen-Ning Yang went back through the evidence."
+},
+{
+"id": "c3",
+"i": 1,
+"t0": 81.256,
+"t1": 87.614,
+"text": "For electromagnetism, and for the strong force that holds nuclei together, the mirror rule had been checked."
+},
+{
+"id": "c3",
+"i": 2,
+"t0": 87.994,
+"t1": 93.519,
+"text": "But for the weak force, the one behind these decays, they found no experiment that had tested it."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 94.919,
+"t1": 96.283,
+"text": "So how do you test a mirror?"
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 96.663,
+"t1": 98.163,
+"text": "You need something that spins."
+},
+{
+"id": "d1",
+"i": 2,
+"t0": 98.543,
+"t1": 99.625,
+"text": "Watch this top."
+},
+{
+"id": "d1",
+"i": 3,
+"t0": 100.005,
+"t1": 102.282,
+"text": "In the mirror, it spins the opposite way."
+},
+{
+"id": "d1",
+"i": 4,
+"t0": 102.662,
+"t1": 103.754,
+"text": "But up is still up."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 104.654,
+"t1": 110.386,
+"text": "Now swap the top for a spinning atomic nucleus, one that shoots out electrons as it decays."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 110.766,
+"t1": 115.581,
+"text": "If the electrons leave both ends equally, the mirror image looks just as natural."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 116.381,
+"t1": 118.179,
+"text": "But suppose they prefer one end."
+},
+{
+"id": "d3",
+"i": 1,
+"t0": 118.559,
+"t1": 123.444,
+"text": "Then the mirror shows the opposite spin, with the electrons still flying the same way."
+},
+{
+"id": "d3",
+"i": 2,
+"t0": 123.824,
+"t1": 126.025,
+"text": "Now the two worlds follow different rules."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 127.425,
+"t1": 129.635,
+"text": "Testing that took a master experimenter:"
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 130.015,
+"t1": 130.956,
+"text": "Chien-Shiung Wu."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 131.336,
+"t1": 133.591,
+"text": "She chose radioactive cobalt sixty."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 134.291,
+"t1": 135.434,
+"text": "The trouble is heat."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 135.814,
+"t1": 140.156,
+"text": "Normally, the nuclei point every which way, and any pattern is washed out."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 140.536,
+"t1": 151.248,
+"text": "So Wu, and a team at the National Bureau of Standards, chilled them to within about a hundredth of a degree of absolute zero, and used a magnetic field to line up the spins."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 152.448,
+"t1": 155.921,
+"text": "Above the cobalt, a single detector counted electrons."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 156.301,
+"t1": 158.723,
+"text": "With the spins pointing up, the count was low."
+},
+{
+"id": "f1",
+"i": 2,
+"t0": 159.103,
+"t1": 161.748,
+"text": "Then they ran it again, with the field reversed."
+},
+{
+"id": "f1",
+"i": 3,
+"t0": 162.128,
+"t1": 163.493,
+"text": "Spins pointing down."
+},
+{
+"id": "f1",
+"i": 4,
+"t0": 163.873,
+"t1": 164.964,
+"text": "And the count jumped."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 165.864,
+"t1": 170.459,
+"text": "More electrons left from the end opposite the spin than from the end along it."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 170.839,
+"t1": 175.529,
+"text": "And as the cobalt warmed, and the spins fell out of line, the difference faded away."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 176.929,
+"t1": 178.412,
+"text": "Now hold that up to the mirror."
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 178.792,
+"t1": 179.884,
+"text": "The spin flips."
+},
+{
+"id": "g1",
+"i": 2,
+"t0": 180.264,
+"t1": 181.631,
+"text": "The electrons do not."
+},
+{
+"id": "g1",
+"i": 3,
+"t0": 182.011,
+"t1": 184.607,
+"text": "In the mirror, most of them come out of the wrong end."
+},
+{
+"id": "g1",
+"i": 4,
+"t0": 184.987,
+"t1": 187.664,
+"text": "Cobalt in our world never shows that pattern."
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 188.664,
+"t1": 190.149,
+"text": "The mirror rule was broken."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 190.529,
+"t1": 193.132,
+"text": "Deep down, nature knows its left from its right."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 194.932,
+"t1": 202.205,
+"text": "Just before the news arrived, the great physicist Wolfgang Pauli wrote that he did not believe God was a weak left-hander."
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 202.585,
+"t1": 203.417,
+"text": "He was wrong."
+},
+{
+"id": "h2",
+"i": 0,
+"t0": 204.117,
+"t1": 207.558,
+"text": "Before the year was out, Lee and Yang had won the Nobel Prize."
+},
+{
+"id": "h2",
+"i": 1,
+"t0": 207.938,
+"t1": 211.343,
+"text": "Wu, whose experiment settled the question, was left out."
+},
+{
+"id": "i1",
+"i": 0,
+"t0": 212.843,
+"t1": 214.456,
+"text": "So, back to our two worlds."
+},
+{
+"id": "i1",
+"i": 1,
+"t0": 214.836,
+"t1": 215.873,
+"text": "Here is the trick."
+},
+{
+"id": "i1",
+"i": 2,
+"t0": 216.253,
+"t1": 220.68,
+"text": "Look at the end where most of the electrons come out, so that they fly toward you."
+},
+{
+"id": "i1",
+"i": 3,
+"t0": 221.06,
+"t1": 224.634,
+"text": "If the nucleus is turning clockwise, that is the real world."
+},
+{
+"id": "i1",
+"i": 4,
+"t0": 225.014,
+"t1": 228.579,
+"text": "If it is turning counterclockwise, you are looking at a reflection."
+},
+{
+"id": "i2",
+"i": 0,
+"t0": 229.179,
+"t1": 230.593,
+"text": "So, which one is ours?"
+},
+{
+"id": "i3",
+"i": 0,
+"t0": 233.793,
+"t1": 234.933,
+"text": "The one on the right."
+},
+{
+"id": "i4",
+"i": 0,
+"t0": 236.233,
+"t1": 239.13,
+"text": "The universe is not the same as its mirror image."
+},
+{
+"id": "i4",
+"i": 1,
+"t0": 239.51,
+"t1": 241.375,
+"text": "And now, you can tell them apart."
+}
+]
+}

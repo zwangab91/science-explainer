@@ -1,0 +1,239 @@
+1
+00:00:00,800 --> 00:00:04,163
+This iron nail is hanging from a magnet. Let's heat it up.
+
+2
+00:00:05,163 --> 00:00:07,043
+Three hundred degrees. Nothing.
+
+3
+00:00:07,943 --> 00:00:11,234
+Six hundred. It's glowing red, and it's still holding on.
+
+4
+00:00:12,334 --> 00:00:15,724
+Then, at about seven hundred and seventy degrees Celsius...
+
+5
+00:00:17,624 --> 00:00:18,503
+It lets go.
+
+6
+00:00:19,503 --> 00:00:23,080
+It didn't melt. Iron melts at more than fifteen hundred degrees.
+
+7
+00:00:23,430 --> 00:00:27,191
+It's the same iron, in the same shape. So, what just disappeared?
+
+8
+00:00:28,491 --> 00:00:31,040
+Let's zoom in, all the way down to the atoms.
+
+9
+00:00:31,940 --> 00:00:34,724
+Every iron atom is a tiny magnet of its own.
+
+10
+00:00:35,324 --> 00:00:39,750
+When they point in random directions, their pulls cancel out, and you get nothing.
+
+11
+00:00:40,450 --> 00:00:44,601
+But line them up, and all those tiny pulls add together. That's a magnet.
+
+12
+00:00:45,501 --> 00:00:47,565
+So who lines them up? Nobody.
+
+13
+00:00:48,065 --> 00:00:53,110
+Each atom mostly feels just its neighbors. And in iron, neighbors like to agree.
+
+14
+00:00:54,110 --> 00:00:57,789
+You can turn that into a game, so simple you could play it with coins.
+
+15
+00:00:58,389 --> 00:01:02,050
+Every atom is a coin. Gold points up. Blue points down.
+
+16
+00:01:02,650 --> 00:01:06,234
+And there's one rule. Look at your four neighbors, and try to match them.
+
+17
+00:01:07,734 --> 00:01:11,426
+But there's a troublemaker: heat. Heat is random jostling.
+
+18
+00:01:11,426 --> 00:01:13,908
+It makes coins flip for no good reason.
+
+19
+00:01:15,108 --> 00:01:18,119
+So it's a tug of war: agreement, versus noise.
+
+20
+00:01:18,595 --> 00:01:20,902
+This is called the Ising model. Let's play
+
+21
+00:01:20,902 --> 00:01:23,373
+it with more than two hundred thousand atoms.
+
+22
+00:01:24,334 --> 00:01:28,016
+Start hot. Noise wins. It looks like static on an old
+
+23
+00:01:28,016 --> 00:01:31,142
+TV. Half up, half down, so the total is zero.
+
+24
+00:01:32,342 --> 00:01:33,550
+Now, cool it down.
+
+25
+00:01:35,150 --> 00:01:38,354
+Small patches appear. Big patches swallow little ones.
+
+26
+00:01:39,954 --> 00:01:42,840
+Neighbors copy neighbors, who copy their neighbors,
+
+27
+00:01:42,840 --> 00:01:45,217
+until almost everyone points the same way.
+
+28
+00:01:46,217 --> 00:01:48,863
+There's no leader, and no plan. Gold or blue
+
+29
+00:01:48,863 --> 00:01:51,570
+was pure chance. But the crowd made a choice.
+
+30
+00:01:52,870 --> 00:01:56,625
+Now let's heat it back up, and track how strongly the crowd agrees.
+
+31
+00:01:57,525 --> 00:01:59,575
+You might expect a slow, steady fade.
+
+32
+00:02:00,275 --> 00:02:02,116
+Instead, it holds. And holds.
+
+33
+00:02:03,416 --> 00:02:05,160
+And then, it falls off a cliff.
+
+34
+00:02:06,760 --> 00:02:09,858
+That's a phase transition. Nudge the temperature just a
+
+35
+00:02:09,858 --> 00:02:13,238
+little, and the whole crowd changes its character, together.
+
+36
+00:02:14,438 --> 00:02:18,063
+So why isn't every nail a magnet? Because cold iron usually
+
+37
+00:02:18,063 --> 00:02:21,933
+settles into patches that point different ways, and cancel out.
+
+38
+00:02:22,633 --> 00:02:26,263
+Bring a magnet close, and the patches fall in line. The nail sticks.
+
+39
+00:02:27,163 --> 00:02:30,691
+But heat it past the cliff, and there are no patches left to line up.
+
+40
+00:02:31,291 --> 00:02:33,923
+The atoms are still there. Each one is still
+
+41
+00:02:33,923 --> 00:02:36,913
+a tiny magnet. What disappeared was the agreement.
+
+42
+00:02:38,513 --> 00:02:41,980
+And the strangest place of all is right at the edge of that cliff.
+
+43
+00:02:42,780 --> 00:02:45,450
+Golden islands in a blue sea. Blue lakes on
+
+44
+00:02:45,450 --> 00:02:48,679
+the golden islands. Golden islets in the blue lakes.
+
+45
+00:02:49,543 --> 00:02:51,192
+Zoom out. It looks the same.
+
+46
+00:02:52,392 --> 00:02:54,295
+Zoom out again. Still the same.
+
+47
+00:02:55,495 --> 00:02:58,873
+Every atom still listens only to its closest neighbors,
+
+48
+00:02:58,873 --> 00:03:01,944
+yet the pattern stretches across the entire crowd.
+
+49
+00:03:03,244 --> 00:03:07,088
+And it isn't only about magnets. Play the same game in three
+
+50
+00:03:07,088 --> 00:03:11,124
+dimensions, and swap the labels. Gold is liquid. Blue is vapor.
+
+51
+00:03:11,724 --> 00:03:15,654
+Now it describes water, at three hundred and seventy four degrees and
+
+52
+00:03:15,654 --> 00:03:19,640
+crushing pressure, right where liquid and steam become the same thing.
+
+53
+00:03:20,340 --> 00:03:24,257
+Totally different stuff. The same pattern, down to the same numbers.
+
+54
+00:03:24,857 --> 00:03:28,790
+Because at the edge, the details stop mattering. Only the crowd does.
+
+55
+00:03:30,190 --> 00:03:33,241
+So if a friend asks you how a magnet works, tell them this.
+
+56
+00:03:33,741 --> 00:03:37,190
+A magnet is a crowd of atoms that agree. Heat is noise.
+
+57
+00:03:37,690 --> 00:03:40,881
+Turn up the noise, and the crowd holds together, right
+
+58
+00:03:40,881 --> 00:03:44,486
+up to one critical temperature. Then the agreement collapses.
+
+59
+00:03:45,386 --> 00:03:46,590
+And if you let it cool...
+
+60
+00:03:48,710 --> 00:03:50,497
+the crowd finds its voice again.

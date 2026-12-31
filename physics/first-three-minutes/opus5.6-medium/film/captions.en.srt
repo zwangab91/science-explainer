@@ -1,0 +1,384 @@
+1
+00:00:01,600 --> 00:00:03,372
+Pour yourself a glass of water.
+
+2
+00:00:03,872 --> 00:00:06,443
+Two out of every three atoms in it are hydrogen.
+
+3
+00:00:06,783 --> 00:00:10,565
+And the heart of almost every one of them is older than the oldest star.
+
+4
+00:00:11,065 --> 00:00:13,481
+It was made in the first moments of the universe.
+
+5
+00:00:13,821 --> 00:00:15,368
+So let's go back, and watch.
+
+6
+00:00:19,968 --> 00:00:22,429
+We'll start the clock at ten millionths of a second.
+
+7
+00:00:22,769 --> 00:00:23,721
+What would you see?
+
+8
+00:00:24,421 --> 00:00:25,018
+Glare.
+
+9
+00:00:25,358 --> 00:00:29,096
+Just a blinding, blue-white glare, the same in every direction.
+
+10
+00:00:29,696 --> 00:00:32,056
+So let's dim the light, slow down time,
+
+11
+00:00:32,056 --> 00:00:34,839
+and shrink, until we can see single particles.
+
+12
+00:00:35,839 --> 00:00:37,359
+It is two trillion degrees.
+
+13
+00:00:37,699 --> 00:00:39,875
+In this heat, nothing can hold together.
+
+14
+00:00:40,215 --> 00:00:41,358
+There are no atoms.
+
+15
+00:00:41,698 --> 00:00:43,340
+There are not even any protons.
+
+16
+00:00:43,680 --> 00:00:46,010
+Only the pieces that protons are made of.
+
+17
+00:00:46,350 --> 00:00:47,760
+Quarks, in a boiling soup.
+
+18
+00:00:48,560 --> 00:00:50,012
+But space is expanding.
+
+19
+00:00:50,352 --> 00:00:51,908
+And as it expands, it cools.
+
+20
+00:00:52,248 --> 00:00:54,179
+So here is the one rule you need.
+
+21
+00:00:54,519 --> 00:00:56,668
+Too hot, and everything breaks apart.
+
+22
+00:00:57,008 --> 00:00:58,993
+Cool it down, and things start to stick.
+
+23
+00:00:59,893 --> 00:01:01,179
+The quarks go first.
+
+24
+00:01:01,519 --> 00:01:05,590
+Within a few hundred-thousandths of a second, they lock together, in threes.
+
+25
+00:01:05,930 --> 00:01:07,159
+Some make protons.
+
+26
+00:01:07,499 --> 00:01:08,679
+Some make neutrons.
+
+27
+00:01:09,279 --> 00:01:12,309
+And a proton is the heart of a hydrogen atom.
+
+28
+00:01:12,649 --> 00:01:14,025
+That's what is in your glass.
+
+29
+00:01:14,925 --> 00:01:16,086
+But there is a twist.
+
+30
+00:01:16,426 --> 00:01:17,959
+Half of these are antimatter.
+
+31
+00:01:18,299 --> 00:01:21,179
+And when a particle meets its antimatter twin, both
+
+32
+00:01:21,179 --> 00:01:23,212
+of them vanish, in a flash of light.
+
+33
+00:01:24,412 --> 00:01:26,351
+Almost everything gets wiped out.
+
+34
+00:01:26,691 --> 00:01:30,646
+But for every billion pairs, there were a few extra particles of matter.
+
+35
+00:01:30,986 --> 00:01:32,243
+Nobody knows why.
+
+36
+00:01:33,143 --> 00:01:36,541
+Those few leftovers became everything you have ever touched.
+
+37
+00:01:37,741 --> 00:01:38,621
+One second.
+
+38
+00:01:38,961 --> 00:01:40,274
+Ten billion degrees.
+
+39
+00:01:40,614 --> 00:01:43,888
+Every galaxy we can see today is still packed into a ball
+
+40
+00:01:43,888 --> 00:01:47,507
+that would reach from here to Sirius, one of our nearest stars.
+
+41
+00:01:48,707 --> 00:01:50,345
+And now, a race begins.
+
+42
+00:01:50,685 --> 00:01:52,908
+A proton can last practically forever.
+
+43
+00:01:53,248 --> 00:01:57,644
+But a neutron on its own falls apart, usually within about fifteen minutes.
+
+44
+00:01:57,984 --> 00:02:00,881
+Its only way out is to find a proton, and stick.
+
+45
+00:02:01,581 --> 00:02:02,484
+And they try.
+
+46
+00:02:02,824 --> 00:02:04,459
+A neutron meets a proton.
+
+47
+00:02:04,799 --> 00:02:05,564
+They stick.
+
+48
+00:02:05,904 --> 00:02:07,615
+And the light smashes them apart.
+
+49
+00:02:07,955 --> 00:02:09,081
+Again, and again.
+
+50
+00:02:09,421 --> 00:02:10,656
+It is still too hot.
+
+51
+00:02:11,656 --> 00:02:12,449
+One minute.
+
+52
+00:02:12,789 --> 00:02:13,867
+Nothing lasts.
+
+53
+00:02:14,767 --> 00:02:15,542
+Two minutes.
+
+54
+00:02:15,882 --> 00:02:17,367
+The neutrons are running out.
+
+55
+00:02:18,267 --> 00:02:19,112
+Three minutes.
+
+56
+00:02:19,452 --> 00:02:23,225
+Only about one neutron is left for every seven protons.
+
+57
+00:02:24,225 --> 00:02:27,673
+And then, just before four minutes, it is finally cool enough.
+
+58
+00:02:28,013 --> 00:02:28,942
+The pairs hold.
+
+59
+00:02:29,542 --> 00:02:31,945
+And suddenly, everything happens at once.
+
+60
+00:02:32,285 --> 00:02:33,562
+Pairs become threes.
+
+61
+00:02:33,902 --> 00:02:35,244
+Threes become fours.
+
+62
+00:02:35,584 --> 00:02:37,457
+Two protons, two neutrons.
+
+63
+00:02:37,797 --> 00:02:38,496
+Helium.
+
+64
+00:02:39,196 --> 00:02:42,113
+About a minute later, almost every neutron left
+
+65
+00:02:42,113 --> 00:02:44,472
+in the universe is safe inside helium.
+
+66
+00:02:45,672 --> 00:02:46,908
+Now, count with me.
+
+67
+00:02:47,248 --> 00:02:50,381
+For every two neutrons, there are fourteen protons.
+
+68
+00:02:50,721 --> 00:02:54,230
+The two neutrons grab two protons, and make one helium.
+
+69
+00:02:54,570 --> 00:02:57,810
+The other twelve protons are left over, as hydrogen.
+
+70
+00:02:58,610 --> 00:03:00,218
+That's four parts out of sixteen.
+
+71
+00:03:00,558 --> 00:03:03,496
+So a quarter of all this matter, by weight, should be helium.
+
+72
+00:03:04,296 --> 00:03:04,894
+Is it?
+
+73
+00:03:05,234 --> 00:03:08,976
+Astronomers looked for the most untouched gas they could find,
+
+74
+00:03:08,976 --> 00:03:11,994
+in small galaxies where few stars have ever lived.
+
+75
+00:03:12,334 --> 00:03:13,599
+They measured the helium.
+
+76
+00:03:14,199 --> 00:03:15,059
+It's a quarter.
+
+77
+00:03:16,659 --> 00:03:18,111
+And then, the cooking stops.
+
+78
+00:03:18,451 --> 00:03:20,490
+By now this matter is thinner than the
+
+79
+00:03:20,490 --> 00:03:22,636
+air you breathe, and it is cooling fast.
+
+80
+00:03:22,976 --> 00:03:23,897
+No carbon.
+
+81
+00:03:24,237 --> 00:03:25,238
+No oxygen.
+
+82
+00:03:25,578 --> 00:03:29,422
+Those have to wait for the stars, about a hundred million years later.
+
+83
+00:03:30,722 --> 00:03:32,185
+So look at your glass again.
+
+84
+00:03:32,525 --> 00:03:34,259
+The oxygen came from stars.
+
+85
+00:03:34,599 --> 00:03:36,527
+The hydrogen came from the beginning.
+
+86
+00:03:37,327 --> 00:03:41,945
+And about one in every six thousand of those hydrogens is carrying a neutron.
+
+87
+00:03:42,285 --> 00:03:45,201
+That's a pair that stuck, but never made it into helium.
+
+88
+00:03:45,541 --> 00:03:47,244
+And stars only use them up.
+
+89
+00:03:47,584 --> 00:03:51,601
+So those neutrons beat the clock, almost fourteen billion years ago.
+
+90
+00:03:52,801 --> 00:03:54,628
+What happened in the first three minutes?
+
+91
+00:03:54,968 --> 00:03:56,886
+It was too hot for anything to stick.
+
+92
+00:03:57,226 --> 00:03:58,894
+Then it cooled, and things stuck.
+
+93
+00:03:59,234 --> 00:04:00,559
+Quarks into protons.
+
+94
+00:04:00,899 --> 00:04:03,065
+Protons and neutrons into helium.
+
+95
+00:04:03,405 --> 00:04:04,722
+And then, it was over.
+
+96
+00:04:05,822 --> 00:04:07,572
+You have been drinking it ever since.
+

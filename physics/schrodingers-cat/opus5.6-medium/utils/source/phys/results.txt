@@ -1,0 +1,28 @@
+--- 1. The atom: P(undecayed)=exp(-ln2 t/T). 50:50 at one hour if T(any decay)=1h
+  t=   0 h  not decayed 1.000  decayed 0.000
+  t=0.25 h  not decayed 0.841  decayed 0.159
+  t= 0.5 h  not decayed 0.707  decayed 0.293
+  t=   1 h  not decayed 0.500  decayed 0.500
+--- 2. Air striking the cat: flux n v/4
+  3 kg cat: skin area 0.208 m2 (Meeh k=10), hits/s 6.03e+26, hits per ns 6.03e+17
+  4 kg cat: skin area 0.252 m2 (Meeh k=10), hits/s 7.30e+26, hits per ns 7.30e+17
+  5 kg cat: skin area 0.292 m2 (Meeh k=10), hits/s 8.47e+26, hits per ns 8.47e+17
+  n=2.505e+25 v=463 m/s flux=2.90e+27; thermal wavelength of N2 19 pm << cm: one hit fully resolves which pose
+--- 3. Heat radiation alone (cat in a perfect vacuum)
+  photons/m2/s 4.31e+22 (check sigma_Q T^3 4.31e+22); from 0.25 m2: 1.08e+22/s; peak wavelength 9.5 um << cat
+--- 4. Molecule stripes: C70, v=117 m/s, two openings, far screen
+  lambda=4.06 pm, spacing lambda L/d=5.07 um
+  max |numeric-formula|/peak = 1.9e-15
+  measured spacing 4.850000000000001 um
+  either/or sum has 1 maximum; flat centre, no stripes
+--- 5. Gas and fading stripes: Hornberger et al. 2003 eqs 5-6, methane
+  sigma_eff=98 nm2, p0=0.96e-6 mbar (paper fig. 3: ~0.8 for methane)
+  p=0e-6 mbar contrast factor 1.00
+  p=0.6e-6 mbar contrast factor 0.53
+  p=1.2e-6 mbar contrast factor 0.29
+  p=2.4e-6 mbar contrast factor 0.08
+  entangling check: rho_S off-diagonal = 1/2 <E2|E1>;
+    overlap 1: diag [0.5 0.5], off 0.500  -> visibility 1.00
+    overlap 0.5: diag [0.5 0.5], off 0.250  -> visibility 0.50
+    overlap 0: diag [0.5 0.5], off 0.000  -> visibility 0.00
+--- 6. Sodium clusters 2026: 7000 atoms*22.99 = 160.93 kDa; path separation >= grating period 133 nm / 8 nm = 16.625

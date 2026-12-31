@@ -1,0 +1,149 @@
+{
+"dur": 217.363,
+"lines": [
+{
+"i": 0,
+"text": "This is an ordinary apple.",
+"t0": 1.2,
+"t1": 2.846
+},
+{
+"i": 1,
+"text": "Now imagine a dial that turns down just one thing: something that empty space does to the apple's electrons.",
+"t0": 3.296,
+"t1": 9.983
+},
+{
+"i": 2,
+"text": "At half strength, every atom in the apple becomes twice as wide. They're the same atoms, with nearly the same weight. Just bigger.",
+"t0": 10.483,
+"t1": 18.198
+},
+{
+"i": 3,
+"text": "Near zero, the atoms let go. No apple. No you.",
+"t0": 18.698,
+"t1": 21.866
+},
+{
+"i": 4,
+"text": "What you just turned down is called the Higgs field.",
+"t0": 22.767,
+"t1": 25.205
+},
+{
+"i": 5,
+"text": "A field is something that has a value at every point. Temperature is one. There's a number here, a number there, a number everywhere in the room.",
+"t0": 28.205,
+"t1": 36.498
+},
+{
+"i": 6,
+"text": "Most fields, like the magnetic field, can settle down to zero when nothing is around. The Higgs field settles somewhere else. Even in perfectly empty space, it is switched on, at the same strength everywhere.",
+"t0": 37.098,
+"t1": 49.968
+},
+{
+"i": 7,
+"text": "Why? Because for this field, zero is like the top of a hill. Just after the Big Bang, it rolled off, everywhere, and it has stayed in the valley ever since.",
+"t0": 50.468,
+"t1": 59.727
+},
+{
+"i": 8,
+"text": "So what does it do to an electron? Well, an electron isn't really a tiny ball. It's a ripple, in a field of its own.",
+"t0": 60.527,
+"t1": 67.746
+},
+{
+"i": 9,
+"text": "Picture that field as a line of beads, joined by elastic. Pluck it, and the ripple runs. It always runs, always at one top speed: the speed of light. It cannot sit still.",
+"t0": 68.346,
+"t1": 79.539
+},
+{
+"i": 10,
+"text": "Now switch on the Higgs field. In our picture, it ties every bead to its resting place with a little spring.",
+"t0": 80.239,
+"t1": 86.582
+},
+{
+"i": 11,
+"text": "Pluck it again. Now the ripple can stay in one place, and quiver.",
+"t0": 87.082,
+"t1": 90.77
+},
+{
+"i": 12,
+"text": "That quiver is mass. The ripple holds energy even when it's going nowhere. And energy at rest is exactly what mass is.",
+"t0": 91.47,
+"t1": 98.863
+},
+{
+"i": 13,
+"text": "Stiffer springs mean a faster quiver, and more mass. The electron feels the Higgs field only weakly. Its heavy cousin, the muon, feels it two hundred times more. And light doesn't feel it at all. So light can never rest.",
+"t0": 99.563,
+"t1": 113.405
+},
+{
+"i": 14,
+"text": "Maybe you've heard that the Higgs field is like molasses, dragging on particles as they push through. But molasses slows things down until they stop.",
+"t0": 114.305,
+"t1": 123.065
+},
+{
+"i": 15,
+"text": "An electron in empty space never slows down. Once our ripple is moving, it glides on, at the same speed, forever.",
+"t0": 123.565,
+"t1": 131.133
+},
+{
+"i": 16,
+"text": "The field doesn't resist motion. Mass resists changes in motion. Give both of these the same push, and the one with stiffer springs ends up slower.",
+"t0": 131.733,
+"t1": 141.085
+},
+{
+"i": 17,
+"text": "How do we know the field is really there? Hit it hard enough, and it should ring. In 2012, at the Large Hadron Collider, physicists smashed protons together and caught it ringing. That ring is the Higgs boson.",
+"t0": 141.986,
+"t1": 154.793
+},
+{
+"i": 18,
+"text": "Then came the real test. If this field gives particles their mass, then heavier particles should feel it more strongly, in exact proportion. So far, every one we can measure sits right on the line.",
+"t0": 155.493,
+"t1": 167.813
+},
+{
+"i": 19,
+"text": "The electron's own link is still too faint to measure. And nobody knows why each particle feels the field as much as it does.",
+"t0": 168.313,
+"t1": 175.596
+},
+{
+"i": 20,
+"text": "One last surprise. This apple weighs two hundred grams. Add up the masses of all its electrons and quarks, the smallest pieces we know of, and you get about two grams.",
+"t0": 176.596,
+"t1": 187.153
+},
+{
+"i": 21,
+"text": "Almost all the rest is energy: quarks and gluons, trapped inside protons and neutrons. Most of that would be there even without the Higgs field.",
+"t0": 188.112,
+"t1": 197.153
+},
+{
+"i": 22,
+"text": "So the Higgs field is not what makes you heavy. It's what gives the electron its mass. And the electron's mass sets the size of every atom.",
+"t0": 197.853,
+"t1": 206.086
+},
+{
+"i": 23,
+"text": "It doesn't hold things back. It lets an electron settle down, and become part of an atom, an apple, and you.",
+"t0": 206.786,
+"t1": 213.163
+}
+]
+}

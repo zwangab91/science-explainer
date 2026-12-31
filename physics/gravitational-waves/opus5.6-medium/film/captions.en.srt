@@ -1,0 +1,351 @@
+1
+00:00:02,600 --> 00:00:05,796
+That was the sound of two
+black holes crashing together.
+
+2
+00:00:06,246 --> 00:00:08,534
+There's no air out there to carry a noise.
+
+3
+00:00:08,554 --> 00:00:10,439
+What shook was space itself.
+
+4
+00:00:10,989 --> 00:00:14,264
+The shaking crossed space for
+more than a billion years.
+
+5
+00:00:14,284 --> 00:00:17,029
+Then, one September
+morning in twenty fifteen,
+
+6
+00:00:17,049 --> 00:00:20,542
+it swept through the Earth,
+and through everyone on it.
+
+7
+00:00:20,792 --> 00:00:24,765
+For a fifth of a second, the space you
+take up was stretched, and squeezed.
+
+8
+00:00:24,785 --> 00:00:26,661
+And you never felt a thing.
+
+9
+00:00:27,411 --> 00:00:28,670
+So what was it?
+
+10
+00:00:31,620 --> 00:00:32,997
+Start with a star.
+
+11
+00:00:33,247 --> 00:00:35,750
+Its mass bends space and time around it.
+
+12
+00:00:35,770 --> 00:00:38,378
+That bending is what we call gravity.
+
+13
+00:00:39,027 --> 00:00:41,363
+Now, let another star swing past.
+
+14
+00:00:42,414 --> 00:00:44,885
+Far away, nothing changes. Not yet.
+
+15
+00:00:44,905 --> 00:00:46,978
+The news hasn't arrived.
+
+16
+00:00:47,328 --> 00:00:50,435
+It has to travel, as a ripple,
+at the speed of light.
+
+17
+00:00:51,085 --> 00:00:52,859
+That's a gravitational wave.
+
+18
+00:00:52,879 --> 00:00:57,298
+It's space passing on the news that
+something massive has changed course.
+
+19
+00:00:58,247 --> 00:01:01,399
+And when the ripple reaches
+you, it does something strange.
+
+20
+00:01:01,649 --> 00:01:04,665
+It doesn't push you along,
+like a wave at the beach.
+
+21
+00:01:04,685 --> 00:01:07,290
+It changes the distance between things.
+
+22
+00:01:07,840 --> 00:01:10,401
+Take a ring of beads, floating in space.
+
+23
+00:01:10,421 --> 00:01:14,161
+As the wave passes through, the
+ring gets taller and thinner.
+
+24
+00:01:14,181 --> 00:01:17,013
+Then shorter and wider. Then back again.
+
+25
+00:01:17,763 --> 00:01:21,184
+And the same happens to the space
+inside anything in its way.
+
+26
+00:01:21,204 --> 00:01:22,481
+Including you.
+
+27
+00:01:23,432 --> 00:01:26,090
+Now, a confession. I've exaggerated that.
+
+28
+00:01:26,110 --> 00:01:27,043
+A lot.
+
+29
+00:01:27,394 --> 00:01:30,694
+The nearest star is forty
+trillion kilometers away.
+
+30
+00:01:30,944 --> 00:01:31,976
+In proportion,
+
+31
+00:01:31,996 --> 00:01:37,822
+the wave that passed through you was like changing
+that whole distance by the width of a human hair.
+
+32
+00:01:38,871 --> 00:01:40,581
+Space is incredibly stiff.
+
+33
+00:01:40,601 --> 00:01:45,283
+To make a ripple we could ever hope to
+catch, you need something outrageous.
+
+34
+00:01:45,933 --> 00:01:47,150
+Two black holes.
+
+35
+00:01:47,170 --> 00:01:51,188
+Each about thirty times the mass
+of our Sun, locked in orbit.
+
+36
+00:01:51,739 --> 00:01:53,409
+Every lap sends out ripples.
+
+37
+00:01:53,429 --> 00:01:55,668
+And the ripples carry energy away.
+
+38
+00:01:55,918 --> 00:01:58,821
+So the black holes fall
+closer, and circle faster.
+
+39
+00:01:58,841 --> 00:02:00,647
+Which makes stronger ripples.
+
+40
+00:02:00,667 --> 00:02:02,796
+Which pulls them closer still.
+
+41
+00:02:02,945 --> 00:02:03,900
+Closer.
+
+42
+00:02:04,200 --> 00:02:05,200
+Faster.
+
+43
+00:02:05,349 --> 00:02:06,285
+Closer.
+
+44
+00:02:06,305 --> 00:02:07,304
+Faster.
+
+45
+00:02:07,403 --> 00:02:08,332
+Until,
+
+46
+00:02:12,483 --> 00:02:15,188
+By the end, three Suns'
+worth of mass was gone.
+
+47
+00:02:15,208 --> 00:02:17,155
+It had turned into ripples.
+
+48
+00:02:17,504 --> 00:02:18,617
+For an instant,
+
+49
+00:02:18,637 --> 00:02:24,390
+it gave off more power than the light of all the
+stars in the observable universe, put together.
+
+50
+00:02:25,441 --> 00:02:28,729
+When those ripples set out,
+there were no animals on Earth.
+
+51
+00:02:29,080 --> 00:02:32,547
+By the time they got here, we had
+built something to catch them.
+
+52
+00:02:32,567 --> 00:02:35,457
+Its newest version had
+barely been switched on.
+
+53
+00:02:36,207 --> 00:02:37,248
+This is LIGO.
+
+54
+00:02:37,268 --> 00:02:39,862
+Two arms, each four kilometers long.
+
+55
+00:02:40,212 --> 00:02:41,898
+A laser is split in two.
+
+56
+00:02:41,918 --> 00:02:45,865
+One beam runs down each arm,
+hits a mirror, and comes back.
+
+57
+00:02:46,215 --> 00:02:48,848
+If the arms match, the
+two beams cancel out.
+
+58
+00:02:48,868 --> 00:02:50,711
+Almost perfect darkness.
+
+59
+00:02:51,360 --> 00:02:53,581
+But if space itself stretches one arm,
+
+60
+00:02:53,601 --> 00:02:56,737
+and squeezes the other, the
+beams come back out of step.
+
+61
+00:02:56,757 --> 00:02:59,146
+And a flicker of light gets through.
+
+62
+00:02:59,895 --> 00:03:02,500
+On September fourteenth, it flickered.
+
+63
+00:03:02,520 --> 00:03:03,990
+First in Louisiana.
+
+64
+00:03:04,010 --> 00:03:08,376
+Then, seven thousandths of a
+second later, in Washington State.
+
+65
+00:03:08,825 --> 00:03:10,615
+The same wiggle, in both.
+
+66
+00:03:11,365 --> 00:03:13,132
+And now, you can read it.
+
+67
+00:03:13,481 --> 00:03:14,961
+Here, they're circling.
+
+68
+00:03:15,260 --> 00:03:16,513
+Here, faster.
+
+69
+00:03:16,663 --> 00:03:17,662
+Faster.
+
+70
+00:03:17,711 --> 00:03:19,502
+And here, they become one.
+
+71
+00:03:20,352 --> 00:03:21,533
+Listen again.
+
+72
+00:03:24,683 --> 00:03:28,989
+For almost all of history, we learned
+about the universe by looking at it.
+
+73
+00:03:29,009 --> 00:03:31,747
+But black holes themselves
+give off no light.
+
+74
+00:03:31,767 --> 00:03:35,152
+This was the first time we
+felt two of them collide.
+
+75
+00:03:35,502 --> 00:03:37,603
+Since then, we've caught hundreds.
+
+76
+00:03:38,453 --> 00:03:42,556
+So when a friend asks what a
+gravitational wave is, tell them this.
+
+77
+00:03:42,806 --> 00:03:45,482
+When something massive
+swerves, space ripples.
+
+78
+00:03:45,502 --> 00:03:49,277
+The ripple stretches space one
+way, and squeezes it the other.
+
+79
+00:03:49,627 --> 00:03:52,992
+And somewhere out there, two
+black holes have just collided.
+
+80
+00:03:53,012 --> 00:03:54,748
+The news is on its way.

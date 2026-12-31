@@ -1,0 +1,220 @@
+{
+"a1": {
+"s": 3.2,
+"e": 4.367,
+"text": "Look at this snowflake."
+},
+"a2": {
+"s": 4.867,
+"e": 5.692,
+"text": "Now, blink."
+},
+"a3": {
+"s": 7.392,
+"e": 10.84,
+"text": "While your eyes were shut, I did something to it. Can you tell what?"
+},
+"a4": {
+"s": 11.94,
+"e": 16.141,
+"text": "I turned it, one sixth of the way around. And it looks exactly the same."
+},
+"a5": {
+"s": 16.841,
+"e": 28.133,
+"text": "That trick is one of the deepest ideas in physics. It tells us what can never be created, or destroyed. And lately, it has given us a surprising new reason why light exists."
+},
+"b1": {
+"s": 29.133,
+"e": 31.732,
+"text": "A symmetry is a change that changes nothing."
+},
+"b2": {
+"s": 32.532,
+"e": 38.396,
+"text": "A snowflake has a handful. A perfect ring has endlessly many. Turn it by any amount you like."
+},
+"b3": {
+"s": 38.996,
+"e": 43.31,
+"text": "But the symmetries that matter most aren't in shapes. They're in the laws of nature."
+},
+"b4": {
+"s": 43.81,
+"e": 45.311,
+"text": "Crash two balls together here."
+},
+"b5": {
+"s": 45.811,
+"e": 46.599,
+"text": "Or over there."
+},
+"b6": {
+"s": 47.099,
+"e": 48.135,
+"text": "Or next Tuesday."
+},
+"b7": {
+"s": 48.535,
+"e": 50.243,
+"text": "Same rules. Same crash."
+},
+"c1": {
+"s": 51.043,
+"e": 61.428,
+"text": "In 1918, the mathematician Emmy Noether proved something astonishing. Every smooth symmetry in the laws of nature protects a quantity that never changes."
+},
+"c2": {
+"s": 62.028,
+"e": 65.797,
+"text": "The laws are the same today as tomorrow, so energy is conserved."
+},
+"c3": {
+"s": 66.297,
+"e": 69.664,
+"text": "They're the same here as over there, so momentum is conserved."
+},
+"c4": {
+"s": 70.364,
+"e": 83.009,
+"text": "And there's a stranger one. Imagine every electron carries a hidden dial. Turn all the dials together, by the same amount, and nothing you can measure changes. That symmetry protects electric charge."
+},
+"c5": {
+"s": 83.609,
+"e": 87.141,
+"text": "And that means you can count it. Put a bag around some electrons."
+},
+"c6": {
+"s": 87.541,
+"e": 90.754,
+"text": "Stretch the bag. Squash it. The count stays the same."
+},
+"c7": {
+"s": 91.354,
+"e": 93.519,
+"text": "Until one actually crosses the skin."
+},
+"d1": {
+"s": 94.519,
+"e": 100.378,
+"text": "For most of a century, that was the picture. Symmetry was a story about dots. About particles."
+},
+"d2": {
+"s": 100.978,
+"e": 103.254,
+"text": "But nature isn't only made of dots."
+},
+"d3": {
+"s": 103.954,
+"e": 109.909,
+"text": "Around every magnet run magnetic lines. And as far as anyone has ever found, they never end."
+},
+"d4": {
+"s": 110.309,
+"e": 114.625,
+"text": "Cut the magnet in half, and you don't get a loose end. You just get two magnets."
+},
+"e1": {
+"s": 115.325,
+"e": 121.255,
+"text": "So a bag can't count them. Every line that goes in, comes back out. The total is always zero."
+},
+"e2": {
+"s": 121.855,
+"e": 127.512,
+"text": "To count lines, you need a hoop. Stretch a soap film across it, and count the lines that poke through."
+},
+"e3": {
+"s": 128.112,
+"e": 132.649,
+"text": "Now blow on the film. It bulges. It wobbles. And the count doesn't change."
+},
+"e4": {
+"s": 133.149,
+"e": 135.59,
+"text": "It can only change if a line crosses the rim."
+},
+"e5": {
+"s": 136.49,
+"e": 144.805,
+"text": "Sound familiar? It's a number protected by a symmetry. Only now, the hidden dial doesn't belong to a dot. It belongs to a whole line."
+},
+"f1": {
+"s": 145.505,
+"e": 150.938,
+"text": "In 2014, four physicists gave this idea a name. Generalized symmetry."
+},
+"f2": {
+"s": 151.438,
+"e": 160.374,
+"text": "Dots in a bag. Lines through a hoop. Even sheets, along a thread. A whole ladder of symmetries, and we had mostly been standing on the bottom rung."
+},
+"g1": {
+"s": 161.274,
+"e": 164.017,
+"text": "So what does it buy us? Well, symmetries can hide."
+},
+"g2": {
+"s": 164.517,
+"e": 174.654,
+"text": "Picture a field of tiny compass needles. The rules don't favor any direction. But the needles line up, and pick one. The symmetry is still there. It's just hidden."
+},
+"g3": {
+"s": 175.154,
+"e": 182.07,
+"text": "And when a smooth symmetry hides, nature gives you a gift. A slow, rolling wave that costs almost nothing to make."
+},
+"h1": {
+"s": 182.87,
+"e": 193.166,
+"text": "Now do the same with lines. In empty space, the symmetry of magnetic lines is hidden too. So there has to be a wave. A ripple, running through the lines themselves."
+},
+"h2": {
+"s": 193.966,
+"e": 196.523,
+"text": "And you already know it. You're looking at it right now."
+},
+"h3": {
+"s": 197.223,
+"e": 198.401,
+"text": "That ripple is light."
+},
+"h4": {
+"s": 200.301,
+"e": 211.345,
+"text": "In 1846, Michael Faraday guessed that light might be a trembling in lines of force. He called it the shadow of a speculation. Now, that shadow has a shape."
+},
+"i1": {
+"s": 212.345,
+"e": 225.055,
+"text": "You can even bring the symmetry out of hiding. Chill certain materials until they superconduct. Inside, that free ripple is gone. And the magnetic lines get squeezed into separate threads, each carrying exactly the same amount."
+},
+"i2": {
+"s": 225.555,
+"e": 228.776,
+"text": "We have pictures of them. You can count them, one by one."
+},
+"j1": {
+"s": 229.776,
+"e": 236.265,
+"text": "So here it is, for a friend. A symmetry is a change that changes nothing. And it protects something you can count."
+},
+"j2": {
+"s": 236.765,
+"e": 242.278,
+"text": "Ordinary symmetry counts dots in a bag. Generalized symmetry counts lines through a hoop."
+},
+"j3": {
+"s": 243.178,
+"e": 244.003,
+"text": "Now, blink."
+},
+"j4": {
+"s": 245.503,
+"e": 246.614,
+"text": "Did anything change?"
+},
+"END": {
+"s": 251.4
+}
+}

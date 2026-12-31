@@ -1,0 +1,222 @@
+{
+"dur": 239.4350416666667,
+"lines": [
+{
+"i": 0,
+"scene": "tea",
+"text": "Here's a warm cup of tea. Follow the rules of nineteenth century physics all the way, and it should be shining brighter than the Sun.",
+"t0": 0.7,
+"t1": 8.168
+},
+{
+"i": 1,
+"scene": "tea",
+"text": "And not just the tea. The spoon. The table. You.",
+"t0": 9.068,
+"t1": 12.009
+},
+{
+"i": 2,
+"scene": "title",
+"text": "Luckily, none of that happens. And explaining how hot things really glow is how quantum physics began.",
+"t0": 13.509,
+"t1": 19.828
+},
+{
+"i": 3,
+"scene": "therm",
+"text": "First, a surprise. Your tea really is glowing. And so are you. Everything warm gives off light, all the time. It's just infrared: waves too long for your eyes to see.",
+"t0": 21.128,
+"t1": 31.963
+},
+{
+"i": 4,
+"scene": "iron",
+"text": "Heat something up, and its glow creeps into view. At around five hundred degrees Celsius, iron shows the faintest, dullest red.",
+"t0": 32.863,
+"t1": 40.702
+},
+{
+"i": 5,
+"scene": "iron",
+"text": "Hotter, and it turns orange. Then yellow. Then nearly white.",
+"t0": 41.302,
+"t1": 45.1
+},
+{
+"i": 6,
+"scene": "iron2",
+"text": "The red never goes away. The other colors join in, and together, they look white.",
+"t0": 45.9,
+"t1": 50.786
+},
+{
+"i": 7,
+"scene": "kiln",
+"text": "Now for the strange part. It doesn't matter what is glowing. Cold, these pots look nothing alike.",
+"t0": 51.786,
+"t1": 57.595
+},
+{
+"i": 8,
+"scene": "kiln",
+"text": "But seal them in a kiln, and heat everything to exactly the same temperature.",
+"t0": 58.195,
+"t1": 62.725
+},
+{
+"i": 9,
+"scene": "kiln2",
+"text": "They vanish. Same color. Same brightness.",
+"t0": 64.925,
+"t1": 67.646
+},
+{
+"i": 10,
+"scene": "kiln2",
+"text": "A black pot glows strongly. A shiny one glows weakly, but it also reflects the glow around it. And the two always add up to the same light. All that counts is the temperature.",
+"t0": 68.546,
+"t1": 79.516
+},
+{
+"i": 11,
+"scene": "kiln2",
+"text": "That perfect glow is called blackbody radiation.",
+"t0": 80.316,
+"t1": 83.275
+},
+{
+"i": 12,
+"scene": "modes",
+"text": "So what should it look like? Picture the light inside the kiln as waves, trapped between the walls. Only certain patterns fit.",
+"t0": 84.375,
+"t1": 91.786
+},
+{
+"i": 13,
+"scene": "modes",
+"text": "There are just a few ways to fit long waves. There are many more ways to fit short ones. And shorter still, without end.",
+"t0": 92.386,
+"t1": 99.533
+},
+{
+"i": 14,
+"scene": "old",
+"text": "The old rule of heat was simple: every pattern gets an equal share of energy. But an equal share, for endless patterns, means endless light. Most of it ultraviolet, or worse.",
+"t0": 100.333,
+"t1": 111.864
+},
+{
+"i": 15,
+"scene": "old",
+"text": "That is the cup of tea that outshines the Sun.",
+"t0": 112.464,
+"t1": 114.851
+},
+{
+"i": 16,
+"scene": "curve",
+"text": "A real kiln does nothing of the kind. Its glow rises, then turns over, and dies away.",
+"t0": 115.751,
+"t1": 121.402
+},
+{
+"i": 17,
+"scene": "data",
+"text": "In October nineteen hundred, in Berlin, new measurements broke the best formula anyone had for that curve. Max Planck soon found one that fit.",
+"t0": 122.402,
+"t1": 131.364
+},
+{
+"i": 18,
+"scene": "data",
+"text": "But to explain why it worked, he had to assume something very odd. He later called it an act of desperation.",
+"t0": 131.964,
+"t1": 138.288
+},
+{
+"i": 19,
+"scene": "step",
+"text": "Energy isn't handed out smoothly. It comes in steps. And the shorter the wave, the bigger the step.",
+"t0": 138.988,
+"t1": 144.893
+},
+{
+"i": 20,
+"scene": "stair",
+"text": "Picture each kind of wave as a staircase, and heat as a floor that never stops shaking.",
+"t0": 145.793,
+"t1": 150.906
+},
+{
+"i": 21,
+"scene": "stair",
+"text": "For long waves, the steps are tiny. The shaking tosses marbles up them with ease.",
+"t0": 151.806,
+"t1": 156.905
+},
+{
+"i": 22,
+"scene": "stair",
+"text": "But for short waves, every step is a wall. Almost nothing gets up. So those waves stay dark.",
+"t0": 157.805,
+"t1": 163.729
+},
+{
+"i": 23,
+"scene": "stair",
+"text": "And that is why hot iron doesn't glow ultraviolet. Its shaking can't climb the step.",
+"t0": 164.429,
+"t1": 169.655
+},
+{
+"i": 24,
+"scene": "heat",
+"text": "Now, turn up the heat. The shaking gets stronger, and taller steps come within reach. First red. Then green. Then blue.",
+"t0": 170.555,
+"t1": 178.096
+},
+{
+"i": 25,
+"scene": "myth",
+"text": "You may hear that Planck was fighting something called the ultraviolet catastrophe. He wasn't. That name came eleven years later. He was trying to explain a curve.",
+"t0": 179.096,
+"t1": 188.747
+},
+{
+"i": 26,
+"scene": "myth",
+"text": "He didn't even believe that light itself came in packets. That was Einstein, in nineteen oh five.",
+"t0": 189.347,
+"t1": 195.038
+},
+{
+"i": 27,
+"scene": "star",
+"text": "Today, that curve is a thermometer for the universe. Betelgeuse glows red, at around thirty six hundred degrees. Rigel glows blue white, at around twelve thousand.",
+"t0": 196.038,
+"t1": 206.771
+},
+{
+"i": 28,
+"scene": "cmb",
+"text": "Even empty space glows, at less than three degrees above absolute zero. It's the afterglow of the Big Bang, and it fits Planck's curve almost perfectly.",
+"t0": 207.421,
+"t1": 216.953
+},
+{
+"i": 29,
+"scene": "end",
+"text": "So, when a friend asks why hot iron glows red, and not ultraviolet, tell them this. Heat is shaking. Light takes energy in steps. And the steps for ultraviolet are too tall to climb.",
+"t0": 218.053,
+"t1": 230.213
+},
+{
+"i": 30,
+"scene": "end2",
+"text": "Which is why you can sit in the dark, with a nice, warm cup of tea.",
+"t0": 231.113,
+"t1": 234.935
+}
+]
+}

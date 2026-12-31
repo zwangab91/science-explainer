@@ -1,0 +1,242 @@
+[
+[
+"h1",
+"Here are two metal plates, floating in empty space.",
+0.5
+],
+[
+"h2",
+"No electric charge.",
+0.35
+],
+[
+"h3",
+"No magnets.",
+0.35
+],
+[
+"h4",
+"No air.",
+0.7
+],
+[
+"h5",
+"Nothing is touching them. And their gravity is far too weak to matter.",
+0.6
+],
+[
+"h6",
+"But bring them close enough together, and something starts pushing them shut.",
+2.6
+],
+[
+"h7",
+"So what is doing the pushing?",
+4.2
+],
+[
+"b1",
+"To find out, let's build the emptiest place we can.",
+0.5
+],
+[
+"b2",
+"Take out the air. Every last atom.",
+0.6
+],
+[
+"b3",
+"Take out the heat, and the light.",
+0.8
+],
+[
+"b4",
+"What's left should be perfectly still.",
+1.1
+],
+[
+"b5",
+"But quantum physics has a rule. Nothing that can vibrate is ever perfectly still.",
+0.8
+],
+[
+"b6",
+"Think of a guitar string. An everyday string rings, fades, and goes quiet.",
+1.0
+],
+[
+"b7",
+"A quantum string fades too. But it never quite stops. A tiny tremble always remains.",
+0.9
+],
+[
+"b8",
+"And empty space is full of things that can vibrate. Light is a wave in an invisible field, and that field is everywhere, even in the dark.",
+0.6
+],
+[
+"b9",
+"So even the emptiest space is gently trembling, with waves of every size.",
+1.6
+],
+[
+"c1",
+"Now, lower our two plates into that restless sea.",
+1.8
+],
+[
+"c2",
+"Metal pins the waves down. Along a metal mirror, a light wave's electric field has to drop to zero, like a guitar string held at both ends.",
+0.6
+],
+[
+"c3",
+"So between the plates, a wave crossing the gap has to fit.",
+0.7
+],
+[
+"c4",
+"One hump fits.",
+0.45
+],
+[
+"c4b",
+"Two humps fit.",
+0.45
+],
+[
+"c4c",
+"Three humps fit.",
+0.8
+],
+[
+"c5",
+"One and a half? Doesn't fit. It can't exist here.",
+0.8
+],
+[
+"c6",
+"And any wave too long to fit across the gap is shut out completely.",
+0.7
+],
+[
+"c7",
+"Outside the plates, there is no such limit. Every size is allowed.",
+1.0
+],
+[
+"d1",
+"Now, think of each wave giving the metal a tiny push.",
+0.6
+],
+[
+"d2",
+"Outside, waves of every size push in. Inside, the waves that fit push back, and they push extra hard.",
+0.6
+],
+[
+"d3",
+"But all the sizes in between are silenced. Add up every wave, and the two sides almost cancel. Almost. The outside wins, by a whisker.",
+1.2
+],
+[
+"d4",
+"That is the Casimir effect. A push that comes from changing which waves are allowed.",
+1.2
+],
+[
+"d5",
+"The closer the plates, the fewer waves fit, and the harder the push.",
+0.6
+],
+[
+"d6",
+"For perfect mirrors, cut the gap in half, and the push gets sixteen times stronger.",
+1.3
+],
+[
+"e1",
+"So why don't you feel it between your hands? Because the gap has to be absurdly small.",
+0.6
+],
+[
+"e2",
+"At the width of a human hair, the push is practically nothing.",
+0.9
+],
+[
+"e3",
+"At a hundred nanometers, about a thousand times thinner than that hair, two smooth gold plates would feel the weight of about eight sheets of paper.",
+1.0
+],
+[
+"e4",
+"And at ten nanometers, roughly a seventh of the full pressure of the atmosphere.",
+1.4
+],
+[
+"f1",
+"Hendrik Casimir predicted this in 1948. Testing it well took decades, because the force is so faint and the gap so small.",
+0.6
+],
+[
+"f2",
+"In 1997, the physicist Steve Lamoreaux hung a gold-coated plate from a thin wire, and brought a curved, gold-coated lens toward it. Closer, and closer, to less than a thousandth of a millimeter.",
+0.7
+],
+[
+"f3",
+"And there it was. A clear force, close to the prediction. Later experiments tightened the match to about one percent.",
+1.0
+],
+[
+"f4",
+"Today, engineers who build microscopic machines have to plan for it, because it can help make tiny parts stick together.",
+1.2
+],
+[
+"g1",
+"One honest warning. The missing waves are a helpful picture, not the whole story.",
+0.6
+],
+[
+"g2",
+"There's another way to see it. The electrons in each plate are always jiggling, and they tug on each other across the gap. Work it out that way, and you get the same force. So this effect, on its own, can't prove which story is true.",
+0.8
+],
+[
+"g3",
+"And shape matters. For an ideal, hollow metal ball, the math says the force pushes outward instead.",
+0.8
+],
+[
+"g4",
+"It isn't free energy, either. Pulling the plates apart costs at least as much as you gained when they snapped shut.",
+1.5
+],
+[
+"i1",
+"So, here's how to tell a friend.",
+0.7
+],
+[
+"i2",
+"Even empty space isn't perfectly still. In the simplest picture, it trembles with waves of every size.",
+0.6
+],
+[
+"i3",
+"Put two metal mirrors very close together, and only the waves that fit can live in between.",
+0.6
+],
+[
+"i4",
+"That tips the balance. The outside pushes a little harder than the inside, and the plates get squeezed together.",
+1.3
+],
+[
+"i5",
+"Change what fits, and you get a force.",
+7.0
+]
+]

@@ -1,0 +1,208 @@
+{
+"dur": 192.53187499999999,
+"lines": [
+{
+"i": 0,
+"scene": "hook",
+"text": "There is a cat in this box.",
+"t0": 0.7,
+"t1": 2.211
+},
+{
+"i": 1,
+"scene": "hook",
+"text": "And our best theory of nature seems to say that this cat is alive and dead. Both. Until somebody looks.",
+"t0": 2.911,
+"t1": 9.486
+},
+{
+"i": 2,
+"scene": "setup",
+"text": "The physicist who dreamed this up thought it was ridiculous. That was his whole point.",
+"t0": 14.086,
+"t1": 18.732
+},
+{
+"i": 3,
+"scene": "setup",
+"text": "In nineteen thirty-five, Erwin Schr\u00f6dinger imagined a steel box. In it: a cat, and a tiny speck of something radioactive.",
+"t0": 19.432,
+"t1": 27.853
+},
+{
+"i": 4,
+"scene": "setup",
+"text": "If a single atom in that speck decays, a detector clicks, a hammer falls, and a flask of poison breaks.",
+"t0": 28.353,
+"t1": 34.667
+},
+{
+"i": 5,
+"scene": "setup",
+"text": "Wait one hour. The odds are fifty-fifty.",
+"t0": 35.467,
+"t1": 38.091
+},
+{
+"i": 6,
+"scene": "atom",
+"text": "Now for the strange part. Quantum theory does not say the atom has decayed. And it does not say that it hasn't.",
+"t0": 38.991,
+"t1": 45.742
+},
+{
+"i": 7,
+"scene": "atom",
+"text": "Left alone, the atom is a blend of both. Physicists call that a superposition.",
+"t0": 46.242,
+"t1": 51.142
+},
+{
+"i": 8,
+"scene": "chain",
+"text": "And nothing in the theory says where the blending stops. If the atom is both, the detector is both. So the hammer is both.",
+"t0": 52.042,
+"t1": 59.129
+},
+{
+"i": 9,
+"scene": "chain",
+"text": "So the cat is both.",
+"t0": 59.529,
+"t1": 60.712
+},
+{
+"i": 10,
+"scene": "coin",
+"text": "Now, you might say: come on. It's one or the other. We just don't know which, like a coin under a cup.",
+"t0": 62.212,
+"t1": 67.851
+},
+{
+"i": 11,
+"scene": "slits",
+"text": "With small things, we can test that. Send molecules, one at a time, at a wall with two openings.",
+"t0": 68.551,
+"t1": 74.434
+},
+{
+"i": 12,
+"scene": "slits",
+"text": "If each one simply went through one opening or the other, they would pile up in one smooth smear.",
+"t0": 75.135,
+"t1": 80.405
+},
+{
+"i": 13,
+"scene": "slits",
+"text": "But that's not what happens. They land in stripes. And stripes only appear when both paths play a part.",
+"t0": 81.305,
+"t1": 87.224
+},
+{
+"i": 14,
+"scene": "slits",
+"text": "So a superposition is not just us not knowing. It leaves a mark that not knowing never could.",
+"t0": 88.224,
+"t1": 93.812
+},
+{
+"i": 15,
+"scene": "gas",
+"text": "Then why has nobody ever seen a cat like that? Watch what happens when we let in a little gas.",
+"t0": 94.912,
+"t1": 100.16
+},
+{
+"i": 16,
+"scene": "gas",
+"text": "A gas molecule bounces off. Now it carries away a trace of which path was taken. Nobody has to read it. The trace is enough.",
+"t0": 100.96,
+"t1": 109.291
+},
+{
+"i": 17,
+"scene": "gas",
+"text": "And the stripes fade. Physicists in Vienna did this with real molecules, in two thousand three.",
+"t0": 110.191,
+"t1": 116.193
+},
+{
+"i": 18,
+"scene": "gas",
+"text": "It's called decoherence. The blend leaks out into the surroundings, and there's no practical way to get it back.",
+"t0": 116.793,
+"t1": 123.384
+},
+{
+"i": 19,
+"scene": "cat",
+"text": "Now, back to the cat. Every billionth of a second, hundreds of millions of billions of air molecules bounce off it. Every one carries away a trace.",
+"t0": 124.484,
+"t1": 133.827
+},
+{
+"i": 20,
+"scene": "cat",
+"text": "Take away the air, and the glow of its own body heat would still give it away.",
+"t0": 134.627,
+"t1": 138.785
+},
+{
+"i": 21,
+"scene": "cat",
+"text": "So the cat was never waiting for you to look. Its surroundings were looking all along.",
+"t0": 139.585,
+"t1": 144.214
+},
+{
+"i": 22,
+"scene": "open",
+"text": "That solves half the puzzle. It tells us why you will never catch a cat being both.",
+"t0": 145.414,
+"t1": 150.148
+},
+{
+"i": 23,
+"scene": "open",
+"text": "It does not tell us why you find this one, and not that one.",
+"t0": 150.748,
+"t1": 153.927
+},
+{
+"i": 24,
+"scene": "open",
+"text": "Maybe one possibility simply vanishes. Maybe both carry on, in separate branches of reality. After ninety years, physicists still disagree.",
+"t0": 154.827,
+"t1": 164.157
+},
+{
+"i": 25,
+"scene": "big",
+"text": "And so far, nobody has found a size where the blending stops. In twenty twenty-six, a team in Vienna reported it in clumps of metal with more than seven thousand atoms.",
+"t0": 165.057,
+"t1": 175.799
+},
+{
+"i": 26,
+"scene": "end",
+"text": "So if a friend asks about the cat, tell them this.",
+"t0": 176.799,
+"t1": 179.529
+},
+{
+"i": 27,
+"scene": "end",
+"text": "Small things can be both, as long as nothing around them can tell the difference.",
+"t0": 179.929,
+"t1": 184.251
+},
+{
+"i": 28,
+"scene": "end",
+"text": "And around a cat, everything can tell.",
+"t0": 184.851,
+"t1": 187.032
+}
+]
+}

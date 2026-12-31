@@ -1,0 +1,291 @@
+1
+00:00:01,200 --> 00:00:02,846
+This is an ordinary apple.
+
+2
+00:00:03,296 --> 00:00:05,983
+Now imagine a dial that turns down just one
+
+3
+00:00:05,983 --> 00:00:09,983
+thing: something that empty space does to the apple's electrons.
+
+4
+00:00:10,483 --> 00:00:14,341
+At half strength, every atom in the apple becomes twice as wide.
+
+5
+00:00:14,341 --> 00:00:17,475
+They're the same atoms, with nearly the same weight.
+
+6
+00:00:17,475 --> 00:00:18,198
+Just bigger.
+
+7
+00:00:18,698 --> 00:00:20,714
+Near zero, the atoms let go.
+
+8
+00:00:20,714 --> 00:00:21,362
+No apple.
+
+9
+00:00:21,362 --> 00:00:21,866
+No you.
+
+10
+00:00:22,767 --> 00:00:25,205
+What you just turned down is called the Higgs field.
+
+11
+00:00:28,205 --> 00:00:31,279
+A field is something that has a value at every point.
+
+12
+00:00:31,279 --> 00:00:32,380
+Temperature is one.
+
+13
+00:00:32,380 --> 00:00:36,498
+There's a number here, a number there, a number everywhere in the room.
+
+14
+00:00:37,098 --> 00:00:39,685
+Most fields, like the magnetic field, can
+
+15
+00:00:39,685 --> 00:00:42,397
+settle down to zero when nothing is around.
+
+16
+00:00:42,397 --> 00:00:44,858
+The Higgs field settles somewhere else.
+
+17
+00:00:44,858 --> 00:00:47,129
+Even in perfectly empty space, it is
+
+18
+00:00:47,129 --> 00:00:49,968
+switched on, at the same strength everywhere.
+
+19
+00:00:50,468 --> 00:00:50,710
+Why?
+
+20
+00:00:50,710 --> 00:00:54,038
+Because for this field, zero is like the top of a hill.
+
+21
+00:00:54,038 --> 00:00:57,125
+Just after the Big Bang, it rolled off, everywhere,
+
+22
+00:00:57,125 --> 00:00:59,727
+and it has stayed in the valley ever since.
+
+23
+00:01:00,527 --> 00:01:02,680
+So what does it do to an electron?
+
+24
+00:01:02,680 --> 00:01:05,403
+Well, an electron isn't really a tiny ball.
+
+25
+00:01:05,403 --> 00:01:07,746
+It's a ripple, in a field of its own.
+
+26
+00:01:08,346 --> 00:01:12,166
+Picture that field as a line of beads, joined by elastic.
+
+27
+00:01:12,166 --> 00:01:14,177
+Pluck it, and the ripple runs.
+
+28
+00:01:14,177 --> 00:01:18,199
+It always runs, always at one top speed: the speed of light.
+
+29
+00:01:18,199 --> 00:01:19,539
+It cannot sit still.
+
+30
+00:01:20,239 --> 00:01:22,017
+Now switch on the Higgs field.
+
+31
+00:01:22,017 --> 00:01:26,582
+In our picture, it ties every bead to its resting place with a little spring.
+
+32
+00:01:27,082 --> 00:01:27,946
+Pluck it again.
+
+33
+00:01:27,946 --> 00:01:30,770
+Now the ripple can stay in one place, and quiver.
+
+34
+00:01:31,470 --> 00:01:32,745
+That quiver is mass.
+
+35
+00:01:32,745 --> 00:01:36,122
+The ripple holds energy even when it's going nowhere.
+
+36
+00:01:36,122 --> 00:01:38,863
+And energy at rest is exactly what mass is.
+
+37
+00:01:39,563 --> 00:01:42,895
+Stiffer springs mean a faster quiver, and more mass.
+
+38
+00:01:42,895 --> 00:01:45,907
+The electron feels the Higgs field only weakly.
+
+39
+00:01:45,907 --> 00:01:49,752
+Its heavy cousin, the muon, feels it two hundred times more.
+
+40
+00:01:49,752 --> 00:01:51,867
+And light doesn't feel it at all.
+
+41
+00:01:51,867 --> 00:01:53,405
+So light can never rest.
+
+42
+00:01:54,305 --> 00:01:56,808
+Maybe you've heard that the Higgs field is
+
+43
+00:01:56,808 --> 00:02:00,264
+like molasses, dragging on particles as they push through.
+
+44
+00:02:00,264 --> 00:02:03,065
+But molasses slows things down until they stop.
+
+45
+00:02:03,565 --> 00:02:06,538
+An electron in empty space never slows down.
+
+46
+00:02:06,538 --> 00:02:11,133
+Once our ripple is moving, it glides on, at the same speed, forever.
+
+47
+00:02:11,733 --> 00:02:13,811
+The field doesn't resist motion.
+
+48
+00:02:13,811 --> 00:02:15,825
+Mass resists changes in motion.
+
+49
+00:02:15,825 --> 00:02:18,227
+Give both of these the same push, and
+
+50
+00:02:18,227 --> 00:02:21,085
+the one with stiffer springs ends up slower.
+
+51
+00:02:21,986 --> 00:02:24,547
+How do we know the field is really there?
+
+52
+00:02:24,547 --> 00:02:26,984
+Hit it hard enough, and it should ring.
+
+53
+00:02:26,984 --> 00:02:29,358
+In 2012, at the Large Hadron Collider,
+
+54
+00:02:29,358 --> 00:02:32,981
+physicists smashed protons together and caught it ringing.
+
+55
+00:02:32,981 --> 00:02:34,793
+That ring is the Higgs boson.
+
+56
+00:02:35,493 --> 00:02:37,017
+Then came the real test.
+
+57
+00:02:37,017 --> 00:02:40,446
+If this field gives particles their mass, then heavier
+
+58
+00:02:40,446 --> 00:02:44,257
+particles should feel it more strongly, in exact proportion.
+
+59
+00:02:44,257 --> 00:02:47,813
+So far, every one we can measure sits right on the line.
+
+60
+00:02:48,313 --> 00:02:51,485
+The electron's own link is still too faint to measure.
+
+61
+00:02:51,485 --> 00:02:55,596
+And nobody knows why each particle feels the field as much as it does.
+
+62
+00:02:56,596 --> 00:02:57,755
+One last surprise.
+
+63
+00:02:57,755 --> 00:03:00,072
+This apple weighs two hundred grams.
+
+64
+00:03:00,072 --> 00:03:03,548
+Add up the masses of all its electrons and quarks, the
+
+65
+00:03:03,548 --> 00:03:07,153
+smallest pieces we know of, and you get about two grams.
+
+66
+00:03:08,112 --> 00:03:10,468
+Almost all the rest is energy: quarks
+
+67
+00:03:10,468 --> 00:03:13,524
+and gluons, trapped inside protons and neutrons.
+
+68
+00:03:13,524 --> 00:03:17,153
+Most of that would be there even without the Higgs field.
+
+69
+00:03:17,853 --> 00:03:20,677
+So the Higgs field is not what makes you heavy.
+
+70
+00:03:20,677 --> 00:03:22,961
+It's what gives the electron its mass.
+
+71
+00:03:22,961 --> 00:03:26,086
+And the electron's mass sets the size of every atom.
+
+72
+00:03:26,786 --> 00:03:28,455
+It doesn't hold things back.
+
+73
+00:03:28,455 --> 00:03:33,163
+It lets an electron settle down, and become part of an atom, an apple, and you.

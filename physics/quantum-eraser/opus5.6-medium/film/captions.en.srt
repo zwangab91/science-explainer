@@ -1,0 +1,248 @@
+1
+00:00:04,600 --> 00:00:09,063
+These dots are particles of light. Each one hit this screen, and left its mark.
+
+2
+00:00:09,563 --> 00:00:11,217
+No pattern. Just a blur.
+
+3
+00:00:12,217 --> 00:00:16,981
+A few billionths of a second later, somewhere else in the room, each one's twin is measured.
+
+4
+00:00:17,581 --> 00:00:20,882
+Use the twins' results to pick out some of the dots, and look.
+
+5
+00:00:23,082 --> 00:00:25,376
+Stripes. In dots that had already landed.
+
+6
+00:00:26,176 --> 00:00:29,159
+So did the future just reach back, and change the past?
+
+7
+00:00:30,659 --> 00:00:35,982
+Start with the stripes. Send light through two narrow slits, one particle at a time.
+
+8
+00:00:35,982 --> 00:00:37,313
+One photon at a time.
+
+9
+00:00:38,113 --> 00:00:40,343
+Each photon lands as a single dot.
+
+10
+00:00:40,343 --> 00:00:46,246
+But together, the dots build stripes, because each photon's two possible routes interfere.
+
+11
+00:00:47,246 --> 00:00:51,731
+Now record which slit it used. Any trace will do. And the stripes are gone.
+
+12
+00:00:51,731 --> 00:00:53,047
+All you get is a blur.
+
+13
+00:00:54,047 --> 00:00:56,576
+So physicists asked a mischievous question.
+
+14
+00:00:56,576 --> 00:00:59,400
+What if you make that record, and then erase it?
+
+15
+00:01:00,600 --> 00:01:03,826
+In the year 2000, a team in Maryland published this.
+
+16
+00:01:04,526 --> 00:01:09,968
+Behind the slits sits a crystal. Now and then, it turns one photon into two. Twins.
+
+17
+00:01:10,968 --> 00:01:14,993
+The first twin goes straight to the screen. The second takes a longer road.
+
+18
+00:01:15,993 --> 00:01:20,038
+And that second twin is the record. Its route is tied to the slit.
+
+19
+00:01:20,038 --> 00:01:22,490
+This route for left. That one for right.
+
+20
+00:01:23,390 --> 00:01:27,078
+So on the screen, no stripes. Even if nobody ever checks.
+
+21
+00:01:28,178 --> 00:01:30,650
+Now the second twin reaches a half mirror.
+
+22
+00:01:30,650 --> 00:01:35,242
+Half the time it bounces off, half the time it goes through. It's pure chance.
+
+23
+00:01:35,942 --> 00:01:40,578
+If it bounces off, it ends in one of these two detectors. One means left.
+
+24
+00:01:40,578 --> 00:01:43,246
+The other means right. The record is read.
+
+25
+00:01:44,146 --> 00:01:48,541
+If it goes through, both routes meet at one last half mirror, and get mixed.
+
+26
+00:01:48,541 --> 00:01:52,416
+Now a click could have come from either slit. The record is erased.
+
+27
+00:01:53,316 --> 00:01:56,726
+And all of this happens after its twin has already hit the screen.
+
+28
+00:01:58,026 --> 00:02:00,105
+So run it. The dots land first.
+
+29
+00:02:00,105 --> 00:02:04,128
+Then the second twins report in, and every dot gets a label.
+
+30
+00:02:05,528 --> 00:02:08,234
+Take the dots whose twins said left. A blur.
+
+31
+00:02:09,134 --> 00:02:10,252
+Right. A blur.
+
+32
+00:02:11,152 --> 00:02:13,171
+Now the ones whose twins were erased.
+
+33
+00:02:14,771 --> 00:02:18,868
+Stripes. As if each dot had known what was about to happen to its twin.
+
+34
+00:02:20,268 --> 00:02:25,067
+But here's the part that often gets left out. That last mirror has two exits.
+
+35
+00:02:25,067 --> 00:02:28,121
+So there are two erased detectors, and two piles.
+
+36
+00:02:29,121 --> 00:02:32,245
+The other pile has stripes too. But they're shifted.
+
+37
+00:02:32,245 --> 00:02:35,429
+Its bright bands sit exactly in the first one's gaps.
+
+38
+00:02:36,429 --> 00:02:38,900
+Put the two together, and they fill each other in.
+
+39
+00:02:41,100 --> 00:02:44,771
+Back to the blur. So the stripes never came back to the screen.
+
+40
+00:02:44,771 --> 00:02:47,975
+The twins only told us which dots to put in which pile.
+
+41
+00:02:49,275 --> 00:02:54,048
+You might say, fine. Then erase every twin. Now do stripes show up on the screen?
+
+42
+00:02:55,048 --> 00:02:59,177
+No. Erase all of them, or none of them. The screen shows the same blur.
+
+43
+00:03:00,177 --> 00:03:02,981
+And nobody can choose which exit a twin takes.
+
+44
+00:03:02,981 --> 00:03:06,152
+So you can't use this to send a message to the past.
+
+45
+00:03:06,152 --> 00:03:09,505
+The stripes only appear once you compare the two lists.
+
+46
+00:03:10,705 --> 00:03:13,418
+In fact, you can tell the whole story forwards.
+
+47
+00:03:13,418 --> 00:03:18,036
+Say a dot lands here, where the first pattern is bright, and the second is dark.
+
+48
+00:03:18,836 --> 00:03:23,362
+From then on, if its twin gets erased, it will leave by the first exit.
+
+49
+00:03:23,362 --> 00:03:28,398
+Land here instead, and it will leave by the second. In between, it's a toss up.
+
+50
+00:03:29,398 --> 00:03:31,937
+Told this way, nothing has to run backwards.
+
+51
+00:03:33,337 --> 00:03:39,550
+Then physicists stretched the idea across the sea, between two of the Canary Islands.
+
+52
+00:03:39,550 --> 00:03:44,885
+One photon stayed on La Palma. Its twin flew 144 kilometers, to Tenerife.
+
+53
+00:03:45,785 --> 00:03:54,034
+Whether to erase was picked at random, after the first photon had been measured, and too far away for even light to carry the news in time.
+
+54
+00:03:54,934 --> 00:03:56,491
+The results still matched.
+
+55
+00:03:56,491 --> 00:04:00,263
+And at that distance, which came first isn't even a fixed fact.
+
+56
+00:04:00,263 --> 00:04:04,934
+Fly past at nearly the speed of light, and the second twin was measured first.
+
+57
+00:04:06,234 --> 00:04:09,289
+So what's strange here isn't time. It's the link.
+
+58
+00:04:09,289 --> 00:04:15,525
+Two photons that share one quantum state, so their results fit together, however far apart they are.
+
+59
+00:04:16,725 --> 00:04:20,478
+So, if a friend asks. The eraser doesn't change a single dot.
+
+60
+00:04:20,478 --> 00:04:22,324
+It tells you how to sort them.
+
+61
+00:04:23,324 --> 00:04:25,975
+Some piles are just a blur. Some have stripes.
+
+62
+00:04:26,975 --> 00:04:29,197
+And the past stays exactly where it landed.
+

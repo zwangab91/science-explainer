@@ -1,0 +1,243 @@
+{
+"dur": 262.9504166666667,
+"lines": [
+{
+"i": 0,
+"scene": "hook",
+"text": "Here are sixty-four locked boxes. One of them holds a prize, and you have no clues.",
+"t0": 0.9,
+"t1": 6.085
+},
+{
+"i": 1,
+"scene": "hook",
+"text": "Try them one by one, and it will take you about thirty-two tries, on average.",
+"t0": 6.435,
+"t1": 10.87
+},
+{
+"i": 2,
+"scene": "hook",
+"text": "A quantum computer needs six.",
+"t0": 11.57,
+"t1": 13.328
+},
+{
+"i": 3,
+"scene": "myth",
+"text": "You may have heard how it does this. It tries every answer at once.",
+"t0": 17.528,
+"t1": 21.141
+},
+{
+"i": 4,
+"scene": "myth",
+"text": "That isn't quite true. And what it really does is much stranger.",
+"t0": 21.841,
+"t1": 25.226
+},
+{
+"i": 5,
+"scene": "bits",
+"text": "An ordinary computer runs on bits. Each one is a zero or a one. Six bits can point to any of these boxes, but only to one at a time.",
+"t0": 26.126,
+"t1": 35.452
+},
+{
+"i": 6,
+"scene": "qubits",
+"text": "A quantum bit, or qubit, can be in a blend of zero and one. So six qubits can hold a blend of all sixty-four boxes.",
+"t0": 35.952,
+"t1": 43.711
+},
+{
+"i": 7,
+"scene": "look",
+"text": "So in a way, every box is in there. But here's the catch. The moment you look, you get just one box, picked at random.",
+"t0": 44.311,
+"t1": 51.328
+},
+{
+"i": 8,
+"scene": "look",
+"text": "That's no better than guessing. If this were the whole story, a quantum computer would be useless.",
+"t0": 52.228,
+"t1": 57.47
+},
+{
+"i": 9,
+"scene": "coin",
+"text": "The secret is something ordinary chance can never do. Flip some coins. About half land heads. Flip them all again, and it's still about half.",
+"t0": 58.47,
+"t1": 67.054
+},
+{
+"i": 10,
+"scene": "qcoin",
+"text": "Now flip some quantum coins. Look at them now, and about half would be heads. But don't look. Just flip them a second time.",
+"t0": 67.754,
+"t1": 74.952
+},
+{
+"i": 11,
+"scene": "qcoin",
+"text": "All heads. Every single time.",
+"t0": 75.852,
+"t1": 77.731
+},
+{
+"i": 12,
+"scene": "paths",
+"text": "Here is why. Inside a quantum computer, every possibility behaves like a wave. And there are two ways to end up at tails. One wave arrives upside down. So the two cancel, and tails never happens.",
+"t0": 79.031,
+"t1": 92.037
+},
+{
+"i": 13,
+"scene": "paths",
+"text": "The two waves that lead to heads arrive in step. So they add.",
+"t0": 92.737,
+"t1": 96.156
+},
+{
+"i": 14,
+"scene": "paths",
+"text": "That is the whole game. Make the wrong answers cancel, and the right answer add.",
+"t0": 96.956,
+"t1": 101.543
+},
+{
+"i": 15,
+"scene": "grover",
+"text": "So, back to our boxes. Give each one a wave of the same height. The taller the wave, the more likely you are to find that box when you look.",
+"t0": 102.643,
+"t1": 111.047
+},
+{
+"i": 16,
+"scene": "grover",
+"text": "The computer doesn't know where the prize is. But it can check. It runs one check on the whole blend, and the wave of the right box turns upside down.",
+"t0": 111.547,
+"t1": 120.431
+},
+{
+"i": 17,
+"scene": "grover",
+"text": "On its own, that tells you nothing. An upside-down wave is just as tall, so it's just as likely.",
+"t0": 121.031,
+"t1": 126.816
+},
+{
+"i": 18,
+"scene": "grover",
+"text": "But now, let all the waves mix. For the wrong boxes, they partly cancel. For the right box, they add up. It's almost three times taller.",
+"t0": 127.416,
+"t1": 135.889
+},
+{
+"i": 19,
+"scene": "rounds",
+"text": "Then do it again. Check, and mix. Check, and mix.",
+"t0": 136.589,
+"t1": 139.656
+},
+{
+"i": 20,
+"scene": "rounds",
+"text": "After six rounds, look. More than ninety-nine times out of a hundred, there is your prize.",
+"t0": 143.256,
+"t1": 148.22
+},
+{
+"i": 21,
+"scene": "over",
+"text": "And if you keep going? It gets worse. The waves begin to cancel the right answer, too. After twelve rounds, the prize is in the one box you will almost never find.",
+"t0": 149.22,
+"t1": 159.161
+},
+{
+"i": 22,
+"scene": "over",
+"text": "A machine that simply tried everything would never do that.",
+"t0": 159.861,
+"t1": 162.944
+},
+{
+"i": 23,
+"scene": "million",
+"text": "And with a million boxes, one by one would take about half a million tries. This takes fewer than eight hundred.",
+"t0": 163.844,
+"t1": 170.259
+},
+{
+"i": 24,
+"scene": "rhythm",
+"text": "But it isn't a faster computer for everything. It only helps when we know how to make the wrong answers cancel, and that works for just a few kinds of problem.",
+"t0": 171.259,
+"t1": 180.127
+},
+{
+"i": 25,
+"scene": "rhythm",
+"text": "The most famous is splitting a big number into the two numbers that were multiplied to make it. Hidden inside that problem is a repeating rhythm.",
+"t0": 180.727,
+"t1": 189.214
+},
+{
+"i": 26,
+"scene": "rhythm",
+"text": "Waves that don't fit the rhythm cancel. Waves that fit pile up into sharp spikes. And the rhythm gives the answer away.",
+"t0": 189.714,
+"t1": 196.931
+},
+{
+"i": 27,
+"scene": "lock",
+"text": "Much of the internet's security relies on that problem being hard. So a big enough quantum computer could break it. That's why new codes are already being rolled out.",
+"t0": 197.731,
+"t1": 206.921
+},
+{
+"i": 28,
+"scene": "fridge",
+"text": "So where is this machine? In many of them, it's down here, on a chip kept colder than outer space. A little heat, or a stray signal, is enough to ruin the waves.",
+"t0": 207.821,
+"t1": 217.812
+},
+{
+"i": 29,
+"scene": "errors",
+"text": "And that's the hard part. Today, a good qubit slips about once in a thousand steps. Breaking those codes would take billions of steps.",
+"t0": 218.512,
+"t1": 226.55
+},
+{
+"i": 30,
+"scene": "errors",
+"text": "The fix is teamwork: many qubits guarding a single piece of information. In 2024, Google showed that each time the team grew, the errors fell by about half.",
+"t0": 227.05,
+"t1": 237.919
+},
+{
+"i": 31,
+"scene": "errors",
+"text": "It's a real step. But today's machines are still far too small to break those codes.",
+"t0": 238.419,
+"t1": 243.399
+},
+{
+"i": 32,
+"scene": "end",
+"text": "So here is how to explain it to a friend. A quantum computer doesn't try every answer and pick the best one.",
+"t0": 244.499,
+"t1": 251.025
+},
+{
+"i": 33,
+"scene": "end",
+"text": "It turns the possible answers into waves, and makes the wrong ones cancel, until the right one is almost all that's left.",
+"t0": 251.525,
+"t1": 258.35
+}
+]
+}

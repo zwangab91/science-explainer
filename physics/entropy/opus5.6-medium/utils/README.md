@@ -1,0 +1,2 @@
+Build order: egg/sim (g++ -O3 -fopenmp; run with SEED=23 DR=1500 MU=2 ./sim -215 20 16 .32 5e-5 .1 fin.bin), egg/mesh.py, egg/scene.py 'range(153)' 1440 12 clip, gas/gas.py, universe/sim.py nbody, tts.py, universe/ren.py, pair.py, export.py 74, audio.py, web/render.mjs (via go.sh), fin.sh.
+Paths assume /root/w/{egg,gas,cos,film}. egg/wood.jpg comes from general-relativity/source/web/tex. audio.py reuses synth voices from general-relativity/source/audio.py.

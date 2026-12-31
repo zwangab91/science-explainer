@@ -1,0 +1,222 @@
+{
+"h1": [
+1.2,
+5.048,
+"Every force you know plays by one rule. Move away, and it fades."
+],
+"h2": [
+5.548,
+8.706,
+"Two magnets. Two planets. Distance sets you free."
+],
+"h3": [
+9.606,
+13.755,
+"But inside every atom of your body, there is a force that breaks the rule."
+],
+"h4": [
+14.255,
+20.171,
+"Pull its prisoners apart, and its grip levels off at the weight of eighteen tonnes. It doesn't fade."
+],
+"h4b": [
+20.771,
+23.884,
+"Yet up close, that same force seems to loosen its hold."
+],
+"h5": [
+24.484,
+28.442,
+"So how can the strongest force in nature look weaker, the closer you get?"
+],
+"z1": [
+31.442,
+38.088,
+"Let's zoom in. Past a living cell. Past a single atom. Past its nucleus. Down to one proton."
+],
+"z2": [
+38.588,
+41.667,
+"And inside it are the prisoners. They're called quarks."
+],
+"z3": [
+42.467,
+49.358,
+"In the late nineteen sixties, physicists at Stanford fired electrons into protons, to see what was in there."
+],
+"z4": [
+49.758,
+60.413,
+"Some electrons bounced off hard. They had hit something tiny. And here was the strange part: when struck, those tiny things moved almost as if nothing was holding them."
+],
+"z5": [
+61.013,
+63.659,
+"And yet, nobody had ever seen one on its own."
+],
+"z6": [
+64.159,
+66.1,
+"Free, and trapped. Both at once."
+],
+"e1": [
+67.2,
+70.594,
+"To see how, start with something simpler. One electron."
+],
+"e2": [
+71.094,
+80.328,
+"The space around it isn't quite empty. Physicists picture a mist of tiny pairs, flickering in and out. One side plus, one side minus."
+],
+"e3": [
+80.728,
+85.619,
+"The electron is negative, so the plus sides lean in, and the minus sides lean out."
+],
+"e4": [
+86.019,
+89.272,
+"That wraps it in a cloak, which hides a little of its charge."
+],
+"e5": [
+89.872,
+96.037,
+"From far away, you see the cloaked version. Step inside the cloak, and the charge looks slightly stronger."
+],
+"e7": [
+96.537,
+103.27,
+"It's a small effect. A thousandth of a proton's width away, it's about six percent. But it has been measured."
+],
+"e6": [
+103.87,
+106.528,
+"So for electricity: closer means stronger."
+],
+"g1": [
+107.628,
+116.944,
+"Now swap the electron for a quark. Quarks carry a different kind of charge. Physicists call it color, though it has nothing to do with the colors you see."
+],
+"g2": [
+117.544,
+125.061,
+"Electric forces are carried by light. And light has no charge of its own. Two beams cross, and almost nothing happens."
+],
+"g3": [
+125.561,
+131.62,
+"The strong force is carried by gluons. And gluons do have color charge. They act on each other."
+],
+"g4": [
+132.12,
+134.086,
+"That one difference flips the result."
+],
+"g5": [
+134.986,
+141.465,
+"Around a quark, the gluons don't hide the charge. They build a cloud that carries charge too, and adds to it."
+],
+"g6": [
+141.965,
+146.356,
+"From far away, you feel the quark, plus its cloud. Together, they're strong."
+],
+"g7": [
+146.756,
+152.337,
+"But move closer, and more of that cloud is left behind you. Only what's still inside counts."
+],
+"g8": [
+152.837,
+155.749,
+"Get close enough, and what's left is surprisingly weak."
+],
+"p1": [
+156.949,
+168.148,
+"So bring a quark very close to its opposite, an antiquark. Does the pull between them vanish? No. But it grows far less than it should, because the charge behind it is shrinking."
+],
+"p1b": [
+168.548,
+173.696,
+"And at such tiny distances, quarks carry so much energy that the pull barely matters."
+],
+"p2": [
+174.296,
+179.19,
+"That's asymptotic freedom. The closer they get, the closer they come to being free."
+],
+"p3": [
+180.49,
+181.892,
+"Now, pull them apart."
+],
+"p4": [
+182.492,
+192.191,
+"An ordinary force would quickly fade. But here, the gluons gather into a cord, and the pull stops falling. It levels off, at around eighteen tonnes."
+],
+"p5": [
+192.691,
+198.576,
+"Keep stretching. Before you even reach the width of one proton, you've poured in so much energy that"
+],
+"p6": [
+198.876,
+199.735,
+"it snaps."
+],
+"p7": [
+200.635,
+208.672,
+"But look at the broken ends. That energy just made a new quark, and a new antiquark. You wanted one quark alone. You got two pairs."
+],
+"n1": [
+209.872,
+217.544,
+"In nineteen seventy three, David Gross and Frank Wilczek, and separately David Politzer, found this hiding in the equations."
+],
+"n2": [
+217.944,
+226.623,
+"And experiments agree. Hit harder, look closer, and the strength drops, by more than half across these measurements, right along the predicted curve."
+],
+"n3": [
+227.023,
+230.291,
+"In two thousand and four, it won them the Nobel Prize."
+],
+"c1": [
+231.391,
+232.994,
+"So here's how to tell a friend."
+],
+"c2": [
+233.394,
+238.959,
+"An electron wears a cloak that hides a little of its charge. Get close, and it looks stronger."
+],
+"c3": [
+239.359,
+246.075,
+"A quark wears a cloud that adds to its charge. Get close, and you leave the cloud behind, so it looks weaker."
+],
+"c4": [
+246.675,
+252.295,
+"Up close, the strongest force in nature loosens its hold. Pull away, and it never lets go."
+],
+"c5": [
+253.095,
+259.381,
+"Right now, every proton in your body is holding its quarks this way. Free to move. Never free to leave."
+],
+"END": [
+262.981125,
+262.981125,
+""
+]
+}

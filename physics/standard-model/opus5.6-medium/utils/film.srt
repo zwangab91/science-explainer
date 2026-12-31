@@ -1,0 +1,363 @@
+1
+00:00:01,600 --> 00:00:02,597
+Look at this apple.
+
+2
+00:00:03,017 --> 00:00:06,627
+Its skin, its seeds, the table under it, and the hand that will
+
+3
+00:00:06,627 --> 00:00:10,067
+pick it up, are all built from just three kinds of particle.
+
+4
+00:00:10,767 --> 00:00:12,601
+But nature has seventeen in all.
+
+5
+00:00:12,941 --> 00:00:14,701
+So what are the other fourteen for?
+
+6
+00:00:18,901 --> 00:00:21,286
+Let's fill this case, one piece at a time.
+
+7
+00:00:21,626 --> 00:00:23,614
+Start with the apple, and look closer.
+
+8
+00:00:23,954 --> 00:00:24,805
+And closer.
+
+9
+00:00:25,145 --> 00:00:27,069
+All the way down to a single atom.
+
+10
+00:00:28,669 --> 00:00:31,272
+Around the outside is a cloud of electrons.
+
+11
+00:00:31,612 --> 00:00:32,865
+That's our first piece.
+
+12
+00:00:33,205 --> 00:00:35,863
+And in the middle, tiny and heavy, is the nucleus.
+
+13
+00:00:36,203 --> 00:00:38,321
+In there, we find two kinds of quark.
+
+14
+00:00:38,661 --> 00:00:40,162
+Up quarks, and down quarks.
+
+15
+00:00:40,962 --> 00:00:42,869
+Two ups and a down make a proton.
+
+16
+00:00:43,209 --> 00:00:45,268
+Two downs and an up make a neutron.
+
+17
+00:00:45,608 --> 00:00:48,857
+Pack those together, add electrons, and you have an atom.
+
+18
+00:00:49,857 --> 00:00:52,254
+Change the numbers, and you change the atom.
+
+19
+00:00:52,593 --> 00:00:53,229
+Carbon.
+
+20
+00:00:53,569 --> 00:00:54,191
+Iron.
+
+21
+00:00:54,531 --> 00:00:55,167
+Gold.
+
+22
+00:00:55,507 --> 00:00:57,128
+Apples, oceans, people.
+
+23
+00:00:57,468 --> 00:00:59,334
+Three pieces, in different amounts.
+
+24
+00:01:00,534 --> 00:01:02,459
+But something has to hold them together.
+
+25
+00:01:02,799 --> 00:01:06,875
+Quarks are bound by the gluon, carrier of the strongest force we know.
+
+26
+00:01:07,215 --> 00:01:09,987
+And electrons are held by the electric force.
+
+27
+00:01:10,327 --> 00:01:11,925
+Its carrier is an old friend.
+
+28
+00:01:12,265 --> 00:01:13,120
+The photon.
+
+29
+00:01:13,460 --> 00:01:14,439
+Light itself.
+
+30
+00:01:15,539 --> 00:01:16,404
+Now look up.
+
+31
+00:01:16,744 --> 00:01:20,784
+The Sun shines by pressing protons together to build bigger nuclei.
+
+32
+00:01:21,124 --> 00:01:22,996
+But two protons alone won't stick.
+
+33
+00:01:23,336 --> 00:01:25,393
+One of them has to become a neutron.
+
+34
+00:01:25,733 --> 00:01:27,778
+An up quark has to turn into a down.
+
+35
+00:01:28,478 --> 00:01:30,027
+Only one force can do that.
+
+36
+00:01:30,367 --> 00:01:32,788
+The weak force, and its carrier, the W.
+
+37
+00:01:33,128 --> 00:01:36,322
+For an instant, a W appears, and the up is a down.
+
+38
+00:01:36,662 --> 00:01:41,065
+Out fly an anti-electron, and a ghost of a particle called the neutrino.
+
+39
+00:01:42,065 --> 00:01:47,184
+The W has a partner, the Z, which lets even ghosts give other particles a nudge.
+
+40
+00:01:47,524 --> 00:01:50,107
+And without that one rare swap, the Sun would
+
+41
+00:01:50,107 --> 00:01:52,404
+not shine, and no apple would ever grow.
+
+42
+00:01:53,704 --> 00:01:54,601
+Eight pieces.
+
+43
+00:01:54,941 --> 00:01:56,370
+And every one has a job.
+
+44
+00:01:58,370 --> 00:01:59,940
+The story could have ended there.
+
+45
+00:02:00,280 --> 00:02:02,584
+But in nineteen thirty-six, in the rain
+
+46
+00:02:02,584 --> 00:02:05,360
+of particles from space, physicists found this.
+
+47
+00:02:05,701 --> 00:02:06,432
+The muon.
+
+48
+00:02:06,772 --> 00:02:09,329
+It behaves just like an electron, except that
+
+49
+00:02:09,329 --> 00:02:11,716
+it is two hundred and seven times heavier.
+
+50
+00:02:12,216 --> 00:02:15,175
+One flies straight through this apple about every second.
+
+51
+00:02:15,515 --> 00:02:18,941
+When the physicist Isidor Rabi heard, he's said to have asked.
+
+52
+00:02:19,281 --> 00:02:20,248
+Who ordered that?
+
+53
+00:02:21,248 --> 00:02:22,325
+And it didn't stop.
+
+54
+00:02:22,665 --> 00:02:24,847
+Nature had copied the whole set of four.
+
+55
+00:02:25,187 --> 00:02:26,703
+And then, copied it again.
+
+56
+00:02:29,103 --> 00:02:32,030
+The top quark weighs almost as much as a whole atom
+
+57
+00:02:32,030 --> 00:02:35,244
+of gold, yet it is smaller than anything we can measure.
+
+58
+00:02:35,584 --> 00:02:39,283
+But the heavy copies fall apart almost at once, into light ones.
+
+59
+00:02:39,623 --> 00:02:41,219
+That's why there are none in your apple.
+
+60
+00:02:41,559 --> 00:02:42,620
+Why three sets?
+
+61
+00:02:42,960 --> 00:02:43,996
+Nobody knows.
+
+62
+00:02:45,096 --> 00:02:46,176
+One place left.
+
+63
+00:02:46,516 --> 00:02:47,260
+The Higgs.
+
+64
+00:02:47,600 --> 00:02:50,160
+It's a ripple in a field that fills all of space.
+
+65
+00:02:50,500 --> 00:02:52,634
+Particles that feel this field have mass.
+
+66
+00:02:52,974 --> 00:02:54,992
+Light doesn't feel it, so it has none.
+
+67
+00:02:55,992 --> 00:02:58,911
+Switch the field off, and electrons would weigh nothing.
+
+68
+00:02:59,251 --> 00:03:00,755
+No nucleus could hold them.
+
+69
+00:03:01,095 --> 00:03:02,650
+Every atom would come apart.
+
+70
+00:03:04,250 --> 00:03:07,303
+Physicists predicted this piece in nineteen sixty-four.
+
+71
+00:03:07,643 --> 00:03:09,286
+They found it in twenty twelve.
+
+72
+00:03:11,486 --> 00:03:12,371
+Seventeen.
+
+73
+00:03:12,711 --> 00:03:15,925
+This is the Standard Model, and it is astonishingly good.
+
+74
+00:03:16,265 --> 00:03:18,411
+Every electron is a tiny magnet.
+
+75
+00:03:18,751 --> 00:03:21,089
+Here is how strong the theory says it should be.
+
+76
+00:03:21,429 --> 00:03:22,867
+And here is what we measure.
+
+77
+00:03:25,267 --> 00:03:28,468
+That's like predicting the distance around the Earth, and being
+
+78
+00:03:28,468 --> 00:03:30,348
+off by less than the width of a hair.
+
+79
+00:03:31,848 --> 00:03:33,595
+But now, let go of the apple.
+
+80
+00:03:35,495 --> 00:03:36,205
+Gravity.
+
+81
+00:03:36,545 --> 00:03:38,368
+There is no piece for that in the case.
+
+82
+00:03:38,708 --> 00:03:41,630
+And galaxies spin as if five sixths of all matter
+
+83
+00:03:41,630 --> 00:03:44,673
+is something dark, that is none of these seventeen.
+
+84
+00:03:45,273 --> 00:03:46,329
+The case is full.
+
+85
+00:03:46,669 --> 00:03:48,251
+But the collection isn't finished.
+
+86
+00:03:50,151 --> 00:03:51,909
+So, what is everything made of?
+
+87
+00:03:52,249 --> 00:03:54,629
+Three pieces build everything you can touch.
+
+88
+00:03:54,969 --> 00:03:58,467
+Four carry the forces that hold it together, and light the Sun.
+
+89
+00:03:58,807 --> 00:04:02,043
+One comes from the field that gives particles their mass.
+
+90
+00:04:02,383 --> 00:04:03,174
+And the rest?
+
+91
+00:04:03,514 --> 00:04:06,308
+One ghost, and eight copies that nobody ordered.

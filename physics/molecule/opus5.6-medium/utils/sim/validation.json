@@ -1,0 +1,14 @@
+{
+ "liquid mean speed m/s": 651.5088,
+ "density g/cm3": 0.9503,
+ "g(r) first peak nm": 0.2775,
+ "peak height": 2.7448,
+ "H-bonds per molecule": 3.2923,
+ "H-bond unbroken lifetime ps (1/e, 40 fs sampling)": 0.41,
+ "bonded pair still together after 1 ps": 0.4746,
+ "diffusion 1e-9 m2/s (lateral)": 8.5768,
+ "ice bulk rms vibration nm": 0.0468,
+ "ice O-O nearest four nm": 0.2802,
+ "ice neighbour angle deg": 108.9595,
+ "gas water mean speed m/s": 583.073
+}

@@ -1,0 +1,10 @@
+import {crash,CR,pendulum,xi,LW,field,trace,WV,CW} from './phys.js';
+const D=(f,x,h)=>(f(x+h)-f(x-h))/2/h,D2=(f,x,h)=>(f(x+h)-2*f(x)+f(x-h))/h/h;const say=(n,e,tol)=>console.log(e<tol?'PASS':'FAIL',n,e.toExponential(1));
+{const V=t=>{const a=crash(t-.01),b=crash(t+.01);return[(b.A[0]-a.A[0])/.02,(b.A[1]-a.A[1])/.02,(b.B[0]-a.B[0])/.02,(b.B[1]-a.B[1])/.02]};const u=V(-1),v=V(1),K=w=>w.reduce((s,x)=>s+x*x,0);say('collision energy',Math.abs(K(u)-K(v)),1e-9);say('collision momentum',Math.hypot(u[0]+u[2]-v[0]-v[2],u[1]+u[3]-v[1]-v[3]),1e-9);const c=crash(0);say('touching at impact',Math.abs(Math.hypot(c.A[0]-c.B[0],c.A[1]-c.B[1])-2*CR.r),1e-9);
+ let mn=9;for(let t=-1.5;t<2;t+=.001){const c=crash(t);mn=Math.min(mn,Math.hypot(c.A[0]-c.B[0],c.A[1]-c.B[1]))}say('no overlap',Math.max(0,2*CR.r-mn),1e-6)}
+{let e=0;for(let t=0;t<23;t+=.03){const p=pendulum(t);e=Math.max(e,Math.abs(p.ke+p.pe-1))}say('pendulum energy drift',e,1e-6)}
+{const m=[2,1],a=[1.2,.3],b=[.6,1.5];say('1D collision p,E',Math.abs(m[0]*(a[0]-b[0])+m[1]*(a[1]-b[1]))+Math.abs(m[0]*(a[0]**2-b[0]**2)+m[1]*(a[1]**2-b[1]**2)),1e-9)}
+{let e=0,n=0;for(let z=-30;z<9;z+=.7)for(let t=.5;t<7;t+=.4){const a=D2(s=>xi(z,s),t,.002),b=LW.c**2*D2(s=>xi(s,t),z,.002*LW.c);e=Math.max(e,Math.abs(a-b));n=Math.max(n,Math.abs(a))}say('light wave equation (relative)',e/n,1e-3)}
+{let dv=0,we=0;for(let i=0;i<300;i++){const p=[0,0,0].map(()=>Math.random()*8-4),t=Math.random()*9;const F=(x,y,z,s)=>field(x,y,z,s);dv=Math.max(dv,Math.abs(D(x=>F(x,p[1],p[2],t)[0],p[0],1e-3)+D(y=>F(p[0],y,p[2],t)[1],p[1],1e-3)+D(z=>F(p[0],p[1],z,t)[2],p[2],1e-3)));
+ for(let c=0;c<3;c++){const L=D2(x=>F(x,p[1],p[2],t)[c],p[0],1e-2)+D2(y=>F(p[0],y,p[2],t)[c],p[1],1e-2)+D2(z=>F(p[0],p[1],z,t)[c],p[2],1e-2),T=D2(s=>F(...p,s)[c],t,1e-2)/CW**2;we=Math.max(we,Math.abs(L-T))}}say('field lines: div B',dv,1e-6);say('field lines: wave equation',we,1e-4)}
+{const f=m=>{const xs=Array.from({length:m},(_,j)=>(j/(m-1)-.5)*17);xs[m>>1]=1e-4;const o={};trace(1.2,-.4,3,xs,(j,x,y,z)=>o[j]=[y,z]);return o[m-1]};const a=f(151),b=f(1501);say('trace step error',Math.hypot(a[0]-b[0],a[1]-b[1]),1e-2)}

@@ -1,0 +1,290 @@
+[
+{
+"id": "a1",
+"text": "That was the sound of two black holes crashing together.",
+"t0": 2.6,
+"t1": 5.547
+},
+{
+"id": "a2",
+"text": "There's no air out there to carry a noise. What shook was space itself.",
+"t0": 6.247,
+"t1": 10.189
+},
+{
+"id": "a3",
+"text": "The shaking crossed space for more than a billion years. Then, one September morning in twenty fifteen, it swept through the Earth, and through everyone on it.",
+"t0": 10.989,
+"t1": 20.292
+},
+{
+"id": "a4",
+"text": "For a fifth of a second, the space you take up was stretched, and squeezed. And you never felt a thing.",
+"t0": 20.792,
+"t1": 26.412
+},
+{
+"id": "a5",
+"text": "So what was it?",
+"t0": 27.412,
+"t1": 28.421
+},
+{
+"id": "b1",
+"text": "Start with a star.",
+"t0": 31.621,
+"t1": 32.748
+},
+{
+"id": "b2",
+"text": "Its mass bends space and time around it. That bending is what we call gravity.",
+"t0": 33.248,
+"t1": 38.128
+},
+{
+"id": "b3",
+"text": "Now, let another star swing past.",
+"t0": 39.028,
+"t1": 41.114
+},
+{
+"id": "b4",
+"text": "Far away, nothing changes. Not yet. The news hasn't arrived.",
+"t0": 42.414,
+"t1": 46.728
+},
+{
+"id": "b5",
+"text": "It has to travel, as a ripple, at the speed of light.",
+"t0": 47.328,
+"t1": 50.185
+},
+{
+"id": "b6",
+"text": "That's a gravitational wave. It's space passing on the news that something massive has changed course.",
+"t0": 51.085,
+"t1": 57.048
+},
+{
+"id": "c1",
+"text": "And when the ripple reaches you, it does something strange.",
+"t0": 58.248,
+"t1": 61.15
+},
+{
+"id": "c2",
+"text": "It doesn't push you along, like a wave at the beach. It changes the distance between things.",
+"t0": 61.65,
+"t1": 67.04
+},
+{
+"id": "c3",
+"text": "Take a ring of beads, floating in space. As the wave passes through, the ring gets taller and thinner. Then shorter and wider. Then back again.",
+"t0": 67.84,
+"t1": 76.763
+},
+{
+"id": "c4",
+"text": "And the same happens to the space inside anything in its way. Including you.",
+"t0": 77.763,
+"t1": 82.232
+},
+{
+"id": "d1",
+"text": "Now, a confession. I've exaggerated that. A lot.",
+"t0": 83.432,
+"t1": 86.794
+},
+{
+"id": "d2",
+"text": "The nearest star is forty trillion kilometers away.",
+"t0": 87.394,
+"t1": 90.444
+},
+{
+"id": "d3",
+"text": "In proportion, the wave that passed through you was like changing that whole distance by the width of a human hair.",
+"t0": 90.944,
+"t1": 97.572
+},
+{
+"id": "d4",
+"text": "Space is incredibly stiff. To make a ripple we could ever hope to catch, you need something outrageous.",
+"t0": 98.872,
+"t1": 105.033
+},
+{
+"id": "e1",
+"text": "Two black holes. Each about thirty times the mass of our Sun, locked in orbit.",
+"t0": 105.933,
+"t1": 110.939
+},
+{
+"id": "e2",
+"text": "Every lap sends out ripples. And the ripples carry energy away.",
+"t0": 111.739,
+"t1": 115.419
+},
+{
+"id": "e3",
+"text": "So the black holes fall closer, and circle faster. Which makes stronger ripples. Which pulls them closer still.",
+"t0": 115.919,
+"t1": 122.546
+},
+{
+"id": "e4a",
+"text": "Closer.",
+"t0": 122.946,
+"t1": 123.651
+},
+{
+"id": "e4b",
+"text": "Faster.",
+"t0": 124.201,
+"t1": 124.95
+},
+{
+"id": "e4c",
+"text": "Closer.",
+"t0": 125.35,
+"t1": 126.055
+},
+{
+"id": "e4d",
+"text": "Faster.",
+"t0": 126.305,
+"t1": 127.054
+},
+{
+"id": "e4e",
+"text": "Until,",
+"t0": 127.404,
+"t1": 128.083
+},
+{
+"id": "e5",
+"text": "By the end, three Suns' worth of mass was gone. It had turned into ripples.",
+"t0": 132.483,
+"t1": 136.905
+},
+{
+"id": "e6",
+"text": "For an instant, it gave off more power than the light of all the stars in the observable universe, put together.",
+"t0": 137.505,
+"t1": 144.141
+},
+{
+"id": "f1",
+"text": "When those ripples set out, there were no animals on Earth.",
+"t0": 145.441,
+"t1": 148.48
+},
+{
+"id": "f2",
+"text": "By the time they got here, we had built something to catch them. Its newest version had barely been switched on.",
+"t0": 149.08,
+"t1": 155.208
+},
+{
+"id": "g1",
+"text": "This is LIGO. Two arms, each four kilometers long.",
+"t0": 156.208,
+"t1": 159.613
+},
+{
+"id": "g2",
+"text": "A laser is split in two. One beam runs down each arm, hits a mirror, and comes back.",
+"t0": 160.213,
+"t1": 165.615
+},
+{
+"id": "g3",
+"text": "If the arms match, the two beams cancel out. Almost perfect darkness.",
+"t0": 166.215,
+"t1": 170.461
+},
+{
+"id": "g4",
+"text": "But if space itself stretches one arm, and squeezes the other, the beams come back out of step. And a flicker of light gets through.",
+"t0": 171.361,
+"t1": 178.896
+},
+{
+"id": "h1",
+"text": "On September fourteenth, it flickered. First in Louisiana. Then, seven thousandths of a second later, in Washington State.",
+"t0": 179.896,
+"t1": 188.126
+},
+{
+"id": "h2",
+"text": "The same wiggle, in both.",
+"t0": 188.826,
+"t1": 190.365
+},
+{
+"id": "h3a",
+"text": "And now, you can read it.",
+"t0": 191.365,
+"t1": 192.882
+},
+{
+"id": "h3b",
+"text": "Here, they're circling.",
+"t0": 193.482,
+"t1": 194.711
+},
+{
+"id": "h3c",
+"text": "Here, faster.",
+"t0": 195.261,
+"t1": 196.263
+},
+{
+"id": "h3d",
+"text": "Faster.",
+"t0": 196.663,
+"t1": 197.412
+},
+{
+"id": "h3e",
+"text": "And here, they become one.",
+"t0": 197.712,
+"t1": 199.252
+},
+{
+"id": "h4",
+"text": "Listen again.",
+"t0": 200.352,
+"t1": 201.284
+},
+{
+"id": "i1",
+"text": "For almost all of history, we learned about the universe by looking at it. But black holes themselves give off no light. This was the first time we felt two of them collide.",
+"t0": 204.684,
+"t1": 214.903
+},
+{
+"id": "i2",
+"text": "Since then, we've caught hundreds.",
+"t0": 215.503,
+"t1": 217.353
+},
+{
+"id": "i3",
+"text": "So when a friend asks what a gravitational wave is, tell them this.",
+"t0": 218.453,
+"t1": 222.306
+},
+{
+"id": "i4",
+"text": "When something massive swerves, space ripples. The ripple stretches space one way, and squeezes it the other.",
+"t0": 222.806,
+"t1": 229.028
+},
+{
+"id": "i5",
+"text": "And somewhere out there, two black holes have just collided. The news is on its way.",
+"t0": 229.628,
+"t1": 234.499
+}
+]

@@ -1,0 +1,349 @@
+1
+00:00:03,200 --> 00:00:04,367
+Look at this snowflake.
+
+2
+00:00:04,867 --> 00:00:05,692
+Now, blink.
+
+3
+00:00:07,392 --> 00:00:10,840
+While your eyes were shut, I did
+something to it. Can you tell what?
+
+4
+00:00:11,940 --> 00:00:14,366
+I turned it, one sixth of the way around.
+
+5
+00:00:14,366 --> 00:00:16,141
+And it looks exactly the same.
+
+6
+00:00:16,841 --> 00:00:20,143
+That trick is one of the
+deepest ideas in physics.
+
+7
+00:00:20,143 --> 00:00:23,577
+It tells us what can never
+be created, or destroyed.
+
+8
+00:00:23,577 --> 00:00:28,133
+And lately, it has given us a
+surprising new reason why light exists.
+
+9
+00:00:29,133 --> 00:00:31,732
+A symmetry is a change that changes nothing.
+
+10
+00:00:32,532 --> 00:00:36,420
+A snowflake has a handful. A
+perfect ring has endlessly many.
+
+11
+00:00:36,420 --> 00:00:38,396
+Turn it by any amount you like.
+
+12
+00:00:38,996 --> 00:00:41,751
+But the symmetries that
+matter most aren't in shapes.
+
+13
+00:00:41,751 --> 00:00:43,310
+They're in the laws of nature.
+
+14
+00:00:43,810 --> 00:00:45,311
+Crash two balls together here.
+
+15
+00:00:45,811 --> 00:00:46,599
+Or over there.
+
+16
+00:00:47,099 --> 00:00:48,135
+Or next Tuesday.
+
+17
+00:00:48,535 --> 00:00:50,243
+Same rules. Same crash.
+
+18
+00:00:51,043 --> 00:00:55,757
+In 1918, the mathematician Emmy
+Noether proved something astonishing.
+
+19
+00:00:55,757 --> 00:01:01,428
+Every smooth symmetry in the laws of nature
+protects a quantity that never changes.
+
+20
+00:01:02,028 --> 00:01:05,797
+The laws are the same today as
+tomorrow, so energy is conserved.
+
+21
+00:01:06,297 --> 00:01:09,664
+They're the same here as over
+there, so momentum is conserved.
+
+22
+00:01:10,364 --> 00:01:12,115
+And there's a stranger one.
+
+23
+00:01:12,115 --> 00:01:15,033
+Imagine every electron
+carries a hidden dial.
+
+24
+00:01:15,033 --> 00:01:18,146
+Turn all the dials together,
+by the same amount,
+
+25
+00:01:18,146 --> 00:01:20,480
+and nothing you can measure changes.
+
+26
+00:01:20,480 --> 00:01:23,009
+That symmetry protects electric charge.
+
+27
+00:01:23,609 --> 00:01:27,141
+And that means you can count it.
+Put a bag around some electrons.
+
+28
+00:01:27,541 --> 00:01:30,754
+Stretch the bag. Squash it.
+The count stays the same.
+
+29
+00:01:31,354 --> 00:01:33,519
+Until one actually crosses the skin.
+
+30
+00:01:34,519 --> 00:01:37,291
+For most of a century, that was the picture.
+
+31
+00:01:37,291 --> 00:01:40,378
+Symmetry was a story about
+dots. About particles.
+
+32
+00:01:40,978 --> 00:01:43,254
+But nature isn't only made of dots.
+
+33
+00:01:43,954 --> 00:01:46,506
+Around every magnet run magnetic lines.
+
+34
+00:01:46,506 --> 00:01:49,909
+And as far as anyone has
+ever found, they never end.
+
+35
+00:01:50,309 --> 00:01:53,259
+Cut the magnet in half, and
+you don't get a loose end.
+
+36
+00:01:53,259 --> 00:01:54,625
+You just get two magnets.
+
+37
+00:01:55,325 --> 00:01:57,001
+So a bag can't count them.
+
+38
+00:01:57,001 --> 00:02:01,255
+Every line that goes in, comes back
+out. The total is always zero.
+
+39
+00:02:01,855 --> 00:02:03,647
+To count lines, you need a hoop.
+
+40
+00:02:03,647 --> 00:02:07,512
+Stretch a soap film across it, and
+count the lines that poke through.
+
+41
+00:02:08,112 --> 00:02:10,847
+Now blow on the film. It bulges. It wobbles.
+
+42
+00:02:10,847 --> 00:02:12,649
+And the count doesn't change.
+
+43
+00:02:13,149 --> 00:02:15,590
+It can only change if a
+line crosses the rim.
+
+44
+00:02:16,490 --> 00:02:19,918
+Sound familiar? It's a number
+protected by a symmetry.
+
+45
+00:02:19,918 --> 00:02:23,091
+Only now, the hidden dial
+doesn't belong to a dot.
+
+46
+00:02:23,091 --> 00:02:24,805
+It belongs to a whole line.
+
+47
+00:02:25,505 --> 00:02:30,938
+In 2014, four physicists gave this
+idea a name. Generalized symmetry.
+
+48
+00:02:31,438 --> 00:02:35,416
+Dots in a bag. Lines through a
+hoop. Even sheets, along a thread.
+
+49
+00:02:35,416 --> 00:02:40,374
+A whole ladder of symmetries, and we had
+mostly been standing on the bottom rung.
+
+50
+00:02:41,274 --> 00:02:44,017
+So what does it buy us?
+Well, symmetries can hide.
+
+51
+00:02:44,517 --> 00:02:47,051
+Picture a field of tiny compass needles.
+
+52
+00:02:47,051 --> 00:02:49,332
+The rules don't favor any direction.
+
+53
+00:02:49,332 --> 00:02:53,577
+But the needles line up, and pick
+one. The symmetry is still there.
+
+54
+00:02:53,577 --> 00:02:54,654
+It's just hidden.
+
+55
+00:02:55,154 --> 00:02:58,704
+And when a smooth symmetry
+hides, nature gives you a gift.
+
+56
+00:02:58,704 --> 00:03:02,070
+A slow, rolling wave that
+costs almost nothing to make.
+
+57
+00:03:02,870 --> 00:03:04,597
+Now do the same with lines.
+
+58
+00:03:04,597 --> 00:03:08,498
+In empty space, the symmetry of
+magnetic lines is hidden too.
+
+59
+00:03:08,498 --> 00:03:10,160
+So there has to be a wave.
+
+60
+00:03:10,160 --> 00:03:13,166
+A ripple, running through
+the lines themselves.
+
+61
+00:03:13,966 --> 00:03:16,523
+And you already know it. You're
+looking at it right now.
+
+62
+00:03:17,223 --> 00:03:18,401
+That ripple is light.
+
+63
+00:03:20,301 --> 00:03:26,292
+In 1846, Michael Faraday guessed that light
+might be a trembling in lines of force.
+
+64
+00:03:26,292 --> 00:03:29,252
+He called it the shadow of a speculation.
+
+65
+00:03:29,252 --> 00:03:31,345
+Now, that shadow has a shape.
+
+66
+00:03:32,345 --> 00:03:34,967
+You can even bring the
+symmetry out of hiding.
+
+67
+00:03:34,967 --> 00:03:37,703
+Chill certain materials
+until they superconduct.
+
+68
+00:03:37,703 --> 00:03:39,583
+Inside, that free ripple is gone.
+
+69
+00:03:39,583 --> 00:03:42,889
+And the magnetic lines get
+squeezed into separate threads,
+
+70
+00:03:42,889 --> 00:03:45,055
+each carrying exactly the same amount.
+
+71
+00:03:45,555 --> 00:03:48,776
+We have pictures of them. You
+can count them, one by one.
+
+72
+00:03:49,776 --> 00:03:51,398
+So here it is, for a friend.
+
+73
+00:03:51,398 --> 00:03:53,948
+A symmetry is a change that changes nothing.
+
+74
+00:03:53,948 --> 00:03:56,265
+And it protects something you can count.
+
+75
+00:03:56,765 --> 00:03:59,208
+Ordinary symmetry counts dots in a bag.
+
+76
+00:03:59,208 --> 00:04:02,278
+Generalized symmetry counts
+lines through a hoop.
+
+77
+00:04:03,178 --> 00:04:04,003
+Now, blink.
+
+78
+00:04:05,503 --> 00:04:06,614
+Did anything change?

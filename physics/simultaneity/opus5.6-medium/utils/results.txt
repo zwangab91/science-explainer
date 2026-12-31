@@ -1,0 +1,13 @@
+gamma 1.25 train rest length 30.0 platform marks seen from train 19.2
+strikes in train frame (t ns, x m): front -30.020768567833677 15.0  back 30.020768567833677 -15.0
+delay ns 60.041537135667355 = gamma v L/c^2 60.04153713566737
+front->Leo platform t 25.02 ns x 4.50 | train t 20.01 ns x -0.00
+back->Leo platform t 100.07 ns x 18.00 | train t 80.06 ns x -0.00
+both->Maya platform t 40.03 ns x 0.00 | train t 50.03 ns x -9.00
+train going the other way: front/right bolt 30.0 ns, back/left bolt -30.0 ns
+bolts interval^2 = -576 (spacelike)
+balls: arrive 0.25 0.75 s; residual relativity effect 6.675900336321711e-15 s
+airliner 250 m/s x 4000 km: 11.126500560536185 ns
+equator Sagnac 207.3861108529868 ns
+Andromeda walk 1.4 m/s, 2.5e+06 ly: 4.264200001989376 days
+Andromeda walk 1.4 m/s, 2.54e+06 ly: 4.332427202021206 days

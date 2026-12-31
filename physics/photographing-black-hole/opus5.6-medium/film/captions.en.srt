@@ -1,0 +1,343 @@
+1
+00:00:02,200 --> 00:00:04,034
+A black hole gives off no light.
+
+2
+00:00:05,034 --> 00:00:07,097
+So how can there be a photograph of one?
+
+3
+00:00:12,297 --> 00:00:13,543
+Here is the problem.
+
+4
+00:00:13,923 --> 00:00:16,582
+A black hole, alone in the
+dark, looks like this.
+
+5
+00:00:18,282 --> 00:00:19,282
+Nothing.
+
+6
+00:00:19,321 --> 00:00:21,894
+But most black holes we
+know of are not alone.
+
+7
+00:00:22,274 --> 00:00:25,770
+Gas swirls in toward them, and
+gets so hot that it glows.
+
+8
+00:00:26,470 --> 00:00:28,088
+So you don't photograph the hole.
+
+9
+00:00:28,468 --> 00:00:30,238
+You photograph the glow around it.
+
+10
+00:00:30,618 --> 00:00:32,526
+And the hole shows up as a silhouette.
+
+11
+00:00:33,726 --> 00:00:34,726
+But why a ring?
+
+12
+00:00:34,985 --> 00:00:35,985
+Follow the light.
+
+13
+00:00:36,776 --> 00:00:39,931
+Pass the hole at a distance,
+and light only bends a little.
+
+14
+00:00:40,531 --> 00:00:43,590
+Come closer, and it swings
+right around, and heads back.
+
+15
+00:00:44,290 --> 00:00:47,665
+Closer still, and it circles
+the hole, before it gets away.
+
+16
+00:00:48,465 --> 00:00:50,970
+And any closer than that,
+it never comes out.
+
+17
+00:00:51,970 --> 00:00:54,898
+So there is a sharp edge,
+between the light that escapes,
+
+18
+00:00:54,898 --> 00:00:56,285
+and the light that doesn't.
+
+19
+00:00:56,665 --> 00:00:58,166
+And that edge is a circle,
+
+20
+00:00:58,166 --> 00:01:01,515
+more than two and a half times
+as wide as the hole itself.
+
+21
+00:01:02,415 --> 00:01:03,707
+Inside it, darkness.
+
+22
+00:01:03,947 --> 00:01:05,248
+But look just outside.
+
+23
+00:01:05,488 --> 00:01:09,534
+There, your line of sight wraps around
+the hole, through extra glowing gas.
+
+24
+00:01:09,774 --> 00:01:10,908
+So it looks brighter.
+
+25
+00:01:11,148 --> 00:01:13,363
+Add the nearby gas, and you get the ring.
+
+26
+00:01:13,736 --> 00:01:17,667
+And it isn't a flat ring, like
+Saturn's, that happens to be facing us.
+
+27
+00:01:18,047 --> 00:01:19,047
+Look from above.
+
+28
+00:01:19,407 --> 00:01:20,456
+Look from the side.
+
+29
+00:01:20,836 --> 00:01:23,545
+There is always a ring,
+and it always faces you.
+
+30
+00:01:24,745 --> 00:01:26,584
+So, point a telescope at one.
+
+31
+00:01:26,964 --> 00:01:29,950
+The black hole in the galaxy M87 is huge.
+
+32
+00:01:30,330 --> 00:01:33,564
+Every planet's orbit would fit
+inside, with room to spare.
+
+33
+00:01:34,264 --> 00:01:36,704
+But it is fifty-five
+million light-years away.
+
+34
+00:01:37,084 --> 00:01:41,353
+From here, that enormous ring looks as
+small as a doughnut, lying on the Moon.
+
+35
+00:01:42,853 --> 00:01:46,083
+How sharp a telescope can see
+depends on how wide it is.
+
+36
+00:01:46,463 --> 00:01:49,152
+A dish the size of a
+building sees only a blur.
+
+37
+00:01:49,532 --> 00:01:51,935
+A dish the size of a country, still a blur.
+
+38
+00:01:52,435 --> 00:01:54,215
+To see that ring in radio waves,
+
+39
+00:01:54,215 --> 00:01:56,941
+you would need a dish about
+as wide as the Earth.
+
+40
+00:01:58,341 --> 00:01:59,724
+Nobody can build that.
+
+41
+00:02:00,104 --> 00:02:02,601
+So astronomers built a
+few small pieces of it.
+
+42
+00:02:03,201 --> 00:02:08,511
+In April 2017, telescopes in Spain,
+Arizona, Mexico, Chile, and Hawaii,
+
+43
+00:02:08,511 --> 00:02:12,251
+all watched the same black
+hole, at the same time.
+
+44
+00:02:12,631 --> 00:02:17,203
+Each one recorded the incoming radio
+waves, stamped by an atomic clock.
+
+45
+00:02:17,903 --> 00:02:18,940
+Here is the trick.
+
+46
+00:02:19,320 --> 00:02:21,784
+Combine the recordings from two telescopes,
+
+47
+00:02:21,784 --> 00:02:24,191
+and you get one ingredient of the picture.
+
+48
+00:02:24,571 --> 00:02:25,802
+A pattern of stripes.
+
+49
+00:02:26,402 --> 00:02:28,869
+Telescopes close together
+give broad stripes.
+
+50
+00:02:29,249 --> 00:02:30,778
+Far apart, fine ones.
+
+51
+00:02:31,158 --> 00:02:34,109
+And as the Earth turns, every
+pair collects new ones.
+
+52
+00:02:34,709 --> 00:02:37,579
+Add the stripes together, and
+something starts to appear.
+
+53
+00:02:40,779 --> 00:02:43,594
+But there were only a few
+telescopes, so there are gaps.
+
+54
+00:02:43,974 --> 00:02:46,457
+A computer has to find a picture that fits.
+
+55
+00:02:46,837 --> 00:02:49,292
+How do we know that it
+didn't just invent a ring?
+
+56
+00:02:50,092 --> 00:02:53,106
+Four teams worked separately,
+without comparing notes.
+
+57
+00:02:53,486 --> 00:02:54,744
+All four got a ring.
+
+58
+00:02:55,444 --> 00:02:58,271
+And their data is public,
+so we tried it ourselves.
+
+59
+00:02:58,651 --> 00:02:59,759
+Start from a blob.
+
+60
+00:03:00,139 --> 00:03:01,477
+Start from a plain disc.
+
+61
+00:03:01,857 --> 00:03:03,123
+Start from two spots.
+
+62
+00:03:03,503 --> 00:03:05,886
+The data pulls every one
+of them into a ring.
+
+63
+00:03:07,186 --> 00:03:10,509
+Now feed the same program
+fake data, from a plain disc.
+
+64
+00:03:10,889 --> 00:03:12,220
+And you get back a disc.
+
+65
+00:03:12,600 --> 00:03:14,330
+The ring is not in the program.
+
+66
+00:03:14,710 --> 00:03:15,877
+It is in the data.
+
+67
+00:03:17,178 --> 00:03:18,445
+The size fits, too.
+
+68
+00:03:18,825 --> 00:03:23,331
+The stars in that galaxy had already told
+us how heavy the black hole should be.
+
+69
+00:03:23,711 --> 00:03:27,108
+Einstein's theory turns that
+weight into a size for the ring.
+
+70
+00:03:27,488 --> 00:03:28,689
+And the picture matched.
+
+71
+00:03:29,489 --> 00:03:33,844
+One side is brighter, because there,
+the whirling gas is rushing toward us.
+
+72
+00:03:34,544 --> 00:03:36,684
+The telescopes have looked again since then.
+
+73
+00:03:37,064 --> 00:03:38,585
+The bright patch moves around.
+
+74
+00:03:38,965 --> 00:03:40,646
+The ring stays the same size.
+
+75
+00:03:41,946 --> 00:03:45,206
+So, how do you photograph
+something that gives off no light?
+
+76
+00:03:46,006 --> 00:03:48,258
+You catch the light that only just got away.
+
+77
+00:03:49,158 --> 00:03:51,953
+And the darkness in the middle,
+is the light that didn't.

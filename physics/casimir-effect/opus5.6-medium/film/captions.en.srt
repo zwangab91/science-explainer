@@ -1,0 +1,283 @@
+1
+00:00:04,000 --> 00:00:07,161
+Here are two metal plates, floating in empty space.
+
+2
+00:00:07,511 --> 00:00:09,133
+No electric charge.
+
+3
+00:00:09,333 --> 00:00:10,509
+No magnets.
+
+4
+00:00:10,709 --> 00:00:11,571
+No air.
+
+5
+00:00:12,121 --> 00:00:16,160
+Nothing is touching them. And their gravity is far too weak to matter.
+
+6
+00:00:16,611 --> 00:00:20,602
+But bring them close enough together, and something starts pushing them shut.
+
+7
+00:00:23,052 --> 00:00:24,750
+So what is doing the pushing?
+
+8
+00:00:28,801 --> 00:00:31,936
+To find out, let's build the emptiest place we can.
+
+9
+00:00:32,287 --> 00:00:34,644
+Take out the air. Every last atom.
+
+10
+00:00:35,094 --> 00:00:37,013
+Take out the heat, and the light.
+
+11
+00:00:37,664 --> 00:00:39,663
+What's left should be perfectly still.
+
+12
+00:00:40,613 --> 00:00:43,081
+But quantum physics has a rule. Nothing
+
+13
+00:00:43,081 --> 00:00:45,827
+that can vibrate is ever perfectly still.
+
+14
+00:00:46,477 --> 00:00:51,187
+Think of a guitar string. An everyday string rings, fades, and goes quiet.
+
+15
+00:00:52,038 --> 00:00:54,728
+A quantum string fades too. But it never
+
+16
+00:00:54,728 --> 00:00:57,771
+quite stops. A tiny tremble always remains.
+
+17
+00:00:58,521 --> 00:01:03,129
+And empty space is full of things that can vibrate. Light is a wave in
+
+18
+00:01:03,129 --> 00:01:07,690
+an invisible field, and that field is everywhere, even in the dark.
+
+19
+00:01:08,140 --> 00:01:12,833
+So even the emptiest space is gently trembling, with waves of every size.
+
+20
+00:01:14,283 --> 00:01:17,178
+Now, lower our two plates into that restless sea.
+
+21
+00:01:18,828 --> 00:01:23,710
+Metal pins the waves down. Along a metal mirror, a light wave's electric
+
+22
+00:01:23,710 --> 00:01:28,336
+field has to drop to zero, like a guitar string held at both ends.
+
+23
+00:01:28,786 --> 00:01:32,376
+So between the plates, a wave crossing the gap has to fit.
+
+24
+00:01:32,926 --> 00:01:34,217
+One hump fits.
+
+25
+00:01:34,517 --> 00:01:35,717
+Two humps fit.
+
+26
+00:01:36,017 --> 00:01:37,280
+Three humps fit.
+
+27
+00:01:37,930 --> 00:01:40,956
+One and a half? Doesn't fit. It can't exist here.
+
+28
+00:01:41,606 --> 00:01:45,570
+And any wave too long to fit across the gap is shut out completely.
+
+29
+00:01:46,120 --> 00:01:50,233
+Outside the plates, there is no such limit. Every size is allowed.
+
+30
+00:01:51,083 --> 00:01:54,484
+Now, think of each wave giving the metal a tiny push.
+
+31
+00:01:54,934 --> 00:01:58,372
+Outside, waves of every size push in. Inside, the
+
+32
+00:01:58,372 --> 00:02:02,102
+waves that fit push back, and they push extra hard.
+
+33
+00:02:02,552 --> 00:02:07,300
+But all the sizes in between are silenced. Add up every wave, and the
+
+34
+00:02:07,300 --> 00:02:11,855
+two sides almost cancel. Almost. The outside wins, by a whisker.
+
+35
+00:02:12,905 --> 00:02:15,687
+That is the Casimir effect. A push that comes
+
+36
+00:02:15,687 --> 00:02:18,187
+from changing which waves are allowed.
+
+37
+00:02:19,237 --> 00:02:22,934
+The closer the plates, the fewer waves fit, and the harder the push.
+
+38
+00:02:23,384 --> 00:02:25,813
+For perfect mirrors, cut the gap in half,
+
+39
+00:02:25,813 --> 00:02:28,393
+and the push gets sixteen times stronger.
+
+40
+00:02:29,543 --> 00:02:32,027
+So why don't you feel it between your hands?
+
+41
+00:02:32,027 --> 00:02:34,493
+Because the gap has to be absurdly small.
+
+42
+00:02:34,943 --> 00:02:38,454
+At the width of a human hair, the push is practically nothing.
+
+43
+00:02:39,203 --> 00:02:43,334
+At a hundred nanometers, about a thousand times thinner than that hair, two
+
+44
+00:02:43,334 --> 00:02:47,451
+smooth gold plates would feel the weight of about eight sheets of paper.
+
+45
+00:02:48,301 --> 00:02:52,961
+And at ten nanometers, roughly a seventh of the full pressure of the atmosphere.
+
+46
+00:02:54,211 --> 00:02:58,715
+Hendrik Casimir predicted this in 1948. Testing it well took
+
+47
+00:02:58,715 --> 00:03:03,369
+decades, because the force is so faint and the gap so small.
+
+48
+00:03:03,819 --> 00:03:08,134
+In 1997, the physicist Steve Lamoreaux hung a gold-coated plate
+
+49
+00:03:08,134 --> 00:03:12,724
+from a thin wire, and brought a curved, gold-coated lens toward it.
+
+50
+00:03:12,724 --> 00:03:17,122
+Closer, and closer, to less than a thousandth of a millimeter.
+
+51
+00:03:17,672 --> 00:03:21,222
+And there it was. A clear force, close to the prediction.
+
+52
+00:03:21,222 --> 00:03:25,047
+Later experiments tightened the match to about one percent.
+
+53
+00:03:25,897 --> 00:03:29,562
+Today, engineers who build microscopic machines have to plan
+
+54
+00:03:29,562 --> 00:03:33,317
+for it, because it can help make tiny parts stick together.
+
+55
+00:03:34,367 --> 00:03:36,926
+One honest warning. The missing waves are
+
+56
+00:03:36,926 --> 00:03:39,511
+a helpful picture, not the whole story.
+
+57
+00:03:39,961 --> 00:03:44,855
+There's another way to see it. The electrons in each plate are always jiggling,
+
+58
+00:03:44,855 --> 00:03:49,812
+and they tug on each other across the gap. Work it out that way, and you get the
+
+59
+00:03:49,812 --> 00:03:54,424
+same force. So this effect, on its own, can't prove which story is true.
+
+60
+00:03:55,074 --> 00:03:58,410
+And shape matters. For an ideal, hollow metal ball,
+
+61
+00:03:58,410 --> 00:04:01,635
+the math says the force pushes outward instead.
+
+62
+00:04:02,285 --> 00:04:05,715
+It isn't free energy, either. Pulling the plates apart costs
+
+63
+00:04:05,715 --> 00:04:08,953
+at least as much as you gained when they snapped shut.
+
+64
+00:04:10,303 --> 00:04:12,129
+So, here's how to tell a friend.
+
+65
+00:04:12,679 --> 00:04:16,451
+Even empty space isn't perfectly still. In the simplest
+
+66
+00:04:16,451 --> 00:04:19,757
+picture, it trembles with waves of every size.
+
+67
+00:04:20,207 --> 00:04:23,031
+Put two metal mirrors very close together, and
+
+68
+00:04:23,031 --> 00:04:25,883
+only the waves that fit can live in between.
+
+69
+00:04:26,334 --> 00:04:29,689
+That tips the balance. The outside pushes a little harder
+
+70
+00:04:29,689 --> 00:04:33,018
+than the inside, and the plates get squeezed together.
+
+71
+00:04:34,168 --> 00:04:36,467
+Change what fits, and you get a force.

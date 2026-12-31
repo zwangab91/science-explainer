@@ -1,0 +1,212 @@
+[
+{
+"id": "a1",
+"text": "A firefly blinks above a pond. Down in the water, a fish sees it.",
+"t0": 4.2,
+"t1": 8.269
+},
+{
+"id": "a2",
+"text": "But look at the path the light takes. It isn't straight. It bends at the surface.",
+"t0": 8.769,
+"t1": 13.285
+},
+{
+"id": "a3",
+"text": "And out of every route it could have taken, that bent one is the fastest.",
+"t0": 13.785,
+"t1": 17.569
+},
+{
+"id": "a4",
+"text": "Which is strange. To pick the fastest route, you'd have to know where you're going, and compare every way of getting there.",
+"t0": 18.469,
+"t1": 24.806
+},
+{
+"id": "a5",
+"text": "So how does light know?",
+"t0": 25.306,
+"t1": 26.583
+},
+{
+"id": "b1",
+"text": "Put yourself in its place. You're a lifeguard, and someone's in trouble in the water.",
+"t0": 27.883,
+"t1": 32.509
+},
+{
+"id": "b2",
+"text": "The straight line is the shortest. But you run much faster than you swim. So it pays to run further, and swim less.",
+"t0": 33.009,
+"t1": 39.859
+},
+{
+"id": "b3",
+"text": "Run too little, and you're late. Run too far, and you're late again. Somewhere in between is the best place to dive in.",
+"t0": 40.559,
+"t1": 47.579
+},
+{
+"id": "b4",
+"text": "Light slows down in water too. Same problem. Same bend.",
+"t0": 48.379,
+"t1": 52.247
+},
+{
+"id": "c1",
+"text": "And it isn't only light. Throw a ball to a friend.",
+"t0": 53.247,
+"t1": 56.061
+},
+{
+"id": "c2",
+"text": "Same hands, same time in the air. It could go straight across. It could go way up high. But it always takes this arc.",
+"t0": 56.961,
+"t1": 64.26
+},
+{
+"id": "c3",
+"text": "This time, the thing to beat isn't the clock. It's a score. Moving fast adds points. Being up high takes points away.",
+"t0": 64.96,
+"t1": 72.208
+},
+{
+"id": "c4",
+"text": "Go straight across, and you get no credit for height. Go too high, and you have to rush. The real arc has the lowest score of all.",
+"t0": 72.908,
+"t1": 80.547
+},
+{
+"id": "c5",
+"text": "That score is called the action. And this is the principle of least action.",
+"t0": 81.347,
+"t1": 85.479
+},
+{
+"id": "d1",
+"text": "But that only deepens the mystery. A ball can't add up scores. A flash of light can't try out routes.",
+"t0": 86.679,
+"t1": 93.045
+},
+{
+"id": "d2",
+"text": "The answer came in the nineteen forties, when Richard Feynman picked up a clue left by Paul Dirac.",
+"t0": 93.745,
+"t1": 99.495
+},
+{
+"id": "d3",
+"text": "Nature doesn't choose a path. You have to count them all.",
+"t0": 100.095,
+"t1": 103.173
+},
+{
+"id": "d4",
+"text": "Give every path a little arrow, like the hand of a stopwatch. It spins while the light travels, and stops when it arrives.",
+"t0": 104.473,
+"t1": 111.731
+},
+{
+"id": "d5",
+"text": "Then join all the arrows together, tip to tail.",
+"t0": 112.631,
+"t1": 115.354
+},
+{
+"id": "d6",
+"text": "Out here, on the slow routes, one small step sideways changes the time a lot. Neighboring arrows point every which way. So they cancel out.",
+"t0": 116.254,
+"t1": 125.038
+},
+{
+"id": "d7",
+"text": "But the fastest route sits at the bottom of a valley. Step a little to either side, and the time barely changes. So here, the arrows line up. And they add.",
+"t0": 125.838,
+"t1": 135.428
+},
+{
+"id": "d8",
+"text": "So light never needed to know the fastest way. That's just the place where the neighbors agree.",
+"t0": 136.428,
+"t1": 141.823
+},
+{
+"id": "e1",
+"text": "But were all those other paths ever really there? You can check.",
+"t0": 143.223,
+"t1": 146.517
+},
+{
+"id": "e2",
+"text": "Shine a lamp on a mirror. You see it here, in the middle. From the far end, nothing. Out there, the arrows cancel.",
+"t0": 147.217,
+"t1": 153.898
+},
+{
+"id": "e3",
+"text": "So scrape some of them away. Keep only the strips where the arrows point roughly the same way.",
+"t0": 154.598,
+"t1": 159.79
+},
+{
+"id": "e4",
+"text": "Now there's less mirror. And light appears, from the part that was dark.",
+"t0": 160.69,
+"t1": 164.553
+},
+{
+"id": "e5",
+"text": "You've seen this before. It's the rainbow on a CD. Its tracks are those strips. And each color's arrow spins at its own rate, so each one lights up in a different place.",
+"t0": 165.753,
+"t1": 176.205
+},
+{
+"id": "e6",
+"text": "It works even one particle of light at a time. It works with electrons. It has worked with molecules of two thousand atoms.",
+"t0": 177.105,
+"t1": 184.74
+},
+{
+"id": "f1",
+"text": "And the ball? Its arrows spin so fast, that shifting the path by less than the width of a proton flips them right around.",
+"t0": 185.84,
+"t1": 193.101
+},
+{
+"id": "f2",
+"text": "So everything cancels, except one unimaginably thin thread. And that's the arc you catch.",
+"t0": 193.601,
+"t1": 199.387
+},
+{
+"id": "f3",
+"text": "Strictly speaking, the score doesn't have to be the lowest. It only has to be level, so that the neighbors agree. Usually, that's the bottom of a valley.",
+"t0": 200.487,
+"t1": 209.413
+},
+{
+"id": "f4",
+"text": "Planets, light, electrons, even gravity. Nearly every law of physics we know can be written this way.",
+"t0": 210.213,
+"t1": 216.564
+},
+{
+"id": "g1",
+"text": "So when a friend asks how light finds the fastest way, tell them it doesn't.",
+"t0": 217.664,
+"t1": 221.706
+},
+{
+"id": "g2",
+"text": "Every path counts. Almost all of them cancel. And what's left,",
+"t0": 222.306,
+"t1": 226.138
+},
+{
+"id": "g3",
+"text": "is the one you see.",
+"t0": 226.638,
+"t1": 227.772
+}
+]

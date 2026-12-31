@@ -1,0 +1,236 @@
+{
+"dur": 241.72,
+"lines": [
+{
+"i": 0,
+"scene": "cloud",
+"text": "There's something hidden inside this cloud. You can't see it, and you can't reach in.",
+"t0": 1.6,
+"t1": 5.972
+},
+{
+"i": 1,
+"scene": "cloud",
+"text": "But you can throw things at it.",
+"t0": 6.472,
+"t1": 8.08
+},
+{
+"i": 2,
+"scene": "cloud",
+"text": "Thousands go straight through, as if nothing's there.",
+"t0": 9.58,
+"t1": 12.331
+},
+{
+"i": 3,
+"scene": "cloud",
+"text": "And then, one comes straight back at you.",
+"t0": 13.631,
+"t1": 15.665
+},
+{
+"i": 4,
+"scene": "title",
+"text": "That one tells you almost everything. And it's how we found out what's inside an atom.",
+"t0": 16.665,
+"t1": 21.27
+},
+{
+"i": 5,
+"scene": "lab",
+"text": "Manchester, England, nineteen oh nine. Ernest Rutherford's team is firing tiny particles at a sheet of gold foil, far thinner than a hair.",
+"t0": 24.87,
+"t1": 34.211
+},
+{
+"i": 6,
+"scene": "lab",
+"text": "The bullets are alpha particles, flung out by radioactive atoms at nearly twenty thousand kilometers per second.",
+"t0": 34.711,
+"t1": 41.686
+},
+{
+"i": 7,
+"scene": "scope",
+"text": "Each one that lands on this screen makes a tiny flash. So they sit in the dark, with a microscope, and count.",
+"t0": 42.186,
+"t1": 48.474
+},
+{
+"i": 8,
+"scene": "pud",
+"text": "Back then, a leading idea was that an atom is soft all the way through: a ball of positive charge, spread thin like pudding, with electrons dotted inside.",
+"t0": 49.674,
+"t1": 59.73
+},
+{
+"i": 9,
+"scene": "pud2",
+"text": "Fire an alpha particle into that, and it should sail through. The charge is spread too thin to push hard anywhere.",
+"t0": 60.23,
+"t1": 66.781
+},
+{
+"i": 10,
+"scene": "foilin",
+"text": "Even after more than a thousand atoms, it should drift off course by only about a degree.",
+"t0": 67.181,
+"t1": 72.428
+},
+{
+"i": 11,
+"scene": "scope2",
+"text": "And mostly, that's what they saw.",
+"t0": 72.928,
+"t1": 74.716
+},
+{
+"i": 12,
+"scene": "lab2",
+"text": "Then Rutherford suggested that a student, Ernest Marsden, look on the wrong side. The side the particles came from.",
+"t0": 75.716,
+"t1": 82.789
+},
+{
+"i": 13,
+"scene": "dark",
+"text": "There should have been nothing.",
+"t0": 83.389,
+"t1": 84.587
+},
+{
+"i": 14,
+"scene": "one",
+"text": "About one particle in eight thousand was bouncing back.",
+"t0": 87.187,
+"t1": 90.461
+},
+{
+"i": 15,
+"scene": "shell",
+"text": "Rutherford later said it was as if you fired a fifteen-inch shell at a piece of tissue paper, and it came back and hit you.",
+"t0": 91.561,
+"t1": 98.47
+},
+{
+"i": 16,
+"scene": "ball",
+"text": "So what could do that? Not the electrons. An alpha particle is more than seven thousand times heavier. It's a bowling ball plowing through ping-pong balls.",
+"t0": 99.67,
+"t1": 109.177
+},
+{
+"i": 17,
+"scene": "walk",
+"text": "And not lots of little nudges. Those point in random directions, and mostly cancel out. To be turned right around that way is so unlikely, it would never happen.",
+"t0": 109.977,
+"t1": 119.876
+},
+{
+"i": 18,
+"scene": "walk",
+"text": "It has to be one hit. One enormous push.",
+"t0": 120.576,
+"t1": 123.212
+},
+{
+"i": 19,
+"scene": "sq",
+"text": "So try this. Take all that positive charge, and squeeze it. Same charge, smaller ball. Now a particle can get close to all of it at once, and the push gets fiercer.",
+"t0": 124.112,
+"t1": 134.467
+},
+{
+"i": 20,
+"scene": "sq",
+"text": "Ten times smaller. A hundred. A thousand. Still, they get through.",
+"t0": 134.967,
+"t1": 139.073
+},
+{
+"i": 21,
+"scene": "sq",
+"text": "But past about three thousand, the push finally wins.",
+"t0": 139.773,
+"t1": 142.986
+},
+{
+"i": 22,
+"scene": "nuc",
+"text": "So the charge must be packed into a tiny core, heavy enough to stand its ground. Rutherford came to call it the nucleus.",
+"t0": 144.786,
+"t1": 151.997
+},
+{
+"i": 23,
+"scene": "nuc2",
+"text": "And now everything fits. Most particles miss the core by a long way, and fly on as if nothing were there.",
+"t0": 152.697,
+"t1": 159.334
+},
+{
+"i": 24,
+"scene": "nuc3",
+"text": "A few pass close, and swerve. And the rare one, heading almost dead center, comes back.",
+"t0": 159.734,
+"t1": 164.975
+},
+{
+"i": 25,
+"scene": "dart",
+"text": "Here's the clever part. The rarity tells you the size. Throw darts blindfolded. The smaller the bullseye, the rarer the hit.",
+"t0": 166.175,
+"t1": 173.812
+},
+{
+"i": 26,
+"scene": "odds",
+"text": "In thin gold foil, about one in twenty thousand came back, after passing more than a thousand atoms. So at any single atom, the odds were one in tens of millions.",
+"t0": 174.512,
+"t1": 185.316
+},
+{
+"i": 27,
+"scene": "odds",
+"text": "That makes the target thousands of times narrower than the atom.",
+"t0": 185.716,
+"t1": 188.993
+},
+{
+"i": 28,
+"scene": "data",
+"text": "Then came the test. If Rutherford was right, one formula should predict the count at every angle. They counted more than a hundred thousand flashes. And the numbers followed the curve.",
+"t0": 189.893,
+"t1": 200.977
+},
+{
+"i": 29,
+"scene": "stad",
+"text": "If a gold atom were as wide as a football stadium, its nucleus would be the size of a marble.",
+"t0": 202.077,
+"t1": 207.661
+},
+{
+"i": 30,
+"scene": "stad",
+"text": "And that marble would hold more than ninety-nine point nine percent of the weight. The rest of the stadium belongs to seventy-nine featherweight electrons.",
+"t0": 208.461,
+"t1": 217.346
+},
+{
+"i": 31,
+"scene": "quark",
+"text": "Physicists still use this trick. In the late nineteen sixties, they fired electrons at protons, and far more bounced off hard than anyone expected. Inside were quarks.",
+"t0": 218.346,
+"t1": 229.416
+},
+{
+"i": 32,
+"scene": "end",
+"text": "So how do you find something far too small to see? You throw things at it. And you pay attention to the one that comes back.",
+"t0": 230.316,
+"t1": 237.218
+}
+]
+}

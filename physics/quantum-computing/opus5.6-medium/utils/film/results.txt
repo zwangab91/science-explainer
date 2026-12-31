@@ -1,0 +1,26 @@
+coin: one flip P [0.5 0.5]  two flips P [1. 0.]  looked in between [0.5 0.5]
+paths to tails: 0.4999999999999999 -0.4999999999999999  to heads: 0.4999999999999999 0.4999999999999999
+N=64 rounds: P(right)
+0 0.01562 amp right 0.125 wrong 0.125 spread 0.0
+1 0.13483 amp right 0.3672 wrong 0.1172 spread 0.0
+2 0.3439 amp right 0.5864 wrong 0.1021 spread 0.0
+3 0.59138 amp right 0.769 wrong 0.0805 spread 0.0
+4 0.81638 amp right 0.9035 wrong 0.054 spread 0.0
+5 0.96352 amp right 0.9816 wrong 0.0241 spread 0.0
+6 0.99659 amp right 0.9983 wrong -0.0074 spread 0.0
+7 0.90745 amp right 0.9526 wrong -0.0383 spread 0.0
+8 0.71804 amp right 0.8474 wrong -0.0669 spread 0.0
+9 0.47498 amp right 0.6892 wrong -0.0913 spread 0.0
+10 0.23807 amp right 0.4879 wrong -0.11 spread 0.0
+11 0.06562 amp right 0.2562 wrong -0.1218 spread 0.0
+12 7e-05 amp right 0.0084 wrong -0.126 spread 0.0
+13 0.05755 amp right -0.2399 wrong -0.1223 spread 0.0
+growth in round 1: 2.9374999999999973
+classical mean tries N=64: 32.5
+N=1e6 best round 785 0.9999999584105039  first >0.99: 735  classical mean 500000.5
+2^x mod 21: [ 1  2  4  8 16 11  1  2  4  8 16 11  1  2]
+period 6 gcds 7 3
+sum 0.9999999999999996 peaks [(0, 0.167), (256, 0.167), (171, 0.114), (427, 0.114), (85, 0.114), (341, 0.114), (426, 0.028), (170, 0.028), (342, 0.028), (86, 0.028)]
+prob within 1 of a spike 0.9318250201961747
+Willow: d=7 0.143%/cycle, factor 2.14 -> d5 0.30602 d3 (same factor) 0.6548828
+steps: Gidney 2025 6.5e9 Toffoli vs ~1e3 steps per slip

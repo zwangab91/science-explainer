@@ -1,0 +1,1 @@
+rm -rf s; mkdir s; o=$1; c=$2; w=$3; shift 3; for t in $*; do n=$(printf %06d $(python3 -c "print(round($t*30))")); [ -f fr/$n.jpg ] && cp fr/$n.jpg s/t$(printf %06.2f $t).jpg; done; python3 sheet.py s $o $c $w

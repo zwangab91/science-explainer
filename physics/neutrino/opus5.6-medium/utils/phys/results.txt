@@ -1,0 +1,25 @@
+total flux 6.536e+10
+pp rate cpd/100t 136.0 (Borexino pp 134+-10; 7Be 862+384 48.3)
+Be7a rate cpd/100t 49.1 (Borexino pp 134+-10; 7Be 862+384 48.3)
+mean pp E 0.265879508383537
+column core 8.25e+09 mantle 2.7e+09 g/cm2
+core P nucleus 4.06e-11 electron 2.44e-12
+mantle P nucleus 5.30e-12 electron 8.35e-13
+P(any knock) full diameter 4.91e-11 -> 1 in 2.04e+10 ; of 6.0e10..6.54e+10: 2.95..3.21
+pp only: 1 in 3.53e+10; of 6e10 1.70
+lead all solar mfp 3.67 ly, half 2.55 ly (nucleus share 0.99), electrons only mfp 373 ly
+lead ['pp'] mfp 6.50 ly, half 4.51 ly (nucleus share 0.99), electrons only mfp 492 ly
+lead: half of a pp beam still untouched at 5.12 ly; survive 4.24 ly: 0.556
+E=0.3 MeV half thickness 3.97 ly
+70 kg body per week: nuclei 3.13 electrons 0.95 ; Borexino-scaled e- 0.91
+through lying body 0.7 m2: 4.58e+14 /s
+Sun radius 2.32 s; AU 499.0 s; Earth 0.0425 s
+m<0.4500 eV gamma 5.91e+05 own time for 499+2 s: 8.48e-04 s
+m<0.0500 eV gamma 5.32e+06 own time for 499+2 s: 9.43e-05 s
+m<0.0086 eV gamma 3.09e+07 own time for 499+2 s: 1.62e-05 s
+weak reach hbar/MWc 2.46e-03 fm; Z 2.16e-03; proton diameter/that 685
+electron 0.27 MeV range 67 mg/cm2 = 0.25 mm in rock 2.65; .42 MeV 0.48 mm
+SK solar per day 22.034680134680134 ; through tank/s 1.1e+18
+cosmos: 4.7e-24
+electron max depth mm: mean 0.142 max 0.215 path pts [112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112]
+events 50938 median scatter angle 11.6 deg, median offset 24.1 deg

@@ -1,0 +1,33 @@
+# Credits
+
+Data, images and tools by other people that were used to make the films. Each film's own notes in its `research` folder say what was used where. The files themselves are not redistributed in this repository, apart from small public data tables.
+
+## Data
+
+| What | Source |
+|---|---|
+| Star positions, brightness and colours | [HYG Database](https://github.com/astronexus/HYG-Database), CC BY-SA 4.0; ESA Hipparcos; Yale Bright Star Catalogue |
+| Dust in the Milky Way | Schlegel, Finkbeiner and Davis 1998 |
+| Big Bang afterglow | ESA Planck, NASA COBE and WMAP |
+| Black hole telescope data | [Event Horizon Telescope Collaboration, 2019-D01-01](https://github.com/eventhorizontelescope/2019-D01-01) |
+| Terrain | [Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/) (Mapzen and its listed sources) |
+| GPS satellite orbits | Public GPS almanac |
+| Coastlines | Natural Earth, through the `world-atlas` package |
+
+## Images and models
+
+| What | Source |
+|---|---|
+| Milky Way panorama in Standing on a Neutron Star | ESO/S. Brunier, CC BY 4.0, edited |
+| Milky Way in Hawking Radiation | Solar System Scope, CC BY 4.0 |
+| Earth and Moon surfaces | NASA Blue Marble and NASA-derived maps, through the `three` and `three-globe` packages |
+| People | [Microsoft Rocketbox avatars](https://github.com/microsoft/Microsoft-Rocketbox), MIT licence |
+| Hand model | `@webxr-input-profiles/assets` |
+
+## Tools
+
+three.js, Blender, headless Chromium, FFmpeg, NumPy, SciPy, Pillow, OpenCV, Astropy, healpy, Pythia 8, and the Kokoro synthetic voice. Fonts come from the Fontsource packages (Inter, Fraunces, Cormorant Garamond, Jost, Spectral, Old Standard TT) and DejaVu.
+
+Music and sound effects were synthesised for the films, except that the opening of Gravitational Waves is made from the published LIGO signal.
+
+If something here is missing or wrong, please open an issue.

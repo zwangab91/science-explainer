@@ -1,0 +1,358 @@
+1
+00:00:02,600 --> 00:00:03,878
+You are a proton.
+
+2
+00:00:04,067 --> 00:00:08,914
+And straight ahead, another proton is coming
+at you, at almost the speed of light.
+
+3
+00:00:09,464 --> 00:00:10,691
+What does it look like?
+
+4
+00:00:11,341 --> 00:00:15,903
+Physics books often draw it as a
+pancake, squashed flat by its own speed.
+
+5
+00:00:16,653 --> 00:00:17,868
+The books are right.
+
+6
+00:00:18,058 --> 00:00:20,252
+And yet, you would never see a pancake.
+
+7
+00:00:25,702 --> 00:00:27,020
+This is where you live.
+
+8
+00:00:27,211 --> 00:00:28,933
+The Large Hadron Collider:
+
+9
+00:00:29,123 --> 00:00:31,798
+a ring, twenty-seven
+kilometers around, buried
+
+10
+00:00:31,798 --> 00:00:34,452
+under the border of
+France and Switzerland.
+
+11
+00:00:35,103 --> 00:00:38,210
+At full power, you are very
+nearly as fast as light.
+
+12
+00:00:38,400 --> 00:00:40,600
+Race a flash of light for one second.
+
+13
+00:00:40,790 --> 00:00:42,650
+It gets most of the way to the Moon.
+
+14
+00:00:43,200 --> 00:00:45,050
+And you are three meters behind.
+
+15
+00:00:46,400 --> 00:00:49,534
+At that speed, distance and
+time are not what they were.
+
+16
+00:00:49,724 --> 00:00:52,937
+The lab says each lap is
+twenty-seven kilometers.
+
+17
+00:00:53,128 --> 00:00:56,144
+By your own clock, you cover
+less than four meters.
+
+18
+00:00:56,335 --> 00:00:57,891
+Once around a hula hoop.
+
+19
+00:00:58,641 --> 00:01:00,568
+And a ten hour shift in the machine?
+
+20
+00:01:00,759 --> 00:01:02,841
+For you, it lasts five seconds.
+
+21
+00:01:03,991 --> 00:01:05,161
+Now, look ahead.
+
+22
+00:01:05,351 --> 00:01:08,398
+You are inside a steel
+pipe, near absolute zero.
+
+23
+00:01:08,588 --> 00:01:10,926
+To human eyes, it would be pitch black.
+
+24
+00:01:11,476 --> 00:01:13,386
+But speed does two things to light.
+
+25
+00:01:13,576 --> 00:01:17,057
+It crowds the whole view toward
+the point you are heading for.
+
+26
+00:01:17,247 --> 00:01:19,775
+And it turns faint heat
+into brilliant light.
+
+27
+00:01:20,725 --> 00:01:24,021
+So the entire tunnel, ahead
+of you, beside you, almost
+
+28
+00:01:24,021 --> 00:01:27,468
+everything behind you, shrinks
+into one blazing point.
+
+29
+00:01:28,118 --> 00:01:32,831
+Around most of the ring, the walls are
+within twenty degrees of absolute zero.
+
+30
+00:01:33,021 --> 00:01:35,585
+Yet to you, they would
+glow like something up to
+
+31
+00:01:35,585 --> 00:01:38,248
+fifty times hotter than
+the surface of the Sun.
+
+32
+00:01:38,316 --> 00:01:40,765
+And everywhere else,
+there is only darkness.
+
+33
+00:01:42,215 --> 00:01:44,484
+Out of that point comes the other proton.
+
+34
+00:01:44,674 --> 00:01:46,118
+So, is it a pancake?
+
+35
+00:01:46,668 --> 00:01:48,053
+If you measure it, yes.
+
+36
+00:01:48,243 --> 00:01:52,571
+Measuring means marking where its front
+and its back are, at the same instant.
+
+37
+00:01:52,761 --> 00:01:56,688
+Do that, and it is a hundred million
+times thinner than it is wide.
+
+38
+00:01:57,238 --> 00:02:01,601
+Blow it up to the width of the Earth, and
+it would be only twelve centimeters thick.
+
+39
+00:02:02,651 --> 00:02:04,281
+But seeing is not measuring.
+
+40
+00:02:04,471 --> 00:02:06,526
+You see light that arrives together.
+
+41
+00:02:06,716 --> 00:02:10,095
+And light from the far side has
+farther to go, so it had to
+
+42
+00:02:10,095 --> 00:02:13,344
+leave earlier, when the proton
+was still farther back.
+
+43
+00:02:13,894 --> 00:02:15,817
+That delay stretches the picture.
+
+44
+00:02:16,007 --> 00:02:19,344
+And it stretches it by exactly
+enough to undo the squash.
+
+45
+00:02:20,094 --> 00:02:22,665
+So a ball, at any speed,
+still looks round.
+
+46
+00:02:22,855 --> 00:02:24,382
+It only seems to turn.
+
+47
+00:02:24,572 --> 00:02:28,965
+Roger Penrose and James Terrell worked
+this out in nineteen fifty-nine.
+
+48
+00:02:29,155 --> 00:02:32,459
+In twenty twenty-five, a
+team in Vienna recreated
+
+49
+00:02:32,459 --> 00:02:35,650
+it with laser pulses,
+and a very fast camera.
+
+50
+00:02:36,400 --> 00:02:37,646
+So what would you see?
+
+51
+00:02:37,836 --> 00:02:39,396
+A tiny, round dot.
+
+52
+00:02:39,586 --> 00:02:43,575
+Then, almost at the same moment
+as its light, the proton itself.
+
+53
+00:02:44,625 --> 00:02:46,300
+And it is not a solid ball.
+
+54
+00:02:46,490 --> 00:02:49,613
+Inside are three main quarks,
+in a storm of gluons,
+
+55
+00:02:49,613 --> 00:02:52,227
+the particles that hold quarks together.
+
+56
+00:02:52,417 --> 00:02:54,868
+The main quarks are
+squeezed into the pancake.
+
+57
+00:02:55,058 --> 00:02:56,867
+The slowest gluons are not.
+
+58
+00:02:57,057 --> 00:02:59,025
+They stay a soft haze around it.
+
+59
+00:02:59,675 --> 00:03:02,904
+To you, its time runs a
+hundred million times slow.
+
+60
+00:03:03,094 --> 00:03:04,648
+So the storm is frozen.
+
+61
+00:03:04,838 --> 00:03:06,512
+You meet a single snapshot.
+
+62
+00:03:07,362 --> 00:03:09,317
+Usually, you don't meet it at all.
+
+63
+00:03:09,507 --> 00:03:13,053
+You travel in a bunch of more
+than a hundred billion protons.
+
+64
+00:03:13,243 --> 00:03:15,505
+Another hundred billion
+come the other way.
+
+65
+00:03:15,695 --> 00:03:18,657
+And each time, only about
+sixty pairs collide.
+
+66
+00:03:19,207 --> 00:03:21,732
+You fly through that
+crowd billions of times.
+
+67
+00:03:21,922 --> 00:03:23,035
+And then, once...
+
+68
+00:03:25,485 --> 00:03:28,007
+One gluon from you meets
+one gluon from it.
+
+69
+00:03:29,457 --> 00:03:32,350
+And the energy of all that
+motion turns into matter.
+
+70
+00:03:32,540 --> 00:03:36,278
+Dozens of new particles, that
+did not exist a moment ago.
+
+71
+00:03:37,028 --> 00:03:40,956
+About once in a billion collisions,
+one of them is a Higgs boson.
+
+72
+00:03:41,706 --> 00:03:42,560
+And you?
+
+73
+00:03:42,750 --> 00:03:43,717
+You are gone.
+
+74
+00:03:43,907 --> 00:03:46,739
+Your quarks fly off,
+inside other particles.
+
+75
+00:03:47,989 --> 00:03:51,913
+So, if a friend asks what it is
+like to be a proton in a collider:
+
+76
+00:03:52,263 --> 00:03:55,140
+Your world is a hoop, and
+your day is five seconds.
+
+77
+00:03:55,330 --> 00:03:57,692
+All you can see is one bright point ahead.
+
+78
+00:03:58,142 --> 00:04:00,887
+What comes out of it measures
+flat, but looks round.
+
+79
+00:04:01,077 --> 00:04:03,445
+And when you meet, motion becomes matter.

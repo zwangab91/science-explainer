@@ -1,0 +1,303 @@
+1
+00:00:02,200 --> 00:00:05,256
+Right now, you are moving at thirty kilometers per second.
+
+2
+00:00:05,706 --> 00:00:08,378
+That's how fast the Earth circles the Sun.
+
+3
+00:00:08,378 --> 00:00:10,605
+New York to Boston, in ten seconds.
+
+4
+00:00:11,205 --> 00:00:12,515
+And you can't feel a thing.
+
+5
+00:00:13,415 --> 00:00:17,962
+But in 1887, two scientists set out to catch it happening,
+
+6
+00:00:17,962 --> 00:00:20,628
+using nothing but a beam of light.
+
+7
+00:00:21,648 --> 00:00:22,473
+They failed.
+
+8
+00:00:23,073 --> 00:00:26,354
+And that failure helped change what we mean by space, and time.
+
+9
+00:00:30,554 --> 00:00:32,899
+Back then, the logic seemed airtight.
+
+10
+00:00:32,899 --> 00:00:34,420
+Sound is a wave, in air.
+
+11
+00:00:34,870 --> 00:00:36,674
+Ripples are a wave, in water.
+
+12
+00:00:37,124 --> 00:00:40,537
+And light is a wave too. So it must be a wave, in something.
+
+13
+00:00:41,338 --> 00:00:44,508
+Nobody had ever seen this something. But it had a name.
+
+14
+00:00:44,508 --> 00:00:45,084
+The ether.
+
+15
+00:00:45,584 --> 00:00:48,152
+An invisible ocean, filling all of space.
+
+16
+00:00:48,752 --> 00:00:52,779
+And if the Earth is racing through that ocean, there should be a wind.
+
+17
+00:00:52,779 --> 00:00:56,230
+An ether wind, blowing through everything. Even through you.
+
+18
+00:00:57,230 --> 00:01:00,048
+So how do you catch a wind that nobody can feel?
+
+19
+00:01:00,048 --> 00:01:00,987
+You hold a race.
+
+20
+00:01:01,687 --> 00:01:04,224
+Picture a river, and two identical boats.
+
+21
+00:01:04,224 --> 00:01:06,389
+One goes straight across, and back.
+
+22
+00:01:06,389 --> 00:01:09,730
+The other goes the same distance downstream, and back.
+
+23
+00:01:10,230 --> 00:01:13,099
+Same boats. Same distance. So, who wins?
+
+24
+00:01:15,099 --> 00:01:17,772
+With the current behind it, this one flies ahead.
+
+25
+00:01:18,122 --> 00:01:21,603
+But then it has to turn around, and crawl home, against the flow.
+
+26
+00:01:24,404 --> 00:01:26,954
+The boat going across wins. Every time.
+
+27
+00:01:29,354 --> 00:01:30,450
+And here's the trick.
+
+28
+00:01:30,450 --> 00:01:34,677
+Even if you couldn't see the water at all, the race would tell you it was moving.
+
+29
+00:01:35,777 --> 00:01:39,296
+Albert Michelson and Edward Morley built that race, for light.
+
+30
+00:01:39,884 --> 00:01:43,380
+One beam hits a half-silvered mirror, and splits in two.
+
+31
+00:01:43,380 --> 00:01:47,751
+Each half runs down its own arm, bounces off a mirror, and comes home.
+
+32
+00:01:48,351 --> 00:01:51,702
+If there's an ether wind, one of them has to come home late.
+
+33
+00:01:52,402 --> 00:01:52,903
+How late?
+
+34
+00:01:52,903 --> 00:01:55,741
+By about a thousandth of the width of a human hair.
+
+35
+00:01:56,441 --> 00:01:58,313
+No clock of their day could time that.
+
+36
+00:01:59,005 --> 00:02:00,563
+But light can time itself.
+
+37
+00:02:00,563 --> 00:02:03,559
+When the two beams meet again, their waves add up.
+
+38
+00:02:03,959 --> 00:02:05,874
+Crest on crest, you get bright.
+
+39
+00:02:05,874 --> 00:02:08,283
+Crest on trough, they cancel out. Dark.
+
+40
+00:02:08,982 --> 00:02:12,315
+Across the whole view, that makes a pattern of stripes.
+
+41
+00:02:12,315 --> 00:02:17,042
+And if one beam falls behind, by even a fraction of a wave, the stripes slide.
+
+42
+00:02:18,043 --> 00:02:19,286
+Now, the clever part.
+
+43
+00:02:19,286 --> 00:02:24,139
+They built it all on a heavy block of stone, floating on a pool of liquid mercury,
+
+44
+00:02:24,139 --> 00:02:25,915
+so the whole thing could turn.
+
+45
+00:02:26,565 --> 00:02:29,034
+As it turns, the two beams trade places.
+
+46
+00:02:29,034 --> 00:02:31,935
+First one is fighting the wind, then the other.
+
+47
+00:02:32,435 --> 00:02:36,456
+So the stripes should slide back and forth, by almost half a stripe.
+
+48
+00:02:36,456 --> 00:02:37,639
+Far too big to miss.
+
+49
+00:02:38,603 --> 00:02:40,576
+They set it turning. And they looked.
+
+50
+00:02:46,576 --> 00:02:47,259
+Nothing.
+
+51
+00:02:48,859 --> 00:02:50,727
+This is what the ether predicted.
+
+52
+00:02:50,727 --> 00:02:52,539
+And this, is what they measured.
+
+53
+00:02:53,838 --> 00:02:56,961
+Others tried again. On a mountaintop. In a balloon.
+
+54
+00:02:56,961 --> 00:03:00,696
+And the better the instruments got, the more perfect the tie.
+
+55
+00:03:01,796 --> 00:03:04,947
+There was no wind. Some tried to rescue the ether.
+
+56
+00:03:04,947 --> 00:03:09,484
+Maybe motion itself squeezes the stone, by just enough to hide the wind.
+
+57
+00:03:10,384 --> 00:03:13,819
+But in 1905, Albert Einstein took a bolder step.
+
+58
+00:03:13,819 --> 00:03:16,037
+We don't need the ocean at all.
+
+59
+00:03:16,637 --> 00:03:19,021
+Light needs nothing to travel through.
+
+60
+00:03:19,021 --> 00:03:22,471
+And in empty space, its speed is the same for everyone,
+
+61
+00:03:22,471 --> 00:03:24,604
+no matter how fast they're moving.
+
+62
+00:03:25,404 --> 00:03:26,834
+That is deeply strange.
+
+63
+00:03:26,834 --> 00:03:29,320
+Chase a boat, and you start to catch up.
+
+64
+00:03:29,320 --> 00:03:31,993
+Chase a beam of light, as fast as you like,
+
+65
+00:03:31,993 --> 00:03:34,915
+and it still races away from you at full speed.
+
+66
+00:03:35,715 --> 00:03:39,160
+And if the speed of light won't budge, something else has to.
+
+67
+00:03:39,160 --> 00:03:41,870
+That something, is time and distance themselves.
+
+68
+00:03:43,170 --> 00:03:45,039
+So here's how to tell it to a friend.
+
+69
+00:03:45,439 --> 00:03:48,179
+If light were a ripple in some invisible ocean,
+
+70
+00:03:48,179 --> 00:03:50,335
+the Earth's motion would make a wind,
+
+71
+00:03:50,335 --> 00:03:53,075
+and light would be slower one way than another.
+
+72
+00:03:53,475 --> 00:03:57,071
+So two people raced light against itself. And it was a tie.
+
+73
+00:03:57,671 --> 00:04:01,678
+No wind. No ocean. Just light, at one speed, for everyone.
+
+74
+00:04:03,478 --> 00:04:07,958
+And since this video started, you've traveled more than seven thousand kilometers,
+
+75
+00:04:07,958 --> 00:04:08,778
+around the Sun.
+
+76
+00:04:09,478 --> 00:04:10,434
+Did you feel it?

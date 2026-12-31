@@ -1,0 +1,7 @@
+ruby photon 2.86e-19 J; 7.5 J pulse = 2.6e+19 photons
+round trip at 384,400 km: 2.56 s
+pointer 1 mW 650 nm, full angle 1.0 mrad: 9.3e+04 cd; bulb 800 lm: 64 cd; ratio 1462 (brightness to the eye), 5333 (watts, 3 W visible)
+pointer 1 mW 650 nm, full angle 1.5 mrad: 4.14e+04 cd; bulb 800 lm: 64 cd; ratio 650 (brightness to the eye), 2370 (watts, 3 W visible)
+light output ratio, 3 W / 1 mW = 3000.0
+spot 3.2 km at Moon: 1.72 arcsec, true size on a 3474 km disc: 0.09 %
+ruby at 300 K, loaded/empty per state = 1.0e-30; at 3000 K = 1.0e-03

@@ -1,0 +1,334 @@
+{
+"dur": 233.57658333333333,
+"lines": [
+{
+"id": "h1",
+"start": 0.8,
+"end": 4.163,
+"text": "This iron nail is hanging from a magnet. Let's heat it up.",
+"ph": "\u00f0\u026as \u02c8a\u026a\u025an n\u02c8e\u026al \u026az h\u02c8\u00e6\u014b\u026a\u014b f\u0279\u028cm \u0250 m\u02c8\u00e6\u0261n\u026at. l\u02c8\u025bts h\u02c8i\u02d0t \u026a\u027e \u02c8\u028cp."
+},
+{
+"id": "h2",
+"start": 5.163,
+"end": 7.043,
+"text": "Three hundred degrees. Nothing.",
+"ph": "\u03b8\u0279\u02c8i\u02d0 h\u02c8\u028cnd\u0279\u026ad d\u1d7b\u0261\u0279\u02c8i\u02d0z. n\u02c8\u028c\u03b8\u026a\u014b."
+},
+{
+"id": "h3",
+"start": 7.943,
+"end": 11.234,
+"text": "Six hundred. It's glowing red, and it's still holding on.",
+"ph": "s\u02c8\u026aks h\u02c8\u028cnd\u0279\u026ad. \u026ats \u0261l\u02c8o\u028a\u026a\u014b \u0279\u02c8\u025bd, \u00e6nd \u026ats st\u02c8\u026al h\u02c8o\u028ald\u026a\u014b \u02c8\u0254n."
+},
+{
+"id": "h4",
+"start": 12.334,
+"end": 15.724,
+"text": "Then, at about seven hundred and seventy degrees Celsius...",
+"ph": "\u00f0\u02c8\u025bn, \u00e6\u027e \u0250b\u02cca\u028at s\u02c8\u025bv\u0259n h\u02c8\u028cnd\u0279\u026ad \u00e6nd s\u02c8\u025bv\u0259nti d\u1d7b\u0261\u0279\u02c8i\u02d0z s\u02c8\u025bls\u026a\u0259s..."
+},
+{
+"id": "h5",
+"start": 17.624,
+"end": 18.503,
+"text": "It lets go.",
+"ph": "\u026at l\u02c8\u025bts \u0261\u02c8o\u028a."
+},
+{
+"id": "h6",
+"start": 19.503,
+"end": 23.08,
+"text": "It didn't melt. Iron melts at more than fifteen hundred degrees.",
+"ph": "\u026at d\u02c8\u026adnt m\u02c8\u025blt. \u02c8a\u026a\u025an m\u02c8\u025blts \u00e6t m\u02c8\u0254\u02d0\u0279 \u00f0\u0250n f\u02c8\u026afti\u02d0n h\u02c8\u028cnd\u0279\u026ad d\u1d7b\u0261\u0279\u02c8i\u02d0z."
+},
+{
+"id": "h7",
+"start": 23.43,
+"end": 27.191,
+"text": "It's the same iron, in the same shape. So, what just disappeared?",
+"ph": "\u026ats \u00f0\u0259 s\u02c8e\u026am \u02c8a\u026a\u025an, \u026an\u00f0\u0259 s\u02c8e\u026am \u0283\u02c8e\u026ap. s\u02c8o\u028a, w\u02cc\u028ct d\u0292\u02c8\u028cst d\u02cc\u026as\u0250p\u02c8\u026a\u0279d?"
+},
+{
+"id": "a1",
+"start": 28.491,
+"end": 31.04,
+"text": "Let's zoom in, all the way down to the atoms.",
+"ph": "l\u02c8\u025bts z\u02c8u\u02d0m \u02c8\u026an, \u02c8\u0254\u02d0l \u00f0\u0259 w\u02c8e\u026a d\u02cca\u028an t\u0259 \u00f0\u026a \u02c8\u00e6\u027e\u0259mz."
+},
+{
+"id": "a2",
+"start": 31.94,
+"end": 34.724,
+"text": "Every iron atom is a tiny magnet of its own.",
+"ph": "\u02c8\u025bv\u0279i \u02c8a\u026a\u025an \u02c8\u00e6\u027e\u0259m \u026az \u0250 t\u02c8a\u026ani m\u02c8\u00e6\u0261n\u026at \u028cv \u026ats \u02c8o\u028an."
+},
+{
+"id": "a3",
+"start": 35.324,
+"end": 39.75,
+"text": "When they point in random directions, their pulls cancel out, and you get nothing.",
+"ph": "w\u02cc\u025bn \u00f0e\u026a p\u02c8\u0254\u026ant \u026an \u0279\u02c8\u00e6nd\u0259m d\u1d7b\u0279\u02c8\u025bk\u0283\u0259nz, \u00f0\u025b\u0279 p\u02c8\u028alz k\u02c8\u00e6ns\u0259l \u02c8a\u028at, \u00e6nd ju\u02d0 \u0261\u025bt n\u02c8\u028c\u03b8\u026a\u014b."
+},
+{
+"id": "a4",
+"start": 40.45,
+"end": 44.601,
+"text": "But line them up, and all those tiny pulls add together. That's a magnet.",
+"ph": "b\u02cc\u028ct l\u02c8a\u026an \u00f0\u02cc\u025bm \u02c8\u028cp, \u00e6nd \u02c8\u0254\u02d0l \u00f0o\u028az t\u02c8a\u026ani p\u02c8\u028alz \u02c8\u00e6d t\u0259\u0261\u02c8\u025b\u00f0\u025a. \u00f0\u00e6ts \u0250 m\u02c8\u00e6\u0261n\u026at."
+},
+{
+"id": "a5",
+"start": 45.501,
+"end": 47.565,
+"text": "So who lines them up? Nobody.",
+"ph": "s\u02cco\u028a h\u02ccu\u02d0 l\u02c8a\u026anz \u00f0\u02cc\u025bm \u02c8\u028cp? n\u02c8o\u028ab\u0251\u02d0di."
+},
+{
+"id": "a6",
+"start": 48.065,
+"end": 53.11,
+"text": "Each atom mostly feels just its neighbors. And in iron, neighbors like to agree.",
+"ph": "\u02c8i\u02d0t\u0283 \u02c8\u00e6\u027e\u0259m m\u02c8o\u028astli f\u02c8i\u02d0lz d\u0292\u02c8\u028cst \u026ats n\u02c8e\u026ab\u025az. \u00e6nd \u026an \u02c8a\u026a\u025an, n\u02c8e\u026ab\u025az l\u02c8a\u026ak t\u028a \u0250\u0261\u0279\u02c8i\u02d0."
+},
+{
+"id": "m1",
+"start": 54.11,
+"end": 57.789,
+"text": "You can turn that into a game, so simple you could play it with coins.",
+"ph": "ju\u02d0 k\u00e6n t\u02c8\u025c\u02d0n \u00f0\u00e6t \u02cc\u026ant\u028a \u0250 \u0261\u02c8e\u026am, s\u02cco\u028a s\u02c8\u026amp\u0259l ju\u02d0 k\u028ad pl\u02c8e\u026a \u026at w\u026a\u00f0 k\u02c8\u0254\u026anz."
+},
+{
+"id": "m2",
+"start": 58.389,
+"end": 62.05,
+"text": "Every atom is a coin. Gold points up. Blue points down.",
+"ph": "\u02c8\u025bv\u0279i \u02c8\u00e6\u027e\u0259m \u026az \u0250 k\u02c8\u0254\u026an. \u0261\u02c8o\u028ald p\u02c8\u0254\u026ants \u02c8\u028cp. bl\u02c8u\u02d0 p\u02c8\u0254\u026ants d\u02c8a\u028an."
+},
+{
+"id": "m3",
+"start": 62.65,
+"end": 66.234,
+"text": "And there's one rule. Look at your four neighbors, and try to match them.",
+"ph": "\u00e6nd \u00f0\u025b\u0279z w\u02c8\u028cn \u0279\u02c8u\u02d0l. l\u02c8\u028ak \u00e6t j\u028a\u0279 f\u02c8\u0254\u02d0\u0279 n\u02c8e\u026ab\u025az, \u00e6nd t\u0279\u02c8a\u026a t\u0259 m\u02c8\u00e6t\u0283 \u00f0\u02cc\u025bm."
+},
+{
+"id": "m4",
+"start": 67.734,
+"end": 73.908,
+"text": "But there's a troublemaker: heat. Heat is random jostling. It makes coins flip for no good reason.",
+"ph": "b\u02cc\u028ct \u00f0\u025b\u0279z \u0250 t\u0279\u02c8\u028cb\u0259lm\u02cce\u026ak\u025a: h\u02c8i\u02d0t. h\u02c8i\u02d0t \u026az \u0279\u02c8\u00e6nd\u0259m d\u0292\u02c8\u0251\u02d0s\u0259l\u026a\u014b. \u026at m\u02cce\u026aks k\u02c8\u0254\u026anz fl\u02c8\u026ap f\u0254\u02d0\u0279 n\u02c8o\u028a \u0261\u02c8\u028ad \u0279\u02c8i\u02d0z\u0259n."
+},
+{
+"id": "m5",
+"start": 75.108,
+"end": 78.118875,
+"text": "So it's a tug of war: agreement, versus noise.",
+"ph": "s\u02cco\u028a \u026ats \u0250 t\u02c8\u028c\u0261 \u028cv w\u02c8\u0254\u02d0\u0279. \u0250\u0261\u0279\u02c8i\u02d0m\u0259nt, \u0250\u0261\u02c8\u025bnst n\u02c8\u0254\u026az."
+},
+{
+"id": "m6",
+"start": 78.595,
+"end": 83.372875,
+"text": "This is called the Ising model. Let's play it with more than two hundred thousand atoms.",
+"ph": "\u00f0\u026as \u026az k\u02c8\u0254\u02d0ld \u00f0\u026a \u02c8i\u02d0z\u026a\u014b m\u02c8\u0251\u02d0d\u0259l. l\u02c8\u025bts pl\u02c8e\u026a \u026at w\u026a\u00f0 \u0250 kw\u02c8\u0254\u02d0\u0279\u027e\u025a\u0279 \u0259v\u0259 m\u02c8\u026ali\u0259n \u02c8\u00e6\u027e\u0259mz."
+},
+{
+"id": "s1",
+"start": 84.334,
+"end": 91.142,
+"text": "Start hot. Noise wins. It looks like static on an old TV. Half up, half down, so the total is zero.",
+"ph": "st\u02c8\u0251\u02d0\u0279t h\u02c8\u0251\u02d0t. n\u02c8\u0254\u026az w\u02c8\u026anz. \u026at l\u02c8\u028aks l\u02c8a\u026ak st\u02c8\u00e6\u027e\u026ak \u02cc\u0254n \u0250n \u02c8o\u028ald t\u02cci\u02d0v\u02c8i\u02d0. h\u02c8\u00e6f \u02c8\u028cp, h\u02c8\u00e6f d\u02c8a\u028an, s\u02cco\u028a \u00f0\u0259 t\u02c8o\u028a\u027e\u0259l \u026az z\u02c8i\u0259\u0279o\u028a."
+},
+{
+"id": "s2",
+"start": 92.342,
+"end": 93.55,
+"text": "Now, cool it down.",
+"ph": "n\u02c8a\u028a, k\u02c8u\u02d0l \u026at d\u02c8a\u028an."
+},
+{
+"id": "s3",
+"start": 95.15,
+"end": 98.354,
+"text": "Small patches appear. Big patches swallow little ones.",
+"ph": "sm\u02c8\u0254\u02d0l p\u02c8\u00e6t\u0283\u1d7bz \u0250p\u02c8\u026a\u0279. b\u02c8\u026a\u0261 p\u02c8\u00e6t\u0283\u1d7bz sw\u02c8\u0254lo\u028a l\u02c8\u026a\u027e\u0259l w\u02cc\u028cnz."
+},
+{
+"id": "s4",
+"start": 99.954,
+"end": 105.217,
+"text": "Neighbors copy neighbors, who copy their neighbors, until almost everyone points the same way.",
+"ph": "n\u02c8e\u026ab\u025az k\u02c8\u0251\u02d0pi n\u02c8e\u026ab\u025az, h\u02ccu\u02d0 k\u02c8\u0251\u02d0pi \u00f0\u025b\u0279 n\u02c8e\u026ab\u025az, \u028cnt\u02c8\u026al \u02c8\u0254\u02d0lmo\u028ast \u02c8\u025bv\u0279\u026aw\u02cc\u028cn p\u02c8\u0254\u026ants \u00f0\u0259 s\u02c8e\u026am w\u02c8e\u026a."
+},
+{
+"id": "s5",
+"start": 106.217,
+"end": 111.57,
+"text": "There's no leader, and no plan. Gold or blue was pure chance. But the crowd made a choice.",
+"ph": "\u00f0\u025b\u0279z n\u02c8o\u028a l\u02c8i\u02d0d\u025a, \u00e6nd n\u02c8o\u028a pl\u02c8\u00e6n. \u0261\u02c8o\u028ald \u0254\u02d0\u0279 bl\u02c8u\u02d0 w\u028cz pj\u02c8\u028a\u0279 t\u0283\u02c8\u00e6ns. b\u02cc\u028ct \u00f0\u0259 k\u0279\u02c8a\u028ad m\u02cce\u026ad \u0250 t\u0283\u02c8\u0254\u026as."
+},
+{
+"id": "c1",
+"start": 112.87,
+"end": 116.625,
+"text": "Now let's heat it back up, and track how strongly the crowd agrees.",
+"ph": "n\u02c8a\u028a l\u02c8\u025bts h\u02c8i\u02d0t \u026at b\u02c8\u00e6k \u02c8\u028cp, \u00e6nd t\u0279\u02c8\u00e6k h\u02cca\u028a st\u0279\u02c8\u0254\u014bli \u00f0\u0259 k\u0279\u02c8a\u028ad \u0250\u0261\u0279\u02c8i\u02d0z."
+},
+{
+"id": "c2",
+"start": 117.525,
+"end": 119.575,
+"text": "You might expect a slow, steady fade.",
+"ph": "ju\u02d0 m\u02cca\u026at \u025bksp\u02c8\u025bkt \u0250 sl\u02c8o\u028a, st\u02c8\u025bdi f\u02c8e\u026ad."
+},
+{
+"id": "c3",
+"start": 120.275,
+"end": 122.116,
+"text": "Instead, it holds. And holds.",
+"ph": "\u026anst\u02c8\u025bd, \u026at h\u02c8o\u028aldz. \u00e6nd h\u02c8o\u028aldz."
+},
+{
+"id": "c4",
+"start": 123.416,
+"end": 125.16,
+"text": "And then, it falls off a cliff.",
+"ph": "\u00e6nd \u00f0\u02c8\u025bn, \u026at f\u02c8\u0254\u02d0lz \u02c8\u0254f \u0250 kl\u02c8\u026af."
+},
+{
+"id": "c5",
+"start": 126.76,
+"end": 133.238,
+"text": "That's a phase transition. Nudge the temperature just a little, and the whole crowd changes its character, together.",
+"ph": "\u00f0\u00e6ts \u0250 f\u02c8e\u026az t\u0279\u00e6ns\u02c8\u026a\u0283\u0259n. n\u02c8\u028cd\u0292 \u00f0\u0259 t\u02c8\u025bmp\u0279\u026at\u0283\u025a d\u0292\u02c8\u028cst \u0250 l\u02c8\u026a\u027e\u0259l, \u00e6nd \u00f0\u0259 h\u02c8o\u028al k\u0279\u02c8a\u028ad t\u0283\u02c8e\u026and\u0292\u1d7bz \u026ats k\u02c8\u00e6\u0279\u026akt\u025a, t\u0259\u0261\u02c8\u025b\u00f0\u025a."
+},
+{
+"id": "d1",
+"start": 134.438,
+"end": 141.933,
+"text": "So why isn't every nail a magnet? Because cold iron usually settles into patches that point different ways, and cancel out.",
+"ph": "s\u02cco\u028a w\u02cca\u026a \u02cc\u026az\u0259nt \u02c8\u025bv\u0279i n\u02c8e\u026al \u0250 m\u02c8\u00e6\u0261n\u026at? b\u026ak\u02c8\u028cz k\u02c8o\u028ald \u02c8a\u026a\u025an j\u02c8u\u02d0\u0292u\u02d0\u0259li s\u02c8\u025b\u027e\u0259lz \u02cc\u026ant\u028a p\u02c8\u00e6t\u0283\u1d7bz \u00f0\u00e6t p\u02c8\u0254\u026ant d\u02c8\u026af\u0279\u0259nt w\u02c8e\u026az, \u00e6nd k\u02c8\u00e6ns\u0259l \u02c8a\u028at."
+},
+{
+"id": "d2",
+"start": 142.633,
+"end": 146.263,
+"text": "Bring a magnet close, and the patches fall in line. The nail sticks.",
+"ph": "b\u0279\u02c8\u026a\u014b \u0250 m\u02c8\u00e6\u0261n\u026at kl\u02c8o\u028as, \u00e6nd \u00f0\u0259 p\u02c8\u00e6t\u0283\u1d7bz f\u02c8\u0254\u02d0l \u026an l\u02c8a\u026an. \u00f0\u0259 n\u02c8e\u026al st\u02c8\u026aks."
+},
+{
+"id": "d3",
+"start": 147.163,
+"end": 150.691,
+"text": "But heat it past the cliff, and there are no patches left to line up.",
+"ph": "b\u02cc\u028ct h\u02c8i\u02d0t \u026at p\u02c8\u00e6st \u00f0\u0259 kl\u02c8\u026af, \u00e6nd \u00f0\u025b\u0279\u02cc\u0251\u02d0\u0279 n\u02c8o\u028a p\u02c8\u00e6t\u0283\u1d7bz l\u02c8\u025bft t\u0259 l\u02c8a\u026an \u02c8\u028cp."
+},
+{
+"id": "d4",
+"start": 151.291,
+"end": 156.913,
+"text": "The atoms are still there. Each one is still a tiny magnet. What disappeared was the agreement.",
+"ph": "\u00f0\u026a \u02c8\u00e6\u027e\u0259mz \u0251\u02d0\u0279 st\u02c8\u026al \u00f0\u02c8\u025b\u0279. \u02c8i\u02d0t\u0283 w\u02c8\u028cn \u026az st\u02c8\u026al \u0250 t\u02c8a\u026ani m\u02c8\u00e6\u0261n\u026at. w\u02cc\u028ct d\u02cc\u026as\u0250p\u02c8\u026a\u0279d w\u028cz\u00f0\u026a \u0250\u0261\u0279\u02c8i\u02d0m\u0259nt."
+},
+{
+"id": "e1",
+"start": 158.513,
+"end": 161.98,
+"text": "And the strangest place of all is right at the edge of that cliff.",
+"ph": "\u00e6nd \u00f0\u0259 st\u0279\u02c8e\u026and\u0292\u026ast pl\u02c8e\u026as \u028cv \u02c8\u0254\u02d0l \u026az \u0279\u02c8a\u026at \u00e6t \u00f0\u026a \u02c8\u025bd\u0292 \u028cv \u00f0\u00e6t kl\u02c8\u026af."
+},
+{
+"id": "e2",
+"start": 162.78,
+"end": 168.67925,
+"text": "Golden islands in a blue sea. Blue lakes on the golden islands. Golden islets in the blue lakes.",
+"ph": "bl\u02c8u\u02d0 \u02c8a\u026al\u0259ndz \u026an \u0250 \u0261\u02c8o\u028ald\u0259n s\u02c8i\u02d0. \u0261\u02c8o\u028ald\u0259n l\u02c8e\u026aks \u0254n\u00f0\u0259 bl\u02c8u\u02d0 \u02c8a\u026al\u0259ndz. bl\u02c8u\u02d0 \u02c8a\u026al\u026ats \u026an\u00f0\u0259 \u0261\u02c8o\u028ald\u0259n l\u02c8e\u026aks."
+},
+{
+"id": "e3",
+"start": 169.543,
+"end": 171.192,
+"text": "Zoom out. It looks the same.",
+"ph": "z\u02c8u\u02d0m \u02c8a\u028at. \u026at l\u02c8\u028aks \u00f0\u0259 s\u02c8e\u026am."
+},
+{
+"id": "e4",
+"start": 172.392,
+"end": 174.295,
+"text": "Zoom out again. Still the same.",
+"ph": "z\u02c8u\u02d0m \u02c8a\u028at \u0250\u0261\u02c8\u025bn. st\u02c8\u026al \u00f0\u0259 s\u02c8e\u026am."
+},
+{
+"id": "e5",
+"start": 175.495,
+"end": 181.944,
+"text": "Every atom still listens only to its closest neighbors, yet the pattern stretches across the entire crowd.",
+"ph": "\u02c8\u025bv\u0279i \u02c8\u00e6\u027e\u0259m st\u02c8\u026al l\u02c8\u026as\u0259nz \u02c8o\u028anli t\u028a \u026ats kl\u02c8o\u028as\u026ast n\u02c8e\u026ab\u025az, j\u02c8\u025bt \u00f0\u0259 p\u02c8\u00e6t\u025an st\u0279\u02c8\u025bt\u0283\u1d7bz \u0259k\u0279\u02cc\u0251\u02d0s \u00f0\u026a \u025bnt\u02c8a\u026a\u025a k\u0279\u02c8a\u028ad."
+},
+{
+"id": "u1",
+"start": 183.244,
+"end": 191.124,
+"text": "And it isn't only about magnets. Play the same game in three dimensions, and swap the labels. Gold is liquid. Blue is vapor.",
+"ph": "\u00e6nd \u026a\u027e \u02cc\u026az\u0259nt \u02c8o\u028anli \u0250b\u02cca\u028at m\u02c8\u00e6\u0261n\u026ats. pl\u02c8e\u026a \u00f0\u0259 s\u02c8e\u026am \u0261\u02c8e\u026am \u026an \u03b8\u0279\u02c8i\u02d0 d\u1d7bm\u02c8\u025bn\u0283\u0259nz, \u00e6nd sw\u02c8\u0251\u02d0p \u00f0\u0259 l\u02c8e\u026ab\u0259lz. \u0261\u02c8o\u028ald \u026az l\u02c8\u026akw\u026ad. bl\u02c8u\u02d0 \u026az v\u02c8e\u026ap\u025a."
+},
+{
+"id": "u2",
+"start": 191.724,
+"end": 199.64,
+"text": "Now it describes water, at three hundred and seventy four degrees and crushing pressure, right where liquid and steam become the same thing.",
+"ph": "n\u02c8a\u028a \u026at d\u1d7bsk\u0279\u02c8a\u026abz w\u02c8\u0254\u02d0\u027e\u025a, \u00e6t \u03b8\u0279\u02c8i\u02d0 h\u02c8\u028cnd\u0279\u026ad \u00e6nd s\u02c8\u025bv\u0259nti f\u02c8\u0254\u02d0\u0279 d\u1d7b\u0261\u0279\u02c8i\u02d0z \u00e6nd k\u0279\u02c8\u028c\u0283\u026a\u014b p\u0279\u02c8\u025b\u0283\u025a, \u0279\u02c8a\u026at w\u02cc\u025b\u0279 l\u02c8\u026akw\u026ad \u00e6nd st\u02c8i\u02d0m b\u026ak\u02cc\u028cm \u00f0\u0259 s\u02c8e\u026am \u03b8\u02c8\u026a\u014b."
+},
+{
+"id": "u3",
+"start": 200.34,
+"end": 204.257,
+"text": "Totally different stuff. The same pattern, down to the same numbers.",
+"ph": "t\u02c8o\u028a\u027e\u0259li d\u02c8\u026af\u0279\u0259nt st\u02c8\u028cf. \u00f0\u0259 s\u02c8e\u026am p\u02c8\u00e6t\u025an, d\u02cca\u028an t\u0259 \u00f0\u0259 s\u02c8e\u026am n\u02c8\u028cmb\u025az."
+},
+{
+"id": "u4",
+"start": 204.857,
+"end": 208.79,
+"text": "Because at the edge, the details stop mattering. Only the crowd does.",
+"ph": "b\u026ak\u02c8\u028cz \u00e6t \u00f0\u026a \u02c8\u025bd\u0292, \u00f0\u0259 di\u02d0t\u02c8e\u026alz st\u02c8\u0251\u02d0p m\u02c8\u00e6\u027e\u025a\u0279\u026a\u014b. \u02c8o\u028anli \u00f0\u0259 k\u0279\u02c8a\u028ad d\u02c8\u028cz."
+},
+{
+"id": "z1",
+"start": 210.19,
+"end": 213.241,
+"text": "So if a friend asks you how a magnet works, tell them this.",
+"ph": "s\u02cco\u028a \u026af \u0250 f\u0279\u02c8\u025bnd \u02c8\u00e6sks ju\u02d0 h\u02cca\u028a \u0250 m\u02c8\u00e6\u0261n\u026at w\u02c8\u025c\u02d0ks, t\u02c8\u025bl \u00f0\u02cc\u025bm \u00f0\u02c8\u026as."
+},
+{
+"id": "z2",
+"start": 213.741,
+"end": 217.19,
+"text": "A magnet is a crowd of atoms that agree. Heat is noise.",
+"ph": "\u0250 m\u02c8\u00e6\u0261n\u026at \u026az \u0250 k\u0279\u02c8a\u028ad \u028cv \u02c8\u00e6\u027e\u0259mz \u00f0\u00e6t \u0250\u0261\u0279\u02c8i\u02d0. h\u02c8i\u02d0t \u026az n\u02c8\u0254\u026az."
+},
+{
+"id": "z3",
+"start": 217.69,
+"end": 224.486,
+"text": "Turn up the noise, and the crowd holds together, right up to one critical temperature. Then the agreement collapses.",
+"ph": "t\u02c8\u025c\u02d0n \u02cc\u028cp \u00f0\u0259 n\u02c8\u0254\u026az, \u00e6nd \u00f0\u0259 k\u0279\u02c8a\u028ad h\u02c8o\u028aldz t\u0259\u0261\u02c8\u025b\u00f0\u025a, \u0279\u02c8a\u026at \u02cc\u028cp t\u0259 w\u02c8\u028cn k\u0279\u02c8\u026a\u027e\u026ak\u0259l t\u02c8\u025bmp\u0279\u026at\u0283\u025a. \u00f0\u02c8\u025bn \u00f0\u026a \u0250\u0261\u0279\u02c8i\u02d0m\u0259nt k\u0259l\u02c8\u00e6ps\u1d7bz."
+},
+{
+"id": "z4",
+"start": 225.386,
+"end": 226.59,
+"text": "And if you let it cool...",
+"ph": "\u00e6nd \u026af ju\u02d0 l\u02c8\u025bt \u026at k\u02c8u\u02d0l..."
+},
+{
+"id": "z5",
+"start": 228.70999999999998,
+"end": 230.49699999999999,
+"text": "the crowd finds its voice again.",
+"ph": "\u00f0\u0259 k\u0279\u02c8a\u028ad f\u02c8a\u026andz \u026ats v\u02c8\u0254\u026as \u0250\u0261\u02c8\u025bn."
+}
+]
+}

@@ -1,0 +1,420 @@
+1
+00:00:01,600 --> 00:00:04,655
+Inside this glass box is
+a small cloud of atoms.
+
+2
+00:00:04,955 --> 00:00:08,790
+In about a minute, it will be colder
+than any place we know of in nature.
+
+3
+00:00:09,590 --> 00:00:11,440
+And then something strange will happen.
+
+4
+00:00:11,740 --> 00:00:15,388
+Thousands of atoms will stop
+behaving like thousands of things.
+
+5
+00:00:15,688 --> 00:00:17,006
+They will behave like one.
+
+6
+00:00:22,406 --> 00:00:25,957
+To see how, start with a fact
+that sounds made up, but isn't.
+
+7
+00:00:26,256 --> 00:00:27,969
+Every atom is also a wave.
+
+8
+00:00:28,769 --> 00:00:32,604
+At room temperature, atoms fly
+around as fast as a jet plane.
+
+9
+00:00:32,904 --> 00:00:35,726
+And the faster an atom
+moves, the shorter its wave.
+
+10
+00:00:36,026 --> 00:00:38,964
+Here, the wave is far
+smaller than the atom itself.
+
+11
+00:00:39,264 --> 00:00:40,561
+So you never notice it.
+
+12
+00:00:41,361 --> 00:00:44,307
+But slow the atom down,
+and its wave stretches out.
+
+13
+00:00:47,507 --> 00:00:49,288
+So, let's make our atoms slow.
+
+14
+00:00:49,588 --> 00:00:54,047
+First, laser light pushes against them,
+and takes away most of their speed.
+
+15
+00:00:54,747 --> 00:00:57,314
+Then a magnetic field
+holds them, like a bowl.
+
+16
+00:00:57,614 --> 00:00:59,631
+And they cool the way hot coffee does.
+
+17
+00:00:59,931 --> 00:01:01,264
+The hottest ones escape.
+
+18
+00:01:02,164 --> 00:01:04,905
+Lower the rim, and the
+fastest atoms jump out.
+
+19
+00:01:05,205 --> 00:01:07,341
+The rest settle down, a little colder.
+
+20
+00:01:07,641 --> 00:01:08,570
+Lower it again.
+
+21
+00:01:08,870 --> 00:01:09,575
+And again.
+
+22
+00:01:11,175 --> 00:01:15,554
+Until the atoms are less than a millionth
+of a degree above absolute zero.
+
+23
+00:01:16,554 --> 00:01:20,222
+Now each wave is about a thousand
+times wider than its atom.
+
+24
+00:01:20,522 --> 00:01:22,404
+Wider than the gap to the next atom.
+
+25
+00:01:22,704 --> 00:01:23,899
+The waves overlap.
+
+26
+00:01:24,799 --> 00:01:27,388
+And one simple question
+stops making sense.
+
+27
+00:01:27,688 --> 00:01:28,917
+Which atom is which?
+
+28
+00:01:30,417 --> 00:01:32,161
+That sounds like a technicality.
+
+29
+00:01:32,461 --> 00:01:33,799
+It changes everything.
+
+30
+00:01:34,099 --> 00:01:35,833
+And you can see why with two coins.
+
+31
+00:01:36,833 --> 00:01:38,431
+Toss two ordinary coins.
+
+32
+00:01:38,731 --> 00:01:39,466
+Two heads.
+
+33
+00:01:39,766 --> 00:01:40,572
+Two tails.
+
+34
+00:01:40,872 --> 00:01:41,794
+Heads, tails.
+
+35
+00:01:42,094 --> 00:01:43,149
+Or tails, heads.
+
+36
+00:01:43,449 --> 00:01:45,502
+Four results, all equally likely.
+
+37
+00:01:45,802 --> 00:01:47,565
+So the coins match half the time.
+
+38
+00:01:48,465 --> 00:01:50,200
+Now make the coins identical.
+
+39
+00:01:50,500 --> 00:01:51,793
+Not just very similar.
+
+40
+00:01:52,093 --> 00:01:55,911
+So identical that nothing in the
+universe can tell which is which.
+
+41
+00:01:56,511 --> 00:01:58,796
+Then these two results
+are not two results.
+
+42
+00:01:59,096 --> 00:02:00,189
+They are the same one.
+
+43
+00:02:01,689 --> 00:02:02,681
+That leaves three.
+
+44
+00:02:02,981 --> 00:02:05,254
+And in two of the three, the coins match.
+
+45
+00:02:05,554 --> 00:02:06,981
+Nothing pushed them together.
+
+46
+00:02:07,281 --> 00:02:09,869
+Being identical is enough to tip the odds.
+
+47
+00:02:10,869 --> 00:02:12,532
+With two coins, it's a nudge.
+
+48
+00:02:12,832 --> 00:02:14,652
+With a hundred, it's an avalanche.
+
+49
+00:02:15,352 --> 00:02:18,131
+A hundred ordinary coins
+will all land heads
+
+50
+00:02:18,131 --> 00:02:21,226
+about once in a million
+trillion trillion tosses.
+
+51
+00:02:22,226 --> 00:02:23,864
+A hundred identical ones?
+
+52
+00:02:24,164 --> 00:02:25,725
+Once in a hundred and one.
+
+53
+00:02:28,525 --> 00:02:30,863
+Not every particle plays by these odds.
+
+54
+00:02:31,163 --> 00:02:35,013
+The ones that do are called
+bosons, after Satyendra Nath Bose,
+
+55
+00:02:35,013 --> 00:02:38,428
+who found this way of counting
+in nineteen twenty-four.
+
+56
+00:02:39,128 --> 00:02:42,507
+Albert Einstein applied it to
+atoms, and saw where it led.
+
+57
+00:02:42,807 --> 00:02:46,445
+Make them cold enough, and they
+should pile into one single state,
+
+58
+00:02:46,445 --> 00:02:48,264
+with no force pulling them there.
+
+59
+00:02:48,564 --> 00:02:49,762
+He wrote to a friend:
+
+60
+00:02:50,062 --> 00:02:53,407
+the theory is beautiful, but
+does it also have some truth?
+
+61
+00:02:54,707 --> 00:02:59,079
+Here is what the theory says, calculated
+for two hundred thousand atoms.
+
+62
+00:02:59,379 --> 00:03:01,693
+At first, their waves make a choppy sea.
+
+63
+00:03:02,893 --> 00:03:03,750
+Keep cooling.
+
+64
+00:03:04,050 --> 00:03:06,319
+And out of the noise, one wave rises.
+
+65
+00:03:09,719 --> 00:03:11,051
+It isn't just the cold.
+
+66
+00:03:11,351 --> 00:03:13,975
+Ordinary atoms at this
+temperature would still be
+
+67
+00:03:13,975 --> 00:03:17,242
+scattered over more than a
+hundred thousand different states.
+
+68
+00:03:17,542 --> 00:03:19,586
+It's the counting that
+brings them together.
+
+69
+00:03:20,386 --> 00:03:22,211
+And they are not squeezed into a dot.
+
+70
+00:03:22,511 --> 00:03:24,734
+Every atom is spread
+across the whole wave.
+
+71
+00:03:25,034 --> 00:03:26,186
+All of them, in step.
+
+72
+00:03:27,986 --> 00:03:29,717
+It took seventy years to make one.
+
+73
+00:03:30,017 --> 00:03:34,414
+In June of nineteen ninety-five, in
+Boulder, Colorado, Eric Cornell,
+
+74
+00:03:34,414 --> 00:03:37,905
+Carl Wieman and their team
+cooled a cloud of rubidium,
+
+75
+00:03:37,905 --> 00:03:40,879
+let it fly apart, and
+photographed its shadow.
+
+76
+00:03:41,679 --> 00:03:46,491
+Just too warm, the atoms fly off every
+which way, and make a wide, round hill.
+
+77
+00:03:46,791 --> 00:03:48,978
+A little colder, and a spike appears.
+
+78
+00:03:49,278 --> 00:03:51,057
+Those atoms are hardly moving.
+
+79
+00:03:51,357 --> 00:03:54,293
+Colder still, and the spike
+is nearly all there is.
+
+80
+00:03:54,593 --> 00:03:57,238
+About two thousand
+atoms, sharing one wave.
+
+81
+00:03:58,438 --> 00:03:59,809
+But is it really a wave?
+
+82
+00:04:00,109 --> 00:04:01,503
+There is a beautiful test.
+
+83
+00:04:01,803 --> 00:04:04,387
+Make two of them, and let
+them run into each other.
+
+84
+00:04:05,187 --> 00:04:07,160
+Ordinary atoms would just pile up.
+
+85
+00:04:07,460 --> 00:04:11,899
+But in nineteen ninety-seven, Wolfgang
+Ketterle's team at MIT saw this.
+
+86
+00:04:14,899 --> 00:04:15,644
+Stripes.
+
+87
+00:04:15,944 --> 00:04:19,216
+Bands full of atoms, and between
+them, bands with almost none.
+
+88
+00:04:19,516 --> 00:04:21,523
+Atoms plus atoms, making gaps.
+
+89
+00:04:21,823 --> 00:04:23,222
+Only waves can do that.
+
+90
+00:04:24,622 --> 00:04:26,938
+So, that is a Bose Einstein condensate.
+
+91
+00:04:27,238 --> 00:04:30,062
+Cool a gas until the waves
+of its atoms overlap.
+
+92
+00:04:30,362 --> 00:04:32,179
+Being identical tips the odds.
+
+93
+00:04:32,479 --> 00:04:35,538
+And thousands of atoms
+fall into one single wave.
+
+94
+00:04:36,338 --> 00:04:40,014
+Quantum physics usually hides
+in things far too small to see.
+
+95
+00:04:40,314 --> 00:04:42,900
+This is a piece of it,
+big enough to photograph.

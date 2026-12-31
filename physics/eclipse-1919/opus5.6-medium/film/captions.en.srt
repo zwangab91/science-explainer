@@ -1,0 +1,335 @@
+1
+00:00:00,700 --> 00:00:03,919
+On the twenty-ninth of May, nineteen nineteen, the Moon
+
+2
+00:00:03,919 --> 00:00:06,669
+slid across the Sun, and day turned into night.
+
+3
+00:00:07,169 --> 00:00:09,732
+Around the black disk, a few stars came out.
+
+4
+00:00:09,732 --> 00:00:12,354
+And every one of them was in the wrong place.
+
+5
+00:00:13,054 --> 00:00:14,029
+Only by a hair.
+
+6
+00:00:14,029 --> 00:00:19,227
+But that tiny error made Albert Einstein the most famous scientist in the world.
+
+7
+00:00:23,627 --> 00:00:25,673
+It began with a simple question.
+
+8
+00:00:25,673 --> 00:00:28,295
+Throw a ball, and gravity bends its path.
+
+9
+00:00:28,295 --> 00:00:30,150
+Does gravity bend light, too?
+
+10
+00:00:30,850 --> 00:00:32,874
+There were three possible answers.
+
+11
+00:00:32,874 --> 00:00:37,457
+Maybe light feels nothing, and a ray passing the Sun goes perfectly straight.
+
+12
+00:00:37,957 --> 00:00:40,678
+Or maybe light falls, just like the ball.
+
+13
+00:00:40,678 --> 00:00:43,001
+Then, by Isaac Newton's laws, a ray
+
+14
+00:00:43,001 --> 00:00:46,054
+that skims the Sun should bend, very slightly.
+
+15
+00:00:46,654 --> 00:00:49,986
+But in nineteen fifteen, Einstein said there's more.
+
+16
+00:00:49,986 --> 00:00:52,101
+The Sun also curves space itself.
+
+17
+00:00:52,101 --> 00:00:53,767
+And that doubles the bend.
+
+18
+00:00:54,567 --> 00:00:54,896
+Zero.
+
+19
+00:00:54,896 --> 00:00:55,225
+Half.
+
+20
+00:00:55,225 --> 00:00:56,474
+Or the full amount.
+
+21
+00:00:56,474 --> 00:00:58,973
+Only nature could say which was right.
+
+22
+00:00:59,773 --> 00:01:01,850
+But even the full amount is tiny.
+
+23
+00:01:01,850 --> 00:01:05,942
+It's the width of a coin, seen from almost three kilometers away.
+
+24
+00:01:06,742 --> 00:01:08,465
+And there's a bigger problem.
+
+25
+00:01:08,465 --> 00:01:11,257
+To see it, you need stars right beside the Sun.
+
+26
+00:01:11,257 --> 00:01:12,921
+And the Sun drowns them out.
+
+27
+00:01:13,521 --> 00:01:15,210
+Unless the Moon gets in the way.
+
+28
+00:01:16,510 --> 00:01:17,765
+So here's the trick.
+
+29
+00:01:17,765 --> 00:01:19,774
+Photograph the same stars twice.
+
+30
+00:01:19,774 --> 00:01:23,164
+Once at night, with the Sun somewhere else in the sky.
+
+31
+00:01:23,964 --> 00:01:27,337
+And once with the Sun right in front of them, covered by the Moon.
+
+32
+00:01:28,237 --> 00:01:32,083
+If Einstein is right, the stars should all seem to spread outward.
+
+33
+00:01:32,083 --> 00:01:34,647
+The closer to the Sun, the bigger the shift.
+
+34
+00:01:36,247 --> 00:01:38,622
+But why outward, if the light bends inward?
+
+35
+00:01:38,622 --> 00:01:42,268
+Because when the light reaches us, we look straight back along it.
+
+36
+00:01:42,768 --> 00:01:45,349
+And that line points a little farther from the Sun.
+
+37
+00:01:45,349 --> 00:01:46,969
+So that's where we see the star.
+
+38
+00:01:48,169 --> 00:01:50,772
+In nineteen nineteen, the sky was generous.
+
+39
+00:01:50,772 --> 00:01:53,194
+The Sun would be eclipsed right in front
+
+40
+00:01:53,194 --> 00:01:56,100
+of a cluster of bright stars, called the Hyades.
+
+41
+00:01:56,600 --> 00:01:58,692
+So Britain sent out two teams.
+
+42
+00:01:58,692 --> 00:02:00,785
+One went to Sobral, in Brazil.
+
+43
+00:02:00,785 --> 00:02:03,575
+The other, led by Arthur Eddington, went
+
+44
+00:02:03,575 --> 00:02:06,574
+to the island of Príncipe, off West Africa.
+
+45
+00:02:07,274 --> 00:02:09,580
+On Príncipe, it poured that morning.
+
+46
+00:02:09,580 --> 00:02:13,999
+When the big moment came, Eddington was photographing through clouds.
+
+47
+00:02:13,999 --> 00:02:17,906
+Of his sixteen pictures, only two showed enough stars to use.
+
+48
+00:02:18,606 --> 00:02:21,264
+In Sobral, the sky cleared just in time.
+
+49
+00:02:21,264 --> 00:02:23,790
+But the main telescope lost its focus,
+
+50
+00:02:23,790 --> 00:02:26,979
+probably because sunlight had warmed its mirror.
+
+51
+00:02:26,979 --> 00:02:28,973
+Its pictures came out blurred.
+
+52
+00:02:29,573 --> 00:02:31,842
+What saved the day was the backup.
+
+53
+00:02:31,842 --> 00:02:34,244
+A small lens, just four inches wide.
+
+54
+00:02:34,244 --> 00:02:37,381
+It caught seven sharp pictures, of seven stars.
+
+55
+00:02:38,281 --> 00:02:40,635
+Back in England, they compared the eclipse
+
+56
+00:02:40,635 --> 00:02:43,045
+pictures with the night ones, and measured.
+
+57
+00:02:43,045 --> 00:02:47,361
+On the glass, the biggest shift was less than half the width of a human hair.
+
+58
+00:02:48,361 --> 00:02:50,014
+Here are those seven stars.
+
+59
+00:02:50,014 --> 00:02:52,891
+If light went straight, they'd all sit on zero.
+
+60
+00:02:52,891 --> 00:02:55,830
+If it only fell, they'd follow this lower curve.
+
+61
+00:02:55,830 --> 00:02:57,483
+And this one is Einstein's.
+
+62
+00:02:58,683 --> 00:03:00,560
+The stars sided with Einstein.
+
+63
+00:03:02,160 --> 00:03:04,307
+But what about the blurred telescope?
+
+64
+00:03:04,307 --> 00:03:06,861
+It had actually pointed to the lower number.
+
+65
+00:03:06,861 --> 00:03:11,214
+The astronomers set it aside, and people have argued about that ever since.
+
+66
+00:03:11,714 --> 00:03:14,678
+So in nineteen seventy-nine, those same pictures
+
+67
+00:03:14,678 --> 00:03:17,332
+were measured again, with a modern machine.
+
+68
+00:03:17,332 --> 00:03:20,049
+This time, they leaned toward Einstein, too.
+
+69
+00:03:20,549 --> 00:03:23,553
+And today, radio telescopes have confirmed his
+
+70
+00:03:23,553 --> 00:03:26,231
+number to about one part in ten thousand.
+
+71
+00:03:27,231 --> 00:03:29,852
+When the result was announced that November,
+
+72
+00:03:29,852 --> 00:03:32,891
+the headline in London read: Revolution in science.
+
+73
+00:03:33,391 --> 00:03:35,857
+Just a year after the war with Germany,
+
+74
+00:03:35,857 --> 00:03:39,208
+British astronomers had backed a physicist in Berlin.
+
+75
+00:03:39,208 --> 00:03:41,800
+And Einstein was famous almost overnight.
+
+76
+00:03:42,700 --> 00:03:45,840
+Today, we see the same bending all over the sky.
+
+77
+00:03:45,840 --> 00:03:50,549
+When one galaxy lines up behind another, its light can wrap into a ring.
+
+78
+00:03:51,749 --> 00:03:56,135
+So if a friend asks how a few stars made Einstein famous, tell them this.
+
+79
+00:03:56,635 --> 00:03:59,193
+The Sun bends the light that passes it,
+
+80
+00:03:59,193 --> 00:04:01,883
+so stars beside it seem to shift outward.
+
+81
+00:04:01,883 --> 00:04:03,588
+Einstein said by how much.
+
+82
+00:04:03,588 --> 00:04:06,409
+And during an eclipse, astronomers checked.
+
+83
+00:04:07,409 --> 00:04:08,932
+The stars had never moved.
+
+84
+00:04:08,932 --> 00:04:12,038
+Their light had just taken a curved road to reach us.
