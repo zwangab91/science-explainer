@@ -7,6 +7,14 @@ Everything needed to make this film again, frame by frame. The film is drawn by 
 
 [INPUTS.md](INPUTS.md) lists every outside file with its source and licence, including those that are fetched rather than shared. The exact tool versions are in [versions.txt](versions.txt). General notes are in [Rebuilding a film](../../../shared/REBUILDING.md).
 
+## More downloads for this film
+
+These are too large for the main package. Save each one under the name in the first column. BUILD.md says where to put them.
+
+| Save as | Size | SHA-256 | Purpose |
+|---|---|---|---|
+| [plates-close-up.tar](https://storage.googleapis.com/science-explainer-films/physics/shrinking/opus5.6-medium/shrinking-plates-close-up.tar) | 76 MB | `625ebbc2d1396dcfc8199b8d85ba858578f3a65f308b91ab8ee62d54fc44b622` | optional: six more finished Blender skin pictures, unpack over the first archive; without it setup.sh installs Blender and build.sh makes them again |
+
 ## Files that are only in the download
 
 | File | Kind | Size | SHA-256 (first 16) |
