@@ -1,3 +1,4 @@
+# Arguments: film folders (video), with --rebuild their rebuild archives, or film/file.tar for any other archive of a film.
 # Runs in Cloud Shell. Opens one upload session per film (and, with --rebuild, per rebuild archive) and stores the list encrypted.
 import json,subprocess as s,urllib.request as u,urllib.parse as p,concurrent.futures as c
 B="science-explainer-films";R="zwangab91/science-explainer"
@@ -12,10 +13,11 @@ def g(r,k=0):  # Cloud Shell's name lookup fails now and then, so retry
         if k>8: raise
         time.sleep(2); return g(r,k+1)
 import sys
-RB="--rebuild" in sys.argv; T="application/gzip" if RB else "video/mp4"
+RB="--rebuild" in sys.argv
 films=[a for a in sys.argv[1:] if a[0]!="-"] or [x["name"] for x in json.load(g(f"https://api.github.com/repos/{R}/contents/physics")) if x["type"]=="dir" and x["name"]!="shared"]
 def f(n):
-    o=f"physics/{n}/opus5.6-medium/{n}"+("-rebuild.tar.gz" if RB else ".mp4")
+    if "/" in n: o,T=n.replace("/","/opus5.6-medium/",1),"application/x-tar"; o="physics/"+o
+    else: o,T=f"physics/{n}/opus5.6-medium/{n}"+("-rebuild.tar.gz" if RB else ".mp4"),"application/gzip" if RB else "video/mp4"
     r=u.Request(f"https://storage.googleapis.com/upload/storage/v1/b/{B}/o?uploadType=resumable&name="+p.quote(o,safe=""),
       data=json.dumps({"contentType":T,"cacheControl":"public, max-age=3600"}).encode(),
       headers={"Authorization":"Bearer "+t,"Content-Type":"application/json","X-Upload-Content-Type":T},method="POST")
