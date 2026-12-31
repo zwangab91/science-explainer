@@ -1,0 +1,3 @@
+317.05 meanT 95.4 keV  <v/c> 0.487 hemisphere split P=1: 62.2/37.8  P=.6: 57.3/42.7
+318.2 meanT 95.8 keV  <v/c> 0.488 hemisphere split P=1: 62.2/37.8  P=.6: 57.3/42.7
+counter ratio: Wu P~.6..65 v/c~.6 -> asym 0.36 0.39

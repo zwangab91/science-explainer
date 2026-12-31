@@ -6,6 +6,7 @@
 - C. D. Anderson, "The Positive Electron", Phys. Rev. 43, 491 (1933), and Anderson's later recollection in Caltech's Engineering & Science: the particle moved upward, and Dirac's theory "played no part whatsoever in the discovery".
 - Potassium-40: Engelkemeir et al. (1962) positron branch; KDK collaboration, Phys. Rev. Lett. 131, 052503 (2023); KDK+ talks.
 - CERN, "Antimatter" (home.cern): about 400 million antiprotons an hour.
+- CERN, "All CERN accelerators now on the road to HiLumi" (31 August 2026): the Antimatter Factory's last beam before the long shutdown; the complex restarts in stages from 2028. Hence "CERN has made" antihydrogen, not "makes".
 - ALPHA collaboration: Nature 557, 71 (2018), antihydrogen 1S-2S line, 2 parts in a trillion; Nature 621, 716 (2023), antihydrogen falls (0.75 +/- 0.13 +/- 0.16 g).
 
 ## Worked out for the film (physics.py, phys_pet.py)
@@ -19,6 +20,8 @@
 - The scan is a real simulation: 3 million random lines drawn from a made-up brain map, then rebuilt from the lines alone. It is not a patient's scan.
 
 ## Simplifications
+- Only positrons are counted as the banana's and body's antimatter. Potassium-40's more common decay also releases an antineutrino, which flies straight out.
+- "In a year" for CERN's antiprotons assumes the source runs without a break.
 - The staircase and "hole" are Dirac's 1930-31 picture. Modern theory does not need it, and the film says so. The left/right shuffle is an analogy for why a missing negative charge behaves as a positive one.
 - "Matter has to come with antimatter": some neutral particles, such as the photon, are their own antiparticle.
 - Electron-positron pairs usually give two gamma rays; sometimes three. Gamma rays are drawn as visible waves.

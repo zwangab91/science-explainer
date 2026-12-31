@@ -1,0 +1,3 @@
+v/c above which the order flips: choice 0.9347695391805555 twin measured 0.9868168409166665
+light needs, us 480.332297085339
+2.5 m ns 8.339115119816405

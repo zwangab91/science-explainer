@@ -335,8 +335,8 @@ Each pair of gamma rays marks a line.
 Collect millions of lines, and you can see where they came from.
 
 85
-00:03:44,054 --> 00:03:46,926
-Today, CERN makes whole atoms of antihydrogen.
+00:03:44,054 --> 00:03:46,707
+CERN has made whole atoms of antihydrogen.
 
 86
 00:03:47,266 --> 00:03:49,540
@@ -367,8 +367,8 @@ Together, they would release as much energy as a five megaton bomb.
 Luckily, nobody can make one.
 
 93
-00:04:08,066 --> 00:04:12,615
-All the antiprotons CERN makes in a year would light one bulb for a few seconds.
+00:04:08,066 --> 00:04:12,809
+All the antiprotons CERN can make in a year would light one bulb for a few seconds.
 
 94
 00:04:13,515 --> 00:04:15,669

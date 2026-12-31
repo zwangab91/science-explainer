@@ -1,0 +1,6 @@
+== twin
+gamma 1.666666666666667 Doppler recede 0.33333333333333326 approach 3.0000000000000004 Ben at turn, out-frame 1.7999999999999998 seam 6.4
+Ada receives at own years [np.float64(3.0), np.float64(3.33), np.float64(3.67), np.float64(4.0), np.float64(4.33), np.float64(4.67), np.float64(5.0), np.float64(5.33), np.float64(5.67), np.float64(6.0)]
+Ben receives at [np.float64(3.0), np.float64(6.0), np.float64(9.0), np.float64(9.33), np.float64(9.67), np.float64(10.0)]
+CERN gamma 29.33 x 2.197 = 64.43800999999999
+6 yr path frac 2.2: 0.9754998718605759

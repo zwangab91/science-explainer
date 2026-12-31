@@ -1,0 +1,18 @@
+## nu.py
+total flux 6.536e+10 mean E pp 0.266
+body 70kg per week e, nuc 0.9419006689031428 3.0217405316572954 recoil includes all energies
+column g/cm2 core,mantle 8.075e+09 2.668e+09
+P nudged e, nuc, per 60e9: [0.18903533 2.66417529] 2.853210617250454
+lead half thickness ly 2.5736235699224363 mean free path ly 3.7129539614420497 e only half 259.39757292202484
+proper time ms KATRIN .45 eV, .27 MeV 0.8316666666666668 0.0425? 0.04250166777851901
+W range fm 0.0024552564912926843 ratio to proton diameter 684.9793518373056
+thumb: cm2 for 60e9 at 65362460000.0 0.9179581062279479
+SK per day 22.034680134680134
+body: 0.17 m2*.. 326812300000000.0
+Borexino pp cpd/100t 134.29037700834178
+lead half ly at .27, .3, .42, .862 MeV [np.float64(5.03), np.float64(4.08), np.float64(2.09), np.float64(0.5)]
+pp averaged 4.684388381485383
+
+## nu2.py
+range g/cm2 0.08665933929206918 mm at 2.7 0.3209605158965525
+

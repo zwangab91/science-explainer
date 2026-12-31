@@ -1,0 +1,3 @@
+# Fact-check calculations: Where Elements Come From
+Written by the fact-checker (Claude, Opus 5.6), separate from the film's own code. Needs Python 3 with numpy. `result.txt` holds the full output. The scripts are as used for the report; only file paths were turned into arguments.
+- `elem.py`: gold per neutron-star crash, waiting times in the slow neutron process, origin of the body's atoms, energy of adding to iron. Run `python3 elem.py PATH/el.py` (the shares file from the film's source). Result: 3 to 13 Earth masses with the team's own assumptions and up to 66 with others; 78% of the body's mass from massive stars, 9.5% from the Big Bang, 11% from smaller stars; every element's shares add up to 1.

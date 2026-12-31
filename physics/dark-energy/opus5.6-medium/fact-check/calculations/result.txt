@@ -1,0 +1,29 @@
+## de.py
+0.295 lookback 3.49 dc 1218 Mpc
+0.51 lookback 5.29 dc 1988 Mpc
+0.706 lookback 6.55 dc 2607 Mpc
+0.934 lookback 7.69 dc 3241 Mpc
+1.321 lookback 9.07 dc 4140 Mpc
+1.484 lookback 9.52 dc 4464 Mpc
+2.33 lookback 11.02 dc 5781 Mpc
+LCDM accel z 0.64 lookback 6.17 age 7.67 t0 13.84
+w0wa mean accel z 0.74 lookback 6.66 age 7.10 t0 13.76
+w0wa MAP accel z 0.76 lookback 6.73 age 6.99 t0 13.72
+mean peak lookback 4.37 X 1.090 drop 8.2% push now/at peak-density 0.67, max push 2.43 at 7.8, X(8Gyr) 1.005 q0 -0.35
+MAP peak lookback 4.47 X 1.114 drop 10.2% push now/at peak-density 0.60, max push 2.52 at 7.8, X(8Gyr) 1.016 q0 -0.31
+desi_pp peak lookback 3.98 X 1.072 drop 6.7% push now/at peak-density 0.71, max push 2.39 at 7.5, X(8Gyr) 0.974 q0 -0.37
+desi_des5 peak lookback 4.38 X 1.127 drop 11.3% push now/at peak-density 0.56, max push 2.59 at 7.7, X(8Gyr) 1.008 q0 -0.28
+3 1 in 370 one-sided 1 in 741
+3.2 1 in 728 one-sided 1 in 1455
+3.4 1 in 1484 one-sided 1 in 2968
+4.2 1 in 37465 one-sided 1 in 74930
+5 1 in 1744278 one-sided 1 in 3488556
+rho 5.88e-27, Earth-size ball 6.37 mg {0.25: 293.7, 0.5: 36.7, 1: 4.6}
+147.1 Mpc = 480 Mly
+flux vs open .3: 0.83, open .2: 0.85, EdS 0.70 dist ratio .2: 1.085
+a at +150 Gyr 5693
+a at +50 18.6
+
+## ade.py
+aDE: amax 1.71 at 12.7 Gyr, crunch 19.5 Gyr from now, total 33.3
+

@@ -1,0 +1,3 @@
+GPS clock, microseconds a day: height +45.8, speed -7.2, net +38.6
+light at the edge of the Sun, arcseconds: 1.751
+radius of the bend c^2/g, light-years: 0.97

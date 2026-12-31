@@ -1,0 +1,7 @@
+M 1.99e+30 T 6.17e-08 D 5.91e+03 life(photon+grav) 1.16e+67  blackbody formula 2.1e+67  +3nu(8.18e-5 *3/2.. ) 2.71e+66 2.71e+66
+M 2.39e+29 T 5.14e-07 D 709 life(photon+grav) 2e+64  blackbody formula 3.62e+64  +3nu(8.18e-5 *3/2.. ) 4.68e+63 4.69e+63
+M 1.3e+20 T 944 D 3.86e-07 life(photon+grav) 3.23e+36  blackbody formula 5.85e+36  +3nu(8.18e-5 *3/2.. ) 7.57e+35 7.57e+35
+M 7.3e+14 T 1.68e+08 D 2.17e-12 life(photon+grav) 5.72e+20  blackbody formula 1.04e+21  +3nu(8.18e-5 *3/2.. ) 1.34e+20 1.34e+20
+M at 1000C 9.63683688950374e+19 P 6.240147701534273e-08 W D nm 286.2315121379473
+report values: M 1.2e+20 kg, time left 3.4e+35 years
+report values: M 7.3e+14 kg, time left 7.6e+19 years

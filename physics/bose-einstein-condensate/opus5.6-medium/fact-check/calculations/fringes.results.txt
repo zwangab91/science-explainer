@@ -1,0 +1,6 @@
+D 50.48727952704063 t 0.04
+peaks um [-88.6 -76.9 -64.3 -50.8 -34.9 -15.5   6.3  26.5  44.1  57.5  71.   82.7
+  94.5]
+spacing [11.8 12.6 13.4 16.  19.3 21.8 20.2 17.6 13.4 13.4 11.8 11.8]
+-88.6 contrast 0.94; -76.9 contrast 0.78; -64.3 contrast 0.33; -50.8 contrast 0.43; -34.9 contrast 0.75; -15.5 contrast 0.99; 6.3 contrast 0.85; 26.5 contrast 0.58; 44.1 contrast 0.39; 57.5 contrast 0.61; 71.0 contrast 0.93; 82.7 contrast 0.91; 
+weighted mean spacing 16.354030429541723

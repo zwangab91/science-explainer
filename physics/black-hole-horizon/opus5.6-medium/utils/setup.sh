@@ -9,7 +9,12 @@ if [ -z "${SKIP_APT:-}" ]; then
   $SUDO apt-get update
   $SUDO apt-get install -y gcc libc6-dev ffmpeg libegl1 libgl1 libsndfile1 curl ca-certificates bzip2
 fi
-command -v uv >/dev/null || { curl -LsSf https://astral.sh/uv/install.sh | sh; export PATH="$HOME/.local/bin:$PATH"; }
+if ! command -v uv >/dev/null; then # uv installs Python 3.13 and the packages; this is the version the film was tested with
+  mkdir -p downloads; U=downloads/uv.tar.gz
+  curl -fL --retry 3 -o $U https://github.com/astral-sh/uv/releases/download/0.11.32/uv-x86_64-unknown-linux-gnu.tar.gz
+  echo "aab924fd522efd06f1c5f3b93a243864fc453132c94b2dc49f1371b528a4b967  $U" | sha256sum -c -
+  tar xzf $U -C downloads; export PATH="$PWD/downloads/uv-x86_64-unknown-linux-gnu:$PATH"
+fi
 [ -d venv ] || uv venv --python 3.13 venv
 uv pip install --python venv/bin/python -r requirements.txt
 sha256sum -c inputs/SHA256SUMS

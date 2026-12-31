@@ -1,0 +1,9 @@
+101_blob diam 40.5 +- 2.1  centre/ring 0.27  bright/faint 2.2  scatter 0.05
+101_disc diam 39.6 +- 2.3  centre/ring 0.34  bright/faint 1.8  scatter 0.06
+101_two diam 39.1 +- 2.4  centre/ring 0.38  bright/faint 1.9  scatter 0.06
+sdisc_blob no ring
+sdisc_disc no ring
+sdisc_two no ring
+sdisc_two2 diam 36.9 +- 7.9  centre/ring 0.75  bright/faint 1.7  scatter 0.21
+095_disc diam 40.3 +- 12.7  centre/ring 0.47  bright/faint 3.9  scatter 0.32
+096_disc diam 35.1 +- 4.2  centre/ring 0.36  bright/faint 2.4  scatter 0.12

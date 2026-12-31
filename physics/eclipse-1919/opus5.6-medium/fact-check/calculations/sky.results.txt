@@ -1,0 +1,32 @@
+Sobral Sun RA h 4.4287443638224655 dec 21.681978357527527
+  Sun alt/az (43.957616075272405, 55.0797567280628)
+  Aldebaran  alt   43.9 az   63.0  right-of-sun(deg)    5.7  above   -0.0  sep   5.7
+  Betelgeuse alt   27.3 az   79.7  right-of-sun(deg)   20.0  above  -16.7  sep  25.9
+  Rigel      alt   38.3 az   97.7  right-of-sun(deg)   32.1  above   -5.6  sep  32.2
+  Pleiades   alt   50.1 az   44.9  right-of-sun(deg)   -7.0  above    6.1  sep   9.2
+  Capella    alt   22.5 az   36.3  right-of-sun(deg)  -15.7  above  -21.4  sep  26.4
+  Bellatrix  alt   34.8 az   79.7  right-of-sun(deg)   19.0  above   -9.1  sep  21.0
+  Elnath     alt   28.6 az   54.5  right-of-sun(deg)   -0.5  above  -15.3  sep  15.3
+  Procyon    alt    1.7 az   84.5  right-of-sun(deg)   27.1  above  -42.2  sep  49.6
+  Sirius     alt   15.9 az  106.2  right-of-sun(deg)   44.3  above  -28.1  sep  51.4
+  kap1 Tau   alt   43.7 az   54.3  right-of-sun(deg)   -0.6  above   -0.2  sep   0.6
+  gam Tau    alt   47.9 az   62.0  right-of-sun(deg)    4.8  above    3.9  sep   6.2
+  venus      alt    2.9 az   65.2  right-of-sun(deg)    9.3  above  -41.0  sep  42.0
+  mercury    alt   58.3 az   48.5  right-of-sun(deg)   -4.1  above   14.4  sep  14.9
+  jupiter    alt    6.4 az   66.6  right-of-sun(deg)   10.4  above  -37.6  sep  38.9
+Principe Sun RA h 4.435065590659084 dec 21.696150787695405
+  Sun alt/az (44.65001286764522, 299.20979958633916)
+  Aldebaran  alt   48.5 az  293.2  right-of-sun(deg)   -4.2  above    3.9  sep   5.7
+  Betelgeuse alt   69.7 az  287.2  right-of-sun(deg)   -6.5  above   25.1  sep  25.8
+  Rigel      alt   58.9 az  251.0  right-of-sun(deg)  -29.8  above   14.3  sep  32.2
+  Pleiades   alt   35.3 az  298.5  right-of-sun(deg)   -0.6  above   -9.3  sep   9.3
+  Capella    alt   38.7 az  333.9  right-of-sun(deg)   25.9  above   -5.9  sep  26.4
+  Bellatrix  alt   62.7 az  280.6  right-of-sun(deg)  -11.0  above   18.0  sep  21.0
+  Elnath     alt   52.8 az  318.9  right-of-sun(deg)   13.0  above    8.1  sep  15.3
+  Procyon    alt   82.4 az   59.7  right-of-sun(deg)   53.7  above   37.8  sep  49.5
+  Sirius     alt   70.6 az  200.0  right-of-sun(deg)  -53.2  above   25.9  sep  51.3
+  kap1 Tau   alt   44.3 az  299.9  right-of-sun(deg)    0.5  above   -0.4  sep   0.6
+  gam Tau    alt   45.0 az  290.4  right-of-sun(deg)   -6.2  above    0.4  sep   6.2
+  venus      alt   66.9 az    9.0  right-of-sun(deg)   39.3  above   22.2  sep  42.0
+  mercury    alt   32.0 az  289.2  right-of-sun(deg)   -7.9  above  -12.6  sep  14.8
+  jupiter    alt   68.9 az    0.4  right-of-sun(deg)   33.6  above   24.2  sep  38.8

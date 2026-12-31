@@ -2,6 +2,16 @@
 
 **Verdict: one small correction needed.** One number is given as a fixed value when it is the top of a range. It needs the words "up to". Everything else checked out, including the central claim that a fast ball measures flat but looks round.
 
+**Update, 31 December 2026, 20:15 UTC: no further correction needed.** The corrected film now says "up to fifty times hotter" and the label reads "glows like up to 290,000 K", so error 1 is fixed. I also checked the film against CERN's long shutdown, described below.
+
+## The shutdown
+The collider stopped at the end of June 2026, its magnets have been at room temperature since September, and it restarts in mid 2030. I went through all the narration and every label in the corrected film for lines that this makes untrue.
+
+- **0:27 to 0:34, "The Large Hadron Collider: a ring, twenty-seven kilometers around, buried under the border":** still true. The machine is there, and nothing says it is running now.
+- **0:35, "At full power, you are very nearly as fast as light":** still true. It states its own condition.
+- **1:05 to 1:10, "a steel pipe, near absolute zero", and 1:28 to 1:33, "the walls are within twenty degrees of absolute zero":** these are the only lines that differ from the machine as it stands today. They describe what a circulating proton meets, and protons circulate only when the ring is cold. Inside the film's story they are right.
+- **Labels:** none says the collider is running now. "Walls: 5 to 20 K" belongs to the same cold, running ring.
+
 Checked 31 December 2026 by a Claude (Opus 5.6) that did not make the film. I read the full narration, looked at a frame every 3 seconds, and recalculated the relativity, the light and the collision numbers with my own code.
 
 ## Real errors
@@ -39,13 +49,14 @@ Checked 31 December 2026 by a Claude (Opus 5.6) that did not make the film. I re
 - Eyes on a proton are imagined, and the film says so on screen.
 
 ## Optional polish
-- The LHC stopped for a long upgrade in mid 2026. The film speaks as if it is running. A line in the video description would keep it current.
+- A line in the video description, or a small caption at 0:27 to 0:34: "Shown as it ran until June 2026. It restarts in 2030 after an upgrade." The maker's notes already say this.
 
 ## Not verified
 - The bunch size of 160 billion protons in 2026: CERN's report would not load. "More than a hundred billion" is safe either way.
-- The restart date after the upgrade: I did not confirm it.
 
 ## Sources I opened
+- CERN Courier on the shutdown, 13 November 2026 (magnets warm since September, no beam until 2030): https://cerncourier.com/a/a-shutdown-in-name-only/
+- CERN, 31 August 2026 (restart in mid 2030): https://home.cern/all-cern-accelerators-now-on-the-road-to-hilumi/
 - LHC vacuum system and beam screen: https://arxiv.org/abs/1705.09499
 - Vienna experiment: https://arxiv.org/abs/2409.04296 and https://www.tuwien.at/en/tu-wien/news/news-articles/news/spezielle-relativitaetstheorie-sichtbar-gemacht
 - Slow particles do not contract, Susskind, section 2: https://arxiv.org/abs/hep-th/9409089

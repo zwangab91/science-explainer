@@ -80,14 +80,14 @@ The words of the finished film, with the time each sentence starts.
 | 3:34 | Hungry cells, like many tumors, soak it up. |
 | 3:37 | Each pair of gamma rays marks a line. |
 | 3:39 | Collect millions of lines, and you can see where they came from. |
-| 3:44 | Today, CERN makes whole atoms of antihydrogen. |
+| 3:44 | CERN has made whole atoms of antihydrogen. |
 | 3:47 | They absorb the same colors of light as hydrogen, as precisely as anyone has checked. |
 | 3:52 | And when you drop them, they fall down. |
 | 3:55 | So, as far as we know, an anti-banana would look just like a banana. |
 | 3:59 | Only, don't touch it. |
 | 4:01 | Together, they would release as much energy as a five megaton bomb. |
 | 4:05 | Luckily, nobody can make one. |
-| 4:08 | All the antiprotons CERN makes in a year would light one bulb for a few seconds. |
+| 4:08 | All the antiprotons CERN can make in a year would light one bulb for a few seconds. |
 | 4:13 | We no longer need Dirac's hidden steps. |
 | 4:16 | But his two answers are still there. |
 | 4:18 | Put quantum physics and relativity together, and matter has to come with antimatter. |

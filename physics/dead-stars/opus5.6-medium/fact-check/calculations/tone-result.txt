@@ -1,0 +1,7 @@
+220.01 s  716.8 Hz  4825 times the noise
+220.26 s  716.8 Hz  9685 times the noise
+220.51 s  716.8 Hz  5512 times the noise
+220.76 s  716.8 Hz  2986 times the noise
+221.01 s  716.8 Hz  2531 times the noise
+221.26 s  716.8 Hz  2296 times the noise
+221.51 s  714.8 Hz  650 times the noise

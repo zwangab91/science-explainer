@@ -1,0 +1,17 @@
+## eu.py
+67.4 t0 13.79 a(+1Gyr) 1.0702
+73.5 t0 12.65 a(+1Gyr) 1.0767
+age 2.4 a 0.27023 T_cmb 10 K
+age 0.024 a 0.01271 T_cmb 214 K
+age 0.008 a 0.00622 T_cmb 439 K
+age 0.00037 a 0.00091 T_cmb 2979 K
+0.02 289 Mly
+0.05 717 Mly
+0.1 1416 Mly
+73: 400 Mly -> 8952.771066606165
+['CID', 'IDSURVEY', 'zHD', 'zHDERR', 'zCMB', 'zCMBERR', 'zHEL', 'zHELERR', 'm_b_corr', 'm_b_corr_err_DIAG', 'MU_SH0ES', 'MU_SH0ES_ERR_DIAG', 'CEPH_DIST', 'IS_CALIBRATOR', 'USED_IN_SH0ES_HF', 'c', 'cERR', 'x1', 'x1ERR', 'mB'] 1701
+rows 605 unique SN 488 slope cz/Dc median 73.7 vs lum dist 71.6
+200 36 median v 4573, scatter 9%
+400 48 median v 9023, scatter 5%
+800 18 median v 18428, scatter 5%
+

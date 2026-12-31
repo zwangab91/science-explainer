@@ -1,0 +1,9 @@
+Sun J2000 RA/dec 4.428457080816787 21.671535376321614 semi-diam arcsec 946.6626028261165
+11 (56 Tau) x,y,r (solar radii) 5.386 0.388 5.4 GR 0.324 radial obs 0.201
+4 (kap1) x,y,r (solar radii) 0.299 2.367 2.385 GR 0.734 radial obs 0.837
+3 (kap2) x,y,r (solar radii) 0.257 2.009 2.025 GR 0.864 radial obs 1.017
+6 (ups) x,y,r (solar radii) -0.53 4.343 4.375 GR 0.4 radial obs 0.578
+10 (72) x,y,r (solar radii) -1.398 5.038 5.229 GR 0.335 radial obs 0.316
+GR limb 1.7511902727595885 half 0.8755951363797942
+coin 24mm subtends 1.75 at km 2.8287744
+4-inch focal 19ft4in m 5.8917839999999995 1.02 arcsec on glass mm 0.029135459273710296  1.75 at limb 0.049987307577444136

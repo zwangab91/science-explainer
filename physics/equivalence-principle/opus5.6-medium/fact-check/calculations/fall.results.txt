@@ -1,0 +1,10 @@
+fall time days 64.56020452251092 speed km/s 616.236788642805
+2sig total 2*2.7e-15+|1.5|?    eta=7.00e-15 dt=1.952e-08s gap at Sun surface=12.03 mm ; naive eta*d=1.05 mm
+2sig                           eta=5.49e-15 dt=1.532e-08s gap at Sun surface=9.44 mm ; naive eta*d=0.82 mm
+1sig                           eta=2.75e-15 dt=7.658e-09s gap at Sun surface=4.72 mm ; naive eta*d=0.41 mm
+central                        eta=1.50e-15 dt=4.184e-09s gap at Sun surface=2.58 mm ; naive eta*d=0.22 mm
+numeric: t days 64.56020583929117 gap mm (eta=7e-15) 12.031403769241807 v -616.2679875098049
+0.5 au: gap mm eta 7e-15 0.6730248988608213
+0.2 au: gap mm eta 7e-15 1.578263673071618
+0.1 au: gap mm eta 7e-15 2.433206466259965
+0.05 au: gap mm eta 7e-15 3.567734644352659

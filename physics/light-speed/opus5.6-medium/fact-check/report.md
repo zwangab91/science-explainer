@@ -35,7 +35,7 @@
 
 ## Could not verify
 
-- I did not find a published simulation that includes the dust. [One detailed calculation](https://oikofuge.com/celestial-view-from-relativistic-starship-4/) leaves it out but says it would become visible before the Big Bang afterglow, as the film shows. The brightness figures for the dust are my own.
+- I did not find a published simulation that includes the dust. [One detailed calculation](https://oikofuge.com/celestial-view-from-relativistic-starship-4/) leaves it out but says it would become visible before the Big Bang afterglow, as the film shows. The brightness figures are my own and rough. They treat all starlight as coming from Sun-like stars spread evenly over the sky, and the dust as spread evenly too.
 - The temperatures of the afterglow (2.725 K) and of the Sun's surface (about 5,770 K) are textbook values that I did not look up again.
 
 ## What I checked and recalculated

@@ -1,0 +1,23 @@
+depth km: T(C) rho(kg/m3) mfp(m)
+0 5505 0.0002 1.49e+05
+100 7626 0.000274 4.88e+03
+306 10452 0.000454 129
+1016 14217 0.00221 2.17
+1400 15843 0.00434 0.548
+1430 15968 0.00456 0.497
+1971 18223 0.01 0.103
+2300 19622 0.0152 0.0462
+3600 25603 0.0539 0.00371
+19000 138970 2.65 0.00033
+160000 1630867 120 0.00216
+person .985 % down 46.9
+iron 7.87 % down 66.2
+gold 19.3 % down 74.3
+centre T 15668469.55 rho 153.8893572 mfp mm 0.0522901720401582 W/m3 263.25436034714903 x.07 18.42780522430043
+fall days to surface 64.55345014692921 v km/s 616.1853813189208
+day 53.2 dist centre Mkm 73.44787785463446 surface 72.75188785463445
+day 63.3 dist centre Mkm 18.723763662885986 surface 18.027773662885988
+day 64.4 dist centre Mkm 4.86241811790186 surface 4.16642811790186
+walk yr 31269.817784607367
+spread-eagle, 150 kg with suit, 0.7 m2 ['at tau=2/3: speed frac 0.91, decel g 2.23e+04, ram pressure bar 626', 'half speed at depth km 442 after 1.02 s'] peak decel g 2.64e+04 1/6 speed at depth km 769
+head-first dive, 150 kg, 0.15 m2 ['at tau=2/3: speed frac 0.99, decel g 3.73e+03, ram pressure bar 738', 'half speed at depth km 1187 after 2.45 s'] peak decel g 1.68e+04 1/6 speed at depth km 1665

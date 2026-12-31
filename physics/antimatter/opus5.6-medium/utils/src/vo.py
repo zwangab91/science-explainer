@@ -23,13 +23,15 @@ L=[
 ("f6","It was an electron, with its charge flipped. The answer you throw away was real.",1.4),
 ("g1","And when a positron meets an electron, both disappear. All of their mass becomes gamma rays, usually two of them, flying off in opposite directions.",.8),
 ("g2","Hospitals use that every day. In a PET scan, you're given a sugar that sends out positrons. Hungry cells, like many tumors, soak it up. Each pair of gamma rays marks a line. Collect millions of lines, and you can see where they came from.",1.0),
-("h1","Today, CERN makes whole atoms of antihydrogen. They absorb the same colors of light as hydrogen, as precisely as anyone has checked. And when you drop them, they fall down.",.8),
+("h1","CERN has made whole atoms of antihydrogen. They absorb the same colors of light as hydrogen, as precisely as anyone has checked. And when you drop them, they fall down.",.8),
 ("i1","So, as far as we know, an anti-banana would look just like a banana. Only, don't touch it. Together, they would release as much energy as a five megaton bomb.",.8),
-("i2","Luckily, nobody can make one. All the antiprotons CERN makes in a year would light one bulb for a few seconds.",.9),
+("i2","Luckily, nobody can make one. All the antiprotons CERN can make in a year would light one bulb for a few seconds.",.9),
 ("j1","We no longer need Dirac's hidden steps. But his two answers are still there. Put quantum physics and relativity together, and matter has to come with antimatter.",.9),
 ("j2","An equation had two answers. One was the world we know. Dirac took the other one seriously. And it was sitting in the fruit bowl all along.",4.6),
 ]
 PH={}
+# corrected lines: length in samples of the slot (voice + pause) of the first recording, so that everything after them stays in place
+SLOT={('h1',0):77100,('i2',1):130766}
 T=Tokenizer();k=None
 sr=24000;t=2.2;out=[np.zeros(int(t*sr))];cues=[]
 for id,tx,gap in L:
@@ -45,6 +47,7 @@ for id,tx,gap in L:
         nz=np.where(abs(a)>.008)[0];a=a[max(0,nz[0]-600):nz[-1]+1800]
         g=gap if i==len(ss)-1 else .34
         if id=='a1' : g=max(g,.42)
+        if (id,i) in SLOT: g=SLOT[id,i]/sr-len(a)/sr+.5/sr; assert g>.2,(id,i,g)
         cues.append(dict(id=id,i=i,t0=round(t,3),t1=round(t+len(a)/sr,3),text=p,ph=ph))
         out+=[a,np.zeros(int(g*sr))];t+=len(a)/sr+int(g*sr)/sr
 w=np.concatenate(out);sf.write("audio/vo.wav",w,sr)

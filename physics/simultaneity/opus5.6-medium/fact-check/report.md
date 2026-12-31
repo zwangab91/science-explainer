@@ -16,7 +16,7 @@ None needed.
 
 ## Acceptable simplifications (no change needed)
 
-- **1:02, the baseballs.** "He gets the same answer as Maya" is exact only in everyday physics. On the ordinary train shown (20 meters a second), the true difference is about a millionth of a billionth of a second, so the statement is safe. The caption gives the train's speed.
+- **1:02, the baseballs.** "He gets the same answer as Maya" is exact only in everyday physics. On the ordinary train shown (20 meters a second), the true difference is only about seven millionths of a billionth of a second, so the statement is safe. The caption gives the train's speed.
 - **0:20, slowed-down light.** The pictures show where the light is at each moment, not what a camera would see.
 - **2:55, clocks around the equator.** Fair. The film calls this the same effect as the tilt, and the GPS literature says it can be understood that way.
 - **3:17, four days at Andromeda.** This needs a walking speed. The film's result fits 1.4 meters a second, an ordinary stroll.

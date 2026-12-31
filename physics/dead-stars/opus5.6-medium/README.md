@@ -14,7 +14,7 @@ This film was made by an AI: Claude Opus 5.6 did the research, script, pictures,
 | [prompts](prompts/prompts.md) | Every instruction the film-maker was given |
 | [script](script) | Timed narration, director's notes, script files and a contact sheet of the finished film |
 | [film](film) | The film, captions and a still |
-| [fact-check](fact-check) | Independent report, and what was corrected because of it |
+| [fact-check](fact-check) | Independent report, [calculations](fact-check/calculations) behind it, and what was corrected because of it |
 | [utils](utils) | The code that made it |
 
 ## How it was made

@@ -7,6 +7,16 @@ Everything needed to make this film again, frame by frame. The film is drawn by 
 
 [INPUTS.md](INPUTS.md) lists every outside file with its source and licence, including those that are fetched rather than shared. The exact tool versions are in [versions.txt](versions.txt). General notes are in [Rebuilding a film](../../../shared/REBUILDING.md).
 
+## More downloads for this film
+
+These are too large for the main package. Save each one under the name in the first column. BUILD.md says where to put them.
+
+| Save as | Size | SHA-256 | Purpose |
+|---|---|---|---|
+| [blender-frames-1.tar](https://storage.googleapis.com/science-explainer-films/physics/magnets/opus5.6-medium/magnets-blender-frames-1.tar) | 88 MB | `514927ddf1683ebf871f76d5071fd8e30fd29fcd62a1d4d9d77876b05e87bec2` | optional: original Blender pictures, for the closest match |
+| [blender-frames-2.tar](https://storage.googleapis.com/science-explainer-films/physics/magnets/opus5.6-medium/magnets-blender-frames-2.tar) | 95 MB | `2eb768586f3439de6ad5ab9be79178396298e8132dd3ff0bdd780830f3757968` | optional: original Blender pictures, for the closest match |
+| [blender-frames-3.tar](https://storage.googleapis.com/science-explainer-films/physics/magnets/opus5.6-medium/magnets-blender-frames-3.tar) | 86 MB | `4ef2e7f43fc689918b593ec080d1000f7a6aa54e7ecccea8293e52fa356f948e` | optional: original Blender pictures, for the closest match |
+
 ## Files that are only in the download
 
 | File | Kind | Size | SHA-256 (first 16) |

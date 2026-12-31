@@ -69,7 +69,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [The Standard Model](physics/standard-model/opus5.6-medium) | 4:09 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/standard-model/opus5.6-medium/standard-model.mp4) | code only so far |
 | [Feynman Diagrams](physics/feynman-diagrams/opus5.6-medium) | 4:09 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/feynman-diagrams/opus5.6-medium/feynman-diagrams.mp4) | code only so far |
 | [The Higgs Field](physics/higgs-field/opus5.6-medium) | 3:37 | [corrected](physics/higgs-field/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/higgs-field/opus5.6-medium/higgs-field.mp4) | code only so far |
-| [Antimatter](physics/antimatter/opus5.6-medium) | 4:36 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/antimatter/opus5.6-medium/antimatter.mp4) | [package](physics/antimatter/opus5.6-medium/utils/README.md) |
+| [Antimatter](physics/antimatter/opus5.6-medium) | 4:36 | [corrected](physics/antimatter/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/antimatter/opus5.6-medium/antimatter.mp4) | [package](physics/antimatter/opus5.6-medium/utils/README.md) |
 | [Why Is There Something?](physics/why-there-is-something/opus5.6-medium) | 4:01 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/why-there-is-something/opus5.6-medium/why-there-is-something.mp4) | code only so far |
 | [Fission and Fusion](physics/fission-and-fusion/opus5.6-medium) | 4:27 | [corrected](physics/fission-and-fusion/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/fission-and-fusion/opus5.6-medium/fission-and-fusion.mp4) | [package](physics/fission-and-fusion/opus5.6-medium/utils/README.md) |
 | [Asymptotic Freedom](physics/asymptotic-freedom/opus5.6-medium) | 4:26 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/asymptotic-freedom/opus5.6-medium/asymptotic-freedom.mp4) | code only so far |
@@ -96,7 +96,7 @@ This repository holds everything behind each film: the research, the exact promp
 |---|---|---|---|---|
 | [What If You Were an Atom?](physics/atom-film/opus5.6-medium) | 4:15 | [corrected](physics/atom-film/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/atom-film/opus5.6-medium/atom-film.mp4) | [package](physics/atom-film/opus5.6-medium/utils/README.md) |
 | [What If You Were an Electron?](physics/electron-film/opus5.6-medium) | 3:49 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/electron-film/opus5.6-medium/electron-film.mp4) | [package](physics/electron-film/opus5.6-medium/utils/README.md) |
-| [What If You Were a Molecule?](physics/molecule/opus5.6-medium) | 3:46 | [corrected](physics/molecule/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/molecule/opus5.6-medium/molecule.mp4) | code only so far |
+| [What If You Were a Molecule?](physics/molecule/opus5.6-medium) | 3:46 | [corrected](physics/molecule/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/molecule/opus5.6-medium/molecule.mp4) | [package](physics/molecule/opus5.6-medium/utils/README.md) |
 | [What If You Were a Neutrino?](physics/neutrino/opus5.6-medium) | 3:56 | [corrected](physics/neutrino/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/neutrino/opus5.6-medium/neutrino.mp4) | code only so far |
 | [What If You Were a Proton in a Collider?](physics/collider-proton/opus5.6-medium) | 4:09 | [corrected](physics/collider-proton/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/collider-proton/opus5.6-medium/collider-proton.mp4) | code only so far |
 | [Standing on a Neutron Star](physics/neutron-star-surface/opus5.6-medium) | 3:53 | [corrected](physics/neutron-star-surface/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/neutron-star-surface/opus5.6-medium/neutron-star-surface.mp4) | code only so far |
@@ -117,7 +117,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [Symmetry and Generalized Symmetries](physics/symmetry/opus5.6-medium) | 4:11 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/symmetry/opus5.6-medium/symmetry.mp4) | [package](physics/symmetry/opus5.6-medium/utils/README.md) |
 | [Gradient and Curl](physics/gradient-and-curl/opus5.6-medium) | 3:47 | [corrected](physics/gradient-and-curl/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/gradient-and-curl/opus5.6-medium/gradient-and-curl.mp4) | code only so far |
 | [Maxwell's Equations](physics/maxwells-equations/opus5.6-medium) | 4:12 | [corrected](physics/maxwells-equations/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/maxwells-equations/opus5.6-medium/maxwells-equations.mp4) | [package](physics/maxwells-equations/opus5.6-medium/utils/README.md) |
-| [Nash Equilibrium](physics/nash-equilibrium/opus5.6-medium) | 4:01 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/nash-equilibrium/opus5.6-medium/nash-equilibrium.mp4) | code only so far |
+| [Nash Equilibrium](physics/nash-equilibrium/opus5.6-medium) | 4:01 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/nash-equilibrium/opus5.6-medium/nash-equilibrium.mp4) | [package](physics/nash-equilibrium/opus5.6-medium/utils/README.md) |
 
 ## How the folders work
 
@@ -143,6 +143,6 @@ Also here:
 
 ## Numbers
 
-- 71 films are published here. 37 of them were corrected after the fact-check, and the corrections are listed film by film.
+- 71 films are published here. 38 of them were corrected after the fact-check, and the corrections are listed film by film.
 - The model cost of making them was about $634 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026.

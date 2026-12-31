@@ -29,7 +29,9 @@ Times are on 4 cores of an Intel Xeon at 2.60 GHz. All code is in `src/`.
 
 "Saved" means the result is in the archive and is used unless `REMAKE=1`. Not needed for the film: `physics.py` prints the numbers quoted in it, `shot.py` makes a sheet of small stills, `ex.py` turns an EXR into a JPG, `asr.py` transcribes the narration as a check (it needs sherpa-onnx and a Whisper model, not installed by `setup.sh`).
 
-The film was finished with one correction, the moving "hole" at about 1:54 to 1:58. `film.py` already contains it, so the build gives the final cut directly.
+The film was finished with one correction, the moving "hole" at about 1:54 to 1:58. `film.py` already contains it.
+
+Two narration lines were corrected afterwards (3:44 "CERN has made whole atoms of antihydrogen" and 4:08 "can make in a year"), because CERN's antimatter source has been switched off since 31 August 2026. `vo.py` gives each new line the same slot as the old one (`SLOT`), so the picture and every other line stay where they were. In the published film the compressed picture was kept and only the sound was replaced. The build gives this final cut directly.
 
 ## Random numbers
 
@@ -51,11 +53,11 @@ In a new folder, with a new Python environment made by `setup.sh` (system packag
 | 214.00 s | 5136 | 0.9585 | 41.4 |
 | 270.00 s | 6480 | 0.9560 | 41.3 |
 
-- **Narration.** All lines made again: every sample and every time in `cues.json` is identical.
-- **Sound mix.** Made again: every sample is identical, and so is the finished audio track.
+- **Narration.** All lines made again, the two corrected ones after the correction: every sample and every time in `cues.json` is identical.
+- **Sound mix.** Made again after the correction: every sample is identical. The finished audio track was compared before the correction and was identical too.
 - **Simulation, hand mesh, skin relief.** Identical.
 - **Blender stills.** All nine made again. Six are identical. `desk_close`, `desk_wide` and `lab` differ in a few pixels by at most 0.03, on average less than 0.00001, which cannot be seen.
-- **Joining.** `build.sh` was run through to the end using the original 70 pieces. Same length (6,626 frames), same audio track, same captions. The compressed picture is not byte for byte the same: SSIM between the two files is 0.986 or higher in every 20th frame. The likely cause is x264's bit-rate limit working across several threads.
+- **Joining.** Before the narration correction, `build.sh` was run through to the end using the original 70 pieces. Same length (6,626 frames), same audio track, same captions. The compressed picture is not byte for byte the same: SSIM between the two files is 0.986 or higher in every 20th frame. The likely cause is x264's bit-rate limit working across several threads.
 
 On another processor or Mesa version, expect tiny differences in colour rounding and in the voice's sample values.
 

@@ -1,0 +1,14 @@
+Sobral Sun of date RA 4.349h dec 21.50
+  Sun alt 44.0 az 55.1
+  Aldebaran  alt diff  -0.0 az  63.0 | on screen from Sun: right  +5.7 up  +0.3 deg | north-up: right  -2.5 up  -5.1 | turn 118 anticlockwise
+  Betelgeuse alt diff -16.7 az  79.7 | on screen from Sun: right +21.2 up -13.2 deg | north-up: right -21.7 up -12.4 | turn 118 anticlockwise
+  Rigel      alt diff  -5.7 az  97.7 | on screen from Sun: right +30.4 up  +2.6 deg | north-up: right -12.2 up -28.0 | turn 118 anticlockwise
+  Bellatrix  alt diff  -9.1 az  79.7 | on screen from Sun: right +19.6 up  -6.1 deg | north-up: right -14.7 up -14.3 | turn 118 anticlockwise
+  Pleiades   alt diff  +6.1 az  44.9 | on screen from Sun: right  -6.5 up  +6.5 deg | north-up: right  +8.8 up  +2.6 | turn 118 anticlockwise
+Principe Sun of date RA 4.355h dec 21.51
+  Sun alt 44.9 az 299.2
+  Aldebaran  alt diff  +3.9 az 293.2 | on screen from Sun: right  -4.0 up  +4.0 deg | north-up: right  -2.4 up  -5.1 | turn 250 anticlockwise
+  Betelgeuse alt diff +25.1 az 287.2 | on screen from Sun: right  -4.1 up +24.6 deg | north-up: right -21.6 up -12.4 | turn 250 anticlockwise
+  Rigel      alt diff +14.2 az 250.7 | on screen from Sun: right -22.0 up +21.1 deg | north-up: right -12.1 up -28.0 | turn 250 anticlockwise
+  Bellatrix  alt diff +18.0 az 280.5 | on screen from Sun: right  -8.4 up +18.7 deg | north-up: right -14.6 up -14.4 | turn 250 anticlockwise
+  Pleiades   alt diff  -9.3 az 298.5 | on screen from Sun: right  -0.6 up  -9.3 deg | north-up: right  +8.9 up  +2.6 | turn 250 anticlockwise

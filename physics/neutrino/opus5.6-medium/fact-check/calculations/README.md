@@ -1,0 +1,4 @@
+# Fact-check calculations: Neutrino
+Written by the fact-checker (Claude, Opus 5.6), separate from the film's own code. Needs Python 3 with numpy. `result.txt` holds the full output. The scripts are as used for the report; only file paths were turned into arguments; the three afterglow lines at the end of `nu.py` were moved to the cmb-afterglow folder.
+- `nu.py`: solar neutrino hits in a human body and in the whole Earth, half-thickness of lead, travel time felt by a neutrino, Super-Kamiokande events per day. Run `python3 nu.py`. Result: about 1 electron hit and 3 nucleus nudges per person per week, about 3 of 60 billion nudged on the way through the Earth, lead half-thickness 2.6 light-years for the solar mix and 4.7 for the commonest kind. As a test, the Borexino rate comes out at 134 a day per 100 tonnes.
+- `nu2.py`: how far the struck electron travels in rock. Run `python3 nu2.py`. Result: 0.32 mm along its path.

@@ -1,0 +1,14 @@
+## elem.py
+low-Ye ejecta .002-.01, A>110 pattern (Cote) Au frac 3.97e-03 Earth masses 2.6-13.2
+low-Ye .03-.05 (Smartt etc.) Au frac 3.97e-03 Earth masses 39.6-66.1
+all ejecta .01-.04, full r pattern Au frac 2.83e-03 Earth masses 9.4-37.6
+n=1e+06 [np.float64(2066.73), np.float64(1437.72), np.float64(22045.11)] yr for Sr86,87,88
+n=1e+07 [np.float64(206.67), np.float64(143.77), np.float64(2204.51)] yr for Sr86,87,88
+n=1e+08 [np.float64(20.67), np.float64(14.38), np.float64(220.45)] yr for Sr86,87,88
+n=1e+10 [np.float64(0.21), np.float64(0.14), np.float64(2.2)] yr for Sr86,87,88
+{'BB': np.float64(9.5), 'massive': np.float64(78.4), 'AGB': np.float64(11.4), 'WD': np.float64(0.7), 'fast': np.float64(0.0), 'CR': np.float64(0.0)}
+bad sums []
+Fe56+p 6.0260000000000105 Fe56+He4 6.290000000000013
+14 He4 -> Ni56 per nucleon vs; Fe56+13... to heavier from NSE: break 1 Fe56 into 14 He4 costs 96.11599999999999
+5 of 14.. rearrange 15 Fe56 -> 14 Ni60 : -8.055999999999585 (needs 28 p->n changes)
+

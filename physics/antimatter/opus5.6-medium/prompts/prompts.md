@@ -56,3 +56,13 @@ Removed: internal message ids, private links and storage paths, and lines about 
 **Project owner** (written 10:30 UTC):
 
 > Please also present the title of the film at the beginning, e.g., "Twin Paradox".
+
+## 2. Follow-up (20:14 UTC)
+
+**Coordinator:**
+
+> A second look by the fact-checker found one outdated line in the antimatter film. At 3:44 it says "Today, CERN makes whole atoms of antihydrogen", but CERN's antimatter source stopped on 31 August and returns from 2028 at the earliest. The checker suggests "CERN has made", and at 4:08 "can make in a year" instead of "makes in a year". The finding and source are in the updated report, physics/antimatter/opus5.6-medium/fact-check/report.md. Please check it, correct the voice and captions, and replace the finished files in place, with the rebuild package updated to match. If you think the finding is wrong, say why instead.
+
+**Project owner** (written 16:32 UTC):
+
+> Fact-check the finished films at high effort. --> Yeah, but let's make sure we fact-check all the films on Opus 5.6 xHigh.

@@ -1,0 +1,10 @@
+## casimir.py
+12 nm ideal T=0 6.27e+04 Pa gold Drude 8583 plasma 8601 nocore 5804 atm frac 0.08471
+15 nm ideal T=0 2.568e+04 Pa gold Drude 4108 plasma 4117 nocore 2878 atm frac 0.04054
+22 nm ideal T=0 5550 Pa gold Drude 1139 plasma 1142 nocore 851.3 atm frac 0.01124
+27 nm ideal T=0 2446 Pa gold Drude 568.5 plasma 570.9 nocore 440.4 atm frac 0.00561
+31 nm ideal T=0 1408 Pa gold Drude 354.8 plasma 356.6 nocore 281.5 atm frac 0.003502
+46 nm ideal T=0 290.4 Pa gold Drude 91.27 plasma 92.01 nocore 77.29 atm frac 0.0009008
+97 nm ideal T=0 14.69 Pa gold Drude 6.708 plasma 6.834 nocore 6.256 atm frac 6.621e-05
+8 sheets 80gsm A: 6.28 Pa 75gsm 5.89
+

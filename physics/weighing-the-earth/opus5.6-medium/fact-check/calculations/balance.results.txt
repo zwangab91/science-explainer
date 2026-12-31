@@ -1,0 +1,10 @@
+small 0.7298 kg big 158.04 kg; 12-in lead sphere 168.1 kg, 8-in 49.8 kg
+F=1.52e-07 N = weight of 15.5 ug, quartz grain 0.224 mm (sphere)
+Earth/big = 4.7e+07 ; ratio dist 2.83e+07 ; mass 5.97e+24 ; on-screen product 5.82e+24
+swing 423 s: shift 3.03 marks one side, side to side 6.07 marks = 7.71 mm at the ruler
+swing 425 s: shift 3.06 marks one side, side to side 6.13 marks = 7.78 mm at the ruler
+swing 895 s: shift 15.67 marks one side, side to side 31.35 marks = 39.81 mm at the ruler
+observed sample mean 5.97 marks = 7.59 mm
+mean29 5.448; first six 5.312; with 5.88 5.478; last 23 5.483; all with 5.88 5.482
+decay per swing in his Sept 6 run [0.952, 0.924, 0.945]
+today 5.513443375519388 5.45 off 1.18%, 5.48 off 0.60%

@@ -31,4 +31,6 @@ LINES=[
 ("out3","When the shaking wins, that's a gas. When the grip wins, that's a solid. And when it's too close to call, that's your cup of tea.",1.2),
 ("out4","Same molecule, every time. You never changed. Only the fight around you did.",6.0),
 ]
+# the narration was first recorded with this line; revoice.py then replaced it in place, which is why its slot in the timing fits the older wording
+FIRST={"zoom1":"To get there, you have to shrink. Ten times smaller. Then ten times again. Eight times over."}
 if __name__=='__main__': print(sum(len(l[1].split()) for l in LINES),sum(l[2] for l in LINES))
