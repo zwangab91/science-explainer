@@ -38,8 +38,10 @@ the first recording. `fix20.py` speaks the new sentence and puts it in the same 
 `script.py` has the final wording. `build.sh` gives the final cut directly.
 
 **The split over four browsers.** One browser draws 0 to 36.9 s and then 206 s to the end; three share 36.9 to 206 s, each drawing every third
-frame. Keep it that way. Between 36.9 and 45 s a see-through sheet and a floor grid lie at the same depth, and which one is drawn on top
-depends on the frame that browser drew before. The published film therefore has a faint flicker in the thin grid lines around the blue sheet there.
+frame. Each first draws one picture that is thrown away, because the very first one after a start can differ by a hair.
+
+**The corrected scene.** Between 36.6 and 45.3 s, thin grid lines around the two sheets used to flicker, because it was left open which of two see-through
+layers was drawn on top. `scenes.js` now fixes the order (`renderOrder`) and gives that scene its own copy of the sheet's shader. The rest of the film did not change.
 
 ## Random numbers
 
@@ -63,10 +65,10 @@ Six frames against the published mp4 (which is compressed, so 1.0 is not expecte
 
 Closer checks against the original working files:
 
-- `STEP=render`: the whole film was drawn again. 6,519 of the 6,521 frames are byte for byte the original JPEG files. The other two are frames 1107 and
-  1108 (36.9 s), the first picture of two of the browsers. They look the same (50.5 and 55.8 dB).
+- `STEP=render`: all 6,521 frames were drawn again and are byte for byte the original JPEG files. (The frames from 0 to 46 s were redrawn a second time after
+  a last change to that scene's code, and every 37th and 53rd frame of the whole film with it.)
 - `REMAKE=1`: the whole narration (not only one line), the line times, the mix, the final sound and the captions are byte for byte the original.
-- `STEP=encode`, given the original two frames in place of those two: picture and sound streams identical to the published film (same SHA-256 of both streams).
+- `STEP=encode`, from those frames: picture and sound streams identical to the published film (same SHA-256 of both streams).
 - `STILLS=1 STEP=stills`: all four Blender pictures and the shadow layer were drawn again (table.png 64.8 dB, both.png 64.5 dB, cut.png 75.2 dB, scale.png 64.3 dB, ratio.jpg 52.3 dB against the originals).
 
 Nothing needed to make the film is missing from this package, apart from the public downloads that `setup.sh` fetches.
@@ -77,13 +79,11 @@ Nothing needed to make the film is missing from this package, apart from the pub
 
 ## What can differ
 
-- Frames 1107 and 1108, as above. Because of them the compressed picture of a rebuilt film is not bit for bit the published one, though nobody would see it
-  (about 49 dB on average between the two, which is the level of the compression itself).
 - Blender's pictures are not bit-for-bit repeatable. That is why the originals are included.
 - On another type of processor the 3D drawing, the voice model or the sound may differ in the last digit.
 - The encoded file depends on the number of threads used for the colour conversion and the encoder. `build.sh` fixes both to what the 4-core machine used.
 - Another version of ffmpeg or x264 gives a slightly different file. The film used Ubuntu's 6.1.1-3ubuntu5.
-- With `test.sh`, frames between 1107 and 1390 can differ in the thin grid lines, for the reason given above.
+- If drawing starts in the middle of the title scene (22 to 28 s), a few pixels can differ by a hair.
 
 ## Not yet tested
 

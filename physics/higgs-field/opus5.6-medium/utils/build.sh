@@ -42,8 +42,8 @@ if want sound; then
 fi
 
 if want render; then
-  # 6,521 pictures (217.37 s at 30 per second), split over four browsers exactly as in the original run. Keep this split: in the
-  # scene from 36.9 to 45 s, which of two see-through layers is drawn on top depends on the picture the same browser drew before.
+  # 6,521 pictures (217.37 s at 30 per second), split over four browsers as in the original run. Each browser first draws one
+  # picture that is thrown away, because the very first one after a start can differ by a hair.
   # Pictures already in work/frames are kept, so a stopped run can be continued.
   draw(){ (cd src/web; exec node render.mjs out="$ROOT/work/frames" fps=30 start=$1 end=$2 n=$3 k=$4); }
   (set -e; draw 0 36.9 1 0; draw 206 217.37 1 0) & p=($!)
