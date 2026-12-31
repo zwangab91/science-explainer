@@ -1,3 +1,4 @@
+# Ground heights around Mount Washington, 24 km square: python dem.py  Writes data/dem2k.bin
 import numpy as np,urllib.request,io,math,concurrent.futures as cf
 from PIL import Image
 from scipy.ndimage import map_coordinates

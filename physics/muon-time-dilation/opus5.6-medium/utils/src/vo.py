@@ -1,3 +1,4 @@
+# The narration: python vo.py  (run inside src/). Writes audio/vo.wav and the timings cues.json. -v prints the phonemes.
 import json,re,os,hashlib,sys,numpy as np,soundfile as sf
 from kokoro_onnx import Kokoro
 from kokoro_onnx.tokenizer import Tokenizer
@@ -37,7 +38,7 @@ def say(s):
     global k
     p='tc/'+hashlib.md5(s.encode()).hexdigest()+'.npy'
     if not os.path.exists(p):
-        k=k or Kokoro("/tmp/w/kok/kokoro-v1.0.onnx","/tmp/w/kok/voices-v1.0.bin")
+        k=k or Kokoro("../models/kokoro-v1.0.onnx","../models/voices-v1.0.bin")
         ph=T.phonemize(s,"en-us")
         if '-v' in sys.argv:print(ph)
         a,_=k.create(ph,voice="af_heart",speed=.95,is_phonemes=True)

@@ -32,10 +32,3 @@ img=np.clip(C,0,1)*(dif*sh)[...,None]*sun+np.clip(C,0,1)*(ao*(.55+.45*nz))[...,N
 img=1-np.exp(-img*1.15);img=np.clip(img,0,1)**(1/2.2)
 Image.fromarray((img*255).astype('u1')).save('data/terrain.jpg',quality=93)
 M=513;h=zoom(gaussian_filter(H,1.2),M/S,order=1);h.astype('<f4').tofile('data/h513.bin')
-# ridge profiles seen from the south, one max-profile per depth band
-P=[]
-c=S//2
-for a,b in[(c-500,c-330),(c-330,c-150),(c-60,c+40),(c+150,c+330),(c+480,c+700)]:
-    p=gaussian_filter(H[a:b].max(0),1.);P.append([round(float(v),1) for v in p[::4]])
-print([max(p) for p in P]);json.dump(P,open('data/ridges.json','w'))
-Image.fromarray((img[::2,::2]*255).astype('u1')).save('/tmp/w/bake.jpg')

@@ -1,3 +1,4 @@
+# Captions from the narration timings: python srt.py  Writes muons.srt
 import json
 f=lambda t:'%02d:%02d:%02d,%03d'%(t//3600,t//60%60,t%60,t%1*1000)
 n=1;o=''

@@ -1,3 +1,4 @@
+# Music, effects and voice, all calculated: python music.py  (run inside src/). Writes audio/mix.wav
 import json,numpy as np,soundfile as sf
 from scipy.signal import butter,sosfilt,fftconvolve,resample_poly
 SR=48000;C=json.load(open('cues.json'));D=C['dur'];N=int(D*SR);rg=np.random.default_rng(7)

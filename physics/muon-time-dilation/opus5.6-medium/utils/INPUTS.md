@@ -1,0 +1,32 @@
+# Inputs
+
+Everything else in the film (particles, clocks, lettering, light, music, sound effects) is made by the code in `src/`.
+
+| File | Where used | Address | SHA-256 | Licence | Included |
+|---|---|---|---|---|---|
+| Terrain Tiles, "terrarium" format, zoom 13, 11 by 11 tiles | ground heights of Mount Washington | https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png, read by `src/dem.py` | `6b21ce8b497ab342730796b7c0d824ab9f95ff37c4df8ec0ddd86c5543175beb` | United States heights come from USGS, public domain. Credit: Terrain Tiles, Mapzen/Tilezen | the combined result `dem2k.bin` (its SHA-256 is given here), not the tiles |
+| hand.glb | the hand | npm package @webxr-input-profiles/assets 1.0.20, https://registry.npmjs.org/@webxr-input-profiles/assets/-/assets-1.0.20.tgz, file dist/profiles/generic-hand/right.glb | `291790c14f7f88a7f9bd35330c47392ed8e8d395ae6728f4bb7089f1bc1f2b96` | MIT | yes, `src/data/` |
+| earth-blue-marble.jpg | Earth | npm package three-globe 2.45.7, https://registry.npmjs.org/three-globe/-/three-globe-2.45.7.tgz, folder example/img | `228deba2e4b600146bdcb6cfa359b8ead6aacc2b1c13550a29cd82824cfa1c01` | MIT package; picture believed to be NASA Blue Marble, public domain | yes, `src/data/` |
+| earth-water.png | shine of the oceans | same package, folder example/img | `3a8132db56aac4e64e7fcbf2928ee970c075ac6a96b38798d0bb8be82836a4d3` | MIT package | yes, `src/data/` |
+| clouds.png | clouds of the Earth | same package, folder example/clouds | `35c46d8b29651a99e482401f33ed752bf4625837435fb3a89bb0032f72b88a3a` | MIT package; origin of the picture not stated there | no, `setup.sh` copies it from the package |
+| fraunces-latin-400-normal.woff2 | titles | https://registry.npmjs.org/@fontsource/fraunces/-/fraunces-6.0.3.tgz, folder files | `1a95c6de23c78235c5b8fb9c7dc5dfe48e3da47d852b5164cdb739755cb85630` | SIL OFL 1.1 | yes, `src/fonts/` |
+| fraunces-latin-600-normal.woff2 | titles | https://registry.npmjs.org/@fontsource/fraunces/-/fraunces-6.0.3.tgz, folder files | `7d87ec174b20afa4233551d6451f52e50b6e52dcfa7d05d2dbd825e135c197eb` | SIL OFL 1.1 | yes, `src/fonts/` |
+| fraunces-latin-400-italic.woff2 | titles | https://registry.npmjs.org/@fontsource/fraunces/-/fraunces-6.0.3.tgz, folder files | `cdda7cba3d213e89f63eca81c86aa68af334a4707c133ae76a332a61e66ef1d2` | SIL OFL 1.1 | yes, `src/fonts/` |
+| inter-latin-400-normal.woff2 | labels | https://registry.npmjs.org/@fontsource/inter/-/inter-6.0.2.tgz, folder files | `96065785398c97f83cf8069603d8cf8ff16e07d84e0cc25858a8f4187c3969a1` | SIL OFL 1.1 | yes, `src/fonts/` |
+| inter-latin-500-normal.woff2 | labels | https://registry.npmjs.org/@fontsource/inter/-/inter-6.0.2.tgz, folder files | `7cf76116ec98713cdf6e3b7e3c712abe1d294b05133da7002dc88a75a8f01865` | SIL OFL 1.1 | yes, `src/fonts/` |
+| inter-latin-600-normal.woff2 | labels | https://registry.npmjs.org/@fontsource/inter/-/inter-6.0.2.tgz, folder files | `0b0d840f821fa16aafc28424001a07ceec54bf3ee0d28197ede3e3c092fa6809` | SIL OFL 1.1 | yes, `src/fonts/` |
+| LiberationSerif-Regular.ttf | only the "not equal" sign at 2:38, which Fraunces lacks | Ubuntu 24.04 package fonts-liberation 1:2.1.5-3 (project: https://github.com/liberationfonts/liberation-fonts) | `705903ae1382f0150f115d6f10a30f5b2f3d6ade649c474afe6366c39174fb65` | SIL OFL 1.1 | yes, `fonts/` |
+| three.js 0.188.0 | 3D drawing | https://registry.npmjs.org/three/-/three-0.188.0.tgz | checked by npm (SHA-512 in `src/package-lock.json`) | MIT | no, `setup.sh` fetches it |
+| three-subdivide 1.1.5 | smooths the hand | https://registry.npmjs.org/three-subdivide/-/three-subdivide-1.1.5.tgz | checked by npm (SHA-512 in `src/package-lock.json`) | MIT | no, `setup.sh` fetches it |
+| puppeteer-core 26.3.0 | drives Chrome | https://registry.npmjs.org/puppeteer-core/-/puppeteer-core-26.3.0.tgz | checked by npm (SHA-512 in `src/package-lock.json`) | Apache 2.0 | no, `setup.sh` fetches it |
+| kokoro-v1.0.onnx | narration voice (af_heart) | https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx | `7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5` | Apache 2.0 (Kokoro-82M weights) | no, `setup.sh` fetches it |
+| voices-v1.0.bin | narration voice (af_heart) | https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin | `bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d` | Apache 2.0 | no, `setup.sh` fetches it |
+| sherpa-onnx-whisper-base.en.tar.bz2 | optional check of the narration, not used in the film | https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-base.en.tar.bz2 | `475bc7052ce299c007f6d5d5407ba8601f819a2867f6eecee510ed17df581542` | MIT (Whisper) | no, `WITH_ASR=1 bash setup.sh` fetches it |
+| chrome-linux64.zip | draws every frame | https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.112/linux64/chrome-linux64.zip | `6b10f4a9d82f26bff4c2ad4884f3ff955245de7cd8c9ec0745eee485fdd2f4eb` | Google Chrome terms | no, `setup.sh` fetches it |
+| node-v22.24.0-linux-x64.tar.gz | runs the drawing script | https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz | `041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463` | MIT | no, `setup.sh` fetches it if node 22 is missing |
+| terrain.jpg | landscape with sunset light, made by `src/bake.py` | this folder | `3800eb5b67a1d19ac3038148c4d034edb4454534d14d7ef713f7b7065256d313` | made for this film | yes, `src/data/` |
+| h513.bin | landscape mesh, made by `src/bake.py` | this folder | `d804fb58e689a0fcb94077cf8b7f16343d17050a4282397b1c4fd476abf7a730` | made for this film | yes, `src/data/` |
+| narration.flac | voice track, made by `src/vo.py` | this folder | `bb80f967c083e7eab715f214f310f6255353b6d6560196aa6e719a6a114beeb1` | made for this film | yes, `audio/` |
+| final-mix.flac | sound mix before the final gain and limiter, made by `src/music.py` | this folder | `17df902bf80d72a3e9af87c709517fe338944b68d6cb2db1b33b757f803d5bb8` | made for this film | yes, `audio/` |
+| final-mix.m4a | the published film's compressed sound | this folder | `2b4e2b2de2412cafc2e3a7d722bde2af23a8fc74dc9d88e6ad7ae54338808812` | made for this film | yes, `audio/` |
+| subtitles.srt | captions, made by `src/srt.py` | this folder | `f3fdb9147df2a391d3d635b2a591d779b21e61943387af9197a6e9690187f83c` | made for this film | yes, `audio/` |

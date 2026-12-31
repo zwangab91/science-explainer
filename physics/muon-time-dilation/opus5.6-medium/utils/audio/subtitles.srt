@@ -1,0 +1,284 @@
+1
+00:00:04,599 --> 00:00:05,724
+Hold out your hand.
+
+2
+00:00:06,224 --> 00:00:08,953
+About once every second, a tiny particle, born
+
+3
+00:00:08,953 --> 00:00:11,505
+high in the sky, falls straight through it.
+
+4
+00:00:11,845 --> 00:00:13,067
+You never feel a thing.
+
+5
+00:00:13,768 --> 00:00:14,867
+It's called a muon.
+
+6
+00:00:15,207 --> 00:00:18,786
+And by every ordinary rule, it should have died on the way down.
+
+7
+00:00:20,387 --> 00:00:21,899
+Here is where they come from.
+
+8
+00:00:22,239 --> 00:00:27,120
+Fast particles from deep space slam into the air, about fifteen kilometers up.
+
+9
+00:00:27,460 --> 00:00:30,661
+The wreckage rains down on us at almost the speed of light.
+
+10
+00:00:31,460 --> 00:00:32,771
+But muons don't last.
+
+11
+00:00:33,112 --> 00:00:36,874
+On average, a muon lives for about two millionths of a second.
+
+12
+00:00:37,213 --> 00:00:38,548
+Then it falls apart.
+
+13
+00:00:39,249 --> 00:00:41,938
+Even at the speed of light, that is only enough
+
+14
+00:00:41,938 --> 00:00:44,799
+time to travel about six hundred and sixty meters.
+
+15
+00:00:45,140 --> 00:00:47,468
+The ground is fifteen thousand meters down.
+
+16
+00:00:48,268 --> 00:00:51,311
+At that rate, fewer than one in a billion should ever reach you.
+
+17
+00:00:51,652 --> 00:00:53,204
+So what are they doing in your hand?
+
+18
+00:00:54,804 --> 00:00:58,457
+In the early nineteen sixties, two physicists, David Frisch
+
+19
+00:00:58,457 --> 00:01:01,429
+and James Smith, turned this puzzle into a race.
+
+20
+00:01:01,768 --> 00:01:05,605
+The starting line was the top of Mount Washington, in New Hampshire.
+
+21
+00:01:05,945 --> 00:01:09,361
+The finish line was sea level, nineteen hundred meters below.
+
+22
+00:01:10,361 --> 00:01:13,998
+When a muon dies is pure luck, so one muon tells you nothing.
+
+23
+00:01:14,338 --> 00:01:16,027
+But a crowd of them is a clock.
+
+24
+00:01:16,367 --> 00:01:19,923
+Every one and a half millionths of a second, half the crowd is gone.
+
+25
+00:01:20,923 --> 00:01:23,717
+On the summit, they counted muons moving at ninety
+
+26
+00:01:23,717 --> 00:01:26,289
+nine point five percent of the speed of light.
+
+27
+00:01:26,629 --> 00:01:29,808
+On average, five hundred and sixty three every hour.
+
+28
+00:01:30,507 --> 00:01:34,537
+From there down to the sea takes a little over six millionths of a second.
+
+29
+00:01:34,876 --> 00:01:37,983
+That's time for the crowd to be cut in half four times.
+
+30
+00:01:38,322 --> 00:01:40,768
+So at the bottom, about thirty should be left.
+
+31
+00:01:41,668 --> 00:01:45,167
+Then they took the detector down to sea level, and counted again.
+
+32
+00:01:46,667 --> 00:01:48,001
+Four hundred and eight.
+
+33
+00:01:50,001 --> 00:01:53,906
+The clocks on the ground said six millionths of a second had gone by.
+
+34
+00:01:54,245 --> 00:01:56,344
+But the crowd had aged by less than one.
+
+35
+00:01:56,685 --> 00:02:00,750
+For the falling muons, time itself had run almost nine times slower.
+
+36
+00:02:02,349 --> 00:02:04,028
+Why would speed slow down time?
+
+37
+00:02:04,368 --> 00:02:06,420
+Let's build the simplest clock there is.
+
+38
+00:02:06,760 --> 00:02:09,467
+A flash of light, bouncing from side to side.
+
+39
+00:02:09,806 --> 00:02:12,116
+Now let it fall, right beside the muon.
+
+40
+00:02:12,915 --> 00:02:15,170
+Here is the strange rule at the heart of it all.
+
+41
+00:02:15,510 --> 00:02:19,329
+Light always moves at the same speed, no matter who is measuring.
+
+42
+00:02:19,929 --> 00:02:24,195
+So, seen from the ground, this flash has a fixed amount of speed to spend.
+
+43
+00:02:24,536 --> 00:02:28,598
+Just to keep up with the muon, it spends nearly all of it going down.
+
+44
+00:02:28,938 --> 00:02:31,921
+For going across, only a tenth of its speed is left.
+
+45
+00:02:32,521 --> 00:02:34,764
+So every tick takes ten times as long.
+
+46
+00:02:35,563 --> 00:02:37,078
+And it can't be only this clock.
+
+47
+00:02:37,418 --> 00:02:41,078
+If the muon's own clock didn't slow down in step, the two would
+
+48
+00:02:41,078 --> 00:02:44,622
+disagree, and the muon could tell that it was the one moving.
+
+49
+00:02:44,961 --> 00:02:46,796
+Nothing in nature can do that.
+
+50
+00:02:48,296 --> 00:02:49,097
+But wait.
+
+51
+00:02:49,437 --> 00:02:50,862
+Ride along with the muon.
+
+52
+00:02:51,203 --> 00:02:52,396
+It doesn't feel slow.
+
+53
+00:02:52,736 --> 00:02:55,779
+To the muon, its own clock is perfectly normal, and
+
+54
+00:02:55,779 --> 00:02:58,703
+it still has only its two millionths of a second.
+
+55
+00:02:59,043 --> 00:03:00,468
+So how does it make it down?
+
+56
+00:03:01,468 --> 00:03:02,524
+Look at the mountain.
+
+57
+00:03:02,864 --> 00:03:06,423
+From here, the muon is standing still, and it's the mountain
+
+58
+00:03:06,423 --> 00:03:09,508
+that is racing upward, at almost the speed of light.
+
+59
+00:03:09,848 --> 00:03:12,945
+And things that move are shorter, along the way they move.
+
+60
+00:03:13,645 --> 00:03:18,115
+To the muon, those nineteen hundred meters are only a little over two hundred.
+
+61
+00:03:18,455 --> 00:03:19,451
+An easy trip.
+
+62
+00:03:20,451 --> 00:03:22,290
+We say the muon's time was stretched.
+
+63
+00:03:22,631 --> 00:03:24,679
+The muon says the mountain was squashed.
+
+64
+00:03:25,019 --> 00:03:27,376
+And both agree on who makes it to the bottom.
+
+65
+00:03:28,975 --> 00:03:31,153
+So this was never really about muons.
+
+66
+00:03:31,493 --> 00:03:34,258
+Any clock that moves past you ticks slower than your own.
+
+67
+00:03:34,598 --> 00:03:36,040
+Cars, planes, people.
+
+68
+00:03:36,381 --> 00:03:40,271
+It's just that at our speeds, the difference is far too small to notice.
+
+69
+00:03:41,271 --> 00:03:42,998
+So, hold out your hand again.
+
+70
+00:03:44,699 --> 00:03:47,442
+That one should have died, kilometers above your head.
+
+71
+00:03:48,641 --> 00:03:51,024
+It's here, because its time is not your time.
+

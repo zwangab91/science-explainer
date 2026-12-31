@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-54 of 79 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+55 of 79 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -46,6 +46,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 
 - [Moving at the Speed of Light](../light-speed/opus5.6-medium/utils/README.md)
 - [The Twin Paradox](../twin-paradox/opus5.6-medium/utils/README.md)
+- [Time Dilation](../muon-time-dilation/opus5.6-medium/utils/README.md)
 - [The Michelson–Morley Experiment](../michelson-morley/opus5.6-medium/utils/README.md)
 - [E = mc²](../emc2/opus5.6-medium/utils/README.md)
 - [General Relativity](../general-relativity/opus5.6-medium/utils/README.md)
