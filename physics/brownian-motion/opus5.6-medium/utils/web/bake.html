@@ -1,0 +1,35 @@
+<!doctype html><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script><script type="module">
+import * as THREE from 'three';import {FBXLoader} from 'three/addons/loaders/FBXLoader.js';
+const L=new FBXLoader();window.out={};const F=32;
+for(let v=0;v<8;v++){
+ const g=v<4?'f':'m',o=await L.loadAsync(`/a/p${v}.fbx`);const ms=[];o.traverse(m=>{if(m.isSkinnedMesh)ms.push(m)});
+ const id=(await L.loadAsync(`/a/${g}_idle.fbx`)).animations[0];
+ const mx=new THREE.AnimationMixer(o);const bone=k=>{let r;o.traverse(b=>{if(b.isBone&&b.name.includes(k)&&!r)r=b});return r};const ac=mx.clipAction(id);ac.play();
+ if(v==0){const nn=[];o.traverse(b=>b.isBone&&nn.push(b.name));console.log(nn.join(' ').slice(0,900))}
+ const P=b=>{const q=new THREE.Vector3();b.getWorldPosition(q);return q};const pv=bone('Pelvis'),hd=bone('R_Hand'),sp=bone('Spine'),nk=bone('Neck');
+ const aim=(b,c,d)=>{const p=P(b),q=P(c),v0=q.sub(p).normalize(),v1=new THREE.Vector3(...d).normalize();const R=new THREE.Quaternion().setFromUnitVectors(v0,v1),W=b.getWorldQuaternion(new THREE.Quaternion()),Pw=b.parent.getWorldQuaternion(new THREE.Quaternion());b.quaternion.copy(Pw.invert().multiply(R).multiply(W));o.updateMatrixWorld(true)};
+ const T=1,dir=[0,0,0],i0=0;
+ const at=f=>{ac.paused=false;mx.setTime(.5);o.updateMatrixWorld(true);const p0=P(pv),h0=P(bone('Head'));
+  if(f<16){const e=.5-.5*Math.cos(f/16*2*Math.PI);aim(sp,nk,[0,.97-.05*e,.22+.16*e]);for(const [s,q] of [['L_',1],['R_',-1]]){aim(bone(s+'UpperArm'),bone(s+'Forearm'),[q*.42*(1-e)+q*.16,-.55+.45*e,.35+.65*e]);aim(bone(s+'Forearm'),bone(s+'Hand'),[-q*.05,.42-.25*e,.9]);aim(bone(s+'Hand'),bone(s+'Finger2')||bone(s+'Finger1'),[0,.85,.35]);}}
+  else if(f<32){const u=(f-16)/16*2*Math.PI;for(const [s,q] of [['L_',1],['R_',-1]]){const e=.5-.5*Math.cos(u);aim(bone(s+'UpperArm'),bone(s+'Forearm'),[q*(.5-.1*e),.55+.4*e,.3]);aim(bone(s+'Forearm'),bone(s+'Hand'),[q*(.12+.1*Math.sin(u)),1,.16+.12*(1-e)]);}}};
+ const n=ms.reduce((a,m)=>a+(m.geometry.index?m.geometry.index.count:m.geometry.attributes.position.count),0);
+ const pos=new Float32Array(n*3*(F+1)),nor=new Float32Array(n*3*(F+1)),uv=new Float32Array(n*2),hand=[];
+ for(let f=0;f<=F;f++){let dx=0,dz=0,dy=0;
+  at(f);{const p=f==0?(window.pp=P(pv)):window.pp;dx=p.x;dz=p.z}
+  let c=0;const q=new THREE.Vector3();const h=P(hd);hand.push([h.x-dx,h.y,h.z-dz]);
+  for(const m of ms){m.skeleton.update();const G=m.geometry,ix=G.index,ct=ix?ix.count:G.attributes.position.count;const mats=Array.isArray(m.material)?m.material:[m.material];
+   const gi=i=>{if(!Array.isArray(m.material))return 0;for(const r of G.groups)if(i>=r.start&&i<r.start+r.count)return r.materialIndex;return 0};
+   for(let i=0;i<ct;i++){const k=ix?ix.getX(i):i;q.fromBufferAttribute(G.attributes.position,k);m.applyBoneTransform(k,q);q.applyMatrix4(m.matrixWorld);const j=(f*n+c)*3;pos[j]=q.x-dx;pos[j+1]=q.y;pos[j+2]=q.z-dz;
+    if(f==0){const nm=mats[gi(i)].name;const s=/opac/i.test(nm)?2:/head/i.test(nm)?1:0;let U=G.attributes.uv.getX(k);U-=Math.floor(U);let V=G.attributes.uv.getY(k);V-=Math.floor(V);uv[c*2]=(s+.002+U*.996)/3;uv[c*2+1]=V}
+    c++}}
+  // smooth normals by welding positions
+  const W=new Map(),A=new THREE.Vector3(),B=new THREE.Vector3(),C=new THREE.Vector3();const key=new Array(n);
+  for(let i=0;i<n;i+=3){const j=(f*n+i)*3;A.fromArray(pos,j);B.fromArray(pos,j+3);C.fromArray(pos,j+6);const nn=B.clone().sub(A).cross(C.clone().sub(A));for(let e=0;e<3;e++){const jj=j+e*3,K=Math.round(pos[jj]*20)+','+Math.round(pos[jj+1]*20)+','+Math.round(pos[jj+2]*20);key[i+e]=K;const z=W.get(K);if(z)z.add(nn);else W.set(K,nn.clone())}}
+  for(let i=0;i<n;i++){const z=W.get(key[i]).clone().normalize();z.toArray(nor,(f*n+i)*3)}
+ }
+ const b64=x=>{const u=new Uint8Array(x.buffer);let s='';for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode(...u.subarray(i,i+32768));return btoa(s)};
+ // scale to metres
+ let mny=1e9,mxy=-1e9;for(let i=0;i<n;i++){mny=Math.min(mny,pos[i*3+1]);mxy=Math.max(mxy,pos[i*3+1])}
+ out[v]={n,T:T/60,dir,hand,h:[mny,mxy],pos:b64(pos),nor:b64(nor),uv:b64(uv)};console.log(v,'hand',JSON.stringify(hand[0].map(x=>+x.toFixed(1))),JSON.stringify(hand[8].map(x=>+x.toFixed(1))),JSON.stringify(hand[24].map(x=>+x.toFixed(1))),'tris',n/3,'h',mny,mxy)
+}
+window.ready=true;</script>

@@ -102,6 +102,7 @@ Each topic has a folder, and inside it one folder per way of making the film. `o
 |---|---|---|---|
 | [Magnets and Phase Transitions](magnets/opus5.6-medium) | 3:55 | [corrected](magnets/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/magnets/opus5.6-medium/magnets.mp4) |
 | [Entropy and the Arrow of Time](entropy/opus5.6-medium) | 3:32 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/entropy/opus5.6-medium/entropy.mp4) |
+| [Brownian Motion](brownian-motion/opus5.6-medium) | 3:59 | [corrected](brownian-motion/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/brownian-motion/opus5.6-medium/brownian-motion.mp4) |
 | [Least Action](least-action/opus5.6-medium) | 3:52 | [corrected](least-action/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/least-action/opus5.6-medium/least-action.mp4) |
 | [Symmetry and Generalized Symmetries](symmetry/opus5.6-medium) | 4:11 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/symmetry/opus5.6-medium/symmetry.mp4) |
 | [Gradient and Curl](gradient-and-curl/opus5.6-medium) | 3:47 | [corrected](gradient-and-curl/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/gradient-and-curl/opus5.6-medium/gradient-and-curl.mp4) |

@@ -1,0 +1,37 @@
+import * as THREE from 'three';import {rng,smooth,mix} from './gl.js';
+const W=1024,F=32,FPS=24,RB=3;
+export async function Ball(R,T0,T1){
+ const M=await(await fetch('/a/people.json')).json(),L=new THREE.TextureLoader(),sc=new THREE.Scene(),V=[],MAX=60;
+ // ---- people and ball: every person pushes with their own random strength; the ball drifts with the sum
+ const r=rng(6),N=Math.round((T1-T0)*FPS)+30,P=[];const D=15;
+ while(P.length<330){const a=r()*6.283,q=Math.sqrt(r())*D,x=q*Math.cos(a),z=q*Math.sin(a);if(q<RB+.4)continue;if(P.every(p=>(p.x-x)**2+(p.z-z)**2>.62*.62))P.push({x,z,v:[0,1,3,4,5,6,7][P.length%7],ph:r(),up:r()<.45?1:0,s:.95+.1*r(),a:Math.atan2(-x,-z),f:0,h0:r(),g:r()})}
+ const g=()=>Math.sqrt(-2*Math.log(r()+1e-9))*Math.cos(6.283*r());const B={x:0,z:0,vx:0,vz:0,rx:new THREE.Quaternion()},tr=[],pp=[];
+ for(let i=-120;i<N;i++){for(let s=0;s<2;s++){const dt=1/FPS/2;let fx=0,fz=0;
+   for(const p of P){p.f+=(-p.f/.7)*dt+Math.sqrt(2*dt/.7)*g();const dx=p.x-B.x,dz=p.z-B.z,d=Math.hypot(dx,dz);p.d=d;p.push=0;if(d<RB+.42){p.push=Math.max(0,1+.75*p.f);fx-=dx/d*p.push;fz-=dz/d*p.push}}
+   B.fx=fx;B.fz=fz;const tx=fx*.8,tz=fz*.8;B.vx+=(tx-B.x*.06-B.vx)*dt/.35;B.vz+=(tz-B.z*.06-B.vz)*dt/.35;B.x+=B.vx*dt;B.z+=B.vz*dt;
+   const ax=new THREE.Vector3(B.vz,0,-B.vx),w=ax.length()/RB*dt;if(w>1e-7)B.rx.premultiply(new THREE.Quaternion().setFromAxisAngle(ax.normalize(),w));
+   for(let k=0;k<P.length;k++){const p=P[k];let ux=0,uz=0;const dx=p.x-B.x,dz=p.z-B.z,d=Math.hypot(dx,dz);const e=d-(RB+.08);if(e<0){ux+=dx/d*-e*14;uz+=dz/d*-e*14}else if(e<D){const k0=.5*Math.min(1,e);ux-=dx/d*k0;uz-=dz/d*k0}
+     {const wt=Math.exp(-Math.max(0,e)/3);ux+=B.vx*wt;uz+=B.vz*wt}
+     for(let j=0;j<P.length;j++)if(j!=k){const q=P[j],a=p.x-q.x,b=p.z-q.z,c=a*a+b*b;if(c<.72*.72&&c>1e-6){const l=Math.sqrt(c),o=(.72-l)*5;ux+=a/l*o;uz+=b/l*o}}
+     p.ux=ux;p.uz=uz}
+   for(const p of P){p.wx=(p.wx||0)+(p.ux-(p.wx||0))*dt/.12;p.wz=(p.wz||0)+(p.uz-(p.wz||0))*dt/.12;p.x+=p.wx*dt;p.z+=p.wz*dt;let da=Math.atan2(B.x-p.x,B.z-p.z)-p.a;da-=6.28318*Math.round(da/6.28318);p.a+=da*dt*4;p.near=(p.near||0)+(((p.d<RB+.9)?1:0)-(p.near||0))*dt*3;p.ps=(p.ps||0)+(p.push-(p.ps||0))*dt*6}}
+  if(i>=0){tr.push([B.x,B.z,B.fx,B.fz,...B.rx.toArray()]);pp.push(P.map(p=>[p.x,p.z,p.a,p.near,p.ps]))}}
+ const U={bp:{value:new THREE.Vector3(0,RB,0)},rev:{value:1}};
+ const com=`uniform vec3 bp;uniform float rev;vec3 lit(vec3 p,vec3 n){vec3 l=bp-p;float d=length(l);l/=d;float s=clamp(${RB.toFixed(1)}/d,0.,1.);float e=s*s*max(0.,(dot(n,l)+s*.75)/(1.+s*.75));return vec3(1.,.80,.56)*e*3.4*rev;}`;
+ for(let v=0;v<8;v++){const b=await(await fetch(`/a/p${v}.bin`)).arrayBuffer(),n=M[v].n,k=n*3*(F+1),pos=new Float32Array(b,0,k),nor=new Float32Array(b,k*4,k),uv=new Float32Array(b,k*8,n*2),H=Math.ceil(n/W);
+  const mk=(a,s)=>{const d=new Uint16Array(W*H*(F+1)*4),h=THREE.DataUtils.toHalfFloat;for(let f=0;f<=F;f++)for(let i=0;i<n;i++){const o=(f*H*W+i)*4,j=(f*n+i)*3;d[o]=h(a[j]*s);d[o+1]=h(a[j+1]*s);d[o+2]=h(a[j+2]*s);d[o+3]=15360}const t=new THREE.DataTexture(d,W,H*(F+1),THREE.RGBAFormat,THREE.HalfFloatType);t.needsUpdate=true;return t};
+  const g=new THREE.InstancedBufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(new Float32Array(n*3),3));g.setAttribute('uv',new THREE.BufferAttribute(uv,2));
+  const A=new THREE.InstancedBufferAttribute(new Float32Array(MAX*4),4),C=new THREE.InstancedBufferAttribute(new Float32Array(MAX*4),4);g.setAttribute('ia',A);g.setAttribute('ib',C);
+  const at=await L.loadAsync(`/a/p${v}.png`);at.colorSpace=THREE.NoColorSpace;at.premultiplyAlpha=false;at.generateMipmaps=true;at.minFilter=THREE.LinearMipmapLinearFilter;
+  const m=new THREE.ShaderMaterial({side:2,uniforms:{...U,tp:{value:mk(pos,.01)},tn:{value:mk(nor,1)},at:{value:at}},vertexShader:`precision highp sampler2D;attribute vec4 ia,ib;uniform sampler2D tp,tn;varying vec3 wp,wn;varying vec2 u;
+   vec4 f(sampler2D t,int fr){int i=gl_VertexID;return texelFetch(t,ivec2(i%${W},i/${W}+fr*${H}),0);}
+   void main(){float ph=fract(ia.w)*16.;int a=int(ph),b=(a+1)%16;float k=ph-float(a);vec3 p0=mix(f(tp,a).xyz,f(tp,b).xyz,k),n0=f(tn,k<.5?a:b).xyz,p1=mix(f(tp,a+16).xyz,f(tp,b+16).xyz,k),n1=f(tn,(k<.5?a:b)+16).xyz,pr=f(tp,32).xyz,nr=f(tn,32).xyz;
+    vec3 p=mix(mix(pr,p1,ib.z),p0,ib.x),n=mix(mix(nr,n1,ib.z),n0,ib.x);n=dot(n,n)>.02?normalize(n):vec3(0.,1.,0.);p*=ib.y;float c=cos(ia.z),s=sin(ia.z);mat3 r=mat3(c,0.,-s,0.,1.,0.,s,0.,c);wp=r*p+vec3(ia.x,0.,ia.y);wn=r*n;u=uv;gl_Position=projectionMatrix*viewMatrix*vec4(wp,1.);}`,
+   fragmentShader:com+`uniform sampler2D at;varying vec3 wp,wn;varying vec2 u;void main(){vec4 t=texture2D(at,u);if(t.a<.4)discard;vec3 c=pow(t.rgb,vec3(2.2)),n=normalize(wn),V=normalize(cameraPosition-wp);if(dot(n,V)<0.)n=-n;float d=length(wp.xz-bp.xz);float oc=mix(1.,smoothstep(-.2,1.5,wp.y),.65*smoothstep(3.2,5.,d));vec3 k=lit(wp,n)*oc;k+=vec3(.035,.055,.11)*rev*(.35+.65*max(n.y,0.))*(.3+.7*smoothstep(.4,1.6,wp.y));k+=vec3(.9,.7,.45)*pow(1.-max(dot(n,V),0.),3.)*.10*rev/(1.+.05*d*d);gl_FragColor=vec4(c*k*1.25,1.);}`});
+  const o=new THREE.Mesh(g,m);o.frustumCulled=false;sc.add(o);V.push({o,A,C,g})}
+ const gr=new THREE.Mesh(new THREE.PlaneGeometry(200,200,40,40).rotateX(-Math.PI/2),new THREE.ShaderMaterial({uniforms:U,vertexShader:'varying vec3 wp;void main(){wp=position;gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);}',fragmentShader:com+`varying vec3 wp;float h1(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}void main(){float n=h1(floor(wp.xz*14.));vec3 c=vec3(.05,.065,.035)*(.6+.8*n);float d=length(wp.xz-bp.xz);float occ=smoothstep(.2,3.4,d)*mix(1.,.25,smoothstep(3.2,4.5,d)*(1.-smoothstep(14.,17.,length(wp.xz))));gl_FragColor=vec4(c*(lit(wp,vec3(0.,1.,0.))+vec3(.03,.05,.1)*rev)*occ,1.);}`}));sc.add(gr);
+ const ball=new THREE.Mesh(new THREE.SphereGeometry(RB,96,64),new THREE.ShaderMaterial({uniforms:U,vertexShader:'varying vec3 n,q,w;void main(){q=normalize(position);n=normalize(mat3(modelMatrix)*normal);w=(modelMatrix*vec4(position,1.)).xyz;gl_Position=projectionMatrix*viewMatrix*vec4(w,1.);}',fragmentShader:`uniform float rev;varying vec3 n,q,w;void main(){vec3 v=normalize(cameraPosition-w);float d=max(dot(normalize(n),v),0.);float a=atan(q.z,q.x)/6.28318*12.;float s=abs(fract(a)-.5)*2.;float rr=length(q.xz);float sm=smoothstep(.05,.0,(1.-s)*rr*.5)*step(.12,rr);sm=max(sm,smoothstep(.02,.0,abs(rr-.12)));float pan=mod(floor(a+.0),2.);vec3 c=mix(vec3(1.,.86,.66),vec3(1.,.70,.40),pan*.8);c*=.50+.75*pow(d,.8);c*=1.-.45*sm;c*=.75+.25*smoothstep(-1.,.4,n.y);gl_FragColor=vec4(c*mix(.95,.62,rev),1.);}`}));sc.add(ball);sc.background=new THREE.Color(.002,.003,.007);
+ return{scene:sc,U,at(t){const f=Math.min(N-2,Math.max(0,(t-T0)*FPS)),i=f|0,k=f-i,a=tr[i],b=tr[i+1];return{x:mix(a[0],b[0],k),z:mix(a[1],b[1],k),fx:mix(a[2],b[2],k),fz:mix(a[3],b[3],k),i,k}},people(t){const q=this.at(t);return pp[q.i].map((c,j)=>c.map((x,e)=>mix(x,pp[q.i+1][j][e],q.k)))},
+ draw(t,rev){const q=this.at(t),n=new Array(8).fill(0);U.rev.value=rev;U.bp.value.set(q.x,RB,q.z);ball.position.set(q.x,RB,q.z);ball.quaternion.fromArray(tr[q.i],4).slerp(new THREE.Quaternion().fromArray(tr[q.i+1],4),q.k);
+  this.people(t).forEach((c,j)=>{const p=P[j],o=V[p.v],i=n[p.v]++;const ph=c[3]>.5?0:t*(.45+.3*p.g)+p.ph;const push=Math.min(1,c[4]/2.2);o.A.setXYZW(i,c[0],c[1],c[2],c[3]>.4?.12+.38*push:ph);o.C.setXYZW(i,smooth(.3,.7,c[3]),p.s,p.up*(1-c[3]),0)});
+  V.forEach((q,i)=>{q.g.instanceCount=n[i];q.o.visible=rev>.004&&n[i]>0;q.A.needsUpdate=q.C.needsUpdate=true})}}}
