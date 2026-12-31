@@ -50,3 +50,7 @@ None in the narration.
 
 - I read the preprint of the 2019 lab experiment. The final Nature page would not open.
 - The figures for the last second assume only the known particles. Nobody can check that today, and the film says "as far as we can tell".
+
+## Added later on 31 December 2026: which way round the sky map is shown
+
+**No correction needed.** The orange sky around the black hole (about 2:42 to 2:55) is made from the same Planck map files as the Big Bang's Afterglow film (2013 release). In that film's ground shot the map came out mirror-reversed, so I tested this one too. It is the right way round: put through the film's own ray tracer in all 48 possible orientations, the map fits the frame at 2:46 best in a correct one (0.85; no other is above 0.30). The film turns the sky to an arbitrary angle, which is fine because it names no place.

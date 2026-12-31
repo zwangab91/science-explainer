@@ -1,0 +1,14 @@
+# Inputs
+
+| File | Where used | Download address | SHA-256 | Licence | Included |
+|---|---|---|---|---|---|
+| inputs/8k_stars_milky_way.jpg | night sky over the lake, Milky Way behind the black hole (src/lake.py, src/prep.py) | https://www.solarsystemscope.com/textures/ ("Stars + Milky Way", 8k). Not fetched from that page by us; a GitHub copy with the same SHA-256 is recorded at https://github.com/ebiederstadt/solar-system/blob/cbc736a6e8a1773c569725575e9138dedd586e94/assets/textures/8k_stars_milky_way.jpg | 1fd005ddd6d53364cc5106e0121b83fd3bca236b1503f6b51f5501d9d51eafaf | CC BY 4.0, Solar System Scope. Changed: resized, stars filtered out and recoloured for the black hole scenes | yes |
+| inputs/hygdata_v41.csv | positions, brightness and colour of 90,810 stars (src/prep.py) | https://raw.githubusercontent.com/astronexus/HYG-Database/3bf37f4b2d5460e1278286320d1d62fab9b493c1/hyg/CURRENT/hygdata_v41.csv | d9f69fd86bbf90a4e4d52b4c5c53eacfa6dfc0bfdef85bfd94f095e0bebe4ebd | CC BY-SA 4.0, HYG Database, Astronexus | yes, unchanged |
+| inputs/jost.ttf | all on-screen text (src/film.py) | made with fontTools from files/jost-latin-wght-normal.woff2 in https://registry.npmjs.org/@fontsource-variable/jost/-/jost-6.0.1.tgz (package SHA-256 76de6a5f0f8d5aeb425b7ce46df2c3d9c0e26906c3a1342eb4471a057b9942e6) | 4e38fd85e2c333371e23e27aee3c8e8e4869526312bde683619cb35ef7bcfca5 | SIL Open Font License 1.1 (licenses/Jost-OFL.txt) | yes |
+| downloads/planck/0 to 5_cmb_planck_inp_1024.png | the Big Bang afterglow behind the black hole (src/cube.py, src/prep2.py) | https://raw.githubusercontent.com/hannorein/planck_cmb_cubemaps/48d017266d614132119422867aa46f5ba852b1c3/0_cmb_planck_inp_1024.png and so on to 5 | one per file, in setup.sh | none stated in that repository; made from ESA Planck data (SMICA, R1.20) | no, setup.sh fetches them |
+| downloads/kokoro-v1.0.onnx | narration, only when made again (src/tts.py) | https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx | 7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5 | Apache 2.0 | no, setup.sh with VOICE=1 |
+| downloads/voices-v1.0.bin | voice "af_heart", same use | https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin | bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d | Apache 2.0 | no, setup.sh with VOICE=1 |
+| downloads/whisper/ | optional transcript check (src/asr.py), not part of the film | https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-base.en.tar.bz2 | per file, in setup.sh | see the model's page | no, setup.sh with CHECK=1 |
+
+Made for this film and included: recorded/voice/*.flac (the narration lines), recorded/mix.flac (final sound, 24-bit), recorded/mix.m4a (the same sound as compressed in the published film), recorded/captions.srt.
+No picture, clip, music or sound effect in the film comes from anywhere else.

@@ -31,7 +31,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [Gravitational Waves](physics/gravitational-waves/opus5.6-medium) | 3:58 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/gravitational-waves/opus5.6-medium/gravitational-waves.mp4) | [package](physics/gravitational-waves/opus5.6-medium/utils/README.md) |
 | [Falling Into a Black Hole](physics/black-hole-horizon/opus5.6-medium) | 4:09 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/black-hole-horizon/opus5.6-medium/black-hole-horizon.mp4) | [package](physics/black-hole-horizon/opus5.6-medium/utils/README.md) |
 | [Photographing a Black Hole](physics/photographing-black-hole/opus5.6-medium) | 3:58 | [corrected](physics/photographing-black-hole/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/photographing-black-hole/opus5.6-medium/photographing-black-hole.mp4) | code only so far |
-| [Hawking Radiation](physics/hawking-radiation/opus5.6-medium) | 4:37 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/hawking-radiation/opus5.6-medium/hawking-radiation.mp4) | code only so far |
+| [Hawking Radiation](physics/hawking-radiation/opus5.6-medium) | 4:37 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/hawking-radiation/opus5.6-medium/hawking-radiation.mp4) | [package](physics/hawking-radiation/opus5.6-medium/utils/README.md) |
 
 ### Quantum physics
 
@@ -82,7 +82,7 @@ This repository holds everything behind each film: the research, the exact promp
 
 | Film | Length | Independent fact-check | Watch | Rebuild |
 |---|---|---|---|---|
-| [The First Three Minutes](physics/first-three-minutes/opus5.6-medium) | 4:13 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/first-three-minutes/opus5.6-medium/first-three-minutes.mp4) | code only so far |
+| [The First Three Minutes](physics/first-three-minutes/opus5.6-medium) | 4:13 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/first-three-minutes/opus5.6-medium/first-three-minutes.mp4) | [package](physics/first-three-minutes/opus5.6-medium/utils/README.md) |
 | [Cosmic Inflation](physics/cosmic-inflation/opus5.6-medium) | 3:54 | [corrected](physics/cosmic-inflation/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/cosmic-inflation/opus5.6-medium/cosmic-inflation.mp4) | [package](physics/cosmic-inflation/opus5.6-medium/utils/README.md) |
 | [The Big Bang's Afterglow](physics/cmb-afterglow/opus5.6-medium) | 4:02 | [corrected](physics/cmb-afterglow/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/cmb-afterglow/opus5.6-medium/cmb-afterglow.mp4) | [package](physics/cmb-afterglow/opus5.6-medium/utils/README.md) |
 | [Where Elements Come From](physics/where-elements-come-from/opus5.6-medium) | 4:02 | [corrected](physics/where-elements-come-from/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/where-elements-come-from/opus5.6-medium/where-elements-come-from.mp4) | [package](physics/where-elements-come-from/opus5.6-medium/utils/README.md) |

@@ -1,0 +1,4 @@
+# only for REMAKE=1: the voice (kokoro-onnx) and the nuclear reaction rates (pynucastro)
+kokoro-onnx
+onnxruntime
+pynucastro

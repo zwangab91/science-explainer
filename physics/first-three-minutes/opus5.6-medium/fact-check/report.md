@@ -41,3 +41,7 @@ None found.
 | Matter "thinner than the air you breathe" | Right: 0.02 kg per cubic meter at three minutes, against 1.2 for air |
 | One heavy hydrogen in about 6,000 | Right: 1 in 6,420 in [standard ocean water](https://en.wikipedia.org/wiki/Vienna_Standard_Mean_Ocean_Water) |
 | Stars only use up heavy hydrogen | Right, the standard view |
+
+## Added later on 31 December 2026: sky map
+
+This film shows no map of the oldest light, and its credits name none. No change needed.
