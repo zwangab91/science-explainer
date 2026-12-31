@@ -1,0 +1,12 @@
+# Working notes for "Chaos"
+
+What the film-maker noted for later films: the story, reusable code, and traps in the physics and the pictures.
+
+- "Chaos", 4:30, 1080p24, Kokoro af_heart.
+- Story: two double pendulums a hair apart part after 4 s; why no rain forecast for three months from now, when the 2186 eclipse is known; not random (same start, same motion); gap multiplies; hair 4 s, virus 7 s, atom 11 s, proton about 14 s, so ten times better buys about one second; Lorenz's coffee; the same real weather model run twice from 1 January 2026; butterfly; ten days now, two weeks or so at best; 50 runs give the rain chance; a thousand pendulums: single ones unpredictable, the crowd settles (seasons); planets are chaotic too but slowly.
+- Physics: two 30 cm, 60 g rods, 250 g weights at elbow and tip, no friction, from rest at 2.1 rad, RK4 in long double. Parting times 3.97, 7.29, 11.03 and 14.175 s, the last only with 120 or more steps per 1/240 s (60 gave 14.5): halve the step until the answer stops moving.
+- Fact-check fixes: the printed table dropped a zero from -10.297 and -10.715, because replace("0.",".") also hits "10."; strip a leading zero only when the number is below 1.
+- Weather: NeuralGCM 2.8 degree deterministic (free, runs on a CPU, about 1 min a day of weather). Twin differs by smooth random 0.3 °C, which is how much two good analyses of the same day differ (checked ERA5 against ECMWF at 500 hPa). Day 5 same, day 12 a third of the way to unrelated, day 19 three quarters. New York at 850 hPa on day 19.5: -15 and +4 °C.
+- Reusable: pend.py (path-traced brass double pendulum with motion blur), globe shader with real cloud water and vapour (gl3.py), crowd.cpp (1,000 pendulums), wing texture for a blue morpho, ecl.py (Moon's shadow path with PyEphem, matched the 2017 eclipse to 0.01 degree).
+- Traps: NeuralGCM's `unroll` with many inner steps never finished; use your own jitted hourly loop around `advance`. The 1.4 degree model takes over 30 s a step on a CPU. A tiny error (0.001 °C in one place) hardly grows in this kind of model (Selz and Craig 2023), so don't show a literal butterfly starting it. A file named dp.so hides dp.py from import.
+- Accuracy: "two weeks" is a debated limit; Vonich and Hakim 2025 found skill past 30 days with tuned starts in an AI model, so say "many scientists" and "some new work". Air temperature shown is about 1.5 km up, not at street level.

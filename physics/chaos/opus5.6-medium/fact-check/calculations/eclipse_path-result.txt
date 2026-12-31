@@ -1,0 +1,6 @@
+14.00 UT  film  +4.34  -73.45   published  +4.33  -73.45   apart   1 km
+14.50 UT  film  +7.34  -60.59   published  +7.34  -60.60   apart   0 km
+15.00 UT  film  +7.76  -50.54   published  +7.76  -50.54   apart   0 km
+15.50 UT  film  +6.25  -41.16   published  +6.25  -41.17   apart   1 km
+16.00 UT  film  +2.74  -31.02   published  +2.74  -31.03   apart   1 km
+16.50 UT  film  -3.83  -17.13   published  -3.83  -17.14   apart   1 km

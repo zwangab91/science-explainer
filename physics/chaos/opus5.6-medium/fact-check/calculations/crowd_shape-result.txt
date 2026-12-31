@@ -1,0 +1,20 @@
+per height bin, low to high
+theory      [11 25 28 30 33 35 36 38 40 42 45 48 51 57 66 89 66 57 51 40 33 27 22 17
+ 10  0]
+film curve  [11 25 28 30 33 35 37 39 41 42 44 48 51 57 66 89 67 57 51 41 32 27 22 17
+ 10  0]
+pendulums that would have to move bins to match the film curve (pure chance alone gives about 61):
+   1 s: 973
+   2 s: 973
+   3 s: 911
+   4 s: 498
+   5 s: 243
+   6 s: 92
+   7 s: 58
+   8 s: 56
+   9 s: 51
+  10 s: 60
+  12 s: 69
+  15 s: 52
+  20 s: 40
+film curve against theory: 3

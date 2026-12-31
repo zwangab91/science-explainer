@@ -1,0 +1,669 @@
+{
+"dur": 269.838375,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 1.6,
+"t1": 4.337,
+"text": "Here are two pendulums, with an elbow in the middle.",
+"ph": "h\u02c8\u026a\u0279 \u0251\u02d0\u0279 t\u02c8u\u02d0 p\u02c8\u025bnd\u0292u\u02d0l\u0259mz, w\u026a\u00f0 \u0250n \u02c8\u025blbo\u028a \u026an\u00f0\u0259 m\u02c8\u026ad\u0259l."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 4.637,
+"t1": 5.59,
+"text": "Same size.",
+"ph": "s\u02c8e\u026am s\u02c8a\u026az."
+},
+{
+"id": "a1",
+"i": 2,
+"t0": 5.89,
+"t1": 6.723,
+"text": "Same weight.",
+"ph": "s\u02c8e\u026am w\u02c8e\u026at."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 7.073,
+"t1": 8.226,
+"text": "The only difference?",
+"ph": "\u00f0\u026a \u02c8o\u028anli d\u02c8\u026af\u0279\u0259ns?"
+},
+{
+"id": "a2",
+"i": 1,
+"t0": 8.526,
+"t1": 10.777,
+"text": "One starts a hair's width ahead of the other.",
+"ph": "w\u02c8\u028cn st\u02c8\u0251\u02d0\u0279ts \u0250 h\u02c8\u025b\u0279z w\u02c8\u026at\u03b8 \u0250h\u02c8\u025bd \u028cv\u00f0\u026a \u02c8\u028c\u00f0\u025a."
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 11.777,
+"t1": 13.336,
+"text": "At first, they move as one.",
+"ph": "\u00e6t f\u02c8\u025c\u02d0st, \u00f0e\u026a m\u02c8u\u02d0v \u00e6z w\u02cc\u028cn."
+},
+{
+"id": "a4",
+"i": 0,
+"t0": 15.536,
+"t1": 16.584,
+"text": "And then, they don't.",
+"ph": "\u00e6nd \u00f0\u02c8\u025bn, \u00f0e\u026a d\u02c8o\u028ant."
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 22.584,
+"t1": 23.611,
+"text": "This is chaos.",
+"ph": "\u00f0\u026as \u026az k\u02c8e\u026a\u0251\u02d0s."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 23.911,
+"t1": 29.259,
+"text": "And it's the reason nobody can tell you whether it will rain on a certain day three months from now.",
+"ph": "\u00e6nd \u026ats \u00f0\u0259 \u0279\u02c8i\u02d0z\u0259n n\u02c8o\u028ab\u0251\u02d0di k\u00e6n t\u02c8\u025bl ju\u02d0 w\u02c8\u025b\u00f0\u025a\u0279 \u026at w\u026al \u0279\u02c8e\u026an \u02cc\u0254n \u0250 s\u02c8\u025c\u02d0\u0294n d\u02c8e\u026a \u03b8\u0279\u02c8i\u02d0 m\u02c8\u028cn\u03b8s f\u0279\u028cm n\u02c8a\u028a."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 29.859,
+"t1": 30.984,
+"text": "That should bother you.",
+"ph": "\u00f0\u00e6t \u0283\u02cc\u028ad b\u02c8\u0251\u02d0\u00f0\u025a ju\u02d0."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 31.284,
+"t1": 41.298,
+"text": "Because we already know that on July sixteenth, twenty-one eighty-six, the Moon will cover the Sun off the coast of South America, for almost seven and a half minutes.",
+"ph": "b\u026ak\u02c8\u028cz wi\u02d0 \u0254\u02d0l\u0279\u02cc\u025bdi n\u02c8o\u028a \u00f0\u00e6t \u02cc\u0254n d\u0292u\u02d0l\u02c8a\u026a s\u02c8\u026aksti\u02d0n\u03b8, tw\u02c8\u025bntiw\u02c8\u028cn \u02c8e\u026a\u027eis\u02c8\u026aks, \u00f0\u0259 m\u02c8u\u02d0n w\u026al k\u02c8\u028cv\u025a \u00f0\u0259 s\u02c8\u028cn \u02c8\u0254f \u00f0\u0259 k\u02c8o\u028ast \u028cv s\u02c8a\u028a\u03b8 \u0250m\u02c8\u025b\u0279\u026ak\u0259, f\u0254\u02d0\u0279 \u02c8\u0254\u02d0lmo\u028ast s\u02c8\u025bv\u0259n \u00e6nd \u0250 h\u02c8\u00e6f m\u02c8\u026an\u026ats."
+},
+{
+"id": "b3",
+"i": 0,
+"t0": 41.798,
+"t1": 44.931,
+"text": "The air obeys laws of motion too, just like the Moon.",
+"ph": "\u00f0\u026a \u02c8\u025b\u0279 o\u028ab\u02c8e\u026az l\u02c8\u0254\u02d0z \u028cv m\u02c8o\u028a\u0283\u0259n t\u02c8u\u02d0, d\u0292\u02c8\u028cst l\u02c8a\u026ak \u00f0\u0259 m\u02c8u\u02d0n."
+},
+{
+"id": "b3",
+"i": 1,
+"t0": 45.231,
+"t1": 46.886,
+"text": "So why can't we do that for rain?",
+"ph": "s\u02cco\u028a w\u02cca\u026a k\u02c8\u00e6nt wi\u02d0 d\u02c8u\u02d0 \u00f0\u00e6t f\u0254\u02d0\u0279 \u0279\u02c8e\u026an?"
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 47.786,
+"t1": 49.506,
+"text": "Maybe the weather is just random?",
+"ph": "m\u02c8e\u026abi\u02d0 \u00f0\u0259 w\u02c8\u025b\u00f0\u025a\u0279 \u026az d\u0292\u02c8\u028cst \u0279\u02c8\u00e6nd\u0259m?"
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 49.806,
+"t1": 50.558,
+"text": "Well, look.",
+"ph": "w\u02c8\u025bl, l\u02c8\u028ak."
+},
+{
+"id": "c1",
+"i": 2,
+"t0": 50.858,
+"t1": 57.364,
+"text": "Set our pendulum going twice, from exactly the same spot, and it does exactly the same thing, twice.",
+"ph": "s\u02c8\u025bt \u02cca\u028a\u025a p\u02c8\u025bnd\u0292u\u02d0l\u0259m \u0261\u02cco\u028a\u026a\u014b tw\u02c8a\u026as, f\u0279\u028cm \u025b\u0261z\u02c8\u00e6ktli \u00f0\u0259 s\u02c8e\u026am sp\u02c8\u0251\u02d0t, \u00e6nd \u026at d\u02c8\u028cz \u025b\u0261z\u02c8\u00e6ktli \u00f0\u0259 s\u02c8e\u026am \u03b8\u02c8\u026a\u014b, tw\u02c8a\u026as."
+},
+{
+"id": "c1",
+"i": 3,
+"t0": 57.664,
+"t1": 59.23,
+"text": "Nobody is rolling dice.",
+"ph": "n\u02c8o\u028ab\u0251\u02d0di \u026az \u0279\u02c8o\u028al\u026a\u014b d\u02c8a\u026as."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 59.83,
+"t1": 61.7,
+"text": "The trouble is the word exactly.",
+"ph": "\u00f0\u0259 t\u0279\u02c8\u028cb\u0259l \u026az \u00f0\u0259 w\u02c8\u025c\u02d0d \u025b\u0261z\u02c8\u00e6ktli."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 62.0,
+"t1": 64.203,
+"text": "Here's the gap between our two pendulums.",
+"ph": "h\u02c8\u026a\u0279z \u00f0\u0259 \u0261\u02c8\u00e6p b\u1d7btw\u02cci\u02d0n \u02cca\u028a\u025a t\u02c8u\u02d0 p\u02c8\u025bnd\u0292u\u02d0l\u0259mz."
+},
+{
+"id": "c2",
+"i": 2,
+"t0": 64.503,
+"t1": 65.657,
+"text": "It starts as a hair.",
+"ph": "\u026at st\u02c8\u0251\u02d0\u0279ts \u00e6z \u0250 h\u02c8\u025b\u0279."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 66.657,
+"t1": 70.462,
+"text": "But every swing works on that gap, and on the whole, it multiplies.",
+"ph": "b\u02cc\u028ct \u02c8\u025bv\u0279i sw\u02c8\u026a\u014b w\u02c8\u025c\u02d0ks \u02cc\u0254n \u00f0\u00e6t \u0261\u02c8\u00e6p, \u00e6nd \u0254n\u00f0\u0259 h\u02c8o\u028al, \u026at m\u02cc\u028clt\u026apl\u02c8a\u026az."
+},
+{
+"id": "c3",
+"i": 1,
+"t0": 70.762,
+"t1": 72.388,
+"text": "A hair becomes a fingertip.",
+"ph": "\u0250 h\u02c8\u025b\u0279 b\u026ak\u02cc\u028cmz \u0250 f\u02c8\u026a\u014b\u0261\u025at\u02cc\u026ap."
+},
+{
+"id": "c3",
+"i": 2,
+"t0": 72.688,
+"t1": 74.29,
+"text": "A fingertip becomes a hand.",
+"ph": "\u0250 f\u02c8\u026a\u014b\u0261\u025at\u02cc\u026ap b\u026ak\u02cc\u028cmz \u0250 h\u02c8\u00e6nd."
+},
+{
+"id": "c3",
+"i": 3,
+"t0": 74.59,
+"t1": 77.266,
+"text": "And soon, the two have nothing to do with each other.",
+"ph": "\u00e6nd s\u02c8u\u02d0n, \u00f0\u0259 t\u02c8u\u02d0 h\u00e6v n\u02c8\u028c\u03b8\u026a\u014b t\u0259 d\u02c8u\u02d0 w\u026a\u00f0 \u02c8i\u02d0t\u0283 \u02c8\u028c\u00f0\u025a."
+},
+{
+"id": "c4",
+"i": 0,
+"t0": 77.966,
+"t1": 80.324,
+"text": "An ordinary pendulum doesn't do this.",
+"ph": "\u0250n \u02c8\u0254\u02d0\u0279d\u026an\u02cc\u025b\u0279i p\u02c8\u025bnd\u0292u\u02d0l\u0259m d\u02c8\u028cz\u0259nt d\u02c8u\u02d0 \u00f0\u02c8\u026as."
+},
+{
+"id": "c4",
+"i": 1,
+"t0": 80.624,
+"t1": 84.315,
+"text": "Start it a hair off, and ten swings later, it's still about a hair off.",
+"ph": "st\u02c8\u0251\u02d0\u0279t \u026a\u027e \u0250 h\u02c8\u025b\u0279 \u02c8\u0254f, \u00e6nd t\u02c8\u025bn sw\u02c8\u026a\u014bz l\u02c8e\u026a\u027e\u025a, \u026ats st\u02c8\u026al \u0250b\u02cca\u028at \u0250 h\u02c8\u025b\u0279 \u02c8\u0254f."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 85.215,
+"t1": 86.528,
+"text": "So, just measure better!",
+"ph": "s\u02c8o\u028a, d\u0292\u02c8\u028cst m\u02c8\u025b\u0292\u025a b\u02c8\u025b\u027e\u025a!"
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 86.828,
+"t1": 87.697,
+"text": "Let's try.",
+"ph": "l\u02c8\u025bts t\u0279\u02c8a\u026a."
+},
+{
+"id": "d1",
+"i": 2,
+"t0": 87.997,
+"t1": 91.564,
+"text": "This pair starts a hair apart, and stays together for four seconds.",
+"ph": "\u00f0\u026as p\u02c8\u025b\u0279 st\u02c8\u0251\u02d0\u0279ts \u0250 h\u02c8\u025b\u0279 \u0250p\u02c8\u0251\u02d0\u0279t, \u00e6nd st\u02c8e\u026az t\u0259\u0261\u02cc\u025b\u00f0\u025a f\u0254\u02d0\u0279 f\u02c8\u0254\u02d0\u0279 s\u02c8\u025bk\u0259ndz."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 92.064,
+"t1": 96.114,
+"text": "This pair starts a thousand times closer, about the width of a virus.",
+"ph": "\u00f0\u026as p\u02c8\u025b\u0279 st\u02c8\u0251\u02d0\u0279ts \u0250 \u03b8\u02c8a\u028az\u0259nd t\u02c8a\u026amz kl\u02c8o\u028as\u025a, \u0250b\u02cca\u028at \u00f0\u0259 w\u02c8\u026at\u03b8 \u0259v\u0259 v\u02c8a\u026a\u0279\u0259s."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 96.414,
+"t1": 97.809,
+"text": "They last seven seconds.",
+"ph": "\u00f0e\u026a l\u02c8\u00e6st s\u02c8\u025bv\u0259n s\u02c8\u025bk\u0259ndz."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 98.309,
+"t1": 99.456,
+"text": "The width of an atom?",
+"ph": "\u00f0\u0259 w\u02c8\u026at\u03b8 \u0259v\u0259n \u02c8\u00e6\u027e\u0259m?"
+},
+{
+"id": "d3",
+"i": 1,
+"t0": 99.756,
+"t1": 100.388,
+"text": "Eleven.",
+"ph": "\u1d7bl\u02c8\u025bv\u0259n."
+},
+{
+"id": "d4",
+"i": 0,
+"t0": 100.888,
+"t1": 102.223,
+"text": "The width of a proton?",
+"ph": "\u00f0\u0259 w\u02c8\u026at\u03b8 \u0259v\u0259 p\u0279\u02c8o\u028at\u0251\u02d0n?"
+},
+{
+"id": "d4",
+"i": 1,
+"t0": 102.523,
+"t1": 104.832,
+"text": "That's forty billion times finer than a hair.",
+"ph": "\u00f0\u00e6ts f\u02c8\u0254\u02d0\u0279\u027ei b\u02c8\u026ali\u0259n t\u02c8a\u026amz f\u02c8a\u026an\u025a \u00f0\u02cc\u00e6n\u0259 h\u02c8\u025b\u0279."
+},
+{
+"id": "d4",
+"i": 2,
+"t0": 105.132,
+"t1": 107.151,
+"text": "And it buys us about fourteen seconds.",
+"ph": "\u00e6nd \u026at b\u02c8a\u026az \u02cc\u028cs \u0250b\u02cca\u028at f\u02c8\u0254\u02d0\u0279ti\u02d0n s\u02c8\u025bk\u0259ndz."
+},
+{
+"id": "d5",
+"i": 0,
+"t0": 107.851,
+"t1": 109.075,
+"text": "That's the cruel part.",
+"ph": "\u00f0\u00e6ts \u00f0\u0259 k\u0279\u02c8u\u02d0\u0259l p\u02c8\u0251\u02d0\u0279t."
+},
+{
+"id": "d5",
+"i": 1,
+"t0": 109.375,
+"t1": 112.742,
+"text": "Measure ten times better, and you don't see ten times further.",
+"ph": "m\u02c8\u025b\u0292\u025a t\u02c8\u025bn t\u02c8a\u026amz b\u02c8\u025b\u027e\u025a, \u00e6nd ju\u02d0 d\u02c8o\u028ant s\u02c8i\u02d0 t\u02c8\u025bn t\u02c8a\u026amz f\u02c8\u025c\u02d0\u00f0\u025a."
+},
+{
+"id": "d5",
+"i": 2,
+"t0": 113.042,
+"t1": 114.706,
+"text": "You see about one more second.",
+"ph": "ju\u02d0 s\u02c8i\u02d0 \u0250b\u02cca\u028at w\u02c8\u028cn m\u02c8\u0254\u02d0\u0279 s\u02c8\u025bk\u0259nd."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 115.706,
+"t1": 119.666,
+"text": "In nineteen sixty-one, Edward Lorenz ran into this by accident.",
+"ph": "\u026an n\u02c8a\u026anti\u02d0n s\u02c8\u026akstiw\u02cc\u028cn, \u02c8\u025bdw\u025ad l\u02c8\u0254\u02d0\u0279\u0259nts \u0279\u02c8\u00e6n \u02cc\u026ant\u028a \u00f0\u026as ba\u026a \u02c8\u00e6ks\u026ad\u0259nt."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 119.966,
+"t1": 125.017,
+"text": "He had a tiny make-believe weather running on a computer, and he wanted to see part of it again.",
+"ph": "hi\u02d0 h\u00e6d \u0250 t\u02c8a\u026ani m\u02cce\u026akb\u1d7bl\u02c8i\u02d0v w\u02c8\u025b\u00f0\u025a \u0279\u02c8\u028cn\u026a\u014b \u02cc\u0254n \u0250 k\u0259mpj\u02c8u\u02d0\u027e\u025a, \u00e6nd hi\u02d0 w\u02c8\u0254nt\u1d7bd t\u0259 s\u02c8i\u02d0 p\u02c8\u0251\u02d0\u0279t \u028cv \u026a\u027e \u0250\u0261\u02c8\u025bn."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 125.317,
+"t1": 127.531,
+"text": "So he typed in a number from his printout.",
+"ph": "s\u02cco\u028a hi\u02d0 t\u02c8a\u026apd \u026an \u0250 n\u02c8\u028cmb\u025a f\u0279\u028cm h\u026az p\u0279\u02c8\u026anta\u028at."
+},
+{
+"id": "e1",
+"i": 3,
+"t0": 127.831,
+"t1": 129.068,
+"text": "Point five oh six.",
+"ph": "p\u02c8\u0254\u026ant f\u02c8a\u026av \u02c8o\u028a s\u02c8\u026aks."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 129.568,
+"t1": 134.159,
+"text": "But inside, the computer had been using point five oh six, one two seven.",
+"ph": "b\u02cc\u028ct \u026ans\u02c8a\u026ad, \u00f0\u0259 k\u0259mpj\u02c8u\u02d0\u027e\u025a h\u0250db\u026an j\u02c8u\u02d0z\u026a\u014b p\u02c8\u0254\u026ant f\u02c8a\u026av \u02c8o\u028a s\u02c8\u026aks, w\u02c8\u028cn t\u02c8u\u02d0 s\u02c8\u025bv\u0259n."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 134.459,
+"t1": 135.65,
+"text": "He went for a coffee.",
+"ph": "hi\u02d0 w\u025bnt f\u025a\u0279\u0259 k\u02c8\u0254fi."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 135.95,
+"t1": 139.17,
+"text": "And when he came back, the new weather looked nothing like the old.",
+"ph": "\u00e6nd w\u025bn hi\u02d0 k\u02c8e\u026am b\u02c8\u00e6k, \u00f0\u0259 n\u02c8u\u02d0 w\u02c8\u025b\u00f0\u025a l\u02c8\u028akt n\u02c8\u028c\u03b8\u026a\u014b l\u02c8a\u026ak \u00f0\u026a \u02c8o\u028ald."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 140.17,
+"t1": 141.93,
+"text": "So let's try it on the whole Earth.",
+"ph": "s\u02cco\u028a l\u02c8\u025bts t\u0279\u02c8a\u026a \u026a\u027e \u0254n\u00f0\u0259 h\u02c8o\u028al \u02c8\u025c\u02d0\u03b8."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 142.23,
+"t1": 148.117,
+"text": "This is a modern weather model, started from the real weather of January first, twenty twenty-six.",
+"ph": "\u00f0\u026as \u026az \u0250 m\u02c8\u0251\u02d0d\u025an w\u02c8\u025b\u00f0\u025a m\u02c8\u0251\u02d0d\u0259l, st\u02c8\u0251\u02d0\u0279\u027e\u1d7bd f\u0279\u028cm\u00f0\u0259 \u0279\u02c8i\u02d0\u0259l w\u02c8\u025b\u00f0\u025a\u0279 \u028cv d\u0292\u02c8\u00e6nju\u02d0\u02cc\u025b\u0279i f\u02c8\u025c\u02d0st, tw\u02c8\u025bnti tw\u02c8\u025bntis\u02c8\u026aks."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 148.617,
+"t1": 149.835,
+"text": "And this is its twin.",
+"ph": "\u00e6nd \u00f0\u026as \u026az \u026ats tw\u02c8\u026an."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 150.135,
+"t1": 151.867,
+"text": "The same model, the same day.",
+"ph": "\u00f0\u0259 s\u02c8e\u026am m\u02c8\u0251\u02d0d\u0259l, \u00f0\u0259 s\u02c8e\u026am d\u02c8e\u026a."
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 152.167,
+"t1": 155.908,
+"text": "But we nudged its starting temperatures, by about a third of a degree.",
+"ph": "b\u02cc\u028ct wi\u02d0 n\u02c8\u028cd\u0292d \u026ats st\u02c8\u0251\u02d0\u0279\u027e\u026a\u014b t\u02c8\u025bmp\u0279\u026at\u0283\u025az, ba\u026a \u0250b\u02cca\u028at \u0250 \u03b8\u02c8\u025c\u02d0d \u0259v\u0259 d\u1d7b\u0261\u0279\u02c8i\u02d0."
+},
+{
+"id": "f2",
+"i": 3,
+"t0": 156.208,
+"t1": 160.453,
+"text": "Two of the best weather maps of the same day disagree by about that much.",
+"ph": "t\u02c8u\u02d0 \u028cv\u00f0\u0259 b\u02c8\u025bst w\u02c8\u025b\u00f0\u025a m\u02c8\u00e6ps \u028cv\u00f0\u0259 s\u02c8e\u026am d\u02c8e\u026a d\u02cc\u026as\u0250\u0261\u0279\u02c8i\u02d0 ba\u026a \u0250b\u02cca\u028at \u00f0\u00e6t m\u02c8\u028ct\u0283."
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 161.154,
+"t1": 163.476,
+"text": "Five days in, you can't tell them apart.",
+"ph": "f\u02c8a\u026av d\u02c8e\u026az \u02c8\u026an, ju\u02d0 k\u02c8\u00e6nt t\u02c8\u025bl \u00f0\u02cc\u025bm \u0250p\u02c8\u0251\u02d0\u0279t."
+},
+{
+"id": "f4",
+"i": 0,
+"t0": 165.476,
+"t1": 168.183,
+"text": "By day twelve, the clouds begin to disagree.",
+"ph": "ba\u026a d\u02c8e\u026a tw\u02c8\u025blv, \u00f0\u0259 kl\u02c8a\u028adz b\u026a\u0261\u02c8\u026an t\u0259 d\u02cc\u026as\u0250\u0261\u0279\u02c8i\u02d0."
+},
+{
+"id": "f5",
+"i": 0,
+"t0": 170.183,
+"t1": 173.458,
+"text": "And by day nineteen, one New York is in a deep freeze.",
+"ph": "\u00e6nd ba\u026a d\u02c8e\u026a n\u02c8a\u026anti\u02d0n, w\u02c8\u028cn n\u02c8u\u02d0 j\u02c8\u0254\u02d0\u0279k \u026az \u026an \u0250 d\u02c8i\u02d0p f\u0279\u02c8i\u02d0z."
+},
+{
+"id": "f5",
+"i": 1,
+"t0": 173.758,
+"t1": 177.547,
+"text": "In the other, the air above the city is almost twenty degrees warmer.",
+"ph": "\u026an\u00f0\u026a \u02c8\u028c\u00f0\u025a, \u00f0\u026a \u02c8\u025b\u0279 \u0259b\u02cc\u028cv \u00f0\u0259 s\u02c8\u026a\u027ei \u026az \u02c8\u0254\u02d0lmo\u028ast tw\u02c8\u025bnti d\u1d7b\u0261\u0279\u02c8i\u02d0z w\u02c8\u0254\u02d0\u0279m\u025a."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 179.147,
+"t1": 181.292,
+"text": "This is the famous butterfly effect.",
+"ph": "\u00f0\u026as \u026az \u00f0\u0259 f\u02c8e\u026am\u0259s b\u02c8\u028c\u027e\u025afl\u02cca\u026a \u026af\u02c8\u025bkt."
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 181.592,
+"t1": 184.804,
+"text": "It doesn't mean a butterfly makes a storm all by itself.",
+"ph": "\u026at d\u02c8\u028cz\u0259nt m\u02c8i\u02d0n \u0250 b\u02c8\u028c\u027e\u025afl\u02cca\u026a m\u02cce\u026aks \u0250 st\u02c8\u0254\u02d0\u0279m \u02c8\u0254\u02d0l ba\u026a \u026ats\u02c8\u025blf."
+},
+{
+"id": "g1",
+"i": 2,
+"t0": 185.104,
+"t1": 191.134,
+"text": "It means that differences too small for us to measure can end up deciding which storms come, and where.",
+"ph": "\u026at m\u02c8i\u02d0nz \u00f0\u00e6t d\u02c8\u026af\u0279\u0259ns\u1d7bz t\u02c8u\u02d0 sm\u02c8\u0254\u02d0l f\u0254\u02d0\u0279 \u02cc\u028cs t\u0259 m\u02c8\u025b\u0292\u025a k\u00e6n \u02c8\u025bnd \u02cc\u028cp d\u1d7bs\u02c8a\u026ad\u026a\u014b w\u02cc\u026at\u0283 st\u02c8\u0254\u02d0\u0279mz k\u02c8\u028cm, \u00e6nd w\u02c8\u025b\u0279."
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 191.734,
+"t1": 193.642,
+"text": "And we can't measure every butterfly.",
+"ph": "\u00e6nd wi\u02d0 k\u02c8\u00e6nt m\u02c8\u025b\u0292\u025a\u0279 \u02c8\u025bv\u0279i b\u02c8\u028c\u027e\u025afl\u02cca\u026a."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 193.942,
+"t1": 196.195,
+"text": "Good forecasts now reach about ten days.",
+"ph": "\u0261\u02c8\u028ad f\u02c8\u0254\u02d0\u0279k\u00e6sts n\u02c8a\u028a \u0279\u02c8i\u02d0t\u0283 \u0250b\u02cca\u028at t\u02c8\u025bn d\u02c8e\u026az."
+},
+{
+"id": "g2",
+"i": 2,
+"t0": 196.495,
+"t1": 199.906,
+"text": "Ten times better measurements might add up to five more.",
+"ph": "t\u02c8\u025bn t\u02c8a\u026amz b\u02c8\u025b\u027e\u025a m\u02c8\u025b\u0292\u025am\u0259nts m\u02cca\u026at \u02c8\u00e6d \u02cc\u028cp t\u0259 f\u02c8a\u026av m\u02c8\u0254\u02d0\u0279."
+},
+{
+"id": "g2",
+"i": 3,
+"t0": 200.206,
+"t1": 202.753,
+"text": "Many scientists put the wall at around two weeks.",
+"ph": "m\u02c8\u025bni s\u02c8a\u026a\u0259nt\u026asts p\u02cc\u028at \u00f0\u0259 w\u02c8\u0254\u02d0l \u00e6\u027e \u025a\u0279\u02c8a\u028and t\u02c8u\u02d0 w\u02c8i\u02d0ks."
+},
+{
+"id": "g2",
+"i": 4,
+"t0": 203.053,
+"t1": 205.803,
+"text": "Some new work with AI hints it could be further out.",
+"ph": "s\u02cc\u028cm n\u02c8u\u02d0 w\u02c8\u025c\u02d0k w\u026a\u00f0 \u02cce\u026a\u02c8a\u026a h\u02c8\u026ants \u026at k\u028ad bi\u02d0 f\u02c8\u025c\u02d0\u00f0\u025a\u0279 \u02c8a\u028at."
+},
+{
+"id": "g2",
+"i": 5,
+"t0": 206.103,
+"t1": 207.81,
+"text": "But three months, day by day?",
+"ph": "b\u02cc\u028ct \u03b8\u0279\u02c8i\u02d0 m\u02c8\u028cn\u03b8s, d\u02c8e\u026a ba\u026a d\u02c8e\u026a?"
+},
+{
+"id": "g2",
+"i": 6,
+"t0": 208.11,
+"t1": 209.471,
+"text": "Nobody has come close.",
+"ph": "n\u02c8o\u028ab\u0251\u02d0di h\u0250z k\u02c8\u028cm kl\u02c8o\u028as."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 210.371,
+"t1": 211.992,
+"text": "So what do forecasters do?",
+"ph": "s\u02cco\u028a w\u028ct d\u02c8u\u02d0 f\u02c8\u0254\u02d0\u0279k\u00e6st\u025az d\u02c8u\u02d0?"
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 212.292,
+"t1": 216.434,
+"text": "They run the world about fifty times, each from a slightly different start.",
+"ph": "\u00f0e\u026a \u0279\u02c8\u028cn \u00f0\u0259 w\u02c8\u025c\u02d0ld \u0250b\u02cca\u028at f\u02c8\u026afti t\u02c8a\u026amz, \u02c8i\u02d0t\u0283 f\u0279\u028cm \u0250 sl\u02c8a\u026atli d\u02c8\u026af\u0279\u0259nt st\u02c8\u0251\u02d0\u0279t."
+},
+{
+"id": "h1",
+"i": 2,
+"t0": 216.734,
+"t1": 221.388,
+"text": "If it rains in thirty-five of them, they tell you, seventy percent chance of rain.",
+"ph": "\u026af \u026at \u0279\u02c8e\u026anz \u026an \u03b8\u02c8\u025c\u02d0\u027eif\u02c8a\u026av \u028cv \u00f0\u02cc\u025bm, \u00f0e\u026a t\u02c8\u025bl ju\u02d0, s\u02c8\u025bv\u0259nti p\u025as\u02c8\u025bnt t\u0283\u02c8\u00e6ns \u028cv \u0279\u02c8e\u026an."
+},
+{
+"id": "h2",
+"i": 0,
+"t0": 222.188,
+"t1": 228.38,
+"text": "But if we can't see three weeks ahead, how can anyone say that New York will be hotter in July than in January?",
+"ph": "b\u02cc\u028ct \u026af wi\u02d0 k\u02c8\u00e6nt s\u02c8i\u02d0 \u03b8\u0279\u02c8i\u02d0 w\u02c8i\u02d0ks \u0250h\u02c8\u025bd, h\u02cca\u028a k\u00e6n \u02c8\u025bn\u026aw\u02cc\u028cn s\u02c8e\u026a \u00f0\u00e6t n\u02c8u\u02d0 j\u02c8\u0254\u02d0\u0279k w\u026al bi\u02d0 h\u02c8\u0251\u02d0\u027e\u025a\u0279 \u026an d\u0292u\u02d0l\u02c8a\u026a \u00f0\u0250n \u026an d\u0292\u02c8\u00e6nju\u02d0\u02cc\u025b\u0279i?"
+},
+{
+"id": "h2",
+"i": 1,
+"t0": 228.68,
+"t1": 231.764,
+"text": "Watch a thousand pendulums that start almost together.",
+"ph": "w\u02c8\u0251\u02d0t\u0283 \u0250 \u03b8\u02c8a\u028az\u0259nd p\u02c8\u025bnd\u0292u\u02d0l\u0259mz \u00f0\u00e6t st\u02c8\u0251\u02d0\u0279t \u02c8\u0254\u02d0lmo\u028ast t\u0259\u0261\u02c8\u025b\u00f0\u025a."
+},
+{
+"id": "h3",
+"i": 0,
+"t0": 232.564,
+"t1": 235.134,
+"text": "Soon you have no idea where any one of them is.",
+"ph": "s\u02c8u\u02d0n ju\u02d0 h\u00e6v n\u02c8o\u028a a\u026ad\u02c8i\u0259 w\u02cc\u025b\u0279 \u02cc\u025bni w\u02c8\u028cn \u028cv \u00f0\u02cc\u025bm \u026az."
+},
+{
+"id": "h3",
+"i": 1,
+"t0": 235.434,
+"t1": 239.582,
+"text": "But the shape of the whole crowd settles down, and that, you can count on.",
+"ph": "b\u02cc\u028ct \u00f0\u0259 \u0283\u02c8e\u026ap \u028cv\u00f0\u0259 h\u02c8o\u028al k\u0279\u02c8a\u028ad s\u02c8\u025b\u027e\u0259lz d\u02c8a\u028an, \u00e6nd \u00f0\u02c8\u00e6t, ju\u02d0 k\u00e6n k\u02c8a\u028ant \u02c8\u0254n."
+},
+{
+"id": "h3",
+"i": 2,
+"t0": 239.882,
+"t1": 241.204,
+"text": "Chaos hides the day.",
+"ph": "k\u02c8e\u026a\u0251\u02d0s h\u02c8a\u026adz \u00f0\u0259 d\u02c8e\u026a."
+},
+{
+"id": "h3",
+"i": 3,
+"t0": 241.504,
+"t1": 242.872,
+"text": "It doesn't hide the season.",
+"ph": "\u026at d\u02c8\u028cz\u0259nt h\u02c8a\u026ad \u00f0\u0259 s\u02c8i\u02d0z\u0259n."
+},
+{
+"id": "i1",
+"i": 0,
+"t0": 243.772,
+"t1": 244.746,
+"text": "And the eclipse?",
+"ph": "\u00e6nd \u00f0\u026a \u026akl\u02c8\u026aps?"
+},
+{
+"id": "i1",
+"i": 1,
+"t0": 245.046,
+"t1": 246.658,
+"text": "The planets are chaotic too.",
+"ph": "\u00f0\u0259 pl\u02c8\u00e6n\u026ats \u0251\u02d0\u0279 ke\u026a\u02c8\u0251\u02d0\u027e\u026ak t\u02c8u\u02d0."
+},
+{
+"id": "i1",
+"i": 2,
+"t0": 246.958,
+"t1": 250.682,
+"text": "But there, a gap takes about ten million years to grow ten times.",
+"ph": "b\u02cc\u028ct \u00f0\u02c8\u025b\u0279, \u0250 \u0261\u02c8\u00e6p t\u02c8e\u026aks \u0250b\u02cca\u028at t\u02c8\u025bn m\u02c8\u026ali\u0259n j\u02c8\u026a\u0279z t\u0259 \u0261\u0279\u02c8o\u028a t\u02c8\u025bn t\u02c8a\u026amz."
+},
+{
+"id": "i1",
+"i": 3,
+"t0": 250.982,
+"t1": 252.813,
+"text": "So a couple of centuries is easy.",
+"ph": "s\u02cco\u028a \u0250 k\u02c8\u028cp\u0259l \u028cv s\u02c8\u025bnt\u0283\u025a\u0279iz \u026az \u02c8i\u02d0zi."
+},
+{
+"id": "j1",
+"i": 0,
+"t0": 253.713,
+"t1": 255.228,
+"text": "So the future isn't random.",
+"ph": "s\u02cco\u028a \u00f0\u0259 fj\u02c8u\u02d0t\u0283\u025a\u0279 \u02cc\u026az\u0259nt \u0279\u02c8\u00e6nd\u0259m."
+},
+{
+"id": "j1",
+"i": 1,
+"t0": 255.528,
+"t1": 256.927,
+"text": "It grows out of the present.",
+"ph": "\u026at \u0261\u0279\u02c8o\u028az \u02cca\u028a\u027e\u0259v \u00f0\u0259 p\u0279\u02c8\u025bz\u0259nt."
+},
+{
+"id": "j1",
+"i": 2,
+"t0": 257.227,
+"t1": 260.811,
+"text": "But almost knowing the present doesn't mean you almost know the future.",
+"ph": "b\u02cc\u028ct \u02c8\u0254\u02d0lmo\u028ast n\u02c8o\u028a\u026a\u014b \u00f0\u0259 p\u0279\u02c8\u025bz\u0259nt d\u02c8\u028cz\u0259nt m\u02c8i\u02d0n ju\u02d0 \u02c8\u0254\u02d0lmo\u028ast n\u02c8o\u028a \u00f0\u0259 fj\u02c8u\u02d0t\u0283\u025a."
+},
+{
+"id": "j2",
+"i": 0,
+"t0": 261.511,
+"t1": 264.338,
+"text": "Sooner or later, a hair's width is all it takes.",
+"ph": "s\u02c8u\u02d0n\u025a\u0279 \u0254\u02d0\u0279 l\u02c8e\u026a\u027e\u025a, \u0250 h\u02c8\u025b\u0279z w\u02c8\u026at\u03b8 \u026az \u02c8\u0254\u02d0l \u026at t\u02c8e\u026aks."
+}
+]
+}

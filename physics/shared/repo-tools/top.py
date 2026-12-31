@@ -7,7 +7,7 @@ G=[('Relativity',['light-speed','twin-paradox','muon-time-dilation','simultaneit
 ('Particles and forces',['standard-model','feynman-diagrams','higgs-field','antimatter','why-there-is-something','fission-and-fusion','asymptotic-freedom','parity','half-life','neutrino-oscillation']),
 ('The universe and empty space',['first-three-minutes','cosmic-inflation','cmb-afterglow','where-elements-come-from','dead-stars','expanding-universe','olbers-paradox','dark-energy','dark-matter','quantum-fluctuations','casimir-effect']),
 ('What would I see?',['atom-film','electron-film','molecule','neutrino','collider-proton','neutron-star-surface','falling-into-the-sun','shrinking']),
-('Matter, symmetry and mathematics',['magnets','renormalization','quantum-hall-effect','transistor','entropy','maxwells-demon','brownian-motion','least-action','hammer-and-feather','symmetry','gradient-and-curl','maxwells-equations','fourier-transform','nash-equilibrium'])]
+('Matter, symmetry and mathematics',['magnets','renormalization','quantum-hall-effect','transistor','entropy','maxwells-demon','brownian-motion','chaos','least-action','hammer-and-feather','symmetry','gradient-and-curl','maxwells-equations','fourier-transform','nash-equilibrium'])]
 assert sorted(sum([b for a,b in G],[]))==sorted(M)
 RBH=json.load(open('/tmp/w/rbhost.json')); TST=json.load(open('/tmp/w/tested.json')) if os.path.exists('/tmp/w/tested.json') else {}
 def table(pre):
@@ -84,6 +84,7 @@ Data, images and tools by other people that were used to make the films. Each fi
 | Black hole telescope data | [Event Horizon Telescope Collaboration, 2019-D01-01](https://github.com/eventhorizontelescope/2019-D01-01) |
 | Terrain | [Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/) (Mapzen and its listed sources) |
 | GPS satellite orbits | Public GPS almanac |
+| Weather in Chaos | ERA5 reanalysis (contains modified Copernicus Climate Change Service information 2026), run forward with [NeuralGCM](https://github.com/neuralgcm/neuralgcm) (model weights CC BY-SA 4.0) |
 | Coastlines | Natural Earth, through the `world-atlas` package |
 
 ## Images and models

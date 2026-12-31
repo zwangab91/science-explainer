@@ -1,0 +1,1 @@
+typical difference in C (5.6 degree boxes) at {300: np.float64(0.19), 500: np.float64(0.23), 700: np.float64(0.28), 850: np.float64(0.45), 925: np.float64(0.46)}

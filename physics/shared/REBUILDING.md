@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-53 of 78 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+54 of 79 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -91,6 +91,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - [Entropy and the Arrow of Time](../entropy/opus5.6-medium/utils/README.md)
 - [Maxwell's Demon](../maxwells-demon/opus5.6-medium/utils/README.md)
 - [Brownian Motion](../brownian-motion/opus5.6-medium/utils/README.md)
+- [Chaos](../chaos/opus5.6-medium/utils/README.md)
 - [The Hammer and the Feather](../hammer-and-feather/opus5.6-medium/utils/README.md)
 - [Symmetry and Generalized Symmetries](../symmetry/opus5.6-medium/utils/README.md)
 - [Gradient and Curl](../gradient-and-curl/opus5.6-medium/utils/README.md)

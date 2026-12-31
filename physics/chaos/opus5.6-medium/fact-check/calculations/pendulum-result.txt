@@ -1,0 +1,7 @@
+   energy error 1.6e-16 of the full swing
+steps/s 120, order 16: hair 3.97 s, virus 7.29 s, atom 11.03 s, proton 14.17 s
+   energy error 4.1e-22 of the full swing
+steps/s 240, order 16: hair 3.97 s, virus 7.29 s, atom 11.03 s, proton 14.17 s
+   energy error 3.6e-26 of the full swing
+steps/s 240, order 20: hair 3.97 s, virus 7.29 s, atom 11.03 s, proton 14.17 s
+seconds gained per factor of ten, 24 releases from 117 to 124 degrees: mean 0.93, range 0.70 to 1.33

@@ -118,6 +118,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [Entropy and the Arrow of Time](physics/entropy/opus5.6-medium) | 3:32 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/entropy/opus5.6-medium/entropy.mp4) | [package](physics/entropy/opus5.6-medium/utils/README.md) |
 | [Maxwell's Demon](physics/maxwells-demon/opus5.6-medium) | 4:18 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/maxwells-demon/opus5.6-medium/maxwells-demon.mp4) | [package](physics/maxwells-demon/opus5.6-medium/utils/README.md) |
 | [Brownian Motion](physics/brownian-motion/opus5.6-medium) | 3:59 | [corrected](physics/brownian-motion/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/brownian-motion/opus5.6-medium/brownian-motion.mp4) | [package](physics/brownian-motion/opus5.6-medium/utils/README.md) |
+| [Chaos](physics/chaos/opus5.6-medium) | 4:29 | [corrected](physics/chaos/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/chaos/opus5.6-medium/chaos.mp4) | [package](physics/chaos/opus5.6-medium/utils/README.md) |
 | [Least Action](physics/least-action/opus5.6-medium) | 3:52 | [corrected](physics/least-action/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/least-action/opus5.6-medium/least-action.mp4) | code only so far |
 | [The Hammer and the Feather](physics/hammer-and-feather/opus5.6-medium) | 3:33 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/hammer-and-feather/opus5.6-medium/hammer-and-feather.mp4) | [package](physics/hammer-and-feather/opus5.6-medium/utils/README.md) |
 | [Symmetry and Generalized Symmetries](physics/symmetry/opus5.6-medium) | 4:11 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/symmetry/opus5.6-medium/symmetry.mp4) | [package](physics/symmetry/opus5.6-medium/utils/README.md) |
@@ -151,6 +152,6 @@ Also here:
 
 ## Numbers
 
-- 78 films are published here. 44 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $715 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 79 films are published here. 45 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $728 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026.
