@@ -28,13 +28,16 @@ for(const k in mods){if(!only||only.includes(k))await mods[k].init(api)}
 const shots=[...S1.shots(L,api),...S2.shots(L,api),...S3.shots(L,api),...S4.shots(L,api),...S5.shots(L,api),...S6.shots(L,api)].sort((a,b)=>a.t-b.t);
 shots.forEach((s,i)=>s.end=i+1<shots.length?shots[i+1].t:tl.dur);
 window.SHOTS=shots.map(s=>[s.t,s.n]);
+// Fades: the first drawing pass darkened the picture before the lettering was laid on top; later passes darken both together.
+// The film keeps first-pass frames up to 92 s, except two spans that were drawn again (51.4 to 52.2 s and 85.6 to 86.3 s).
+const OLD=t=>t<92&&!(t>=51.4&&t<=52.2)&&!(t>=85.6&&t<=86.3);
 function one(t,al){let s=shots[0];for(const x of shots)if(x.t<=t+1e-6)s=x;Object.assign(FX,{fade:1,exp:1,vig:1,bloom:.45,sat:1});const ov=[];api.over=f=>ov.push(f);
  R.setRenderTarget(rt);rt.viewport.set(0,0,W,H);rt.scissor.set(0,0,W,H);R.setClearColor(0,1);R.clear();
  s.f(t,t-s.t,s.end-s.t);
  let f=FX.fade;if(s.fi)f*=ss(0,s.fi,t-s.t);if(s.fo)f*=1-ss(s.end-s.fo,s.end,t);
  rt.viewport.set(0,0,W,H);rt.scissor.set(0,0,W,H);if(FX.bloom>0){bloom.strength=FX.bloom;const sf=false;bloom.highPassUniforms.luminosityThreshold.value=bloom.threshold=sf?.65:1;bloom.highPassUniforms.smoothWidth.value=sf?.9:.01;R.setRenderTarget(null);bloom.render(R,bloomRT,rt,0,false)}
- fin.uniforms.t.value=rt.texture;Object.assign(fin.uniforms.time,{value:t%7.3});for(const k of['exp','vig','sat'])fin.uniforms[k].value=FX[k];fin.uniforms.fade.value=1;R.setRenderTarget(null);R.setViewport(0,0,W,H);R.render(fs,fc);
+ fin.uniforms.t.value=rt.texture;Object.assign(fin.uniforms.time,{value:t%7.3});for(const k of['exp','vig','sat'])fin.uniforms[k].value=FX[k];fin.uniforms.fade.value=OLD(t)?f:1;R.setRenderTarget(null);R.setViewport(0,0,W,H);R.render(fs,fc);
  g.globalAlpha=al;g.drawImage(R.domElement,0,0,1920,1080);g.globalAlpha=1;api.f=f;return ov}
-function grab(t){let s=shots[0];for(const x of shots)if(x.t<=t+1e-6)s=x;let ov;const n=s.mb&&s.mb(t)?(s.ms||4):1;for(let i=0;i<n;i++){const tt=Math.min(t+i/n*.5/30,s.end-1e-4);ov=one(n>1?tt:t,1/(i+1))}ov.forEach(h=>h());if(api.f<1){g.save();g.globalAlpha=1-api.f;g.fillStyle='#000';g.fillRect(0,0,1920,1080);g.restore()}return s.n}
+function grab(t){let s=shots[0];for(const x of shots)if(x.t<=t+1e-6)s=x;let ov;const n=s.mb&&s.mb(t)?(s.ms||4):1;for(let i=0;i<n;i++){const tt=Math.min(t+i/n*.5/30,s.end-1e-4);ov=one(n>1?tt:t,1/(i+1))}ov.forEach(h=>h());if(api.f<1&&!OLD(t)){g.save();g.globalAlpha=1-api.f;g.fillStyle='#000';g.fillRect(0,0,1920,1080);g.restore()}return s.n}
 window.frame=async(t,qual=.96)=>{const n=grab(t);const b=await new Promise(r=>out.toBlob(r,'image/jpeg',qual));const a=new Uint8Array(await b.arrayBuffer());let s='';for(let i=0;i<a.length;i+=32768)s+=String.fromCharCode.apply(null,a.subarray(i,i+32768));return btoa(s)};
 window.ready=true;

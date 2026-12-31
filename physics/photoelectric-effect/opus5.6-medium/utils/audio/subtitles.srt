@@ -1,0 +1,327 @@
+1
+00:00:00,700 --> 00:00:03,394
+This is a piece of metal, sealed in a vacuum.
+
+2
+00:00:03,394 --> 00:00:06,507
+Shine a strong red light on it, and nothing happens.
+
+3
+00:00:07,007 --> 00:00:08,452
+Make the light brighter.
+
+4
+00:00:08,452 --> 00:00:09,596
+Ten times brighter.
+
+5
+00:00:09,596 --> 00:00:10,439
+Still nothing.
+
+6
+00:00:11,339 --> 00:00:12,555
+Now switch to blue.
+
+7
+00:00:12,555 --> 00:00:13,707
+Just a faint glow.
+
+8
+00:00:13,707 --> 00:00:17,227
+And right away, electrons come flying out of the metal.
+
+9
+00:00:18,527 --> 00:00:21,576
+How can a whisper of blue do what a flood of red cannot?
+
+10
+00:00:22,276 --> 00:00:24,413
+This is the photoelectric effect.
+
+11
+00:00:24,413 --> 00:00:28,169
+And explaining it changed our whole idea of what light is.
+
+12
+00:00:29,769 --> 00:00:32,375
+In the eighteen hundreds, experiment after
+
+13
+00:00:32,375 --> 00:00:34,795
+experiment showed that light is a wave.
+
+14
+00:00:34,795 --> 00:00:36,719
+And we all know how waves work.
+
+15
+00:00:37,319 --> 00:00:39,674
+Small ripples can't move these balls.
+
+16
+00:00:39,674 --> 00:00:41,646
+Big waves knock them right off.
+
+17
+00:00:41,646 --> 00:00:44,001
+What matters is the size of the wave.
+
+18
+00:00:44,901 --> 00:00:47,578
+For light, a bigger wave means brighter light.
+
+19
+00:00:47,578 --> 00:00:50,313
+So bright light should win, whatever its color.
+
+20
+00:00:50,313 --> 00:00:51,186
+But it doesn't.
+
+21
+00:00:52,086 --> 00:00:55,420
+So let's play with the two controls: brightness, and color.
+
+22
+00:00:55,420 --> 00:00:57,907
+Start with blue, and turn up the brightness.
+
+23
+00:00:58,807 --> 00:01:00,274
+More electrons come out.
+
+24
+00:01:00,274 --> 00:01:03,453
+But even the fastest ones are no faster than before.
+
+25
+00:01:04,353 --> 00:01:08,785
+Now leave the brightness alone, and slide the color, from blue to violet.
+
+26
+00:01:08,785 --> 00:01:10,181
+The electrons speed up.
+
+27
+00:01:10,981 --> 00:01:12,457
+Slide back the other way.
+
+28
+00:01:12,457 --> 00:01:16,178
+They get slower, and slower, and at a certain green, they stop.
+
+29
+00:01:16,178 --> 00:01:18,599
+Past that point, brightness doesn't help.
+
+30
+00:01:19,499 --> 00:01:23,392
+So color decides whether electrons come out, and how fast.
+
+31
+00:01:23,392 --> 00:01:25,607
+Brightness only decides how many.
+
+32
+00:01:26,707 --> 00:01:30,385
+In nineteen oh five, Albert Einstein suggested why.
+
+33
+00:01:30,385 --> 00:01:33,991
+Maybe light doesn't wash in smoothly, like a wave.
+
+34
+00:01:33,991 --> 00:01:36,948
+Maybe its energy arrives in tiny packets.
+
+35
+00:01:36,948 --> 00:01:38,967
+Today, we call them photons.
+
+36
+00:01:39,667 --> 00:01:42,610
+The color sets how much energy is in each packet.
+
+37
+00:01:42,610 --> 00:01:45,133
+A blue packet carries more than a red one.
+
+38
+00:01:45,633 --> 00:01:48,141
+And brighter light doesn't mean bigger packets.
+
+39
+00:01:48,141 --> 00:01:49,581
+It just means more of them.
+
+40
+00:01:50,681 --> 00:01:55,183
+Now, think of the metal as a pit, with its electrons stuck at the bottom.
+
+41
+00:01:55,183 --> 00:01:58,144
+To escape, an electron has to get over the edge.
+
+42
+00:01:58,744 --> 00:02:00,741
+A red packet hits an electron.
+
+43
+00:02:00,741 --> 00:02:02,871
+Up it goes, but not high enough.
+
+44
+00:02:02,871 --> 00:02:04,003
+It falls back in.
+
+45
+00:02:04,903 --> 00:02:06,096
+A blue packet hits.
+
+46
+00:02:06,096 --> 00:02:09,610
+This one clears the edge, with a little energy to spare.
+
+47
+00:02:09,610 --> 00:02:11,556
+That spare energy is its speed.
+
+48
+00:02:12,256 --> 00:02:14,725
+Most blue packets still miss their chance.
+
+49
+00:02:14,725 --> 00:02:16,665
+But a red one never had a chance.
+
+50
+00:02:17,465 --> 00:02:21,356
+Couldn't an electron save up, and add two red hits together?
+
+51
+00:02:21,356 --> 00:02:22,783
+In ordinary light, no.
+
+52
+00:02:22,783 --> 00:02:25,637
+It loses the extra energy in far less than a
+
+53
+00:02:25,637 --> 00:02:29,528
+trillionth of a second, long before the next packet arrives.
+
+54
+00:02:30,528 --> 00:02:34,619
+It's like a vending machine that takes only one coin per drink.
+
+55
+00:02:34,619 --> 00:02:36,631
+The drink costs two thirty-six.
+
+56
+00:02:36,631 --> 00:02:39,099
+A red coin is worth one seventy-seven.
+
+57
+00:02:39,099 --> 00:02:41,566
+Not enough, so it comes straight back.
+
+58
+00:02:42,166 --> 00:02:45,789
+Pour in a thousand red coins, and you still go thirsty.
+
+59
+00:02:45,789 --> 00:02:47,963
+But a single blue coin, worth two
+
+60
+00:02:47,963 --> 00:02:51,455
+seventy-six, buys the drink, with forty cents change.
+
+61
+00:02:52,155 --> 00:02:53,939
+The drink is the electron.
+
+62
+00:02:53,939 --> 00:02:55,585
+The change is its speed.
+
+63
+00:02:55,585 --> 00:02:59,496
+And those prices are the real energies, for sodium metal.
+
+64
+00:03:00,496 --> 00:03:03,629
+Physicist Robert Millikan called the idea reckless,
+
+65
+00:03:03,629 --> 00:03:06,025
+and spent years putting it to the test.
+
+66
+00:03:06,025 --> 00:03:10,755
+But his measurements fell on a straight line, just as Einstein had predicted.
+
+67
+00:03:11,255 --> 00:03:15,042
+And that is what Einstein's Nobel Prize singled out.
+
+68
+00:03:15,042 --> 00:03:16,134
+Not relativity.
+
+69
+00:03:16,134 --> 00:03:16,498
+This.
+
+70
+00:03:17,498 --> 00:03:20,495
+You use a close cousin of this effect every day.
+
+71
+00:03:20,495 --> 00:03:25,303
+In your phone's camera, packets of light knock electrons loose inside a chip.
+
+72
+00:03:25,303 --> 00:03:28,051
+Count the electrons, and you have a picture.
+
+73
+00:03:28,951 --> 00:03:30,613
+It explains sunburn, too.
+
+74
+00:03:30,613 --> 00:03:35,601
+A glowing heater can warm you all evening, but it can't give you a sunburn.
+
+75
+00:03:35,601 --> 00:03:37,263
+Its packets are too weak.
+
+76
+00:03:37,263 --> 00:03:41,519
+One packet of ultraviolet is strong enough to damage your DNA.
+
+77
+00:03:42,619 --> 00:03:46,963
+So, when a friend asks how dim blue beats bright red, tell them this.
+
+78
+00:03:46,963 --> 00:03:48,411
+Light comes in packets.
+
+79
+00:03:48,411 --> 00:03:50,425
+Color is how big each packet is.
+
+80
+00:03:50,425 --> 00:03:52,503
+Brightness is how many there are.
+
+81
+00:03:53,303 --> 00:03:56,334
+And to free an electron, you don't need a lot of light.
+
+82
+00:03:56,334 --> 00:03:58,428
+You need one packet that's big enough.
