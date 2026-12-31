@@ -1,0 +1,17 @@
+numpy==2.5.3
+scipy==1.18.1
+pillow==13.0.0.post1
+contourpy==1.4.0
+matplotlib==3.11.2
+moderngl==5.13.0
+glcontext==3.3.0
+soundfile==0.14.0
+kokoro-onnx==0.7.0
+onnxruntime==1.29.0
+phonemizer==3.6.0
+espeakng-loader==0.2.4
+bpy==5.3.1
+sherpa_onnx==2.0.4
+sherpa-onnx-core==2.0.4
+fonttools==4.69.1
+brotli==1.2.1

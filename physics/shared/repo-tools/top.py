@@ -7,7 +7,7 @@ G=[('Relativity',['light-speed','twin-paradox','muon-time-dilation','simultaneit
 ('Particles and forces',['standard-model','feynman-diagrams','higgs-field','antimatter','why-there-is-something','fission-and-fusion','asymptotic-freedom','parity','half-life','neutrino-oscillation']),
 ('The universe and empty space',['first-three-minutes','cosmic-inflation','cmb-afterglow','where-elements-come-from','dead-stars','expanding-universe','olbers-paradox','dark-energy','dark-matter','quantum-fluctuations','casimir-effect']),
 ('What would I see?',['atom-film','electron-film','molecule','neutrino','collider-proton','neutron-star-surface','falling-into-the-sun','shrinking']),
-('Matter, symmetry and mathematics',['magnets','renormalization','quantum-hall-effect','transistor','entropy','maxwells-demon','brownian-motion','least-action','hammer-and-feather','symmetry','gradient-and-curl','maxwells-equations','nash-equilibrium'])]
+('Matter, symmetry and mathematics',['magnets','renormalization','quantum-hall-effect','transistor','entropy','maxwells-demon','brownian-motion','least-action','hammer-and-feather','symmetry','gradient-and-curl','maxwells-equations','fourier-transform','nash-equilibrium'])]
 assert sorted(sum([b for a,b in G],[]))==sorted(M)
 RBH=json.load(open('/tmp/w/rbhost.json')); TST=json.load(open('/tmp/w/tested.json')) if os.path.exists('/tmp/w/tested.json') else {}
 def table(pre):

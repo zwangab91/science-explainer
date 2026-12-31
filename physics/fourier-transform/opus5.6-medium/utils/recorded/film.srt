@@ -1,0 +1,399 @@
+1
+00:00:01,600 --> 00:00:02,708
+A crowded café.
+
+2
+00:00:03,008 --> 00:00:05,028
+People are talking, cups are clinking,
+
+3
+00:00:05,028 --> 00:00:07,368
+and somewhere underneath,
+a song is playing.
+
+4
+00:00:07,668 --> 00:00:08,903
+You take out your phone.
+
+5
+00:00:09,203 --> 00:00:11,401
+A few seconds later,
+it tells you the name.
+
+6
+00:00:12,101 --> 00:00:14,142
+But here is all your phone actually heard.
+
+7
+00:00:14,442 --> 00:00:15,238
+One line.
+
+8
+00:00:15,538 --> 00:00:18,887
+Air pressing on the microphone,
+a little harder, a little softer.
+
+9
+00:00:19,187 --> 00:00:22,958
+The song, the voices, the cups,
+all squashed into a single wiggle.
+
+10
+00:00:23,558 --> 00:00:25,530
+So how do you pull a
+song back out of that?
+
+11
+00:00:30,130 --> 00:00:31,633
+Start with one pure note.
+
+12
+00:00:33,633 --> 00:00:35,448
+Its wiggle is perfectly smooth.
+
+13
+00:00:35,748 --> 00:00:36,900
+Add a second note.
+
+14
+00:00:38,900 --> 00:00:39,722
+And a third.
+
+15
+00:00:42,322 --> 00:00:43,659
+Now it looks like a mess.
+
+16
+00:00:43,959 --> 00:00:46,415
+But it's still just three
+notes, added together.
+
+17
+00:00:46,715 --> 00:00:48,259
+Adding is the easy part.
+
+18
+00:00:48,559 --> 00:00:50,308
+What we want is to go backwards.
+
+19
+00:00:50,608 --> 00:00:54,414
+If you only have the mess, which
+notes went in, and how much of each?
+
+20
+00:00:55,314 --> 00:00:59,319
+In eighteen oh seven, Joseph Fourier
+was studying how heat spreads,
+
+21
+00:00:59,319 --> 00:01:00,814
+and he made a bold claim.
+
+22
+00:01:01,114 --> 00:01:03,813
+Practically any shape can
+be built from pure waves.
+
+23
+00:01:04,413 --> 00:01:05,652
+Here's a way to see it.
+
+24
+00:01:05,952 --> 00:01:08,982
+A pure wave is just a point
+going around a circle.
+
+25
+00:01:09,282 --> 00:01:11,295
+Follow its height, and you get the wiggle.
+
+26
+00:01:11,595 --> 00:01:14,450
+Now let that circle carry
+a smaller, faster one.
+
+27
+00:01:14,750 --> 00:01:16,318
+And let that one carry another.
+
+28
+00:01:16,618 --> 00:01:19,635
+Every circle you add bends
+the line into something new.
+
+29
+00:01:20,335 --> 00:01:23,803
+And with enough circles, each
+with the right size and speed,
+
+30
+00:01:23,803 --> 00:01:25,479
+you can draw almost anything.
+
+31
+00:01:28,879 --> 00:01:32,070
+Some of the greatest
+mathematicians in Paris objected.
+
+32
+00:01:32,370 --> 00:01:35,001
+But Fourier was right about
+far more than they thought.
+
+33
+00:01:35,801 --> 00:01:39,427
+So a sound is a stack of circles,
+each turning at its own speed.
+
+34
+00:01:39,727 --> 00:01:42,295
+To find those speeds,
+there's a beautiful trick.
+
+35
+00:01:42,595 --> 00:01:44,957
+Take the wiggle, and
+wrap it around a circle.
+
+36
+00:01:45,757 --> 00:01:47,081
+This is our pure note.
+
+37
+00:01:47,381 --> 00:01:51,193
+Wrap it at the wrong speed, and the
+bumps spread out all the way around.
+
+38
+00:01:51,493 --> 00:01:52,883
+The disc stays balanced.
+
+39
+00:01:53,483 --> 00:01:56,194
+But wrap it at exactly
+the note's own speed,
+
+40
+00:01:56,194 --> 00:01:58,536
+and every bump lands on the same side.
+
+41
+00:01:58,836 --> 00:01:59,783
+The disc tips.
+
+42
+00:02:00,983 --> 00:02:02,100
+Now try the mess.
+
+43
+00:02:02,400 --> 00:02:03,654
+Three notes at once.
+
+44
+00:02:03,954 --> 00:02:05,404
+Slowly turn up the speed.
+
+45
+00:02:05,704 --> 00:02:06,408
+Balanced.
+
+46
+00:02:06,708 --> 00:02:07,646
+Still balanced.
+
+47
+00:02:07,946 --> 00:02:08,457
+There!
+
+48
+00:02:08,757 --> 00:02:09,969
+That's the first note.
+
+49
+00:02:10,869 --> 00:02:11,852
+There's the second.
+
+50
+00:02:12,152 --> 00:02:12,976
+And the third.
+
+51
+00:02:13,976 --> 00:02:18,441
+Try every speed, write down how far the
+disc tips, and you have your recipe.
+
+52
+00:02:18,741 --> 00:02:20,333
+That is the Fourier transform.
+
+53
+00:02:20,633 --> 00:02:22,676
+It turns a wiggle into a list of notes.
+
+54
+00:02:23,576 --> 00:02:25,069
+But a song keeps changing.
+
+55
+00:02:25,369 --> 00:02:28,359
+So the app takes one short
+slice of sound at a time,
+
+56
+00:02:28,359 --> 00:02:29,969
+and finds the notes in each.
+
+57
+00:02:30,269 --> 00:02:33,545
+Line up the slices, and the
+music becomes a landscape.
+
+58
+00:02:33,845 --> 00:02:35,229
+Left to right is time.
+
+59
+00:02:35,529 --> 00:02:36,864
+Front to back is pitch.
+
+60
+00:02:37,164 --> 00:02:39,111
+The height is how strong each note is.
+
+61
+00:02:39,911 --> 00:02:41,469
+Now let the café back in.
+
+62
+00:02:41,769 --> 00:02:44,712
+The noise rises like a flood,
+and fills the valleys.
+
+63
+00:02:45,012 --> 00:02:47,434
+But many of the highest
+peaks still stand above it.
+
+64
+00:02:48,134 --> 00:02:49,545
+So keep only the peaks.
+
+65
+00:02:49,845 --> 00:02:51,394
+Throw everything else away.
+
+66
+00:02:51,694 --> 00:02:53,715
+What's left looks like a map of stars.
+
+67
+00:02:54,615 --> 00:02:56,517
+Next, link the stars in pairs.
+
+68
+00:02:56,817 --> 00:02:59,538
+This pitch, then that pitch,
+this far apart in time.
+
+69
+00:02:59,838 --> 00:03:01,574
+Every pair becomes one number.
+
+70
+00:03:01,874 --> 00:03:06,364
+And the app looks up each number in a
+giant index, made from millions of songs.
+
+71
+00:03:07,064 --> 00:03:10,059
+By pure luck, a few numbers
+match in lots of songs.
+
+72
+00:03:10,359 --> 00:03:14,786
+But slide our stars along the right song,
+and suddenly, they click into place.
+
+73
+00:03:16,186 --> 00:03:17,725
+Here's the surprising part.
+
+74
+00:03:18,025 --> 00:03:19,764
+This method doesn't know the tune.
+
+75
+00:03:20,064 --> 00:03:21,845
+It knows this exact recording.
+
+76
+00:03:22,145 --> 00:03:25,740
+Sing the song yourself, and the
+stars land in different places.
+
+77
+00:03:26,540 --> 00:03:28,118
+And it isn't only for sound.
+
+78
+00:03:28,418 --> 00:03:30,370
+A photo can be built from waves too.
+
+79
+00:03:30,670 --> 00:03:32,203
+Just a few give you a blur.
+
+80
+00:03:32,503 --> 00:03:36,388
+Keep the strongest, drop the rest,
+and the picture barely changes.
+
+81
+00:03:36,688 --> 00:03:40,223
+That's the idea behind squeezing
+a photo small enough to send.
+
+82
+00:03:41,023 --> 00:03:42,827
+And you were born with something like it.
+
+83
+00:03:43,127 --> 00:03:45,470
+Deep inside your ear is a tiny spiral,
+
+84
+00:03:45,470 --> 00:03:48,799
+and each spot along it shivers
+most for its own pitch.
+
+85
+00:03:49,099 --> 00:03:50,667
+High notes near the entrance.
+
+86
+00:03:50,967 --> 00:03:52,413
+Low notes near the center.
+
+87
+00:03:52,713 --> 00:03:56,919
+So when you hear three notes in a mess,
+your ear has already pulled them apart.
+
+88
+00:03:57,719 --> 00:03:59,218
+So how does an app name a song?
+
+89
+00:03:59,518 --> 00:04:01,563
+Every sound is a stack of pure notes.
+
+90
+00:04:01,863 --> 00:04:05,104
+The Fourier transform tells
+you which ones, and how strong.
+
+91
+00:04:05,404 --> 00:04:09,119
+The app keeps the strongest, and
+finds the one recording that fits.

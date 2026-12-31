@@ -123,6 +123,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [Symmetry and Generalized Symmetries](physics/symmetry/opus5.6-medium) | 4:11 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/symmetry/opus5.6-medium/symmetry.mp4) | [package](physics/symmetry/opus5.6-medium/utils/README.md) |
 | [Gradient and Curl](physics/gradient-and-curl/opus5.6-medium) | 3:47 | [corrected](physics/gradient-and-curl/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/gradient-and-curl/opus5.6-medium/gradient-and-curl.mp4) | [package](physics/gradient-and-curl/opus5.6-medium/utils/README.md) |
 | [Maxwell's Equations](physics/maxwells-equations/opus5.6-medium) | 4:12 | [corrected](physics/maxwells-equations/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/maxwells-equations/opus5.6-medium/maxwells-equations.mp4) | [package](physics/maxwells-equations/opus5.6-medium/utils/README.md) |
+| [The Fourier Transform](physics/fourier-transform/opus5.6-medium) | 4:14 | [corrected](physics/fourier-transform/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/fourier-transform/opus5.6-medium/fourier-transform.mp4) | [package](physics/fourier-transform/opus5.6-medium/utils/README.md) |
 | [Nash Equilibrium](physics/nash-equilibrium/opus5.6-medium) | 4:01 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/nash-equilibrium/opus5.6-medium/nash-equilibrium.mp4) | [package](physics/nash-equilibrium/opus5.6-medium/utils/README.md) |
 
 ## How the folders work
@@ -150,6 +151,6 @@ Also here:
 
 ## Numbers
 
-- 77 films are published here. 43 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $707 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 78 films are published here. 44 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $715 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026.

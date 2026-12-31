@@ -1,0 +1,685 @@
+{
+"dur": 254.31929166666666,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 1.6,
+"t1": 2.708,
+"text": "A crowded caf\u00e9.",
+"ph": "\u0250 k\u0279\u02c8a\u028ad\u1d7bd k\u00e6f\u02c8e\u026a."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 3.008,
+"t1": 7.368,
+"text": "People are talking, cups are clinking, and somewhere underneath, a song is playing.",
+"ph": "p\u02c8i\u02d0p\u0259l \u0251\u02d0\u0279 t\u02c8\u0254\u02d0k\u026a\u014b, k\u02c8\u028cps \u0251\u02d0\u0279 kl\u02c8\u026a\u014bk\u026a\u014b, \u00e6nd s\u02c8\u028cmw\u025b\u0279 \u02cc\u028cnd\u025an\u02c8i\u02d0\u03b8, \u0250 s\u02c8\u0254\u014b \u026az pl\u02c8e\u026a\u026a\u014b."
+},
+{
+"id": "a1",
+"i": 2,
+"t0": 7.668,
+"t1": 8.903,
+"text": "You take out your phone.",
+"ph": "ju\u02d0 t\u02c8e\u026ak \u02c8a\u028at j\u028a\u0279 f\u02c8o\u028an."
+},
+{
+"id": "a1",
+"i": 3,
+"t0": 9.203,
+"t1": 11.401,
+"text": "A few seconds later, it tells you the name.",
+"ph": "\u0250 fj\u02c8u\u02d0 s\u02c8\u025bk\u0259ndz l\u02c8e\u026a\u027e\u025a, \u026at t\u02c8\u025blz ju\u02d0 \u00f0\u0259 n\u02c8e\u026am."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 12.101,
+"t1": 14.142,
+"text": "But here is all your phone actually heard.",
+"ph": "b\u02cc\u028ct h\u02c8\u026a\u0279 \u026az \u02c8\u0254\u02d0l j\u028a\u0279 f\u02c8o\u028an \u02c8\u00e6kt\u0283u\u02d0\u0259li h\u02c8\u025c\u02d0d."
+},
+{
+"id": "a2",
+"i": 1,
+"t0": 14.442,
+"t1": 15.238,
+"text": "One line.",
+"ph": "w\u02c8\u028cn l\u02c8a\u026an."
+},
+{
+"id": "a2",
+"i": 2,
+"t0": 15.538,
+"t1": 18.887,
+"text": "Air pressing on the microphone, a little harder, a little softer.",
+"ph": "\u02c8\u025b\u0279 p\u0279\u02c8\u025bs\u026a\u014b \u0254n\u00f0\u0259 m\u02c8a\u026ak\u0279\u0259f\u02cco\u028an, \u0250 l\u02c8\u026a\u027e\u0259l h\u02c8\u0251\u02d0\u0279d\u025a, \u0250 l\u02c8\u026a\u027e\u0259l s\u02c8\u0254ft\u025a."
+},
+{
+"id": "a2",
+"i": 3,
+"t0": 19.187,
+"t1": 22.958,
+"text": "The song, the voices, the cups, all squashed into a single wiggle.",
+"ph": "\u00f0\u0259 s\u02c8\u0254\u014b, \u00f0\u0259 v\u02c8\u0254\u026as\u1d7bz, \u00f0\u0259 k\u02c8\u028cps, \u02c8\u0254\u02d0l skw\u02c8\u0251\u02d0\u0283t \u02cc\u026ant\u028a \u0250 s\u02c8\u026a\u014b\u0261\u0259l w\u02c8\u026a\u0261\u0259l."
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 23.558,
+"t1": 25.53,
+"text": "So how do you pull a song back out of that?",
+"ph": "s\u02cco\u028a h\u02cca\u028a d\u02c8u\u02d0 ju\u02d0 p\u02c8\u028al \u0250 s\u02c8\u0254\u014b b\u02c8\u00e6k \u02cca\u028a\u027e\u0259v \u00f0\u02c8\u00e6t?"
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 30.13,
+"t1": 31.633,
+"text": "Start with one pure note.",
+"ph": "st\u02c8\u0251\u02d0\u0279t w\u026a\u00f0 w\u02c8\u028cn pj\u02c8\u028a\u0279 n\u02c8o\u028at."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 33.633,
+"t1": 35.448,
+"text": "Its wiggle is perfectly smooth.",
+"ph": "\u026ats w\u02c8\u026a\u0261\u0259l \u026az p\u02c8\u025c\u02d0f\u025bktli sm\u02c8u\u02d0\u00f0."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 35.748,
+"t1": 36.9,
+"text": "Add a second note.",
+"ph": "\u02c8\u00e6d \u0250 s\u02c8\u025bk\u0259nd n\u02c8o\u028at."
+},
+{
+"id": "b3",
+"i": 0,
+"t0": 38.9,
+"t1": 39.722,
+"text": "And a third.",
+"ph": "\u00e6nd \u0250 \u03b8\u02c8\u025c\u02d0d."
+},
+{
+"id": "b4",
+"i": 0,
+"t0": 42.322,
+"t1": 43.659,
+"text": "Now it looks like a mess.",
+"ph": "n\u02c8a\u028a \u026at l\u02c8\u028aks l\u02c8a\u026ak \u0250 m\u02c8\u025bs."
+},
+{
+"id": "b4",
+"i": 1,
+"t0": 43.959,
+"t1": 46.415,
+"text": "But it's still just three notes, added together.",
+"ph": "b\u02cc\u028ct \u026ats st\u02c8\u026al d\u0292\u02c8\u028cst \u03b8\u0279\u02c8i\u02d0 n\u02c8o\u028ats, \u02c8\u00e6d\u1d7bd t\u0259\u0261\u02c8\u025b\u00f0\u025a."
+},
+{
+"id": "b4",
+"i": 2,
+"t0": 46.715,
+"t1": 48.259,
+"text": "Adding is the easy part.",
+"ph": "\u02c8\u00e6d\u026a\u014b \u026az \u00f0\u026a \u02c8i\u02d0zi p\u02c8\u0251\u02d0\u0279t."
+},
+{
+"id": "b4",
+"i": 3,
+"t0": 48.559,
+"t1": 50.308,
+"text": "What we want is to go backwards.",
+"ph": "w\u02cc\u028ct wi\u02d0 w\u02c8\u0254nt \u026az t\u0259 \u0261\u02cco\u028a b\u02c8\u00e6kw\u025adz."
+},
+{
+"id": "b4",
+"i": 4,
+"t0": 50.608,
+"t1": 54.414,
+"text": "If you only have the mess, which notes went in, and how much of each?",
+"ph": "\u026af ju\u02d0 \u02c8o\u028anli h\u00e6v \u00f0\u0259 m\u02c8\u025bs, w\u02cc\u026at\u0283 n\u02c8o\u028ats w\u025bnt \u02c8\u026an, \u00e6nd h\u02cca\u028a m\u02c8\u028ct\u0283 \u028cv \u02c8i\u02d0t\u0283?"
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 55.314,
+"t1": 60.814,
+"text": "In eighteen oh seven, Joseph Fourier was studying how heat spreads, and he made a bold claim.",
+"ph": "\u026an \u02c8e\u026ati\u02d0n \u02c8o\u028a s\u02c8\u025bv\u0259n, d\u0292\u02c8o\u028as\u0259f f\u02c8\u028a\u0279i\u02ccA w\u028cz st\u02c8\u028cdi\u026a\u014b h\u02cca\u028a h\u02c8i\u02d0t sp\u0279\u02c8\u025bdz, \u00e6nd hi\u02d0 m\u02cce\u026ad \u0250 b\u02c8o\u028ald kl\u02c8e\u026am."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 61.114,
+"t1": 63.813,
+"text": "Practically any shape can be built from pure waves.",
+"ph": "p\u0279\u02c8\u00e6kt\u026akli \u02cc\u025bni \u0283\u02c8e\u026ap k\u00e6n bi\u02d0 b\u02c8\u026alt f\u0279\u028cm pj\u02c8\u028a\u0279 w\u02c8e\u026avz."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 64.413,
+"t1": 65.652,
+"text": "Here's a way to see it.",
+"ph": "h\u02c8\u026a\u0279z \u0250 w\u02c8e\u026a t\u0259 s\u02c8i\u02d0 \u026at."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 65.952,
+"t1": 68.982,
+"text": "A pure wave is just a point going around a circle.",
+"ph": "\u0250 pj\u02c8\u028a\u0279 w\u02c8e\u026av \u026az d\u0292\u02c8\u028cst \u0250 p\u02c8\u0254\u026ant \u0261\u02cco\u028a\u026a\u014b \u025a\u0279\u02c8a\u028and \u0250 s\u02c8\u025c\u02d0k\u0259l."
+},
+{
+"id": "c2",
+"i": 2,
+"t0": 69.282,
+"t1": 71.295,
+"text": "Follow its height, and you get the wiggle.",
+"ph": "f\u02c8\u0251\u02d0lo\u028a \u026ats h\u02c8a\u026at, \u00e6nd ju\u02d0 \u0261\u025bt \u00f0\u0259 w\u02c8\u026a\u0261\u0259l."
+},
+{
+"id": "c2",
+"i": 3,
+"t0": 71.595,
+"t1": 74.45,
+"text": "Now let that circle carry a smaller, faster one.",
+"ph": "n\u02c8a\u028a l\u02c8\u025bt \u00f0\u00e6t s\u02c8\u025c\u02d0k\u0259l k\u02c8\u00e6\u0279i \u0250 sm\u02c8\u0254\u02d0l\u025a, f\u02c8\u00e6st\u025a w\u02cc\u028cn."
+},
+{
+"id": "c2",
+"i": 4,
+"t0": 74.75,
+"t1": 76.318,
+"text": "And let that one carry another.",
+"ph": "\u00e6nd l\u02c8\u025bt \u00f0\u02c8\u00e6tw\u02cc\u028cn k\u02c8\u00e6\u0279i \u0250n\u02c8\u028c\u00f0\u025a."
+},
+{
+"id": "c2",
+"i": 5,
+"t0": 76.618,
+"t1": 79.635,
+"text": "Every circle you add bends the line into something new.",
+"ph": "\u02c8\u025bv\u0279i s\u02c8\u025c\u02d0k\u0259l ju\u02d0 \u02c8\u00e6d b\u02c8\u025bndz \u00f0\u0259 l\u02c8a\u026an \u02cc\u026ant\u028a s\u02c8\u028cm\u03b8\u026a\u014b n\u02c8u\u02d0."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 80.335,
+"t1": 85.479,
+"text": "And with enough circles, each with the right size and speed, you can draw almost anything.",
+"ph": "\u00e6nd w\u026a\u00f0 \u026an\u02c8\u028cf s\u02c8\u025c\u02d0k\u0259lz, \u02c8i\u02d0t\u0283 w\u026a\u00f0\u00f0\u0259 \u0279\u02c8a\u026at s\u02c8a\u026az \u00e6nd sp\u02c8i\u02d0d, ju\u02d0 k\u00e6n d\u0279\u02c8\u0254\u02d0 \u02c8\u0254\u02d0lmo\u028ast \u02c8\u025bn\u026a\u03b8\u02cc\u026a\u014b."
+},
+{
+"id": "c4",
+"i": 0,
+"t0": 88.879,
+"t1": 92.07,
+"text": "Some of the greatest mathematicians in Paris objected.",
+"ph": "s\u02cc\u028cm \u028cv\u00f0\u0259 \u0261\u0279\u02c8e\u026a\u027e\u026ast m\u02cc\u00e6\u03b8\u026am\u0250t\u02c8\u026a\u0283\u0259nz \u026an p\u02c8\u00e6\u0279\u026as \u0251\u02d0bd\u0292\u02c8\u025bkt\u1d7bd."
+},
+{
+"id": "c4",
+"i": 1,
+"t0": 92.37,
+"t1": 95.001,
+"text": "But Fourier was right about far more than they thought.",
+"ph": "b\u02cc\u028ct f\u02c8\u028a\u0279i\u02ccA w\u028cz \u0279\u02c8a\u026at \u0250b\u02cca\u028at f\u02c8\u0251\u02d0\u0279m\u02cc\u0254\u02d0\u0279 \u00f0\u0250n \u00f0e\u026a \u03b8\u02c8\u0254\u02d0t."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 95.801,
+"t1": 99.427,
+"text": "So a sound is a stack of circles, each turning at its own speed.",
+"ph": "s\u02cco\u028a \u0250 s\u02c8a\u028and \u026az \u0250 st\u02c8\u00e6k \u028cv s\u02c8\u025c\u02d0k\u0259lz, \u02c8i\u02d0t\u0283 t\u02c8\u025c\u02d0n\u026a\u014b \u00e6\u027e \u026ats \u02c8o\u028an sp\u02c8i\u02d0d."
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 99.727,
+"t1": 102.295,
+"text": "To find those speeds, there's a beautiful trick.",
+"ph": "t\u0259 f\u02c8a\u026and \u00f0o\u028az sp\u02c8i\u02d0dz, \u00f0\u025b\u0279z \u0250 bj\u02c8u\u02d0\u027eif\u0259l t\u0279\u02c8\u026ak."
+},
+{
+"id": "d1",
+"i": 2,
+"t0": 102.595,
+"t1": 104.957,
+"text": "Take the wiggle, and wrap it around a circle.",
+"ph": "t\u02c8e\u026ak \u00f0\u0259 w\u02c8\u026a\u0261\u0259l, \u00e6nd \u0279\u02c8\u00e6p \u026a\u027e \u025a\u0279\u02c8a\u028and \u0250 s\u02c8\u025c\u02d0k\u0259l."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 105.757,
+"t1": 107.081,
+"text": "This is our pure note.",
+"ph": "\u00f0\u026as \u026az \u02cca\u028a\u025a pj\u02c8\u028a\u0279 n\u02c8o\u028at."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 107.381,
+"t1": 111.193,
+"text": "Wrap it at the wrong speed, and the bumps spread out all the way around.",
+"ph": "\u0279\u02c8\u00e6p \u026a\u027e \u00e6t \u00f0\u0259 \u0279\u02c8\u0254\u014b sp\u02c8i\u02d0d, \u00e6nd \u00f0\u0259 b\u02c8\u028cmps sp\u0279\u02c8\u025bd \u02c8a\u028at \u02c8\u0254\u02d0l \u00f0\u0259 w\u02c8e\u026a \u025a\u0279\u02c8a\u028and."
+},
+{
+"id": "d2",
+"i": 2,
+"t0": 111.493,
+"t1": 112.883,
+"text": "The disc stays balanced.",
+"ph": "\u00f0\u0259 d\u02c8\u026ask st\u02c8e\u026az b\u02c8\u00e6l\u0259nst."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 113.483,
+"t1": 118.536,
+"text": "But wrap it at exactly the note's own speed, and every bump lands on the same side.",
+"ph": "b\u02cc\u028ct \u0279\u02c8\u00e6p \u026a\u027e \u00e6\u027e \u025b\u0261z\u02c8\u00e6ktli \u00f0\u0259 n\u02c8o\u028atz \u02c8o\u028an sp\u02c8i\u02d0d, \u00e6nd \u02c8\u025bv\u0279i b\u02c8\u028cmp l\u02c8\u00e6ndz \u0254n\u00f0\u0259 s\u02c8e\u026am s\u02c8a\u026ad."
+},
+{
+"id": "d3",
+"i": 1,
+"t0": 118.836,
+"t1": 119.783,
+"text": "The disc tips.",
+"ph": "\u00f0\u0259 d\u02c8\u026ask t\u02c8\u026aps."
+},
+{
+"id": "d4",
+"i": 0,
+"t0": 120.983,
+"t1": 122.1,
+"text": "Now try the mess.",
+"ph": "n\u02c8a\u028a t\u0279\u02c8a\u026a \u00f0\u0259 m\u02c8\u025bs."
+},
+{
+"id": "d4",
+"i": 1,
+"t0": 122.4,
+"t1": 123.654,
+"text": "Three notes at once.",
+"ph": "\u03b8\u0279\u02c8i\u02d0 n\u02c8o\u028ats \u0250tw\u02c8\u028cns."
+},
+{
+"id": "d4",
+"i": 2,
+"t0": 123.954,
+"t1": 125.404,
+"text": "Slowly turn up the speed.",
+"ph": "sl\u02c8o\u028ali t\u02c8\u025c\u02d0n \u02cc\u028cp \u00f0\u0259 sp\u02c8i\u02d0d."
+},
+{
+"id": "d4",
+"i": 3,
+"t0": 125.704,
+"t1": 126.408,
+"text": "Balanced.",
+"ph": "b\u02c8\u00e6l\u0259nst."
+},
+{
+"id": "d4",
+"i": 4,
+"t0": 126.708,
+"t1": 127.646,
+"text": "Still balanced.",
+"ph": "st\u02c8\u026al b\u02c8\u00e6l\u0259nst."
+},
+{
+"id": "d4",
+"i": 5,
+"t0": 127.946,
+"t1": 128.457,
+"text": "There!",
+"ph": "\u00f0\u02c8\u025b\u0279!"
+},
+{
+"id": "d4",
+"i": 6,
+"t0": 128.757,
+"t1": 129.969,
+"text": "That's the first note.",
+"ph": "\u00f0\u00e6ts \u00f0\u0259 f\u02c8\u025c\u02d0st n\u02c8o\u028at."
+},
+{
+"id": "d5",
+"i": 0,
+"t0": 130.869,
+"t1": 131.852,
+"text": "There's the second.",
+"ph": "\u00f0\u025b\u0279z \u00f0\u0259 s\u02c8\u025bk\u0259nd."
+},
+{
+"id": "d5",
+"i": 1,
+"t0": 132.152,
+"t1": 132.976,
+"text": "And the third.",
+"ph": "\u00e6nd \u00f0\u0259 \u03b8\u02c8\u025c\u02d0d."
+},
+{
+"id": "d6",
+"i": 0,
+"t0": 133.976,
+"t1": 138.441,
+"text": "Try every speed, write down how far the disc tips, and you have your recipe.",
+"ph": "t\u0279\u02c8a\u026a \u02c8\u025bv\u0279i sp\u02c8i\u02d0d, \u0279\u02c8a\u026at d\u02cca\u028an h\u02cca\u028a f\u02c8\u0251\u02d0\u0279 \u00f0\u0259 d\u02c8\u026ask t\u02c8\u026aps, \u00e6nd ju\u02d0 h\u00e6v j\u028a\u0279 \u0279\u02c8\u025bs\u1d7bp\u02cci\u02d0."
+},
+{
+"id": "d6",
+"i": 1,
+"t0": 138.741,
+"t1": 140.333,
+"text": "That is the Fourier transform.",
+"ph": "\u00f0\u00e6t \u026az \u00f0\u0259 f\u02c8\u028a\u0279i\u02ccA t\u0279\u00e6nsf\u02c8\u0254\u02d0\u0279m."
+},
+{
+"id": "d6",
+"i": 2,
+"t0": 140.633,
+"t1": 142.676,
+"text": "It turns a wiggle into a list of notes.",
+"ph": "\u026at t\u02c8\u025c\u02d0nz \u0250 w\u02c8\u026a\u0261\u0259l \u02cc\u026ant\u028a \u0250 l\u02c8\u026ast \u028cv n\u02c8o\u028ats."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 143.576,
+"t1": 145.069,
+"text": "But a song keeps changing.",
+"ph": "b\u02cc\u028ct \u0250 s\u02c8\u0254\u014b k\u02c8i\u02d0ps t\u0283\u02c8e\u026and\u0292\u026a\u014b."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 145.369,
+"t1": 149.969,
+"text": "So the app takes one short slice of sound at a time, and finds the notes in each.",
+"ph": "s\u02cco\u028a \u00f0\u026a \u02c8\u00e6p t\u02c8e\u026aks w\u02c8\u028cn \u0283\u02c8\u0254\u02d0\u0279t sl\u02c8a\u026as \u028cv s\u02c8a\u028and \u00e6\u027e\u0259 t\u02c8a\u026am, \u00e6nd f\u02c8a\u026andz \u00f0\u0259 n\u02c8o\u028ats \u026an \u02c8i\u02d0t\u0283."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 150.269,
+"t1": 153.545,
+"text": "Line up the slices, and the music becomes a landscape.",
+"ph": "l\u02c8a\u026an \u02cc\u028cp \u00f0\u0259 sl\u02c8a\u026as\u1d7bz, \u00e6nd \u00f0\u0259 mj\u02c8u\u02d0z\u026ak b\u026ak\u02cc\u028cmz \u0250 l\u02c8\u00e6ndske\u026ap."
+},
+{
+"id": "e1",
+"i": 3,
+"t0": 153.845,
+"t1": 155.229,
+"text": "Left to right is time.",
+"ph": "l\u02c8\u025bft t\u0259 \u0279\u02c8a\u026at \u026az t\u02c8a\u026am."
+},
+{
+"id": "e1",
+"i": 4,
+"t0": 155.529,
+"t1": 156.864,
+"text": "Front to back is pitch.",
+"ph": "f\u0279\u02c8\u028cnt t\u0259 b\u02c8\u00e6k \u026az p\u02c8\u026at\u0283."
+},
+{
+"id": "e1",
+"i": 5,
+"t0": 157.164,
+"t1": 159.111,
+"text": "The height is how strong each note is.",
+"ph": "\u00f0\u0259 h\u02c8a\u026at \u026az h\u02cca\u028a st\u0279\u02c8\u0254\u014b \u02c8i\u02d0t\u0283 n\u02c8o\u028at \u026az."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 159.911,
+"t1": 161.469,
+"text": "Now let the caf\u00e9 back in.",
+"ph": "n\u02c8a\u028a l\u02c8\u025bt \u00f0\u0259 k\u00e6f\u02c8e\u026a b\u02c8\u00e6k \u02c8\u026an."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 161.769,
+"t1": 164.712,
+"text": "The noise rises like a flood, and fills the valleys.",
+"ph": "\u00f0\u0259 n\u02c8\u0254\u026az \u0279\u02c8a\u026az\u1d7bz l\u02c8a\u026ak \u0250 fl\u02c8\u028cd, \u00e6nd f\u02c8\u026alz \u00f0\u0259 v\u02c8\u00e6l\u026az."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 165.012,
+"t1": 167.434,
+"text": "But many of the highest peaks still stand above it.",
+"ph": "b\u02cc\u028ct m\u02c8\u025bn\u026a\u0259v \u00f0\u0259 h\u02c8a\u026a\u026ast p\u02c8i\u02d0ks st\u02c8\u026al st\u02c8\u00e6nd \u0259b\u02c8\u028cv \u026at."
+},
+{
+"id": "e3",
+"i": 0,
+"t0": 168.134,
+"t1": 169.545,
+"text": "So keep only the peaks.",
+"ph": "s\u02cco\u028a k\u02c8i\u02d0p \u02c8o\u028anli \u00f0\u0259 p\u02c8i\u02d0ks."
+},
+{
+"id": "e3",
+"i": 1,
+"t0": 169.845,
+"t1": 171.394,
+"text": "Throw everything else away.",
+"ph": "\u03b8\u0279\u02c8o\u028a \u02c8\u025bv\u0279\u026a\u03b8\u02cc\u026a\u014b \u02c8\u025bls \u0250w\u02c8e\u026a."
+},
+{
+"id": "e3",
+"i": 2,
+"t0": 171.694,
+"t1": 173.715,
+"text": "What's left looks like a map of stars.",
+"ph": "w\u02cc\u028cts l\u02c8\u025bft l\u02c8\u028aks l\u02c8a\u026ak \u0250 m\u02c8\u00e6p \u028cv st\u02c8\u0251\u02d0\u0279z."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 174.615,
+"t1": 176.517,
+"text": "Next, link the stars in pairs.",
+"ph": "n\u02c8\u025bkst, l\u02c8\u026a\u014bk \u00f0\u0259 st\u02c8\u0251\u02d0\u0279z \u026an p\u02c8\u025b\u0279z."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 176.817,
+"t1": 179.538,
+"text": "This pitch, then that pitch, this far apart in time.",
+"ph": "\u00f0\u026as p\u02c8\u026at\u0283, \u00f0\u02c8\u025bn \u00f0\u00e6t p\u02c8\u026at\u0283, \u00f0\u026as f\u02c8\u0251\u02d0\u0279 \u0250p\u02c8\u0251\u02d0\u0279t \u026an t\u02c8a\u026am."
+},
+{
+"id": "f1",
+"i": 2,
+"t0": 179.838,
+"t1": 181.574,
+"text": "Every pair becomes one number.",
+"ph": "\u02c8\u025bv\u0279i p\u02c8\u025b\u0279 b\u026ak\u02cc\u028cmz w\u02c8\u028cn n\u02c8\u028cmb\u025a."
+},
+{
+"id": "f1",
+"i": 3,
+"t0": 181.874,
+"t1": 186.364,
+"text": "And the app looks up each number in a giant index, made from millions of songs.",
+"ph": "\u00e6nd \u00f0\u026a \u02c8\u00e6p l\u02c8\u028aks \u02cc\u028cp \u02c8i\u02d0t\u0283 n\u02c8\u028cmb\u025a\u0279 \u026an \u0250 d\u0292\u02c8a\u026a\u0259nt \u02c8\u026and\u025bks, m\u02cce\u026ad f\u0279\u028cm m\u02c8\u026ali\u0259nz \u028cv s\u02c8\u0254\u014bz."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 187.064,
+"t1": 190.059,
+"text": "By pure luck, a few numbers match in lots of songs.",
+"ph": "ba\u026a pj\u02c8\u028a\u0279 l\u02c8\u028ck, \u0250 fj\u02c8u\u02d0 n\u02c8\u028cmb\u025az m\u02c8\u00e6t\u0283 \u026an l\u02c8\u0251\u02d0ts \u028cv s\u02c8\u0254\u014bz."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 190.359,
+"t1": 194.786,
+"text": "But slide our stars along the right song, and suddenly, they click into place.",
+"ph": "b\u02cc\u028ct sl\u02c8a\u026ad \u02cca\u028a\u025a st\u02c8\u0251\u02d0\u0279z \u0250l\u02c8\u0254\u014b \u00f0\u0259 \u0279\u02c8a\u026at s\u02c8\u0254\u014b, \u00e6nd s\u02c8\u028cd\u0259nli, \u00f0e\u026a kl\u02c8\u026ak \u02cc\u026ant\u028a pl\u02c8e\u026as."
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 196.186,
+"t1": 197.725,
+"text": "Here's the surprising part.",
+"ph": "h\u02c8\u026a\u0279z \u00f0\u0259 s\u025ap\u0279\u02c8a\u026az\u026a\u014b p\u02c8\u0251\u02d0\u0279t."
+},
+{
+"id": "f3",
+"i": 1,
+"t0": 198.025,
+"t1": 199.764,
+"text": "This method doesn't know the tune.",
+"ph": "\u00f0\u026as m\u02c8\u025b\u03b8\u0259d d\u02c8\u028cz\u0259nt n\u02c8o\u028a \u00f0\u0259 t\u02c8u\u02d0n."
+},
+{
+"id": "f3",
+"i": 2,
+"t0": 200.064,
+"t1": 201.845,
+"text": "It knows this exact recording.",
+"ph": "\u026at n\u02c8o\u028az \u00f0\u026as \u025b\u0261z\u02c8\u00e6kt \u0279\u1d7bk\u02c8\u0254\u02d0\u0279d\u026a\u014b."
+},
+{
+"id": "f3",
+"i": 3,
+"t0": 202.145,
+"t1": 205.74,
+"text": "Sing the song yourself, and the stars land in different places.",
+"ph": "s\u02c8\u026a\u014b \u00f0\u0259 s\u02c8\u0254\u014b j\u0254\u02d0\u0279s\u02c8\u025blf, \u00e6nd \u00f0\u0259 st\u02c8\u0251\u02d0\u0279z l\u02c8\u00e6nd \u026an d\u02c8\u026af\u0279\u0259nt pl\u02c8e\u026as\u1d7bz."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 206.54,
+"t1": 208.118,
+"text": "And it isn't only for sound.",
+"ph": "\u00e6nd \u026a\u027e \u02cc\u026az\u0259nt \u02c8o\u028anli f\u0254\u02d0\u0279 s\u02c8a\u028and."
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 208.418,
+"t1": 210.37,
+"text": "A photo can be built from waves too.",
+"ph": "\u0250 f\u02c8o\u028a\u027eo\u028a k\u00e6n bi\u02d0 b\u02c8\u026alt f\u0279\u028cm w\u02c8e\u026avz t\u02c8u\u02d0."
+},
+{
+"id": "g1",
+"i": 2,
+"t0": 210.67,
+"t1": 212.203,
+"text": "Just a few give you a blur.",
+"ph": "d\u0292\u02c8\u028cst \u0250 fj\u02c8u\u02d0 \u0261\u02c8\u026av ju\u02d0 \u0250 bl\u02c8\u025c\u02d0."
+},
+{
+"id": "g1",
+"i": 3,
+"t0": 212.503,
+"t1": 216.388,
+"text": "Keep the strongest, drop the rest, and the picture barely changes.",
+"ph": "k\u02c8i\u02d0p \u00f0\u0259 st\u0279\u02c8\u0254\u014b\u0261\u026ast, d\u0279\u02c8\u0251\u02d0p \u00f0\u0259 \u0279\u02c8\u025bst, \u00e6nd \u00f0\u0259 p\u02c8\u026akt\u0283\u025a b\u02c8\u025b\u0279li t\u0283\u02c8e\u026and\u0292\u1d7bz."
+},
+{
+"id": "g1",
+"i": 4,
+"t0": 216.688,
+"t1": 220.223,
+"text": "That's the idea behind squeezing a photo small enough to send.",
+"ph": "\u00f0\u00e6ts \u00f0\u026a a\u026ad\u02c8i\u0259 b\u1d7bh\u02cca\u026and skw\u02c8i\u02d0z\u026a\u014b \u0250 f\u02c8o\u028a\u027eo\u028a sm\u02c8\u0254\u02d0l \u026an\u02c8\u028cf t\u0259 s\u02c8\u025bnd."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 221.023,
+"t1": 222.827,
+"text": "And you were born with something like it.",
+"ph": "\u00e6nd ju\u02d0 w\u025c\u02d0 b\u02c8\u0254\u02d0\u0279n w\u026a\u00f0 s\u02c8\u028cm\u03b8\u026a\u014b l\u02c8a\u026ak \u026at."
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 223.127,
+"t1": 228.799,
+"text": "Deep inside your ear is a tiny spiral, and each spot along it shivers most for its own pitch.",
+"ph": "d\u02c8i\u02d0p \u026ans\u02c8a\u026ad j\u028a\u0279 \u02c8\u026a\u0279 \u026az \u0250 t\u02c8a\u026ani sp\u02c8a\u026a\u025a\u0279\u0259l, \u00e6nd \u02c8i\u02d0t\u0283 sp\u02c8\u0251\u02d0t \u0250l\u02c8\u0254\u014b \u026at \u0283\u02c8\u026av\u025az m\u02c8o\u028ast f\u0254\u02d0\u0279 \u026ats \u02c8o\u028an p\u02c8\u026at\u0283."
+},
+{
+"id": "h1",
+"i": 2,
+"t0": 229.099,
+"t1": 230.667,
+"text": "High notes near the entrance.",
+"ph": "h\u02c8a\u026a n\u02c8o\u028ats n\u02cc\u026a\u0279 \u00f0\u026a \u02c8\u025bnt\u0279\u0259ns."
+},
+{
+"id": "h1",
+"i": 3,
+"t0": 230.967,
+"t1": 232.413,
+"text": "Low notes near the center.",
+"ph": "l\u02c8o\u028a n\u02c8o\u028ats n\u02cc\u026a\u0279 \u00f0\u0259 s\u02c8\u025bnt\u025a."
+},
+{
+"id": "h1",
+"i": 4,
+"t0": 232.713,
+"t1": 236.919,
+"text": "So when you hear three notes in a mess, your ear has already pulled them apart.",
+"ph": "s\u02cco\u028a w\u025bn ju\u02d0 h\u02c8\u026a\u0279 \u03b8\u0279\u02c8i\u02d0 n\u02c8o\u028ats \u026an \u0250 m\u02c8\u025bs, j\u028a\u0279 \u02c8\u026a\u0279 h\u0250z \u0254\u02d0l\u0279\u02cc\u025bdi p\u02c8\u028ald \u00f0\u02cc\u025bm \u0250p\u02c8\u0251\u02d0\u0279t."
+},
+{
+"id": "i1",
+"i": 0,
+"t0": 237.719,
+"t1": 239.218,
+"text": "So how does an app name a song?",
+"ph": "s\u02cco\u028a h\u02cca\u028a d\u02c8\u028cz \u0250n \u02c8\u00e6p n\u02c8e\u026am \u0250 s\u02c8\u0254\u014b?"
+},
+{
+"id": "i1",
+"i": 1,
+"t0": 239.518,
+"t1": 241.563,
+"text": "Every sound is a stack of pure notes.",
+"ph": "\u02c8\u025bv\u0279i s\u02c8a\u028and \u026az \u0250 st\u02c8\u00e6k \u028cv pj\u02c8\u028a\u0279 n\u02c8o\u028ats."
+},
+{
+"id": "i1",
+"i": 2,
+"t0": 241.863,
+"t1": 245.104,
+"text": "The Fourier transform tells you which ones, and how strong.",
+"ph": "\u00f0\u0259 f\u02c8\u028a\u0279i\u02ccA t\u0279\u00e6nsf\u02c8\u0254\u02d0\u0279m t\u02c8\u025blz ju\u02d0 w\u02c8\u026at\u0283 w\u02cc\u028cnz, \u00e6nd h\u02cca\u028a st\u0279\u02c8\u0254\u014b."
+},
+{
+"id": "i1",
+"i": 3,
+"t0": 245.404,
+"t1": 249.119,
+"text": "The app keeps the strongest, and finds the one recording that fits.",
+"ph": "\u00f0\u026a \u02c8\u00e6p k\u02c8i\u02d0ps \u00f0\u0259 st\u0279\u02c8\u0254\u014b\u0261\u026ast, \u00e6nd f\u02c8a\u026andz \u00f0\u0259 w\u02c8\u028cn \u0279\u1d7bk\u02c8\u0254\u02d0\u0279d\u026a\u014b \u00f0\u00e6t f\u02c8\u026ats."
+}
+]
+}

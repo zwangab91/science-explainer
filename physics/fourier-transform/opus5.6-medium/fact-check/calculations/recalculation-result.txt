@@ -1,0 +1,45 @@
+== 1. winding: how far the balance point moves
+notes [440.   554.37 659.26] shares % [41.7 25.  33.3]
+one note, 317 turns/s: 0.0081
+one note, 370 turns/s: 0.0038
+one note, 440 turns/s: 0.1376
+one note, 880 turns/s: 0.0049
+three notes, peaks: [(439.5, 1.0), (554.0, 0.602), (659.5, 0.799)] largest ripple elsewhere 0.155
+== 2. song matcher (own code, same settings as the film)
+cafe gain 1.9706 for equal loudness; 240 peaks, 1817 pairs; right song 69 in line at 14.304 s, best other 13, songs with a match 993 (others 992)
+pairs in the index: 7397312 songs: 1001
+of the 60 strongest song peaks still there with the cafe: 36 of all 212 : 82
+another 8 s (song 2.0 s, cafe 2.0 s): right 24, best other 14
+another 8 s (song 9.3 s, cafe 3.0 s): right 42, best other 10
+another 8 s (song 20.0 s, cafe 12.0 s): right 80, best other 24
+cafe 6 dB louder: right 32, best other 12
+cafe 9 dB louder: right 13, best other 9
+cafe 12 dB louder: right 4, best other 5
+the pair shown, 22,049,041: [(656.25, 882.81, 0.54)] (84<<18|113<<8|17 = 22049041 )
+== 3. ring: four waves plus the average against the full curve
+t=4.0: largest gap 6.7% of the peak
+t=6.0: largest gap 4.5% of the peak
+t=8.0: largest gap 3.0% of the peak
+== 4. treble clef: how close 400 circles come
+mean miss 0.01% of the height, largest 0.2%
+== 5. photo
+size (1920, 1080)
+9 waves: PSNR 14.6 dB, mean change 37.81 of 255
+60 waves: PSNR 19.1 dB, mean change 21.56 of 255
+400 waves: PSNR 25.1 dB, mean change 9.82 of 255
+3,000 waves: PSNR 30.9 dB, mean change 4.40 of 255
+1 in 100 waves: PSNR 39.4 dB, mean change 2.01 of 255
+1 in 25 waves: PSNR 41.5 dB, mean change 1.68 of 255
+strongest brightness waves (down, across): [(2, 0), (2, 4), (0, 5), (1, 1), (0, 3), (1, 7)]
+== 6. ear (Greenwood 1990: F = 165.4 (10^(2.1x) - 0.88))
+20 Hz: 0.0% of the way from the center end, 0.0 mm of 35
+90 Hz: 7.3% of the way from the center end, 2.6 mm of 35
+250 Hz: 18.0% of the way from the center end, 6.3 mm of 35
+440 Hz: 26.1% of the way from the center end, 9.2 mm of 35
+554.37 Hz: 29.8% of the way from the center end, 10.4 mm of 35
+659.26 Hz: 32.7% of the way from the center end, 11.5 mm of 35
+6000 Hz: 74.8% of the way from the center end, 26.2 mm of 35
+12000 Hz: 88.9% of the way from the center end, 31.1 mm of 35
+20000 Hz: 99.3% of the way from the center end, 34.8 mm of 35
+gap 440 to 554 Hz: 114 Hz, ear filter there 78 Hz wide, 1.3 mm apart
+gap 554 to 659 Hz: 105 Hz, ear filter there 90 Hz wide, 1.0 mm apart
