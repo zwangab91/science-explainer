@@ -1,0 +1,757 @@
+{
+"dur": 286.978125,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 1.6,
+"t1": 2.92,
+"text": "Light makes things warm.",
+"ph": "l\u02c8a\u026at m\u02cce\u026aks \u03b8\u02c8\u026a\u014bz w\u02c8\u0254\u02d0\u0279m."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 3.22,
+"t1": 4.635,
+"text": "Sunlight warms your face.",
+"ph": "s\u02c8\u028cnla\u026at w\u02c8\u0254\u02d0\u0279mz j\u028a\u0279 f\u02c8e\u026as."
+},
+{
+"id": "a1",
+"i": 2,
+"t0": 4.935,
+"t1": 6.344,
+"text": "Focus it, and it burns.",
+"ph": "f\u02c8o\u028ak\u0259s \u026at, \u00e6nd \u026at b\u02c8\u025c\u02d0nz."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 7.144,
+"t1": 8.696,
+"text": "So here is something strange.",
+"ph": "s\u02cco\u028a h\u02c8\u026a\u0279 \u026az s\u02c8\u028cm\u03b8\u026a\u014b st\u0279\u02c8e\u026and\u0292."
+},
+{
+"id": "a2",
+"i": 1,
+"t0": 8.996,
+"t1": 14.387,
+"text": "This glowing dot is a cloud of atoms, more than ten thousand times colder than outer space.",
+"ph": "\u00f0\u026as \u0261l\u02c8o\u028a\u026a\u014b d\u02c8\u0251\u02d0t \u026az \u0250 kl\u02c8a\u028ad \u028cv \u02c8\u00e6\u027e\u0259mz, m\u02c8\u0254\u02d0\u0279 \u00f0\u0250n t\u02c8\u025bn \u03b8\u02c8a\u028az\u0259nd t\u02c8a\u026amz k\u02c8o\u028ald\u025a \u00f0\u0250n \u02c8a\u028a\u027e\u025a sp\u02c8e\u026as."
+},
+{
+"id": "a2",
+"i": 2,
+"t0": 14.687,
+"t1": 16.75,
+"text": "And what is making it cold is the light.",
+"ph": "\u00e6nd w\u028ct \u026az m\u02cce\u026ak\u026a\u014b \u026at k\u02c8o\u028ald \u026az \u00f0\u0259 l\u02c8a\u026at."
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 17.45,
+"t1": 19.188,
+"text": "How can light make something cold?",
+"ph": "h\u02cca\u028a k\u00e6n l\u02c8a\u026at m\u02cce\u026ak s\u02c8\u028cm\u03b8\u026a\u014b k\u02c8o\u028ald?"
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 23.788,
+"t1": 25.29,
+"text": "Start with what cold means.",
+"ph": "st\u02c8\u0251\u02d0\u0279t w\u026a\u00f0 w\u028ct k\u02c8o\u028ald m\u02c8i\u02d0nz."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 25.59,
+"t1": 28.065,
+"text": "In a gas, heat is just atoms flying around.",
+"ph": "\u026an \u0250 \u0261\u02c8\u00e6s, h\u02c8i\u02d0t \u026az d\u0292\u02c8\u028cst \u02c8\u00e6\u027e\u0259mz fl\u02c8a\u026a\u026a\u014b \u025a\u0279\u02c8a\u028and."
+},
+{
+"id": "b1",
+"i": 2,
+"t0": 28.365,
+"t1": 30.918,
+"text": "These are sodium atoms, at room temperature.",
+"ph": "\u00f0i\u02d0z \u0251\u02d0\u0279 s\u02c8o\u028adi\u0259m \u02c8\u00e6\u027e\u0259mz, \u00e6t \u0279\u02c8u\u02d0m t\u02c8\u025bmp\u0279\u026at\u0283\u025a."
+},
+{
+"id": "b1",
+"i": 3,
+"t0": 31.218,
+"t1": 34.825,
+"text": "A typical one is moving twice as fast as a jet airliner.",
+"ph": "\u0250 t\u02c8\u026ap\u026ak\u0259l w\u02c8\u028cn \u026az m\u02c8u\u02d0v\u026a\u014b tw\u02c8a\u026as \u00e6z f\u02c8\u00e6st \u00e6z \u0250 d\u0292\u02c8\u025bt \u02c8\u025b\u0279la\u026an\u025a."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 35.525,
+"t1": 37.842,
+"text": "Slow them all down, and the gas is cold.",
+"ph": "sl\u02c8o\u028a \u00f0\u02cc\u025bm \u02c8\u0254\u02d0l d\u02c8a\u028an, \u00e6nd \u00f0\u0259 \u0261\u02c8\u00e6s \u026az k\u02c8o\u028ald."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 38.142,
+"t1": 39.975,
+"text": "So, how do you slow down an atom?",
+"ph": "s\u02c8o\u028a, h\u02cca\u028a d\u02c8u\u02d0 ju\u02d0 sl\u02c8o\u028a d\u02cca\u028an \u0250n \u02c8\u00e6\u027e\u0259m?"
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 40.775,
+"t1": 42.163,
+"text": "You throw something at it.",
+"ph": "ju\u02d0 \u03b8\u0279\u02c8o\u028a s\u02c8\u028cm\u03b8\u026a\u014b \u02c8\u00e6\u027e\u026at."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 42.463,
+"t1": 45.395,
+"text": "Imagine stopping a bowling ball with ping-pong balls.",
+"ph": "\u026am\u02c8\u00e6d\u0292\u026an st\u02c8\u0251\u02d0p\u026a\u014b \u0250 b\u02c8o\u028al\u026a\u014b b\u02c8\u0254\u02d0l w\u026a\u00f0 p\u02c8\u026a\u014bp\u02c8\u0251\u02d0\u014b b\u02c8\u0254\u02d0lz."
+},
+{
+"id": "c1",
+"i": 2,
+"t0": 45.695,
+"t1": 46.943,
+"text": "One does almost nothing.",
+"ph": "w\u02c8\u028cn d\u02c8\u028cz \u02c8\u0254\u02d0lmo\u028ast n\u02c8\u028c\u03b8\u026a\u014b."
+},
+{
+"id": "c1",
+"i": 3,
+"t0": 47.243,
+"t1": 49.177,
+"text": "But keep them coming, and they add up.",
+"ph": "b\u02cc\u028ct k\u02c8i\u02d0p \u00f0\u02cc\u025bm k\u02c8\u028cm\u026a\u014b, \u00e6nd \u00f0e\u026a \u02c8\u00e6d \u02c8\u028cp."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 50.477,
+"t1": 51.634,
+"text": "Light pushes too.",
+"ph": "l\u02c8a\u026at p\u02c8\u028a\u0283\u1d7bz t\u02c8u\u02d0."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 51.934,
+"t1": 54.318,
+"text": "It comes in tiny packets, called photons.",
+"ph": "\u026at k\u02c8\u028cmz \u026an t\u02c8a\u026ani p\u02c8\u00e6k\u026ats, k\u02c8\u0254\u02d0ld f\u02c8o\u028at\u0251\u02d0nz."
+},
+{
+"id": "c2",
+"i": 2,
+"t0": 54.618,
+"t1": 59.413,
+"text": "And when an atom swallows one head-on, it slows down by three centimeters a second.",
+"ph": "\u00e6nd w\u025bn \u0250n \u02c8\u00e6\u027e\u0259m sw\u02c8\u0254lo\u028az w\u02c8\u028cn h\u02c8\u025bd\u02c8\u0254n, \u026at sl\u02c8o\u028az d\u02cca\u028an ba\u026a \u03b8\u0279\u02c8i\u02d0 s\u02c8\u025bnt\u026am\u02cci\u02d0\u027e\u025az \u0250 s\u02c8\u025bk\u0259nd."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 60.113,
+"t1": 62.684,
+"text": "This atom is doing a thousand meters a second.",
+"ph": "\u00f0\u026as \u02c8\u00e6\u027e\u0259m \u026az d\u02ccu\u02d0\u026a\u014b \u0250 \u03b8\u02c8a\u028az\u0259nd m\u02c8i\u02d0\u027e\u025az \u0250 s\u02c8\u025bk\u0259nd."
+},
+{
+"id": "c3",
+"i": 1,
+"t0": 62.984,
+"t1": 64.615,
+"text": "So that is a very small nudge.",
+"ph": "s\u02cco\u028a \u00f0\u00e6t \u026az \u0250 v\u02c8\u025b\u0279i sm\u02c8\u0254\u02d0l n\u02c8\u028cd\u0292."
+},
+{
+"id": "c3",
+"i": 2,
+"t0": 64.915,
+"t1": 68.412,
+"text": "Then the atom spits the photon back out, in a random direction.",
+"ph": "\u00f0\u02c8\u025bn \u00f0\u026a \u02c8\u00e6\u027e\u0259m sp\u02c8\u026ats \u00f0\u0259 f\u02c8o\u028at\u0251\u02d0n b\u02c8\u00e6k \u02c8a\u028at, \u026an \u0250 \u0279\u02c8\u00e6nd\u0259m d\u1d7b\u0279\u02c8\u025bk\u0283\u0259n."
+},
+{
+"id": "c3",
+"i": 3,
+"t0": 68.712,
+"t1": 70.596,
+"text": "Those random kicks mostly cancel.",
+"ph": "\u00f0o\u028az \u0279\u02c8\u00e6nd\u0259m k\u02c8\u026aks m\u02c8o\u028astli k\u02c8\u00e6ns\u0259l."
+},
+{
+"id": "c3",
+"i": 4,
+"t0": 70.896,
+"t1": 72.198,
+"text": "The head-on hits add up.",
+"ph": "\u00f0\u0259 h\u02c8\u025bd\u02cc\u0254n h\u02c8\u026ats \u02c8\u00e6d \u02c8\u028cp."
+},
+{
+"id": "c4",
+"i": 0,
+"t0": 72.798,
+"t1": 73.893,
+"text": "And they come fast.",
+"ph": "\u00e6nd \u00f0e\u026a k\u02c8\u028cm f\u02c8\u00e6st."
+},
+{
+"id": "c4",
+"i": 1,
+"t0": 74.193,
+"t1": 78.921,
+"text": "About thirty-four thousand hits, in a thousandth of a second, and the atom has stopped.",
+"ph": "\u0250b\u02cca\u028at \u03b8\u02c8\u025c\u02d0\u027eif\u02c8\u0254\u02d0\u0279 \u03b8\u02c8a\u028az\u0259nd h\u02c8\u026ats, \u026an \u0250 \u03b8\u02c8a\u028az\u0259nd\u03b8 \u0259v\u0259 s\u02c8\u025bk\u0259nd, \u00e6nd \u00f0\u026a \u02c8\u00e6\u027e\u0259m h\u0250z st\u02c8\u0251\u02d0pt."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 80.321,
+"t1": 81.496,
+"text": "But there is a problem.",
+"ph": "b\u02cc\u028ct \u00f0\u025b\u0279 \u026az \u0250 p\u0279\u02c8\u0251\u02d0bl\u0259m."
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 81.796,
+"t1": 83.877,
+"text": "Light from behind speeds an atom up.",
+"ph": "l\u02c8a\u026at f\u0279\u028cm b\u1d7bh\u02cca\u026and sp\u02c8i\u02d0dz \u0250n \u02c8\u00e6\u027e\u0259m \u02c8\u028cp."
+},
+{
+"id": "d1",
+"i": 2,
+"t0": 84.177,
+"t1": 87.083,
+"text": "And if you shine it from both sides, the pushes cancel.",
+"ph": "\u00e6nd \u026af ju\u02d0 \u0283\u02c8a\u026an \u026at f\u0279\u028cm b\u02c8o\u028a\u03b8 s\u02c8a\u026adz, \u00f0\u0259 p\u02c8\u028a\u0283\u1d7bz k\u02c8\u00e6ns\u0259l."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 87.683,
+"t1": 89.098,
+"text": "What you want is a headwind.",
+"ph": "w\u02cc\u028ct ju\u02d0 w\u02c8\u0254nt \u026az \u0250 h\u02c8\u025bdw\u026and."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 89.398,
+"t1": 92.723,
+"text": "Something that only pushes against you, whichever way you go.",
+"ph": "s\u02c8\u028cm\u03b8\u026a\u014b \u00f0\u00e6t \u02c8o\u028anli p\u02c8\u028a\u0283\u1d7bz \u0250\u0261\u02c8\u025bnst ju\u02d0, w\u026at\u0283\u02c8\u025bv\u025a w\u02c8e\u026a ju\u02d0 \u0261\u02c8o\u028a."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 93.723,
+"t1": 95.077,
+"text": "And there is a trick for that.",
+"ph": "\u00e6nd \u00f0\u025b\u0279 \u026az \u0250 t\u0279\u02c8\u026ak f\u0254\u02d0\u0279 \u00f0\u02c8\u00e6t."
+},
+{
+"id": "d3",
+"i": 1,
+"t0": 95.377,
+"t1": 96.677,
+"text": "Watch these two boats.",
+"ph": "w\u02c8\u0251\u02d0t\u0283 \u00f0i\u02d0z t\u02c8u\u02d0 b\u02c8o\u028ats."
+},
+{
+"id": "d3",
+"i": 2,
+"t0": 96.977,
+"t1": 100.069,
+"text": "This one is heading into the waves, so they hit it more often.",
+"ph": "\u00f0\u02c8\u026asw\u02cc\u028cn \u026az h\u02c8\u025bd\u026a\u014b \u02cc\u026ant\u028a \u00f0\u0259 w\u02c8e\u026avz, s\u02cco\u028a \u00f0e\u026a h\u02c8\u026at \u026at m\u02c8\u0254\u02d0\u0279 \u02c8\u0254f\u0259n."
+},
+{
+"id": "d3",
+"i": 3,
+"t0": 100.369,
+"t1": 103.428,
+"text": "This one is running with the waves, so they hit it less often.",
+"ph": "\u00f0\u02c8\u026asw\u02cc\u028cn \u026az \u0279\u02c8\u028cn\u026a\u014b w\u026a\u00f0\u00f0\u0259 w\u02c8e\u026avz, s\u02cco\u028a \u00f0e\u026a h\u02c8\u026at \u026at l\u02c8\u025bs \u02c8\u0254f\u0259n."
+},
+{
+"id": "d4",
+"i": 0,
+"t0": 104.828,
+"t1": 106.034,
+"text": "Light is a wave too.",
+"ph": "l\u02c8a\u026at \u026az \u0250 w\u02c8e\u026av t\u02c8u\u02d0."
+},
+{
+"id": "d4",
+"i": 1,
+"t0": 106.334,
+"t1": 109.0,
+"text": "Fly toward it, and its waves hit you more often.",
+"ph": "fl\u02c8a\u026a t\u0259w\u02c8\u0254\u02d0\u0279d \u026at, \u00e6nd \u026ats w\u02c8e\u026avz h\u02c8\u026at ju\u02d0 m\u02c8\u0254\u02d0\u0279 \u02c8\u0254f\u0259n."
+},
+{
+"id": "d4",
+"i": 2,
+"t0": 109.3,
+"t1": 112.383,
+"text": "To you, its color shifts, very slightly, toward blue.",
+"ph": "t\u0259 ju\u02d0, \u026ats k\u02c8\u028cl\u025a \u0283\u02c8\u026afts, v\u02c8\u025b\u0279i sl\u02c8a\u026atli, t\u0259w\u02c8\u0254\u02d0\u0279d bl\u02c8u\u02d0."
+},
+{
+"id": "d4",
+"i": 3,
+"t0": 112.683,
+"t1": 115.047,
+"text": "Fly away from it, and it shifts toward red.",
+"ph": "fl\u02c8a\u026a \u0250w\u02c8e\u026a f\u0279\u028cm \u026at, \u00e6nd \u026at \u0283\u02c8\u026afts t\u0259w\u02c8\u0254\u02d0\u0279d \u0279\u02c8\u025bd."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 115.947,
+"t1": 117.694,
+"text": "And atoms are fussy about color.",
+"ph": "\u00e6nd \u02c8\u00e6\u027e\u0259mz \u0251\u02d0\u0279 f\u02c8\u028csi \u0250b\u02cca\u028at k\u02c8\u028cl\u025a."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 117.994,
+"t1": 122.867,
+"text": "Miss the right one by just one part in ten million, and the light goes almost straight past.",
+"ph": "m\u02c8\u026as \u00f0\u0259 \u0279\u02c8a\u026at w\u02c8\u028cn ba\u026a d\u0292\u02c8\u028cst w\u02c8\u028cn p\u02c8\u0251\u02d0\u0279t \u026an t\u02c8\u025bn m\u02c8\u026ali\u0259n, \u00e6nd \u00f0\u0259 l\u02c8a\u026at \u0261o\u028az \u02c8\u0254\u02d0lmo\u028ast st\u0279\u02c8e\u026at p\u02c8\u00e6st."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 123.567,
+"t1": 124.793,
+"text": "So here is the trick.",
+"ph": "s\u02cco\u028a h\u02c8\u026a\u0279 \u026az \u00f0\u0259 t\u0279\u02c8\u026ak."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 125.093,
+"t1": 126.994,
+"text": "Set the lasers slightly too red.",
+"ph": "s\u02c8\u025bt \u00f0\u0259 l\u02c8e\u026az\u025az sl\u02c8a\u026atli t\u02c8u\u02d0 \u0279\u02c8\u025bd."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 127.294,
+"t1": 129.549,
+"text": "Now the light coming at the atom looks bluer.",
+"ph": "n\u02c8a\u028a \u00f0\u0259 l\u02c8a\u026at k\u02c8\u028cm\u026a\u014b \u00e6t \u00f0\u026a \u02c8\u00e6\u027e\u0259m l\u02c8\u028aks bl\u02c8u\u02d0\u025a."
+},
+{
+"id": "e2",
+"i": 3,
+"t0": 129.849,
+"t1": 131.18,
+"text": "That brings it into tune.",
+"ph": "\u00f0\u00e6t b\u0279\u02c8\u026a\u014bz \u026a\u027e \u02cc\u026ant\u028a t\u02c8u\u02d0n."
+},
+{
+"id": "e2",
+"i": 4,
+"t0": 131.48,
+"t1": 133.194,
+"text": "Hit, after hit, after hit.",
+"ph": "h\u02c8\u026at, \u02c8\u00e6ft\u025a h\u02c8\u026at, \u02c8\u00e6ft\u025a h\u02c8\u026at."
+},
+{
+"id": "e2",
+"i": 5,
+"t0": 133.494,
+"t1": 136.488,
+"text": "The light from behind looks even redder, and slips by.",
+"ph": "\u00f0\u0259 l\u02c8a\u026at f\u0279\u028cm b\u1d7bh\u02cca\u026and l\u02c8\u028aks \u02c8i\u02d0v\u0259n \u0279\u02c8\u025bd\u025a, \u00e6nd sl\u02c8\u026aps b\u02c8a\u026a."
+},
+{
+"id": "e3",
+"i": 0,
+"t0": 138.488,
+"t1": 141.978,
+"text": "Turn the atom around, and now it is the other laser that hits.",
+"ph": "t\u02c8\u025c\u02d0n \u00f0\u026a \u02c8\u00e6\u027e\u0259m \u025a\u0279\u02c8a\u028and, \u00e6nd n\u02c8a\u028a \u026a\u027e \u026az \u00f0\u026a \u02c8\u028c\u00f0\u025a l\u02c8e\u026az\u025a \u00f0\u00e6t h\u02c8\u026ats."
+},
+{
+"id": "e3",
+"i": 1,
+"t0": 142.278,
+"t1": 145.029,
+"text": "Whichever way it goes, it flies into a headwind.",
+"ph": "w\u026at\u0283\u02c8\u025bv\u025a w\u02c8e\u026a \u026at \u0261\u02c8o\u028az, \u026at fl\u02c8a\u026az \u02cc\u026ant\u028a \u0250 h\u02c8\u025bdw\u026and."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 146.629,
+"t1": 148.087,
+"text": "Now do it from six sides.",
+"ph": "n\u02c8a\u028a d\u02c8u\u02d0 \u026at f\u0279\u028cm s\u02c8\u026aks s\u02c8a\u026adz."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 148.387,
+"t1": 151.638,
+"text": "This is a simulation of four hundred atoms, hit by hit.",
+"ph": "\u00f0\u026as \u026az \u0250 s\u02cc\u026amj\u028al\u02c8e\u026a\u0283\u0259n \u028cv f\u02c8\u0254\u02d0\u0279 h\u02c8\u028cnd\u0279\u026ad \u02c8\u00e6\u027e\u0259mz, h\u02c8\u026at ba\u026a h\u02c8\u026at."
+},
+{
+"id": "f1",
+"i": 2,
+"t0": 151.938,
+"t1": 153.223,
+"text": "Nobody is steering them.",
+"ph": "n\u02c8o\u028ab\u0251\u02d0di \u026az st\u02c8\u026a\u0279\u026a\u014b \u00f0\u02cc\u025bm."
+},
+{
+"id": "f1",
+"i": 3,
+"t0": 153.523,
+"t1": 155.388,
+"text": "The light does it all by itself.",
+"ph": "\u00f0\u0259 l\u02c8a\u026at d\u02c8\u028cz \u026a\u027e \u02c8\u0254\u02d0l ba\u026a \u026ats\u02c8\u025blf."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 156.588,
+"t1": 160.024,
+"text": "In a fraction of a thousandth of a second, they slow to a crawl.",
+"ph": "\u026an \u0250 f\u0279\u02c8\u00e6k\u0283\u0259n \u0259v\u0259 \u03b8\u02c8a\u028az\u0259nd\u03b8 \u0259v\u0259 s\u02c8\u025bk\u0259nd, \u00f0e\u026a sl\u02c8o\u028a t\u028a \u0250 k\u0279\u02c8\u0254\u02d0l."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 160.324,
+"t1": 162.248,
+"text": "It is as if they were swimming in honey.",
+"ph": "\u026a\u027e \u026az \u00e6z \u026af \u00f0e\u026a w\u025c\u02d0 sw\u02c8\u026am\u026a\u014b \u026an h\u02c8\u028cni."
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 162.548,
+"t1": 164.682,
+"text": "Physicists call it optical molasses.",
+"ph": "f\u02c8\u026az\u026as\u02cc\u026asts k\u02c8\u0254\u02d0l \u026a\u027e \u02c8\u0251\u02d0pt\u026ak\u0259l m\u0259l\u02c8\u00e6s\u1d7bz."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 166.282,
+"t1": 167.478,
+"text": "But where did the heat go?",
+"ph": "b\u02cc\u028ct w\u02cc\u025b\u0279 d\u02c8\u026ad \u00f0\u0259 h\u02c8i\u02d0t \u0261\u02c8o\u028a?"
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 167.778,
+"t1": 168.975,
+"text": "It left with the light.",
+"ph": "\u026at l\u02c8\u025bft w\u026a\u00f0\u00f0\u0259 l\u02c8a\u026at."
+},
+{
+"id": "g1",
+"i": 2,
+"t0": 169.275,
+"t1": 172.608,
+"text": "On average, each photon leaves a little bluer than it came.",
+"ph": "\u02cc\u0254n \u02c8\u00e6v\u0279\u026ad\u0292, \u02c8i\u02d0t\u0283 f\u02c8o\u028at\u0251\u02d0n l\u02c8i\u02d0vz \u0250 l\u02c8\u026a\u027e\u0259l bl\u02c8u\u02d0\u025a \u00f0\u0250n \u026at k\u02c8e\u026am."
+},
+{
+"id": "g1",
+"i": 3,
+"t0": 172.908,
+"t1": 174.807,
+"text": "And bluer light carries more energy.",
+"ph": "\u00e6nd bl\u02c8u\u02d0\u025a l\u02c8a\u026at k\u02c8\u00e6\u0279iz m\u02c8\u0254\u02d0\u0279 \u02c8\u025bn\u025ad\u0292i."
+},
+{
+"id": "g1",
+"i": 4,
+"t0": 175.107,
+"t1": 178.901,
+"text": "So the light takes away more than it brought, and the atom pays the difference.",
+"ph": "s\u02cco\u028a \u00f0\u0259 l\u02c8a\u026at t\u02c8e\u026aks \u0250w\u02c8e\u026a m\u02c8\u0254\u02d0\u0279 \u00f0\u0250n \u026at b\u0279\u02c8\u0254\u02d0t, \u00e6nd \u00f0\u026a \u02c8\u00e6\u027e\u0259m p\u02c8e\u026az \u00f0\u0259 d\u02c8\u026af\u0279\u0259ns."
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 179.901,
+"t1": 181.594,
+"text": "That is why this won't chill your drink.",
+"ph": "\u00f0\u00e6t \u026az w\u02cca\u026a \u00f0\u026as wo\u028ant t\u0283\u02c8\u026al j\u028a\u0279 d\u0279\u02c8\u026a\u014bk."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 181.894,
+"t1": 184.713,
+"text": "A drink swallows light and keeps the energy, as heat.",
+"ph": "\u0250 d\u0279\u02c8\u026a\u014bk sw\u02c8\u0254lo\u028az l\u02c8a\u026at \u00e6nd k\u02c8i\u02d0ps \u00f0\u026a \u02c8\u025bn\u025ad\u0292i, \u00e6z h\u02c8i\u02d0t."
+},
+{
+"id": "g2",
+"i": 2,
+"t0": 185.013,
+"t1": 187.0,
+"text": "These atoms give every photon back.",
+"ph": "\u00f0i\u02d0z \u02c8\u00e6\u027e\u0259mz \u0261\u02c8\u026av \u02c8\u025bv\u0279i f\u02c8o\u028at\u0251\u02d0n b\u02c8\u00e6k."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 187.9,
+"t1": 189.379,
+"text": "So how cold can it get?",
+"ph": "s\u02cco\u028a h\u02cca\u028a k\u02c8o\u028ald k\u00e6n \u026at \u0261\u02c8\u025bt?"
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 189.679,
+"t1": 193.123,
+"text": "Not quite to zero, because those random kicks never stop.",
+"ph": "n\u02cc\u0251\u02d0t kw\u02c8a\u026at t\u0259 z\u02c8i\u0259\u0279o\u028a, b\u026ak\u02c8\u028cz \u00f0o\u028az \u0279\u02c8\u00e6nd\u0259m k\u02c8\u026aks n\u02c8\u025bv\u025a st\u02c8\u0251\u02d0p."
+},
+{
+"id": "h1",
+"i": 2,
+"t0": 193.423,
+"t1": 195.303,
+"text": "For sodium, theory set a limit.",
+"ph": "f\u0254\u02d0\u0279 s\u02c8o\u028adi\u0259m, \u03b8\u02c8i\u0259\u0279i s\u02c8\u025bt \u0250 l\u02c8\u026am\u026at."
+},
+{
+"id": "h1",
+"i": 3,
+"t0": 195.603,
+"t1": 198.116,
+"text": "Two hundred and forty millionths of a degree.",
+"ph": "t\u02c8u\u02d0 h\u02c8\u028cnd\u0279\u026ad \u00e6nd f\u02c8\u0254\u02d0\u0279\u027ei m\u02c8\u026ali\u0259n\u03b8s \u0259v\u0259 d\u1d7b\u0261\u0279\u02c8i\u02d0."
+},
+{
+"id": "h1",
+"i": 4,
+"t0": 198.416,
+"t1": 202.673,
+"text": "In nineteen eighty-five, Steven Chu's team at Bell Labs measured just that.",
+"ph": "\u026an n\u02c8a\u026anti\u02d0n \u02c8e\u026a\u027eif\u02c8a\u026av, st\u02c8i\u02d0v\u0259n t\u0283\u02c8u\u02d0z t\u02c8i\u02d0m \u00e6t b\u02c8\u025bl l\u02c8\u00e6bz m\u02c8\u025b\u0292\u025ad d\u0292\u02c8\u028cst \u00f0\u02c8\u00e6t."
+},
+{
+"id": "h2",
+"i": 0,
+"t0": 203.573,
+"t1": 206.993,
+"text": "A few years later, Bill Phillips and his team took a closer look.",
+"ph": "\u0250 fj\u02c8u\u02d0 j\u02c8\u026a\u0279z l\u02c8e\u026a\u027e\u025a, b\u02c8\u026al f\u02c8\u026al\u026aps \u00e6nd h\u026az t\u02c8i\u02d0m t\u02c8\u028ak \u0250 kl\u02c8o\u028as\u025a l\u02c8\u028ak."
+},
+{
+"id": "h2",
+"i": 1,
+"t0": 207.293,
+"t1": 212.193,
+"text": "They switched the light off, and waited for atoms to fly up through a thin laser beam above.",
+"ph": "\u00f0e\u026a sw\u02c8\u026at\u0283t \u00f0\u0259 l\u02c8a\u026at \u02c8\u0254f, \u00e6nd w\u02c8e\u026a\u027e\u1d7bd f\u0254\u02d0\u0279 \u02c8\u00e6\u027e\u0259mz t\u0259 fl\u02c8a\u026a \u02cc\u028cp \u03b8\u0279u\u02d0 \u0250 \u03b8\u02c8\u026an l\u02c8e\u026az\u025a b\u02c8i\u02d0m \u0259b\u02c8\u028cv."
+},
+{
+"id": "h2",
+"i": 2,
+"t0": 212.493,
+"t1": 213.949,
+"text": "For days, they saw nothing.",
+"ph": "f\u0254\u02d0\u0279 d\u02c8e\u026az, \u00f0e\u026a s\u02c8\u0254\u02d0 n\u02c8\u028c\u03b8\u026a\u014b."
+},
+{
+"id": "h3",
+"i": 0,
+"t0": 215.149,
+"t1": 217.402,
+"text": "The atoms were too cold to climb that high.",
+"ph": "\u00f0\u026a \u02c8\u00e6\u027e\u0259mz w\u025c\u02d0 t\u02c8u\u02d0 k\u02c8o\u028ald t\u0259 kl\u02c8a\u026am \u00f0\u00e6t h\u02c8a\u026a."
+},
+{
+"id": "h3",
+"i": 1,
+"t0": 217.702,
+"t1": 219.283,
+"text": "So they moved the beam underneath.",
+"ph": "s\u02cco\u028a \u00f0e\u026a m\u02c8u\u02d0vd \u00f0\u0259 b\u02c8i\u02d0m \u02cc\u028cnd\u025an\u02c8i\u02d0\u03b8."
+},
+{
+"id": "h3",
+"i": 2,
+"t0": 219.583,
+"t1": 221.327,
+"text": "And there they were, falling through it.",
+"ph": "\u00e6nd \u00f0\u02c8\u025b\u0279 \u00f0e\u026a w\u025c\u02d0, f\u02c8\u0254\u02d0l\u026a\u014b \u03b8\u0279\u02c8u\u02d0 \u026at."
+},
+{
+"id": "h4",
+"i": 0,
+"t0": 222.927,
+"t1": 224.556,
+"text": "Forty millionths of a degree.",
+"ph": "f\u02c8\u0254\u02d0\u0279\u027ei m\u02c8\u026ali\u0259n\u03b8s \u0259v\u0259 d\u1d7b\u0261\u0279\u02c8i\u02d0."
+},
+{
+"id": "h4",
+"i": 1,
+"t0": 224.856,
+"t1": 227.071,
+"text": "Six times colder than the theory allowed.",
+"ph": "s\u02c8\u026aks t\u02c8a\u026amz k\u02c8o\u028ald\u025a \u00f0\u0250n \u00f0\u0259 \u03b8\u02c8i\u0259\u0279i \u0250l\u02c8a\u028ad."
+},
+{
+"id": "h5",
+"i": 0,
+"t0": 228.271,
+"t1": 230.674,
+"text": "The light was doing more than anyone had planned.",
+"ph": "\u00f0\u0259 l\u02c8a\u026at w\u028cz d\u02ccu\u02d0\u026a\u014b m\u02c8\u0254\u02d0\u0279 \u00f0\u0250n \u02c8\u025bn\u026aw\u02cc\u028cn h\u00e6d pl\u02c8\u00e6nd."
+},
+{
+"id": "h5",
+"i": 1,
+"t0": 230.974,
+"t1": 234.068,
+"text": "Where the beams cross, they make a landscape of tiny hills.",
+"ph": "w\u02cc\u025b\u0279 \u00f0\u0259 b\u02c8i\u02d0mz k\u0279\u02c8\u0254s, \u00f0e\u026a m\u02cce\u026ak \u0250 l\u02c8\u00e6ndske\u026ap \u028cv t\u02c8a\u026ani h\u02c8\u026alz."
+},
+{
+"id": "h5",
+"i": 2,
+"t0": 234.368,
+"t1": 236.504,
+"text": "An atom climbs, and loses speed.",
+"ph": "\u0250n \u02c8\u00e6\u027e\u0259m kl\u02c8a\u026amz, \u00e6nd l\u02c8u\u02d0z\u1d7bz sp\u02c8i\u02d0d."
+},
+{
+"id": "h5",
+"i": 3,
+"t0": 236.804,
+"t1": 239.312,
+"text": "Near the top, the light drops it into a valley.",
+"ph": "n\u02cc\u026a\u0279 \u00f0\u0259 t\u02c8\u0251\u02d0p, \u00f0\u0259 l\u02c8a\u026at d\u0279\u02c8\u0251\u02d0ps \u026a\u027e \u02cc\u026ant\u028a \u0250 v\u02c8\u00e6li."
+},
+{
+"id": "h5",
+"i": 4,
+"t0": 239.612,
+"t1": 240.967,
+"text": "And it has to climb again.",
+"ph": "\u00e6nd \u026at h\u0250z t\u0259 kl\u02c8a\u026am \u0250\u0261\u02c8\u025bn."
+},
+{
+"id": "h6",
+"i": 0,
+"t0": 242.167,
+"t1": 248.099,
+"text": "Chu, Phillips, and Claude Cohen-Tannoudji shared the Nobel Prize for this in nineteen ninety-seven.",
+"ph": "t\u0283\u02c8u\u02d0, f\u02c8\u026al\u026aps, \u00e6nd kl\u02c8\u0254\u02d0d ko\u028a\u02c8\u025bn t\u00e6nud\u0292\u02c8i \u0283\u02c8\u025b\u0279d \u00f0\u0259 no\u028ab\u02c8\u025bl p\u0279\u02c8a\u026az f\u0254\u02d0\u0279 \u00f0\u026as \u026an n\u02c8a\u026anti\u02d0n n\u02c8a\u026antis\u02c8\u025bv\u0259n."
+},
+{
+"id": "i1",
+"i": 0,
+"t0": 248.999,
+"t1": 252.956,
+"text": "And slow atoms are useful, because you can finally get a good look at them.",
+"ph": "\u00e6nd sl\u02c8o\u028a \u02c8\u00e6\u027e\u0259mz \u0251\u02d0\u0279 j\u02c8u\u02d0sf\u0259l, b\u026ak\u02c8\u028cz ju\u02d0 k\u00e6n f\u02c8a\u026an\u0259li \u0261\u025bt \u0250 \u0261\u02c8\u028ad l\u02c8\u028ak \u00e6t \u00f0\u02cc\u025bm."
+},
+{
+"id": "i1",
+"i": 1,
+"t0": 254.161,
+"t1": 261.991,
+"text": "The best cesium clocks toss a ball of laser-cooled atoms about a meter up, and check them on the way up, and again on the way down.",
+"ph": "\u00f0\u0259 b\u02c8\u025bst s\u02c8i\u02d0zi\u0259m kl\u02c8\u0251\u02d0ks t\u02c8\u0254s \u0250 b\u02c8\u0254\u02d0l \u028cv l\u02c8e\u026az\u025ak\u02c8u\u02d0ld \u02c8\u00e6\u027e\u0259mz \u0250b\u02cca\u028at \u0250 m\u02c8i\u02d0\u027e\u025a\u0279 \u02c8\u028cp, \u00e6nd t\u0283\u02c8\u025bk \u00f0\u02cc\u025bm \u0254n\u00f0\u0259 w\u02c8e\u026a \u02c8\u028cp, \u00e6nd \u0250\u0261\u02c8\u025bn \u0254n\u00f0\u0259 w\u02c8e\u026a d\u02c8a\u028an."
+},
+{
+"id": "i1",
+"i": 2,
+"t0": 262.291,
+"t1": 265.734,
+"text": "They would drift by less than a second in a hundred million years.",
+"ph": "\u00f0e\u026a w\u028ad d\u0279\u02c8\u026aft ba\u026a l\u02c8\u025bs \u00f0\u02cc\u00e6n\u0259 s\u02c8\u025bk\u0259nd \u026an \u0250 h\u02c8\u028cnd\u0279\u026ad m\u02c8\u026ali\u0259n j\u02c8\u026a\u0279z."
+},
+{
+"id": "j1",
+"i": 0,
+"t0": 266.734,
+"t1": 268.752,
+"text": "So, how can light make something cold?",
+"ph": "s\u02c8o\u028a, h\u02cca\u028a k\u00e6n l\u02c8a\u026at m\u02cce\u026ak s\u02c8\u028cm\u03b8\u026a\u014b k\u02c8o\u028ald?"
+},
+{
+"id": "j1",
+"i": 1,
+"t0": 269.051,
+"t1": 269.974,
+"text": "Light pushes.",
+"ph": "l\u02c8a\u026at p\u02c8\u028a\u0283\u1d7bz."
+},
+{
+"id": "j1",
+"i": 2,
+"t0": 270.274,
+"t1": 273.14,
+"text": "Tune it so it mostly pushes on atoms coming toward it.",
+"ph": "t\u02c8u\u02d0n \u026at s\u02cco\u028a \u026at m\u02c8o\u028astli p\u02c8\u028a\u0283\u1d7bz \u02cc\u0254n \u02c8\u00e6\u027e\u0259mz k\u02c8\u028cm\u026a\u014b t\u0259w\u02c8\u0254\u02d0\u0279d \u026at."
+},
+{
+"id": "j1",
+"i": 3,
+"t0": 273.44,
+"t1": 275.052,
+"text": "Then shine it from every side.",
+"ph": "\u00f0\u02c8\u025bn \u0283\u02c8a\u026an \u026at f\u0279\u028cm \u02c8\u025bv\u0279i s\u02c8a\u026ad."
+},
+{
+"id": "j2",
+"i": 0,
+"t0": 275.652,
+"t1": 278.405,
+"text": "Whichever way an atom goes, it meets a headwind.",
+"ph": "w\u026at\u0283\u02c8\u025bv\u025a w\u02c8e\u026a \u0250n \u02c8\u00e6\u027e\u0259m \u0261\u02c8o\u028az, \u026at m\u02c8i\u02d0ts \u0250 h\u02c8\u025bdw\u026and."
+},
+{
+"id": "j2",
+"i": 1,
+"t0": 278.705,
+"t1": 280.211,
+"text": "Until it hardly moves at all.",
+"ph": "\u028cnt\u02c8\u026al \u026at h\u02c8\u0251\u02d0\u0279dli m\u02c8u\u02d0vz \u00e6\u027e \u02c8\u0254\u02d0l."
+},
+{
+"id": "j2",
+"i": 2,
+"t0": 280.511,
+"t1": 281.978,
+"text": "And that is what cold is.",
+"ph": "\u00e6nd \u00f0\u00e6t \u026az w\u028ct k\u02c8o\u028ald \u026az."
+}
+]
+}

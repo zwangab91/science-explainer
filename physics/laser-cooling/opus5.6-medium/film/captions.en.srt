@@ -1,0 +1,446 @@
+1
+00:00:01,600 --> 00:00:02,920
+Light makes things warm.
+
+2
+00:00:03,220 --> 00:00:04,635
+Sunlight warms your face.
+
+3
+00:00:04,935 --> 00:00:06,344
+Focus it, and it burns.
+
+4
+00:00:07,144 --> 00:00:08,696
+So here is something strange.
+
+5
+00:00:08,996 --> 00:00:11,212
+This glowing dot is a cloud of atoms,
+
+6
+00:00:11,212 --> 00:00:14,387
+more than ten thousand times
+colder than outer space.
+
+7
+00:00:14,687 --> 00:00:16,750
+And what is making it cold is the light.
+
+8
+00:00:17,450 --> 00:00:19,188
+How can light make something cold?
+
+9
+00:00:23,788 --> 00:00:25,290
+Start with what cold means.
+
+10
+00:00:25,590 --> 00:00:28,065
+In a gas, heat is just
+atoms flying around.
+
+11
+00:00:28,365 --> 00:00:30,918
+These are sodium atoms,
+at room temperature.
+
+12
+00:00:31,218 --> 00:00:34,825
+A typical one is moving twice
+as fast as a jet airliner.
+
+13
+00:00:35,525 --> 00:00:37,842
+Slow them all down, and the gas is cold.
+
+14
+00:00:38,142 --> 00:00:39,975
+So, how do you slow down an atom?
+
+15
+00:00:40,775 --> 00:00:42,163
+You throw something at it.
+
+16
+00:00:42,463 --> 00:00:45,395
+Imagine stopping a bowling
+ball with ping-pong balls.
+
+17
+00:00:45,695 --> 00:00:46,943
+One does almost nothing.
+
+18
+00:00:47,243 --> 00:00:49,177
+But keep them coming, and they add up.
+
+19
+00:00:50,477 --> 00:00:51,634
+Light pushes too.
+
+20
+00:00:51,934 --> 00:00:54,318
+It comes in tiny packets, called photons.
+
+21
+00:00:54,618 --> 00:00:56,840
+And when an atom swallows one head-on,
+
+22
+00:00:56,840 --> 00:00:59,413
+it slows down by three
+centimeters a second.
+
+23
+00:01:00,113 --> 00:01:02,684
+This atom is doing a
+thousand meters a second.
+
+24
+00:01:02,984 --> 00:01:04,615
+So that is a very small nudge.
+
+25
+00:01:04,915 --> 00:01:08,412
+Then the atom spits the photon
+back out, in a random direction.
+
+26
+00:01:08,712 --> 00:01:10,596
+Those random kicks mostly cancel.
+
+27
+00:01:10,896 --> 00:01:12,198
+The head-on hits add up.
+
+28
+00:01:12,798 --> 00:01:13,893
+And they come fast.
+
+29
+00:01:14,193 --> 00:01:15,952
+About thirty-four thousand hits,
+
+30
+00:01:15,952 --> 00:01:18,921
+in a thousandth of a second,
+and the atom has stopped.
+
+31
+00:01:20,321 --> 00:01:21,496
+But there is a problem.
+
+32
+00:01:21,796 --> 00:01:23,877
+Light from behind speeds an atom up.
+
+33
+00:01:24,177 --> 00:01:27,083
+And if you shine it from both
+sides, the pushes cancel.
+
+34
+00:01:27,683 --> 00:01:29,098
+What you want is a headwind.
+
+35
+00:01:29,398 --> 00:01:32,723
+Something that only pushes
+against you, whichever way you go.
+
+36
+00:01:33,723 --> 00:01:35,077
+And there is a trick for that.
+
+37
+00:01:35,377 --> 00:01:36,677
+Watch these two boats.
+
+38
+00:01:36,977 --> 00:01:40,069
+This one is heading into the
+waves, so they hit it more often.
+
+39
+00:01:40,369 --> 00:01:43,428
+This one is running with the
+waves, so they hit it less often.
+
+40
+00:01:44,828 --> 00:01:46,034
+Light is a wave too.
+
+41
+00:01:46,334 --> 00:01:49,000
+Fly toward it, and its
+waves hit you more often.
+
+42
+00:01:49,300 --> 00:01:52,383
+To you, its color shifts,
+very slightly, toward blue.
+
+43
+00:01:52,683 --> 00:01:55,047
+Fly away from it, and
+it shifts toward red.
+
+44
+00:01:55,947 --> 00:01:57,694
+And atoms are fussy about color.
+
+45
+00:01:57,994 --> 00:02:00,725
+Miss the right one by just
+one part in ten million,
+
+46
+00:02:00,725 --> 00:02:02,867
+and the light goes almost straight past.
+
+47
+00:02:03,567 --> 00:02:04,793
+So here is the trick.
+
+48
+00:02:05,093 --> 00:02:06,994
+Set the lasers slightly too red.
+
+49
+00:02:07,294 --> 00:02:09,549
+Now the light coming at
+the atom looks bluer.
+
+50
+00:02:09,849 --> 00:02:11,180
+That brings it into tune.
+
+51
+00:02:11,480 --> 00:02:13,194
+Hit, after hit, after hit.
+
+52
+00:02:13,494 --> 00:02:16,488
+The light from behind looks
+even redder, and slips by.
+
+53
+00:02:18,488 --> 00:02:21,978
+Turn the atom around, and now it
+is the other laser that hits.
+
+54
+00:02:22,278 --> 00:02:25,029
+Whichever way it goes, it
+flies into a headwind.
+
+55
+00:02:26,629 --> 00:02:28,087
+Now do it from six sides.
+
+56
+00:02:28,387 --> 00:02:31,638
+This is a simulation of four
+hundred atoms, hit by hit.
+
+57
+00:02:31,938 --> 00:02:33,223
+Nobody is steering them.
+
+58
+00:02:33,523 --> 00:02:35,388
+The light does it all by itself.
+
+59
+00:02:36,588 --> 00:02:40,024
+In a fraction of a thousandth of
+a second, they slow to a crawl.
+
+60
+00:02:40,324 --> 00:02:42,248
+It is as if they were swimming in honey.
+
+61
+00:02:42,548 --> 00:02:44,682
+Physicists call it optical molasses.
+
+62
+00:02:46,282 --> 00:02:47,478
+But where did the heat go?
+
+63
+00:02:47,778 --> 00:02:48,975
+It left with the light.
+
+64
+00:02:49,275 --> 00:02:52,608
+On average, each photon leaves
+a little bluer than it came.
+
+65
+00:02:52,908 --> 00:02:54,807
+And bluer light carries more energy.
+
+66
+00:02:55,107 --> 00:02:58,901
+So the light takes away more than it
+brought, and the atom pays the difference.
+
+67
+00:02:59,901 --> 00:03:01,594
+That is why this won't chill your drink.
+
+68
+00:03:01,894 --> 00:03:04,713
+A drink swallows light and
+keeps the energy, as heat.
+
+69
+00:03:05,013 --> 00:03:07,000
+These atoms give every photon back.
+
+70
+00:03:07,900 --> 00:03:09,379
+So how cold can it get?
+
+71
+00:03:09,679 --> 00:03:13,123
+Not quite to zero, because
+those random kicks never stop.
+
+72
+00:03:13,423 --> 00:03:15,303
+For sodium, theory set a limit.
+
+73
+00:03:15,603 --> 00:03:18,116
+Two hundred and forty
+millionths of a degree.
+
+74
+00:03:18,416 --> 00:03:22,673
+In nineteen eighty-five, Steven Chu's
+team at Bell Labs measured just that.
+
+75
+00:03:23,573 --> 00:03:26,993
+A few years later, Bill Phillips
+and his team took a closer look.
+
+76
+00:03:27,293 --> 00:03:28,801
+They switched the light off,
+
+77
+00:03:28,801 --> 00:03:32,193
+and waited for atoms to fly up
+through a thin laser beam above.
+
+78
+00:03:32,493 --> 00:03:33,949
+For days, they saw nothing.
+
+79
+00:03:35,149 --> 00:03:37,402
+The atoms were too cold
+to climb that high.
+
+80
+00:03:37,702 --> 00:03:39,283
+So they moved the beam underneath.
+
+81
+00:03:39,583 --> 00:03:41,327
+And there they were, falling through it.
+
+82
+00:03:42,927 --> 00:03:44,556
+Forty millionths of a degree.
+
+83
+00:03:44,856 --> 00:03:47,071
+Six times colder than the theory allowed.
+
+84
+00:03:48,271 --> 00:03:50,674
+The light was doing more
+than anyone had planned.
+
+85
+00:03:50,974 --> 00:03:54,068
+Where the beams cross, they
+make a landscape of tiny hills.
+
+86
+00:03:54,368 --> 00:03:56,504
+An atom climbs, and loses speed.
+
+87
+00:03:56,804 --> 00:03:59,312
+Near the top, the light
+drops it into a valley.
+
+88
+00:03:59,612 --> 00:04:00,967
+And it has to climb again.
+
+89
+00:04:02,167 --> 00:04:05,072
+Chu, Phillips, and Claude
+Cohen-Tannoudji shared
+
+90
+00:04:05,072 --> 00:04:08,099
+the Nobel Prize for this
+in nineteen ninety-seven.
+
+91
+00:04:08,999 --> 00:04:12,956
+And slow atoms are useful, because you
+can finally get a good look at them.
+
+92
+00:04:14,161 --> 00:04:18,618
+The best cesium clocks toss a ball of
+laser-cooled atoms about a meter up,
+
+93
+00:04:18,618 --> 00:04:21,991
+and check them on the way up,
+and again on the way down.
+
+94
+00:04:22,291 --> 00:04:25,734
+They would drift by less than a
+second in a hundred million years.
+
+95
+00:04:26,734 --> 00:04:28,752
+So, how can light make something cold?
+
+96
+00:04:29,051 --> 00:04:29,974
+Light pushes.
+
+97
+00:04:30,274 --> 00:04:33,140
+Tune it so it mostly pushes
+on atoms coming toward it.
+
+98
+00:04:33,440 --> 00:04:35,052
+Then shine it from every side.
+
+99
+00:04:35,652 --> 00:04:38,405
+Whichever way an atom
+goes, it meets a headwind.
+
+100
+00:04:38,705 --> 00:04:40,211
+Until it hardly moves at all.
+
+101
+00:04:40,511 --> 00:04:41,978
+And that is what cold is.

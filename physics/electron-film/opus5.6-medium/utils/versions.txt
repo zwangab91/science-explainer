@@ -1,0 +1,46 @@
+Python (film made with): Python 3.13.18
+
+pip freeze (packages the film uses; as installed by setup.sh):
+attrs==26.1.0
+cffi==2.1.1
+cloudpickle==3.1.3
+dlinfo==2.0.0
+espeakng-loader==0.2.4
+flatbuffers==25.12.19
+h5py==3.16.0
+joblib==1.6.0
+kokoro-onnx==0.7.0
+llvmlite==0.50.0
+numba==0.68.1
+numpy==2.5.3
+onnxruntime==1.29.0
+opencv-python-headless==5.1.0.95
+packaging==26.3
+phonemizer==3.6.0
+pillow==13.0.0
+protobuf==7.36.2
+pycparser==3.12
+pyscf==2.15.1
+scipy==1.18.1
+setuptools==68.1.2
+soundfile==0.14.0
+typing_extensions==4.16.0
+
+The film itself was drawn with pillow 13.0.0.post1, a build not on PyPI. The pinned 13.0.0 gave identical segments.
+
+node, Blender, Chromium: not used
+
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+Ubuntu package: ffmpeg 7:6.1.1-3ubuntu5
+
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+(no C code in this film; numba compiles the Python drawing code at first run)
+
+Fonts: Inter (Ubuntu package fonts-inter 4.0+ds-1), Instrument Serif (google/fonts commit d50d12f162efc7bde4ce60f64b03949c56c9f317)
+
+uname -m: x86_64
+CPU(s):                                  4
+Model name:                              Intel(R) Xeon(R) Processor @ 2.60GHz
+Ubuntu 24.04.5 LTS

@@ -30,7 +30,7 @@ Each topic has a folder, and inside it one folder per way of making the film. `o
 | [The Equivalence Principle](equivalence-principle/opus5.6-medium) | 4:15 | [corrected](equivalence-principle/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/equivalence-principle/opus5.6-medium/equivalence-principle.mp4) | code only so far |
 | [The 1919 Eclipse](eclipse-1919/opus5.6-medium) | 4:17 | [corrected](eclipse-1919/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/eclipse-1919/opus5.6-medium/eclipse-1919.mp4) | code only so far |
 | [GPS and Einstein](gps-and-einstein/opus5.6-medium) | 4:05 | [corrected](gps-and-einstein/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/gps-and-einstein/opus5.6-medium/gps-and-einstein.mp4) | code only so far |
-| [Gravitational Waves](gravitational-waves/opus5.6-medium) | 3:58 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/gravitational-waves/opus5.6-medium/gravitational-waves.mp4) | code only so far |
+| [Gravitational Waves](gravitational-waves/opus5.6-medium) | 3:58 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/gravitational-waves/opus5.6-medium/gravitational-waves.mp4) | [package](gravitational-waves/opus5.6-medium/utils/README.md) |
 | [Falling Into a Black Hole](black-hole-horizon/opus5.6-medium) | 4:09 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/black-hole-horizon/opus5.6-medium/black-hole-horizon.mp4) | [package](black-hole-horizon/opus5.6-medium/utils/README.md) |
 | [Photographing a Black Hole](photographing-black-hole/opus5.6-medium) | 3:58 | [corrected](photographing-black-hole/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/photographing-black-hole/opus5.6-medium/photographing-black-hole.mp4) | code only so far |
 | [Hawking Radiation](hawking-radiation/opus5.6-medium) | 4:37 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/hawking-radiation/opus5.6-medium/hawking-radiation.mp4) | code only so far |
@@ -51,6 +51,7 @@ Each topic has a folder, and inside it one folder per way of making the film. `o
 | [Quantum Spin](stern-gerlach/opus5.6-medium) | 3:58 | [corrected](stern-gerlach/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/stern-gerlach/opus5.6-medium/stern-gerlach.mp4) | [package](stern-gerlach/opus5.6-medium/utils/README.md) |
 | [The Pauli Exclusion Principle](pauli-exclusion/opus5.6-medium) | 4:37 | [corrected](pauli-exclusion/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/pauli-exclusion/opus5.6-medium/pauli-exclusion.mp4) | code only so far |
 | [Bose–Einstein Condensate](bose-einstein-condensate/opus5.6-medium) | 4:48 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/bose-einstein-condensate/opus5.6-medium/bose-einstein-condensate.mp4) | code only so far |
+| [Laser Cooling](laser-cooling/opus5.6-medium) | 4:47 | [corrected](laser-cooling/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/laser-cooling/opus5.6-medium/laser-cooling.mp4) | [package](laser-cooling/opus5.6-medium/utils/README.md) |
 
 ### Atoms and light
 
@@ -83,15 +84,15 @@ Each topic has a folder, and inside it one folder per way of making the film. `o
 |---|---|---|---|---|
 | [The First Three Minutes](first-three-minutes/opus5.6-medium) | 4:13 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/first-three-minutes/opus5.6-medium/first-three-minutes.mp4) | code only so far |
 | [The Big Bang's Afterglow](cmb-afterglow/opus5.6-medium) | 4:02 | [corrected](cmb-afterglow/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/cmb-afterglow/opus5.6-medium/cmb-afterglow.mp4) | code only so far |
-| [Quantum Fluctuations](quantum-fluctuations/opus5.6-medium) | 4:26 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-fluctuations/opus5.6-medium/quantum-fluctuations.mp4) | code only so far |
-| [The Casimir Effect](casimir-effect/opus5.6-medium) | 4:43 | [corrected](casimir-effect/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/casimir-effect/opus5.6-medium/casimir-effect.mp4) | code only so far |
+| [Quantum Fluctuations](quantum-fluctuations/opus5.6-medium) | 4:26 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-fluctuations/opus5.6-medium/quantum-fluctuations.mp4) | [package](quantum-fluctuations/opus5.6-medium/utils/README.md) |
+| [The Casimir Effect](casimir-effect/opus5.6-medium) | 4:43 | [corrected](casimir-effect/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/casimir-effect/opus5.6-medium/casimir-effect.mp4) | [package](casimir-effect/opus5.6-medium/utils/README.md) |
 
 ### What would I see?
 
 | Film | Length | Independent fact-check | Watch | Rebuild |
 |---|---|---|---|---|
 | [What If You Were an Atom?](atom-film/opus5.6-medium) | 4:15 | [corrected](atom-film/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/atom-film/opus5.6-medium/atom-film.mp4) | [package](atom-film/opus5.6-medium/utils/README.md) |
-| [What If You Were an Electron?](electron-film/opus5.6-medium) | 3:49 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/electron-film/opus5.6-medium/electron-film.mp4) | code only so far |
+| [What If You Were an Electron?](electron-film/opus5.6-medium) | 3:49 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/electron-film/opus5.6-medium/electron-film.mp4) | [package](electron-film/opus5.6-medium/utils/README.md) |
 | [What If You Were a Molecule?](molecule/opus5.6-medium) | 3:46 | [corrected](molecule/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/molecule/opus5.6-medium/molecule.mp4) | code only so far |
 | [What If You Were a Neutrino?](neutrino/opus5.6-medium) | 3:56 | [corrected](neutrino/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/neutrino/opus5.6-medium/neutrino.mp4) | code only so far |
 | [What If You Were a Proton in a Collider?](collider-proton/opus5.6-medium) | 4:09 | [corrected](collider-proton/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/collider-proton/opus5.6-medium/collider-proton.mp4) | code only so far |

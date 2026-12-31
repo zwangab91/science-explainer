@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-8 of 63 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+13 of 64 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -29,15 +29,20 @@ Each `BUILD.md` lists what its maker tested and the known gaps.
 
 ## Films rebuilt from start to finish on a second machine
 
-None yet. This test is under way.
+- **The Twin Paradox:** rebuilt in full on another machine of a similar type, from the public package, on 31 December 2026. The sound is identical. Of 8,117 frames, 7,772 are identical pixel for pixel. The other 345 follow the one place where some old, unused frames could not be kept, so they are compressed slightly differently (lowest SSIM 0.992, which the eye can't see).
 
 ## Films with a package
 
 - [The Twin Paradox](../twin-paradox/opus5.6-medium/utils/README.md)
+- [Gravitational Waves](../gravitational-waves/opus5.6-medium/utils/README.md)
 - [Falling Into a Black Hole](../black-hole-horizon/opus5.6-medium/utils/README.md)
 - [Quantum Spin](../stern-gerlach/opus5.6-medium/utils/README.md)
+- [Laser Cooling](../laser-cooling/opus5.6-medium/utils/README.md)
 - [Antimatter](../antimatter/opus5.6-medium/utils/README.md)
 - [Fission and Fusion](../fission-and-fusion/opus5.6-medium/utils/README.md)
 - [Parity Violation](../parity/opus5.6-medium/utils/README.md)
+- [Quantum Fluctuations](../quantum-fluctuations/opus5.6-medium/utils/README.md)
+- [The Casimir Effect](../casimir-effect/opus5.6-medium/utils/README.md)
 - [What If You Were an Atom?](../atom-film/opus5.6-medium/utils/README.md)
+- [What If You Were an Electron?](../electron-film/opus5.6-medium/utils/README.md)
 - [Maxwell's Demon](../maxwells-demon/opus5.6-medium/utils/README.md)
