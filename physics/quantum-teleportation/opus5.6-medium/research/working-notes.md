@@ -11,3 +11,4 @@ What the film-maker noted for later films: the story, reusable code, and traps i
 - Render trap: a single invalid (NaN) pixel becomes a white speckle cluster after depth of field, for one frame. The blur shader in main.js now skips invalid pixels; spk.py finds one-frame specks.
 - Audio: a real true-peak limiter in audio.py plus `-aac_coder twoloop` gave -2.5 dBFS peak at -14.4 LUFS; `fast` was worse.
 - Full render took about 20 min with 4 workers.
+- Repeatability trap: Math.random() was used for the wall grain, so the first cut could not be redrawn exactly. The final cut uses the seeded rng(n) everywhere.

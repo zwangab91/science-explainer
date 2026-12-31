@@ -43,7 +43,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [Schrödinger's Cat](physics/schrodingers-cat/opus5.6-medium) | 3:12 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/schrodingers-cat/opus5.6-medium/schrodingers-cat.mp4) | [package](physics/schrodingers-cat/opus5.6-medium/utils/README.md) |
 | [Entanglement and Bell's Theorem](physics/entanglement/opus5.6-medium) | 4:26 | [corrected](physics/entanglement/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/entanglement/opus5.6-medium/entanglement.mp4) | [package](physics/entanglement/opus5.6-medium/utils/README.md) |
 | [The Quantum Eraser](physics/quantum-eraser/opus5.6-medium) | 4:33 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-eraser/opus5.6-medium/quantum-eraser.mp4) | [package](physics/quantum-eraser/opus5.6-medium/utils/README.md) |
-| [Quantum Teleportation](physics/quantum-teleportation/opus5.6-medium) | 3:59 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-teleportation/opus5.6-medium/quantum-teleportation.mp4) | [package](physics/quantum-teleportation/opus5.6-medium/utils/README.md) |
+| [Quantum Teleportation](physics/quantum-teleportation/opus5.6-medium) | 3:59 | [corrected](physics/quantum-teleportation/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-teleportation/opus5.6-medium/quantum-teleportation.mp4) | [package](physics/quantum-teleportation/opus5.6-medium/utils/README.md) |
 | [Quantum Computing](physics/quantum-computing/opus5.6-medium) | 4:22 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-computing/opus5.6-medium/quantum-computing.mp4) | [package](physics/quantum-computing/opus5.6-medium/utils/README.md) |
 | [The Aharonov–Bohm Effect](physics/aharonov-bohm/opus5.6-medium) | 4:50 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/aharonov-bohm/opus5.6-medium/aharonov-bohm.mp4) | [package](physics/aharonov-bohm/opus5.6-medium/utils/README.md) |
 | [Quantum Spin](physics/stern-gerlach/opus5.6-medium) | 3:58 | [corrected](physics/stern-gerlach/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/stern-gerlach/opus5.6-medium/stern-gerlach.mp4) | [package](physics/stern-gerlach/opus5.6-medium/utils/README.md) |
@@ -159,6 +159,6 @@ Also here:
 
 ## Numbers
 
-- 86 films are published here. 52 of them were corrected after the fact-check, and the corrections are listed film by film.
+- 86 films are published here. 53 of them were corrected after the fact-check, and the corrections are listed film by film.
 - The model cost of making them was about $808 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026.
