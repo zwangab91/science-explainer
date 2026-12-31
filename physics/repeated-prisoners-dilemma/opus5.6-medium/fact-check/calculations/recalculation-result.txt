@@ -1,0 +1,30 @@
+1. Seven days: cheat on day one 11 | both cooperate 21
+2. Field: start 115 gold of 3721 | film steps 17
+   meet 1: gold after each step [115, 0] 
+   meet 10: gold after each step [115, 205, 482, 862, 1307, 1738, 2161, 2535, 2854, 3092, 3243, 3377, 3483, 3576, 3649, 3693, 3711, 3721] | same as the film, light for light: True
+   ten meetings: lone gold 72 against its blue neighbour 84 | gold in a pair 93 against a blue beside both 88
+   other random starts, 100 each: share of gold at the start, meetings, how many end with no gold / all gold
+       3%   1  100 /   0
+       3%   2  100 /   0
+       3%   3   96 /   4
+       3%  10    0 / 100
+      10%   1  100 /   0
+      10%   2   83 /  13
+      10%   3    1 /  99
+      10%  10    0 / 100
+      30%   1  100 /   0
+      30%   2    0 /   0
+      30%   3    0 / 100
+      30%  10    0 / 100
+      50%   1  100 /   0
+      50%   2    0 /   0
+      50%   3    0 / 100
+      50%  10    0 / 100
+3. Mistakes: exact long-run points a round for two equal players who copy, forgive a cheat with chance q, and slip with chance e
+   forgive 0.00, slip 1%: 2.250
+   forgive 0.10, slip 1%: 2.908
+   forgive 0.33, slip 1%: 2.970
+   forgive 0.50, slip 1%: 2.980
+   most generous rate that cheats cannot exploit (Nowak and Sigmund): min(1-(5-3)/(3-0), (3-1)/(5-1)) = 0.333
+   moves until a feud ends when each due punishment is dropped with chance 1/3: average 3.0 | over within 5 moves 0.87 , within 10 0.983
+4. Contest data in the film: Tit for Tat average 2.878 beats 0 | k71: average 1.983 place 60 beats 59 | next most 57

@@ -1,7 +1,7 @@
 import json,numpy as np,soundfile as sf
-src=open('PROJECT_FILES/electron-film/source/audio.py').read()
+src=open('synth.py').read()
 J=json.load(open('web/cues.json'));Q=J['cues'];C={k:v[0] for k,v in Q.items()};E={k:v[1] for k,v in Q.items()};TT=J['total'];at=lambda k,f:C[k]+(E[k]-C[k])*f
-exec(src[:src.index('# ---- score')].replace('T=226.0',f'T={TT}'))
+exec(src.replace('T=226.0',f'T={TT}'))
 def tick(t,g,p=0,f=2400): x=tt(.06);add(fx,t,np.sin(2*np.pi*f*x)*np.exp(-x*110),g,p,.5)
 def rain(t0,d,p,g,n=6400,cap=.022):
     last=-9
@@ -62,4 +62,4 @@ pad(C['i1']-.4,10.6,[50,57,62,66,69,76],.055,2300)
 for i in range(4): bell(C['i1']+.7+i*2.856,81,.05,-.6,2,fx);bell(C['i1']+.7+i*2.856,81,.05,.6,2,fx)
 seq(C['i2'],C['i4'],D2[2:]+D2[:2],5.4,.05,2100);arp(C['i2'],C['i4']-.5,[62,69,74,78,81,78,74,69],.02,.45);whoosh(E['i2']-.6,2.2,300,1800,.10)
 h=E['i4']-.1;bell(h,62,.16,0,3,fx);boom(h,.28,100,36,2.5);pad(h-.8,TT-h+.8,[38,50,57,62,66,69],.07,2100,.8,3.6)
-exec(open('bed.txt').read().replace('vo/af_heart.wav','vo/all.wav'))
+exec(open('mixdown.py').read().replace('vo/af_heart.wav','vo/all.wav'))

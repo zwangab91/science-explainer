@@ -1,0 +1,10 @@
+import numpy as np,json
+N=json.load(open('names.json'));r=np.vstack([np.loadtxt(f'r{k}.csv',delimiter=',') for k in range(4)])
+M=np.mean([np.fromfile(f'm{k}.bin')[:3969].reshape(63,63) for k in range(4)],0);C=np.mean([np.fromfile(f'm{k}.bin')[3969:].reshape(63,63) for k in range(4)],0)
+w=r.argmax(1);print('TFT won',(w==61).mean(),'others',{N[i][0]:round((w==i).mean(),3) for i in set(w)})
+o=(-r.mean(0)).argsort();print([(N[i][0],N[i][1],int(N[i][2]),round(r.mean(0)[i],3)) for i in o[:16]],[(N[i][0],N[i][1],N[i][2],round(r.mean(0)[i],3)) for i in o[-4:]])
+d=M[61]-M[:,61];print('TFT minus opp mean',d.min(),d.max(),(abs(d)<1e-9).sum()); print('coop>=0.99 vs TFT',(C[61]>.99).sum())
+rk=np.argsort(o);W=[int((M[i]>M[:,i]+1e-9).sum()) for i in range(63)];print("beats:",[(N[i][0],W[i]) for i in o[:8]],"most",sorted([(W[i],N[i][0],int(rk[i])+1,round(r.mean(0)[i],3)) for i in range(63)])[-5:])
+print("sd of 92-42 gap",(r[:,61]-r[:,11]).std(),"order match max rank diff",max(abs(int(N[i][2])-rk[i]-1) for i in range(63) if N[i][2]!="None"),[ (N[i][0],bool(C[i,61]>1-1e-9)) for i in o[:16]])
+# never first to cheat: cooperates fully with an always-nice opponent? (k92 twin row)
+np.savez('t.npz',M=M,C=C,o=o)

@@ -1,0 +1,11 @@
+# Working notes for "Lasers"
+
+What the film-maker noted for later films: the story, reusable code, and traps in the physics and the pictures.
+
+- The published film is the corrected cut (4:03, 1080p24, Kokoro af_heart), which replaced the first version after a fact-check.
+- Story: 1969 flash to the Apollo 11 mirrors and back; bulb = wandering crowd, laser = marching crowd; stimulated emission; "photons like company" (n+1 rule as bars); empty atoms swallow; heat never gets past half loaded; masers in the 1950s, then ruby and flash lamp; one photon grows between mirrors; uses; crowd ending.
+- Reusable: 100s of walking people with lanterns in a night square (crowd.js, Rocketbox people baked to poses), Monte Carlo photon growth in a rod (sim.py), photoreal Blender sets with separate light passes: Maiman's ruby laser, desk with bulb and pointer, lunar mirror tray, observatory dome, fibre bundle, soup can barcode, steel cutting.
+- Physics traps: "photons like company" means the chance goes as n+1, not a force. Loaded and empty atoms are equally good at copying and swallowing, so more than half must be loaded. "1,000x brighter than a bulb" is per area at the same distance for a 1 milliradian pointer (about 1,460x to the eye); the bulb gives out 3,000x more light in total.
+- History traps (v1 got these wrong): population inversion came in 1951 and the maser in 1954, so 1960 is only the first with light. The 2-mile Moon spot needed the 120-inch telescope; a bare ruby laser would spread over hundreds of miles. The 1.6 photons a shot were detected, not arriving (0.5% efficiency). The first-laser claim is disputed, so say who built it (Maiman), not who invented it.
+- Render traps: a three.js clip set to LoopOnce pauses at its end, so baked walk poses froze and people slid (unpause before setTime). Fast sine flicker on a beam aliases at 24 fps into strobing. Clip bright plates by scaling all three colours together, or highlights turn green. A clear bulb looks like a floating blob; use a frosted one. Check labels are not on top of a bar of the same colour.
+- Edit trick: pad the pause after a changed line so later lines keep their start times, then only the changed shots need re-rendering.

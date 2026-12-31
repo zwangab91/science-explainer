@@ -42,7 +42,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [Quantum Tunnelling](physics/quantum-tunnelling/opus5.6-medium) | 3:49 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-tunnelling/opus5.6-medium/quantum-tunnelling.mp4) | code only so far |
 | [Schrödinger's Cat](physics/schrodingers-cat/opus5.6-medium) | 3:12 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/schrodingers-cat/opus5.6-medium/schrodingers-cat.mp4) | code only so far |
 | [Entanglement and Bell's Theorem](physics/entanglement/opus5.6-medium) | 4:26 | [corrected](physics/entanglement/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/entanglement/opus5.6-medium/entanglement.mp4) | [package](physics/entanglement/opus5.6-medium/utils/README.md) |
-| [The Quantum Eraser](physics/quantum-eraser/opus5.6-medium) | 4:33 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-eraser/opus5.6-medium/quantum-eraser.mp4) | code only so far |
+| [The Quantum Eraser](physics/quantum-eraser/opus5.6-medium) | 4:33 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-eraser/opus5.6-medium/quantum-eraser.mp4) | [package](physics/quantum-eraser/opus5.6-medium/utils/README.md) |
 | [Quantum Teleportation](physics/quantum-teleportation/opus5.6-medium) | 3:59 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-teleportation/opus5.6-medium/quantum-teleportation.mp4) | code only so far |
 | [Quantum Computing](physics/quantum-computing/opus5.6-medium) | 4:22 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-computing/opus5.6-medium/quantum-computing.mp4) | [package](physics/quantum-computing/opus5.6-medium/utils/README.md) |
 | [The Aharonov–Bohm Effect](physics/aharonov-bohm/opus5.6-medium) | 4:50 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/aharonov-bohm/opus5.6-medium/aharonov-bohm.mp4) | [package](physics/aharonov-bohm/opus5.6-medium/utils/README.md) |
@@ -60,7 +60,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [The Photoelectric Effect](physics/photoelectric-effect/opus5.6-medium) | 4:02 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/photoelectric-effect/opus5.6-medium/photoelectric-effect.mp4) | [package](physics/photoelectric-effect/opus5.6-medium/utils/README.md) |
 | [Blackbody Radiation](physics/blackbody-radiation/opus5.6-medium) | 3:59 | [corrected](physics/blackbody-radiation/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/blackbody-radiation/opus5.6-medium/blackbody-radiation.mp4) | [package](physics/blackbody-radiation/opus5.6-medium/utils/README.md) |
 | [Atomic Spectra](physics/atomic-spectra/opus5.6-medium) | 4:42 | [corrected](physics/atomic-spectra/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/atomic-spectra/opus5.6-medium/atomic-spectra.mp4) | [package](physics/atomic-spectra/opus5.6-medium/utils/README.md) |
-| [Lasers](physics/lasers/opus5.6-medium) | 4:02 | [corrected](physics/lasers/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/lasers/opus5.6-medium/lasers.mp4) | code only so far |
+| [Lasers](physics/lasers/opus5.6-medium) | 4:02 | [corrected](physics/lasers/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/lasers/opus5.6-medium/lasers.mp4) | [package](physics/lasers/opus5.6-medium/utils/README.md) |
 | [Rutherford's Gold Foil](physics/rutherford-gold-foil/opus5.6-medium) | 4:01 | [corrected](physics/rutherford-gold-foil/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/rutherford-gold-foil/opus5.6-medium/rutherford-gold-foil.mp4) | code only so far |
 
 ### Particles and forces
@@ -129,6 +129,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [The Fourier Transform](physics/fourier-transform/opus5.6-medium) | 4:14 | [corrected](physics/fourier-transform/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/fourier-transform/opus5.6-medium/fourier-transform.mp4) | [package](physics/fourier-transform/opus5.6-medium/utils/README.md) |
 | [What Is a Bit?](physics/what-is-a-bit/opus5.6-medium) | 3:35 | [corrected](physics/what-is-a-bit/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/what-is-a-bit/opus5.6-medium/what-is-a-bit.mp4) | [package](physics/what-is-a-bit/opus5.6-medium/utils/README.md) |
 | [Nash Equilibrium](physics/nash-equilibrium/opus5.6-medium) | 4:01 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/nash-equilibrium/opus5.6-medium/nash-equilibrium.mp4) | [package](physics/nash-equilibrium/opus5.6-medium/utils/README.md) |
+| [The Repeated Prisoner's Dilemma](physics/repeated-prisoners-dilemma/opus5.6-medium) | 3:59 | [corrected](physics/repeated-prisoners-dilemma/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/repeated-prisoners-dilemma/opus5.6-medium/repeated-prisoners-dilemma.mp4) | [package](physics/repeated-prisoners-dilemma/opus5.6-medium/utils/README.md) |
 
 ## How the folders work
 
@@ -155,6 +156,6 @@ Also here:
 
 ## Numbers
 
-- 82 films are published here. 48 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $765 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 83 films are published here. 49 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $778 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026.

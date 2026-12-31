@@ -1,0 +1,42 @@
+1000 contests, fresh memory 1: Tit for Tat outscored its opponent in 0 games; best lead at the end of a game 0
+opponents outscored on average over all contests: k71 59, k77 57, k78 52, Tit for Tat 0
+opponents k71 outscored in one contest: lowest 58, middle 59, highest 59
+1000 contests, fresh memory 1: Tit for Tat outscored its opponent in 0 games; best lead at the end of a game 0
+opponents outscored on average over all contests: k71 59, k77 57, k78 52, Tit for Tat 0
+opponents k71 outscored in one contest: lowest 58, middle 59, highest 59
+1000 contests, fresh memory 0: Tit for Tat outscored its opponent in 0 games; best lead at the end of a game 0
+opponents outscored on average over all contests: k71 59, k77 57, k78 52, Tit for Tat 0
+opponents k71 outscored in one contest: lowest 58, middle 59, highest 59
+1000 contests, fresh memory 0: Tit for Tat outscored its opponent in 0 games; best lead at the end of a game 0
+opponents outscored on average over all contests: k71 59, k77 57, k78 52, Tit for Tat 0
+opponents k71 outscored in one contest: lowest 58, middle 59, highest 59
+--- clean_memory.bin: 2000 contests
+average points a round: k92 2.878, k42 2.861, k49 2.826, k44 2.826, k75 2.826, k32 2.817, k84 2.812, k41 2.811, k60 2.810, k68 2.809, k35 2.801, k61 2.791 ... last: k71 1.983, k74 1.843, k93 1.621, k36 1.464
+   same, but the five lengths counted equally: k92 2.875, k42 2.866, k75 2.835, k49 2.828, k60 2.824, k32 2.822, k41 2.821, k44 2.820, k84 2.814, k35 2.805, k68 2.804, k61 2.792
+spread (standard deviation) of one contest result: k92 0.0041, k42 0.0040, k49 0.0083, k44 0.0103, k75 0.0104, k32 0.0150, k84 0.0068, k41 0.0066 | Tit for Tat minus k42: 0.0177 +- 0.0057
+  all five games added up, own twin included (Axelrod)       Tit for Tat first  99.5% | k92 99.5, k42 0.5
+  all five games added up, twin left out                     Tit for Tat first  99.5% | k92 99.5, k42 0.5
+  five games count equally, twin included                    Tit for Tat first  99.0% | k92 99.0, k42 1.0
+  five games count equally, twin left out                    Tit for Tat first  99.0% | k92 99.0, k42 1.0
+  only the 63-round games, twin included                     Tit for Tat first  16.9% | k42 65.3, k92 16.9, k75 7.8, k60 4.8, k82 3.2, k32 1.5, k78 0.4
+  only the 77-round games, twin included                     Tit for Tat first  10.5% | k42 86.0, k92 10.5, k75 2.5, k32 0.6, k60 0.4
+  only the 151-round games, twin included                    Tit for Tat first  96.5% | k92 96.5, k42 2.6, k75 0.6, k32 0.4
+  only the 156-round games, twin included                    Tit for Tat first  96.4% | k92 96.4, k42 2.5, k75 0.5, k32 0.5, k35 0.1
+  only the 308-round games, twin included                    Tit for Tat first  96.5% | k92 96.5, k44 2.1, k42 0.9, k32 0.4, k75 0.1, k35 0.1
+  each length its own contest, all lengths pooled, twin incl. Tit for Tat first  63.4% | k92 63.4, k42 31.5, k75 2.3, k60 1.0, k32 0.7, k82 0.6, k44 0.4
+  each length its own contest, all lengths pooled, no twin   Tit for Tat first  63.3% | k92 63.3, k42 31.2, k75 2.4, k60 1.0, k82 0.8, k32 0.7, k44 0.4
+--- kept_memory.bin: 2000 contests
+average points a round: k92 2.879, k42 2.861, k44 2.826, k49 2.826, k75 2.826, k32 2.817, k84 2.812, k41 2.810, k60 2.810, k68 2.809, k35 2.802, k61 2.791 ... last: k71 1.983, k74 1.843, k93 1.622, k36 1.464
+   same, but the five lengths counted equally: k92 2.875, k42 2.866, k75 2.835, k49 2.828, k60 2.824, k32 2.822, k41 2.822, k44 2.820, k84 2.814, k35 2.806, k68 2.804, k61 2.792
+spread (standard deviation) of one contest result: k92 0.0039, k42 0.0040, k44 0.0108, k49 0.0080, k75 0.0106, k32 0.0150, k84 0.0070, k41 0.0065 | Tit for Tat minus k42: 0.0178 +- 0.0056
+  all five games added up, own twin included (Axelrod)       Tit for Tat first  99.8% | k92 99.8, k42 0.2
+  all five games added up, twin left out                     Tit for Tat first  99.8% | k92 99.8, k42 0.2
+  five games count equally, twin included                    Tit for Tat first  99.2% | k92 99.2, k42 0.8
+  five games count equally, twin left out                    Tit for Tat first  99.2% | k92 99.2, k42 0.8
+  only the 63-round games, twin included                     Tit for Tat first  17.1% | k42 67.5, k92 17.1, k75 7.3, k60 3.9, k82 3.1, k32 0.8, k78 0.4
+  only the 77-round games, twin included                     Tit for Tat first  10.2% | k42 86.5, k92 10.2, k75 2.4, k32 0.5, k60 0.3, k82 0.1
+  only the 151-round games, twin included                    Tit for Tat first  96.8% | k92 96.8, k42 2.4, k75 0.6, k32 0.1, k44 0.1
+  only the 156-round games, twin included                    Tit for Tat first  97.0% | k92 97.0, k42 1.9, k75 0.5, k32 0.3, k44 0.1, k49 0.1
+  only the 308-round games, twin included                    Tit for Tat first  96.8% | k92 96.8, k44 1.8, k42 0.7, k32 0.5, k75 0.2, k35 0.1
+  each length its own contest, all lengths pooled, twin incl. Tit for Tat first  63.6% | k92 63.6, k42 31.8, k75 2.2, k60 0.8, k82 0.6, k32 0.5, k44 0.4
+  each length its own contest, all lengths pooled, no twin   Tit for Tat first  63.4% | k92 63.4, k42 31.5, k75 2.4, k82 0.9, k60 0.8, k32 0.5, k44 0.4

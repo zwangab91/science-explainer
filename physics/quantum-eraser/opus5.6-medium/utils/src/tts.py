@@ -1,7 +1,7 @@
 import json,numpy as np,soundfile as sf
 from kokoro_onnx import Kokoro
 from script import L
-k=Kokoro('tts/kokoro-v1.0.onnx','tts/voices-v1.0.bin');t=4.6;cues={};parts=[]
+k=Kokoro('../models/kokoro-v1.0.onnx','../models/voices-v1.0.bin');t=4.6;cues={};parts=[]
 for i,txt,p in L:
     a,sr=k.create(txt,voice='af_heart',speed=.97,lang='en-us');a=np.asarray(a).squeeze()
     nz=np.where(np.abs(a)>.004)[0];a=a[max(0,nz[0]-400):nz[-1]+1800];a[-600:]*=np.linspace(1,0,600)

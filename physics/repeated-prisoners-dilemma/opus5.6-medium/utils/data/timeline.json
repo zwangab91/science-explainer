@@ -1,0 +1,285 @@
+{
+"dur": 239.54,
+"lines": [
+{
+"i": 0,
+"scene": "trench",
+"text": "In the First World War, a British officer looked across no man's land, and was astonished.",
+"t0": 4.2,
+"t1": 9.455
+},
+{
+"i": 1,
+"scene": "trench",
+"text": "German soldiers were walking about, within rifle range. And his own side wasn't shooting.",
+"t0": 9.805,
+"t1": 15.059
+},
+{
+"i": 2,
+"scene": "trench",
+"text": "No one had signed a truce. Both sides had orders to fight. Yet along quiet stretches of the line, enemies let each other live.",
+"t0": 15.559,
+"t1": 23.442
+},
+{
+"i": 3,
+"scene": "trench",
+"text": "How does trust grow between people with every reason to betray each other?",
+"t0": 24.042,
+"t1": 27.848
+},
+{
+"i": 4,
+"scene": "title",
+"text": "The answer is hiding in a simple game. It's called the repeated prisoner's dilemma.",
+"t0": 28.548,
+"t1": 33.178
+},
+{
+"i": 5,
+"scene": "once",
+"text": "Two players. Each one secretly picks: cooperate, or cheat.",
+"t0": 35.078,
+"t1": 38.879
+},
+{
+"i": 6,
+"scene": "once",
+"text": "If both cooperate, they get three points each.",
+"t0": 39.379,
+"t1": 41.984
+},
+{
+"i": 7,
+"scene": "once",
+"text": "If both cheat, just one each.",
+"t0": 42.434,
+"t1": 44.145
+},
+{
+"i": 8,
+"scene": "once",
+"text": "But if you cheat someone who cooperates, you get five, and they get nothing.",
+"t0": 44.595,
+"t1": 48.538
+},
+{
+"i": 9,
+"scene": "best",
+"text": "So what should you do? If they cooperate, cheating pays you five instead of three. If they cheat, cheating pays you one instead of zero.",
+"t0": 49.238,
+"t1": 57.006
+},
+{
+"i": 10,
+"scene": "best",
+"text": "Either way, cheating pays more. So two clever, selfish players both cheat, and leave with one point each. They could have had three.",
+"t0": 57.406,
+"t1": 64.765
+},
+{
+"i": 11,
+"scene": "best",
+"text": "If they only ever meet once, that's the end of the story.",
+"t0": 65.465,
+"t1": 68.548
+},
+{
+"i": 12,
+"scene": "again",
+"text": "But change one thing. They'll meet again.",
+"t0": 69.348,
+"t1": 71.395
+},
+{
+"i": 13,
+"scene": "again",
+"text": "Cheat today, and you grab five. But tomorrow, the other player remembers.",
+"t0": 72.095,
+"t1": 76.389
+},
+{
+"i": 14,
+"scene": "again",
+"text": "Now you're both cheating, and stuck on one point a day, instead of three.",
+"t0": 76.839,
+"t1": 80.525
+},
+{
+"i": 15,
+"scene": "again",
+"text": "There's a catch. If you both know which day is the last, you'll cheat that day. So the day before might as well be the last, and trust can unravel, all the way back.",
+"t0": 81.125,
+"t1": 90.217
+},
+{
+"i": 16,
+"scene": "again",
+"text": "The future has to stay open.",
+"t0": 90.717,
+"t1": 92.502
+},
+{
+"i": 17,
+"scene": "tour",
+"text": "So what's the best way to play? Around 1980, a political scientist named Robert Axelrod let computers fight it out.",
+"t0": 93.402,
+"t1": 101.34
+},
+{
+"i": 18,
+"scene": "tour",
+"text": "Experts sent in programs. Some were sneaky. Some were ruthless. And every program played every other.",
+"t0": 101.74,
+"t1": 107.754
+},
+{
+"i": 19,
+"scene": "tour",
+"text": "The winner was the simplest one of all. It's called Tit for Tat.",
+"t0": 108.254,
+"t1": 111.684
+},
+{
+"i": 20,
+"scene": "tft",
+"text": "Start by cooperating. Then do whatever the other player did last time. That's it.",
+"t0": 112.184,
+"t1": 117.107
+},
+{
+"i": 21,
+"scene": "tour2",
+"text": "Axelrod ran a second contest, with sixty-two entries from six countries. Everyone knew which program to beat. And Tit for Tat won again.",
+"t0": 117.807,
+"t1": 126.548
+},
+{
+"i": 22,
+"scene": "tour2",
+"text": "We ran those original programs again, and here's the strange part. Tit for Tat never beats anyone. It never cheats first, so the best it can do is tie.",
+"t0": 127.248,
+"t1": 136.527
+},
+{
+"i": 23,
+"scene": "tour2",
+"text": "The program that beat the most opponents? It came in sixtieth.",
+"t0": 137.027,
+"t1": 140.474
+},
+{
+"i": 24,
+"scene": "tour2",
+"text": "The trick isn't to beat the player in front of you. It's to get them to cooperate.",
+"t0": 141.074,
+"t1": 145.289
+},
+{
+"i": 25,
+"scene": "grid",
+"text": "But can cooperation get started in a world full of cheats?",
+"t0": 146.189,
+"t1": 149.418
+},
+{
+"i": 26,
+"scene": "grid",
+"text": "Here, every light is a player. The cold ones always cheat. The gold ones play Tit for Tat. Everyone plays their neighbors, then copies whoever nearby scored best.",
+"t0": 149.818,
+"t1": 159.671
+},
+{
+"i": 27,
+"scene": "grid",
+"text": "If neighbors meet only once, the gold lights go out.",
+"t0": 160.171,
+"t1": 163.105
+},
+{
+"i": 28,
+"scene": "grid",
+"text": "Same start. But this time, neighbors meet ten times.",
+"t0": 164.005,
+"t1": 167.214
+},
+{
+"i": 29,
+"scene": "grid",
+"text": "A gold light on its own still dies. But two, side by side, score so well that their neighbors start to copy them.",
+"t0": 167.714,
+"t1": 174.594
+},
+{
+"i": 30,
+"scene": "grid",
+"text": "Cooperation didn't need a majority. It needed a few friends, and a future.",
+"t0": 177.194,
+"t1": 181.701
+},
+{
+"i": 31,
+"scene": "echo",
+"text": "Tit for Tat does have a weakness, though: mistakes.",
+"t0": 182.601,
+"t1": 185.432
+},
+{
+"i": 32,
+"scene": "echo",
+"text": "One slip, and each side punishes the other's last punishment. Back and forth, on and on.",
+"t0": 185.832,
+"t1": 191.245
+},
+{
+"i": 33,
+"scene": "echo",
+"text": "The cure is to forgive now and then. Let about one cheat in three go by, and the feud soon dies out.",
+"t0": 191.845,
+"t1": 197.901
+},
+{
+"i": 34,
+"scene": "sorry",
+"text": "The soldiers knew this too. One day, German shells broke the calm, and both sides dived for cover.",
+"t0": 198.701,
+"t1": 204.755
+},
+{
+"i": 35,
+"scene": "sorry",
+"text": "Then a German climbed up and shouted: We are very sorry about that. We hope no one was hurt. It is that damned Prussian artillery.",
+"t0": 205.155,
+"t1": 212.516
+},
+{
+"i": 36,
+"scene": "end",
+"text": "Those enemies weren't friends. But the same units faced each other, week after week.",
+"t0": 213.416,
+"t1": 218.041
+},
+{
+"i": 37,
+"scene": "end",
+"text": "And when generals ordered raid after raid, the trust collapsed.",
+"t0": 218.316,
+"t1": 221.779
+},
+{
+"i": 38,
+"scene": "end",
+"text": "So here's how to tell a friend. If you'll never meet again, cheating pays. If you will, start nice, hit back when you're cheated, and then forgive.",
+"t0": 222.579,
+"t1": 230.635
+},
+{
+"i": 39,
+"scene": "end",
+"text": "Selfish players don't have to become good. They just need a tomorrow.",
+"t0": 231.335,
+"t1": 234.94
+}
+]
+}

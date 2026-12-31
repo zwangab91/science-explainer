@@ -1,0 +1,331 @@
+1
+00:00:00,600 --> 00:00:04,426
+In August 1969, astronomers in California fired
+
+2
+00:00:04,426 --> 00:00:07,113
+a red flash of light at the Moon.
+
+3
+00:00:07,463 --> 00:00:09,689
+It landed on a small tray of mirrors
+
+4
+00:00:09,689 --> 00:00:12,534
+that the Apollo 11 astronauts had left behind.
+
+5
+00:00:12,534 --> 00:00:16,677
+Two and a half seconds later, the telescope caught a photon or two.
+
+6
+00:00:17,725 --> 00:00:20,764
+Try that with a light bulb, and you would never see a thing.
+
+7
+00:00:20,764 --> 00:00:22,739
+So what is so special about this light?
+
+8
+00:00:26,939 --> 00:00:29,631
+A light bulb is like a crowd in a town square.
+
+9
+00:00:29,631 --> 00:00:33,317
+Everyone wanders off in their own direction, at their own pace.
+
+10
+00:00:33,317 --> 00:00:35,950
+So its light spreads out, and thins out fast.
+
+11
+00:00:36,450 --> 00:00:39,291
+A laser is the same crowd, marching.
+
+12
+00:00:39,291 --> 00:00:40,396
+One direction.
+
+13
+00:00:40,396 --> 00:00:41,265
+One rhythm.
+
+14
+00:00:41,265 --> 00:00:41,896
+In step.
+
+15
+00:00:42,496 --> 00:00:46,861
+This little pointer gives off thousands of times less light than the bulb.
+
+16
+00:00:46,861 --> 00:00:49,456
+But at the same distance, its spot is over a
+
+17
+00:00:49,456 --> 00:00:53,172
+thousand times brighter, because all of its light goes one way.
+
+18
+00:00:53,572 --> 00:00:55,344
+So how do you teach light to march?
+
+19
+00:00:56,144 --> 00:00:57,437
+Start with one atom.
+
+20
+00:00:57,437 --> 00:01:01,253
+Give it some energy, and it holds on, like a loaded spring.
+
+21
+00:01:01,253 --> 00:01:06,233
+Sooner or later it lets go, and out comes one tiny packet of light, a photon.
+
+22
+00:01:06,233 --> 00:01:08,949
+At a random moment, in a random direction.
+
+23
+00:01:09,449 --> 00:01:13,660
+But in 1916, Einstein realized there had to be another way.
+
+24
+00:01:13,660 --> 00:01:16,800
+If a photon of just the right color passes a
+
+25
+00:01:16,800 --> 00:01:20,582
+loaded atom, it can make the atom let go, right then.
+
+26
+00:01:20,582 --> 00:01:23,580
+And the new photon is a copy of the first.
+
+27
+00:01:23,580 --> 00:01:24,365
+Same color.
+
+28
+00:01:24,365 --> 00:01:25,435
+Same direction.
+
+29
+00:01:25,435 --> 00:01:26,006
+In step.
+
+30
+00:01:26,406 --> 00:01:28,124
+One photon has become two.
+
+31
+00:01:28,724 --> 00:01:29,449
+Why a copy?
+
+32
+00:01:29,449 --> 00:01:31,360
+Because photons like company.
+
+33
+00:01:31,360 --> 00:01:33,929
+That is a real rule of quantum physics.
+
+34
+00:01:33,929 --> 00:01:37,289
+Say an atom has many paths to send its light along.
+
+35
+00:01:37,289 --> 00:01:40,189
+If ten photons are already on one path, that
+
+36
+00:01:40,189 --> 00:01:43,878
+path becomes eleven times more likely than an empty one.
+
+37
+00:01:43,878 --> 00:01:46,382
+With a million on it, a million times.
+
+38
+00:01:46,782 --> 00:01:49,707
+The bigger the crowd, the stronger the pull to join it.
+
+39
+00:01:50,507 --> 00:01:52,826
+Then why isn't all light laser light?
+
+40
+00:01:52,826 --> 00:01:54,393
+Because there is a catch.
+
+41
+00:01:54,393 --> 00:01:56,398
+An empty atom does the opposite.
+
+42
+00:01:56,398 --> 00:01:57,839
+It swallows the photon.
+
+43
+00:01:57,839 --> 00:02:02,289
+And it is exactly as good at swallowing as a loaded atom is at copying.
+
+44
+00:02:02,739 --> 00:02:05,683
+In ordinary matter, almost every atom is empty.
+
+45
+00:02:05,683 --> 00:02:08,565
+So the light goes in, and it never gets going.
+
+46
+00:02:09,065 --> 00:02:12,235
+To win, you need more loaded atoms than empty ones.
+
+47
+00:02:12,235 --> 00:02:14,287
+And heat alone can never do that.
+
+48
+00:02:14,287 --> 00:02:17,457
+However hot you make it, the empty ones stay ahead.
+
+49
+00:02:18,257 --> 00:02:21,238
+It took decades to find a way around that.
+
+50
+00:02:21,238 --> 00:02:23,794
+First with microwaves, in the 1950s.
+
+51
+00:02:24,294 --> 00:02:26,929
+Then, in 1960, it worked with light.
+
+52
+00:02:26,929 --> 00:02:31,833
+Theodore Maiman put a small rod of ruby inside a coiled flash lamp.
+
+53
+00:02:32,283 --> 00:02:34,757
+The flash kicks atoms in the ruby up high.
+
+54
+00:02:34,757 --> 00:02:37,231
+Almost at once, they slip down to a ledge.
+
+55
+00:02:37,231 --> 00:02:40,470
+And there they wait, for a few thousandths of a second.
+
+56
+00:02:40,470 --> 00:02:42,002
+For an atom, that is ages.
+
+57
+00:02:42,002 --> 00:02:45,300
+So they pile up on the ledge, faster than they can fall.
+
+58
+00:02:45,700 --> 00:02:47,478
+Now most of the crowd is loaded.
+
+59
+00:02:48,178 --> 00:02:50,558
+Then one atom lets go by itself, and
+
+60
+00:02:50,558 --> 00:02:53,797
+its photon happens to head straight down the rod.
+
+61
+00:02:53,797 --> 00:02:54,855
+One becomes two.
+
+62
+00:02:54,855 --> 00:02:55,913
+Two become four.
+
+63
+00:02:55,913 --> 00:02:57,103
+Four become eight.
+
+64
+00:02:57,553 --> 00:03:00,811
+But the rod is short, so there is a mirror at each end.
+
+65
+00:03:00,811 --> 00:03:02,885
+Light that strays sideways is lost.
+
+66
+00:03:02,885 --> 00:03:05,610
+Light that goes straight comes back, again and
+
+67
+00:03:05,610 --> 00:03:08,217
+again, picking up more copies on every pass.
+
+68
+00:03:08,667 --> 00:03:10,984
+And one mirror is made to let a little through.
+
+69
+00:03:12,584 --> 00:03:16,858
+Light amplification, by stimulated emission of radiation.
+
+70
+00:03:16,858 --> 00:03:17,308
+Laser.
+
+71
+00:03:18,108 --> 00:03:20,236
+So that is what is special about it.
+
+72
+00:03:20,236 --> 00:03:23,427
+The color is pure, because each photon copies another.
+
+73
+00:03:23,427 --> 00:03:27,741
+The beam is narrow, because only light going straight stayed in the game.
+
+74
+00:03:27,741 --> 00:03:31,641
+Sent out through a giant telescope to make it narrower still, that
+
+75
+00:03:31,641 --> 00:03:35,128
+red flash was only two miles wide when it reached the Moon.
+
+76
+00:03:35,728 --> 00:03:39,093
+Today, the same trick carries videos like this one through
+
+77
+00:03:39,093 --> 00:03:42,749
+threads of glass, scans your groceries, and cuts through steel.
+
+78
+00:03:43,549 --> 00:03:47,009
+So when a friend asks how a laser works, tell them this.
+
+79
+00:03:47,009 --> 00:03:48,121
+Load up the atoms.
+
+80
+00:03:48,121 --> 00:03:49,357
+Let one photon pass.
+
+81
+00:03:49,357 --> 00:03:53,126
+Every copy makes more copies, and mirrors keep them marching.
+
+82
+00:03:53,626 --> 00:03:55,497
+One photon takes the first step.
+
+83
+00:03:55,497 --> 00:03:57,778
+And the whole crowd falls in behind it.

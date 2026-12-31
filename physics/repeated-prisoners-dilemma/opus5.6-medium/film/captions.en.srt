@@ -1,0 +1,335 @@
+1
+00:00:04,200 --> 00:00:06,621
+In the First World War, a British officer
+
+2
+00:00:06,621 --> 00:00:09,455
+looked across no man's land, and was astonished.
+
+3
+00:00:09,805 --> 00:00:13,089
+German soldiers were walking about, within rifle range.
+
+4
+00:00:13,089 --> 00:00:15,059
+And his own side wasn't shooting.
+
+5
+00:00:15,559 --> 00:00:17,212
+No one had signed a truce.
+
+6
+00:00:17,212 --> 00:00:19,183
+Both sides had orders to fight.
+
+7
+00:00:19,183 --> 00:00:23,442
+Yet along quiet stretches of the line, enemies let each other live.
+
+8
+00:00:24,042 --> 00:00:27,848
+How does trust grow between people with every reason to betray each other?
+
+9
+00:00:28,548 --> 00:00:30,694
+The answer is hiding in a simple game.
+
+10
+00:00:30,694 --> 00:00:33,178
+It's called the repeated prisoner's dilemma.
+
+11
+00:00:35,078 --> 00:00:35,878
+Two players.
+
+12
+00:00:35,878 --> 00:00:38,879
+Each one secretly picks: cooperate, or cheat.
+
+13
+00:00:39,379 --> 00:00:41,984
+If both cooperate, they get three points each.
+
+14
+00:00:42,434 --> 00:00:44,145
+If both cheat, just one each.
+
+15
+00:00:44,595 --> 00:00:48,538
+But if you cheat someone who cooperates, you get five, and they get nothing.
+
+16
+00:00:49,238 --> 00:00:50,513
+So what should you do?
+
+17
+00:00:50,513 --> 00:00:53,934
+If they cooperate, cheating pays you five instead of three.
+
+18
+00:00:53,934 --> 00:00:57,006
+If they cheat, cheating pays you one instead of zero.
+
+19
+00:00:57,406 --> 00:00:59,161
+Either way, cheating pays more.
+
+20
+00:00:59,161 --> 00:01:03,293
+So two clever, selfish players both cheat, and leave with one point each.
+
+21
+00:01:03,293 --> 00:01:04,765
+They could have had three.
+
+22
+00:01:05,465 --> 00:01:08,548
+If they only ever meet once, that's the end of the story.
+
+23
+00:01:09,348 --> 00:01:10,423
+But change one thing.
+
+24
+00:01:10,423 --> 00:01:11,395
+They'll meet again.
+
+25
+00:01:12,095 --> 00:01:13,944
+Cheat today, and you grab five.
+
+26
+00:01:13,944 --> 00:01:16,389
+But tomorrow, the other player remembers.
+
+27
+00:01:16,839 --> 00:01:20,525
+Now you're both cheating, and stuck on one point a day, instead of three.
+
+28
+00:01:21,125 --> 00:01:22,023
+There's a catch.
+
+29
+00:01:22,023 --> 00:01:25,503
+If you both know which day is the last, you'll cheat that day.
+
+30
+00:01:25,503 --> 00:01:27,635
+So the day before might as well be the
+
+31
+00:01:27,635 --> 00:01:30,217
+last, and trust can unravel, all the way back.
+
+32
+00:01:30,717 --> 00:01:32,502
+The future has to stay open.
+
+33
+00:01:33,402 --> 00:01:35,580
+So what's the best way to play?
+
+34
+00:01:35,580 --> 00:01:38,390
+Around 1980, a political scientist named
+
+35
+00:01:38,390 --> 00:01:41,340
+Robert Axelrod let computers fight it out.
+
+36
+00:01:41,740 --> 00:01:43,274
+Experts sent in programs.
+
+37
+00:01:43,274 --> 00:01:44,317
+Some were sneaky.
+
+38
+00:01:44,317 --> 00:01:45,483
+Some were ruthless.
+
+39
+00:01:45,483 --> 00:01:47,754
+And every program played every other.
+
+40
+00:01:48,254 --> 00:01:50,377
+The winner was the simplest one of all.
+
+41
+00:01:50,377 --> 00:01:51,684
+It's called Tit for Tat.
+
+42
+00:01:52,184 --> 00:01:53,493
+Start by cooperating.
+
+43
+00:01:53,493 --> 00:01:56,484
+Then do whatever the other player did last time.
+
+44
+00:01:56,484 --> 00:01:57,107
+That's it.
+
+45
+00:01:57,807 --> 00:02:02,504
+Axelrod ran a second contest, with sixty-two entries from six countries.
+
+46
+00:02:02,504 --> 00:02:04,852
+Everyone knew which program to beat.
+
+47
+00:02:04,852 --> 00:02:06,548
+And Tit for Tat won again.
+
+48
+00:02:07,248 --> 00:02:11,358
+We ran those original programs again, and here's the strange part.
+
+49
+00:02:11,358 --> 00:02:13,289
+Tit for Tat never beats anyone.
+
+50
+00:02:13,289 --> 00:02:16,527
+It never cheats first, so the best it can do is tie.
+
+51
+00:02:17,027 --> 00:02:19,344
+The program that beat the most opponents?
+
+52
+00:02:19,344 --> 00:02:20,474
+It came in sixtieth.
+
+53
+00:02:21,074 --> 00:02:23,728
+The trick isn't to beat the player in front of you.
+
+54
+00:02:23,728 --> 00:02:25,289
+It's to get them to cooperate.
+
+55
+00:02:26,189 --> 00:02:29,418
+But can cooperation get started in a world full of cheats?
+
+56
+00:02:29,818 --> 00:02:31,677
+Here, every light is a player.
+
+57
+00:02:31,677 --> 00:02:33,350
+The cold ones always cheat.
+
+58
+00:02:33,350 --> 00:02:35,271
+The gold ones play Tit for Tat.
+
+59
+00:02:35,271 --> 00:02:39,671
+Everyone plays their neighbors, then copies whoever nearby scored best.
+
+60
+00:02:40,171 --> 00:02:43,105
+If neighbors meet only once, the gold lights go out.
+
+61
+00:02:44,005 --> 00:02:44,697
+Same start.
+
+62
+00:02:44,697 --> 00:02:47,214
+But this time, neighbors meet ten times.
+
+63
+00:02:47,714 --> 00:02:49,864
+A gold light on its own still dies.
+
+64
+00:02:49,864 --> 00:02:54,594
+But two, side by side, score so well that their neighbors start to copy them.
+
+65
+00:02:57,194 --> 00:02:59,355
+Cooperation didn't need a majority.
+
+66
+00:02:59,355 --> 00:03:01,701
+It needed a few friends, and a future.
+
+67
+00:03:02,601 --> 00:03:05,432
+Tit for Tat does have a weakness, though: mistakes.
+
+68
+00:03:05,832 --> 00:03:09,627
+One slip, and each side punishes the other's last punishment.
+
+69
+00:03:09,627 --> 00:03:11,245
+Back and forth, on and on.
+
+70
+00:03:11,845 --> 00:03:14,047
+The cure is to forgive now and then.
+
+71
+00:03:14,047 --> 00:03:17,901
+Let about one cheat in three go by, and the feud soon dies out.
+
+72
+00:03:18,701 --> 00:03:20,386
+The soldiers knew this too.
+
+73
+00:03:20,386 --> 00:03:24,755
+One day, German shells broke the calm, and both sides dived for cover.
+
+74
+00:03:25,155 --> 00:03:29,008
+Then a German climbed up and shouted: We are very sorry about that.
+
+75
+00:03:29,008 --> 00:03:30,388
+We hope no one was hurt.
+
+76
+00:03:30,388 --> 00:03:32,516
+It is that damned Prussian artillery.
+
+77
+00:03:33,416 --> 00:03:35,088
+Those enemies weren't friends.
+
+78
+00:03:35,088 --> 00:03:38,041
+But the same units faced each other, week after week.
+
+79
+00:03:38,316 --> 00:03:41,779
+And when generals ordered raid after raid, the trust collapsed.
+
+80
+00:03:42,579 --> 00:03:44,301
+So here's how to tell a friend.
+
+81
+00:03:44,301 --> 00:03:46,635
+If you'll never meet again, cheating pays.
+
+82
+00:03:46,635 --> 00:03:50,635
+If you will, start nice, hit back when you're cheated, and then forgive.
+
+83
+00:03:51,335 --> 00:03:53,562
+Selfish players don't have to become good.
+
+84
+00:03:53,562 --> 00:03:54,940
+They just need a tomorrow.
