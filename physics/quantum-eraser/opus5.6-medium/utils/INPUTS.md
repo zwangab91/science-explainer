@@ -4,7 +4,7 @@ Everything the film uses that was not written for it. `setup.sh` downloads the i
 
 | File | Where it is used | Download address | SHA-256 | Licence | Included |
 |---|---|---|---|---|---|
-| three.js 0.188.0 | all 3D drawing | https://registry.npmjs.org/three/-/three-0.188.0.tgz | `39285d39d35cc2200d6f702a4ecdd72289ee905fdc47efee823b3b254221e25d` | MIT (`licenses/three-MIT.txt`) | no |
+| three.js 0.188.0 | all 3D drawing | https://registry.npmjs.org/three/-/three-0.188.0.tgz | `6a831e501974e52888e996ef7f02dd6e4d964e469717f3171249a14049d8b8d9` | MIT (`licenses/three-MIT.txt`) | no |
 | Fraunces 6.0.3 (`fraunces-latin-500-normal.woff2`) | title and headings | https://registry.npmjs.org/@fontsource/fraunces/-/fraunces-6.0.3.tgz | package `e846098bbf59813b2859e50a67d34a7b0b0f46ae31ab37243aab374c4dfe9730`, font file `66bd9320d789886cb764403fc1c9b935f99691ab9e61f1b8bbf7c6d14b5444e3` | SIL OFL 1.1 (`licenses/Fraunces-OFL.txt`) | no |
 | Inter 6.0.2 (`inter-latin-500-normal.woff2`, `inter-latin-600-normal.woff2`) | labels | https://registry.npmjs.org/@fontsource/inter/-/inter-6.0.2.tgz | package `e94234968678d0e7497ad748ed703996ec1a10f794e23c134b2dcfdf161e55a0`, font files `7cf76116ec98713cdf6e3b7e3c712abe1d294b05133da7002dc88a75a8f01865`, `0b0d840f821fa16aafc28424001a07ceec54bf3ee0d28197ede3e3c092fa6809` | SIL OFL 1.1 (`licenses/Inter-OFL.txt`) | no |
 | puppeteer-core 26.3.0 | drives the browser | https://registry.npmjs.org/puppeteer-core/-/puppeteer-core-26.3.0.tgz | in `package-lock.json` | Apache 2.0 | no |

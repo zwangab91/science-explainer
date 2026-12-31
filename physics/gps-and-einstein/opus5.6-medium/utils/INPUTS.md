@@ -12,7 +12,7 @@ Files marked "no" are fetched by `setup.sh`, which checks them.
 | earth-water.png | shine of the oceans | same package, example/img | `3a8132db56aac4e64e7fcbf2928ee970c075ac6a96b38798d0bb8be82836a4d3` | MIT package | no |
 | clouds.png | clouds | same package, example/clouds | `35c46d8b29651a99e482401f33ed752bf4625837435fb3a89bb0032f72b88a3a` | MIT package; origin of the picture not stated there | no |
 | night-sky.png | star background | same package, example/img | `7e1d5e780301e3a33bd79fd3ac414f7a742465f33ae4605abca743d43a3ab983` | MIT package; origin of the picture not stated there | no |
-| three.js 0.188.0 | 3D drawing | https://registry.npmjs.org/three/-/three-0.188.0.tgz | build/three.module.js `39285d39d35cc2200d6f702a4ecdd72289ee905fdc47efee823b3b254221e25d` | MIT | no |
+| three.js 0.188.0 | 3D drawing | https://registry.npmjs.org/three/-/three-0.188.0.tgz | build/three.module.js `6a831e501974e52888e996ef7f02dd6e4d964e469717f3171249a14049d8b8d9` | MIT | no |
 | Fraunces 600 and 400 | title, formula | npm package @fontsource/fraunces 6.0.3 | in `inputs.sha256` | SIL OFL 1.1 | no |
 | Inter 500 and 400 | labels | npm package @fontsource/inter 6.0.2 | in `inputs.sha256` | SIL OFL 1.1 | no |
 | LiberationSerif-Regular.ttf | the two signs Δ and √ in the formula, which the Fraunces file lacks | Ubuntu 24.04 package fonts-liberation 2.1.5-3 (project: https://github.com/liberationfonts) | `705903ae1382f0150f115d6f10a30f5b2f3d6ade649c474afe6366c39174fb65` | SIL OFL 1.1 | yes, `fonts/` |

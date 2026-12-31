@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [quantum-eraser-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/quantum-eraser/opus5.6-medium/quantum-eraser-rebuild.tar.gz) (54 MB, SHA-256 `8d1978b4a340e3ffe9c8b240cc9dfeba7e2364eb2893d7f46cdfd1b5ee7c6e4b`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [quantum-eraser-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/quantum-eraser/opus5.6-medium/quantum-eraser-rebuild.tar.gz) (54 MB, SHA-256 `3a689b432c880d965aa141e20c20c298ec0566e6b1195a8ec3edcfd82765a8f7`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 
 [INPUTS.md](INPUTS.md) lists every outside file with its source and licence, including those that are fetched rather than shared. The exact tool versions are in [versions.txt](versions.txt). General notes are in [Rebuilding a film](../../../shared/REBUILDING.md).
