@@ -1,0 +1,9 @@
+# Working notes for "The Quantum Hall Effect"
+
+What the film-maker noted for later films: the story, reusable code, and traps in the physics and the pictures.
+
+- Made 2026-12-31 (4:07, 1080p24). Corrected cut 2026-12-31 after the fact-check: the ÷1 to ÷4 numbers are labelled "today's values" (the 1980 paper reports only ÷2, ÷4, ÷8), plus a caption "as long as the flaws are not too strong".
+- Story: a dirty chip gives one number divided by a whole number; ordinary Hall effect gives a ramp, strong field gives a staircase; loops in the middle, one-way hopping at the edge, whole lanes with equal current; waves slip round flaws; trapped electrons keep steps flat; doughnut to mug, then a twisted ribbon (crumple it, turns stay whole); jump = trapped electrons link up. Last line: "Dirt can spoil a measurement. It can't spoil a count."
+- Reusable (moderngl shaders on CPU, about 1 s a frame per worker, 30 to 35 min on 4 cores): marb.py = wired chip on a table with a cutaway copper magnet, doughnut-to-mug morph; chip.py = chip slab with hills, contours and a wave on it; ribbon.py = two-sided ribbon with measured number of turns; wave.py = 2D Schrodinger solver with magnetic field; stair.py = staircase from trapped electrons; chern.py = exact whole-number check; flow.py = drifting dots.
+- Physics traps: field direction, circling direction and edge direction must agree (field down, clockwise seen from above, near edge runs right). "Never in between" is true only of steady readings, so it is captioned. Averages of small-lattice models sag between levels, so the shown staircase uses the percolation model. The twist is in how the waves change with conditions, not in the chip's shape. Fractions exist.
+- Render traps: delete cache/flow_* after any cue change and make it once before parallel workers start. White title over a white object is hard to read: check the title frame at full size.

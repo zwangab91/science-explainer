@@ -28,7 +28,7 @@ L=[
 ("f3","So, why a whole number? Because the chip isn't measuring how much. It is counting how many.",.9),
 ("f4","Dirt can spoil a measurement. It can't spoil a count.",5.5),
 ]
-T=Tokenizer();k=Kokoro("/tmp/vo/kokoro-v1.0.onnx","/tmp/vo/voices-v1.0.bin")
+T=Tokenizer();k=Kokoro("../models/kokoro-v1.0.onnx","../models/voices-v1.0.bin")
 PH={}
 sr=24000;t=5.2;out=[np.zeros(int(t*sr))];cues=[]
 for id,tx,gap in L:

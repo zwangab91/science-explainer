@@ -1,5 +1,5 @@
-import subprocess,numpy as np
-p=subprocess.run('ffmpeg -v error -threads 2 -i final.mp4 -vf scale=160:90 -pix_fmt gray -f rawvideo -',shell=True,capture_output=True).stdout
+import sys,subprocess,numpy as np
+p=subprocess.run('ffmpeg -v error -threads 2 -i "'+sys.argv[1]+'" -vf scale=160:90 -pix_fmt gray -f rawvideo -',shell=True,capture_output=True).stdout
 a=np.frombuffer(p,np.uint8).reshape(-1,90,160).astype('f4');print(len(a))
 # one-frame flashes: differs from both neighbours while neighbours agree
 m=a[1:-1];s=(np.minimum(abs(m-a[:-2]),abs(m-a[2:]))*(abs(a[2:]-a[:-2])<6)).max((1,2))

@@ -83,7 +83,7 @@ _tc={}
 TP=ctx.program(vertex_shader='#version 330\nin vec2 p;in vec2 t;out vec2 u;void main(){u=t;gl_Position=vec4(p.x/960.-1.,1.-p.y/540.,0,1);}',fragment_shader='#version 330\nin vec2 u;out vec4 o;uniform sampler2D s;uniform vec4 c;void main(){float a=texture(s,u).r;float g=texture(s,u).g;o=vec4(c.rgb*a*c.a,max(a,g*.55)*c.a);}')
 tb=ctx.buffer(reserve=96,dynamic=True);ta=ctx.vertex_array(TP,[(tb,'2f 2f','p','t')])
 QT=[]
-def font(f,sz): return ImageFont.truetype(f'fonts/{F[f]}.ttf',sz)
+def font(f,sz): return ImageFont.truetype(f'../fonts/{F[f]}.ttf',sz)
 def mktext(s,sz,f,tr):
     from PIL import ImageFilter
     ft=font(f,sz);sp=lambda c:'g' if 0x370<=ord(c)<0x400 else 'x' if c=='ħ' else 'd' if c=='≥' else ''
