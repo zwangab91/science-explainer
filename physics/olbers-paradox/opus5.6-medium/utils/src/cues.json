@@ -1,0 +1,565 @@
+{
+"dur": 234.78908333333334,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 1.6,
+"t1": 3.64,
+"text": "Here is a question a child might ask.",
+"ph": "h\u02c8\u026a\u0279 \u026az \u0250 kw\u02c8\u025bst\u0283\u0259n \u0250 t\u0283\u02c8a\u026ald m\u02cca\u026at \u02c8\u00e6sk."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 3.94,
+"t1": 5.577,
+"text": "Why is the sky dark at night?",
+"ph": "w\u02cca\u026a \u026az \u00f0\u0259 sk\u02c8a\u026a d\u02c8\u0251\u02d0\u0279k \u00e6t n\u02c8a\u026at?"
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 6.277,
+"t1": 8.241,
+"text": "Because the Sun has set, you might say.",
+"ph": "b\u026ak\u02c8\u028cz \u00f0\u0259 s\u02c8\u028cn h\u0250z s\u02c8\u025bt, ju\u02d0 m\u02cca\u026at s\u02c8e\u026a."
+},
+{
+"id": "a2",
+"i": 1,
+"t0": 8.541,
+"t1": 10.192,
+"text": "But every star is a sun too.",
+"ph": "b\u02cc\u028ct \u02c8\u025bv\u0279i st\u02c8\u0251\u02d0\u0279 \u026az \u0250 s\u02c8\u028cn t\u02c8u\u02d0."
+},
+{
+"id": "a2",
+"i": 2,
+"t0": 10.492,
+"t1": 15.322,
+"text": "And if space went on forever, with stars all the way out, there would be no night at all.",
+"ph": "\u00e6nd \u026af sp\u02c8e\u026as w\u025bnt \u02cc\u0254n f\u025a\u0279\u02c8\u025bv\u025a, w\u026a\u00f0 st\u02c8\u0251\u02d0\u0279z \u02c8\u0254\u02d0l \u00f0\u0259 w\u02c8e\u026a \u02c8a\u028at, \u00f0\u025b\u0279 w\u028ad bi\u02d0 n\u02c8o\u028a n\u02c8a\u026at \u00e6\u027e \u02c8\u0254\u02d0l."
+},
+{
+"id": "a2",
+"i": 3,
+"t0": 15.622,
+"t1": 18.507,
+"text": "The whole sky would blaze like the surface of the Sun.",
+"ph": "\u00f0\u0259 h\u02c8o\u028al sk\u02c8a\u026a w\u028ad bl\u02c8e\u026az l\u02c8a\u026ak \u00f0\u0259 s\u02c8\u025c\u02d0f\u026as \u028cv\u00f0\u0259 s\u02c8\u028cn."
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 19.207,
+"t1": 20.762,
+"text": "This is Olbers' paradox.",
+"ph": "\u00f0\u026as \u026az \u02c8o\u028alb\u025az p\u02c8\u00e6\u0279\u0259d\u02cc\u0251\u02d0ks."
+},
+{
+"id": "a3",
+"i": 1,
+"t0": 21.062,
+"t1": 24.156,
+"text": "And solving it takes us back to the beginning of the universe.",
+"ph": "\u00e6nd s\u02c8\u0251\u02d0lv\u026a\u014b \u026at t\u02c8e\u026aks \u02cc\u028cs b\u02c8\u00e6k t\u0259 \u00f0\u0259 b\u026a\u0261\u02c8\u026an\u026a\u014b \u028cv\u00f0\u0259 j\u02c8u\u02d0n\u026av\u02cc\u025c\u02d0s."
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 26.756,
+"t1": 27.993,
+"text": "Start in a small wood.",
+"ph": "st\u02c8\u0251\u02d0\u0279t \u026an \u0250 sm\u02c8\u0254\u02d0l w\u02c8\u028ad."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 28.293,
+"t1": 30.137,
+"text": "Between the trees, you can see out.",
+"ph": "b\u1d7btw\u02cci\u02d0n \u00f0\u0259 t\u0279\u02c8i\u02d0z, ju\u02d0 k\u00e6n s\u02c8i\u02d0 \u02c8a\u028at."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 31.037,
+"t1": 32.843,
+"text": "Add more trees, and the gaps shrink.",
+"ph": "\u02c8\u00e6d m\u02c8\u0254\u02d0\u0279 t\u0279\u02c8i\u02d0z, \u00e6nd \u00f0\u0259 \u0261\u02c8\u00e6ps \u0283\u0279\u02c8\u026a\u014bk."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 33.143,
+"t1": 35.415,
+"text": "Make the forest big enough, and they are gone.",
+"ph": "m\u02cce\u026ak \u00f0\u0259 f\u02c8\u0254\u02d0\u0279\u026ast b\u02c8\u026a\u0261 \u026an\u02c8\u028cf, \u00e6nd \u00f0e\u026a \u0251\u02d0\u0279 \u0261\u02c8\u0254n."
+},
+{
+"id": "b2",
+"i": 2,
+"t0": 35.715,
+"t1": 38.352,
+"text": "Whichever way you look, your eye lands on a tree.",
+"ph": "w\u026at\u0283\u02c8\u025bv\u025a w\u02c8e\u026a ju\u02d0 l\u02c8\u028ak, j\u028a\u0279 \u02c8a\u026a l\u02c8\u00e6ndz \u02cc\u0254n \u0250 t\u0279\u02c8i\u02d0."
+},
+{
+"id": "b3",
+"i": 0,
+"t0": 39.052,
+"t1": 40.829,
+"text": "Now swap the trees for stars.",
+"ph": "n\u02c8a\u028a sw\u02c8\u0251\u02d0p \u00f0\u0259 t\u0279\u02c8i\u02d0z f\u0254\u02d0\u0279 st\u02c8\u0251\u02d0\u0279z."
+},
+{
+"id": "b3",
+"i": 1,
+"t0": 41.129,
+"t1": 44.585,
+"text": "If they went on forever, every line of sight would end on a star.",
+"ph": "\u026af \u00f0e\u026a w\u025bnt \u02cc\u0254n f\u025a\u0279\u02c8\u025bv\u025a, \u02c8\u025bv\u0279i l\u02c8a\u026an \u028cv s\u02c8a\u026at w\u028ad \u02c8\u025bnd \u02cc\u0254n \u0250 st\u02c8\u0251\u02d0\u0279."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 45.485,
+"t1": 48.219,
+"text": "But surely the distant stars are too faint to matter?",
+"ph": "b\u02cc\u028ct \u0283\u02c8\u028a\u0279li \u00f0\u0259 d\u02c8\u026ast\u0259nt st\u02c8\u0251\u02d0\u0279z \u0251\u02d0\u0279 t\u02c8u\u02d0 f\u02c8e\u026ant t\u0259 m\u02c8\u00e6\u027e\u025a?"
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 48.519,
+"t1": 49.376,
+"text": "Let's check.",
+"ph": "l\u02c8\u025bts t\u0283\u02c8\u025bk."
+},
+{
+"id": "c1",
+"i": 2,
+"t0": 49.676,
+"t1": 51.36,
+"text": "Here is one star in a window.",
+"ph": "h\u02c8\u026a\u0279 \u026az w\u02c8\u028cn st\u02c8\u0251\u02d0\u0279 \u026an \u0250 w\u02c8\u026ando\u028a."
+},
+{
+"id": "c1",
+"i": 3,
+"t0": 51.66,
+"t1": 55.515,
+"text": "Move it twice as far away, and it fills only a quarter of the space.",
+"ph": "m\u02c8u\u02d0v \u026at tw\u02c8a\u026as \u00e6z f\u02c8\u0251\u02d0\u0279 \u0250w\u02c8e\u026a, \u00e6nd \u026at f\u02c8\u026alz \u02c8o\u028anli \u0250 kw\u02c8\u0254\u02d0\u0279\u027e\u025a\u0279 \u028cv\u00f0\u0259 sp\u02c8e\u026as."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 56.115,
+"t1": 59.84,
+"text": "But at twice the distance, the window takes in four times the area.",
+"ph": "b\u02cc\u028ct \u00e6t tw\u02c8a\u026as \u00f0\u0259 d\u02c8\u026ast\u0259ns, \u00f0\u0259 w\u02c8\u026ando\u028a t\u02c8e\u026aks \u026an f\u02c8\u0254\u02d0\u0279 t\u02c8a\u026amz \u00f0\u026a \u02c8\u025b\u0279i\u0259."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 60.14,
+"t1": 62.361,
+"text": "So it holds four times as many stars.",
+"ph": "s\u02cco\u028a \u026at h\u02c8o\u028aldz f\u02c8\u0254\u02d0\u0279 t\u02c8a\u026amz \u00e6z m\u02c8\u025bni st\u02c8\u0251\u02d0\u0279z."
+},
+{
+"id": "c2",
+"i": 2,
+"t0": 62.661,
+"t1": 64.609,
+"text": "A quarter of the size, times four.",
+"ph": "\u0250 kw\u02c8\u0254\u02d0\u0279\u027e\u025a\u0279 \u028cv\u00f0\u0259 s\u02c8a\u026az, t\u02c8a\u026amz f\u02c8\u0254\u02d0\u0279."
+},
+{
+"id": "c2",
+"i": 3,
+"t0": 64.909,
+"t1": 66.222,
+"text": "The same amount of light.",
+"ph": "\u00f0\u0259 s\u02c8e\u026am \u0250m\u02c8a\u028ant \u028cv l\u02c8a\u026at."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 66.822,
+"t1": 70.584,
+"text": "So every layer of space adds as much light as the one before it.",
+"ph": "s\u02cco\u028a \u02c8\u025bv\u0279i l\u02c8e\u026a\u025a\u0279 \u028cv sp\u02c8e\u026as \u02c8\u00e6dz \u00e6z m\u02c8\u028ct\u0283 l\u02c8a\u026at \u00e6z \u00f0\u0259 w\u02c8\u028cn b\u1d7bf\u02c8\u0254\u02d0\u0279 \u026at."
+},
+{
+"id": "c3",
+"i": 1,
+"t0": 70.884,
+"t1": 73.859,
+"text": "Stack up enough layers, and the window is solid star.",
+"ph": "st\u02c8\u00e6k \u02cc\u028cp \u026an\u02c8\u028cf l\u02c8e\u026a\u025az, \u00e6nd \u00f0\u0259 w\u02c8\u026ando\u028a \u026az s\u02c8\u0251\u02d0l\u026ad st\u02c8\u0251\u02d0\u0279."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 74.859,
+"t1": 76.501,
+"text": "Let's do that to the real sky.",
+"ph": "l\u02c8\u025bts d\u02c8u\u02d0 \u00f0\u00e6t t\u0259 \u00f0\u0259 \u0279\u02c8i\u02d0\u0259l sk\u02c8a\u026a."
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 76.801,
+"t1": 81.063,
+"text": "We will let our eyes reach farther and farther, through an endless crowd of stars.",
+"ph": "wi\u02d0 w\u026al l\u02c8\u025bt \u02cca\u028a\u025a\u0279 \u02c8a\u026az \u0279\u02c8i\u02d0t\u0283 f\u02c8\u0251\u02d0\u0279\u00f0\u025a \u00e6nd f\u02c8\u0251\u02d0\u0279\u00f0\u025a, \u03b8\u0279u\u02d0 \u0250n \u02c8\u025bndl\u0259s k\u0279\u02c8a\u028ad \u028cv st\u02c8\u0251\u02d0\u0279z."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 82.263,
+"t1": 85.012,
+"text": "Soon, the stars light the ground like a full Moon.",
+"ph": "s\u02c8u\u02d0n, \u00f0\u0259 st\u02c8\u0251\u02d0\u0279z l\u02c8a\u026at \u00f0\u0259 \u0261\u0279\u02c8a\u028and l\u02c8a\u026ak \u0250 f\u02c8\u028al m\u02c8u\u02d0n."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 86.412,
+"t1": 89.007,
+"text": "Farther out, they light it like the middle of the day.",
+"ph": "f\u02c8\u0251\u02d0\u0279\u00f0\u025a\u0279 \u02c8a\u028at, \u00f0e\u026a l\u02c8a\u026at \u026at l\u02c8a\u026ak \u00f0\u0259 m\u02c8\u026ad\u0259l \u028cv\u00f0\u0259 d\u02c8e\u026a."
+},
+{
+"id": "d4",
+"i": 0,
+"t0": 90.307,
+"t1": 91.415,
+"text": "And it keeps going.",
+"ph": "\u00e6nd \u026at k\u02c8i\u02d0ps \u0261\u02c8o\u028a\u026a\u014b."
+},
+{
+"id": "d4",
+"i": 1,
+"t0": 91.715,
+"t1": 97.454,
+"text": "By the time the last gaps close, the light is more than forty thousand times stronger than sunlight.",
+"ph": "ba\u026a \u00f0\u0259 t\u02c8a\u026am \u00f0\u0259 l\u02c8\u00e6st \u0261\u02c8\u00e6ps kl\u02c8o\u028az, \u00f0\u0259 l\u02c8a\u026at \u026az m\u02c8\u0254\u02d0\u0279 \u00f0\u0250n f\u02c8\u0254\u02d0\u0279\u027ei \u03b8\u02c8a\u028az\u0259nd t\u02c8a\u026amz st\u0279\u02c8\u0254\u014b\u0261\u025a \u00f0\u0250n s\u02c8\u028cnla\u026at."
+},
+{
+"id": "d4",
+"i": 2,
+"t0": 97.754,
+"t1": 98.835,
+"text": "The oceans boil.",
+"ph": "\u00f0\u026a \u02c8o\u028a\u0283\u0259nz b\u02c8\u0254\u026al."
+},
+{
+"id": "d4",
+"i": 3,
+"t0": 99.135,
+"t1": 100.154,
+"text": "Then the rocks do.",
+"ph": "\u00f0\u02c8\u025bn \u00f0\u0259 \u0279\u02c8\u0251\u02d0ks d\u02c8u\u02d0."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 101.654,
+"t1": 103.232,
+"text": "That is clearly not our sky.",
+"ph": "\u00f0\u00e6t \u026az kl\u02c8\u026a\u0279li n\u02cc\u0251\u02d0t \u02cca\u028a\u025a sk\u02c8a\u026a."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 103.532,
+"t1": 104.538,
+"text": "So what is wrong?",
+"ph": "s\u02cco\u028a w\u028ct \u026az \u0279\u02c8\u0254\u014b?"
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 105.238,
+"t1": 107.203,
+"text": "Maybe dust is blocking the light.",
+"ph": "m\u02c8e\u026abi\u02d0 d\u02c8\u028cst \u026az bl\u02c8\u0251\u02d0k\u026a\u014b \u00f0\u0259 l\u02c8a\u026at."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 107.503,
+"t1": 111.21,
+"text": "That was the answer Heinrich Olbers gave, in eighteen twenty three.",
+"ph": "\u00f0\u00e6t w\u028cz\u00f0\u026a \u02c8\u00e6ns\u025a h\u02c8a\u026an\u0279\u026at\u0283 \u02c8o\u028alb\u025az \u0261\u02c8e\u026av, \u026an \u02c8e\u026ati\u02d0n tw\u02c8\u025bnti \u03b8\u0279\u02c8i\u02d0."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 111.51,
+"t1": 113.959,
+"text": "But dust that soaks up starlight gets warm.",
+"ph": "b\u02cc\u028ct d\u02c8\u028cst \u00f0\u00e6t s\u02c8o\u028aks \u02cc\u028cp st\u02c8\u0251\u02d0\u0279la\u026at \u0261\u02c8\u025bts w\u02c8\u0254\u02d0\u0279m."
+},
+{
+"id": "e2",
+"i": 3,
+"t0": 114.259,
+"t1": 119.664,
+"text": "And given endless time, it would warm up until it glowed as brightly as the stars behind it.",
+"ph": "\u00e6nd \u0261\u02c8\u026av\u0259n \u02c8\u025bndl\u0259s t\u02c8a\u026am, \u026at w\u028ad w\u02c8\u0254\u02d0\u0279m \u02cc\u028cp \u028cnt\u02c8\u026al \u026at \u0261l\u02c8o\u028ad \u00e6z b\u0279\u02c8a\u026atli \u00e6z \u00f0\u0259 st\u02c8\u0251\u02d0\u0279z b\u1d7bh\u02c8a\u026and \u026at."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 120.564,
+"t1": 124.027,
+"text": "One of the first people to print the right idea was a poet.",
+"ph": "w\u02c8\u028cn \u028cv\u00f0\u0259 f\u02c8\u025c\u02d0st p\u02c8i\u02d0p\u0259l t\u0259 p\u0279\u02c8\u026ant \u00f0\u0259 \u0279\u02c8a\u026at a\u026ad\u02c8i\u0259 w\u028cz\u0250 p\u02c8o\u028a\u026at."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 124.327,
+"t1": 130.53,
+"text": "In eighteen forty eight, Edgar Allan Poe wondered if the most distant light has simply not reached us yet.",
+"ph": "\u026an \u02c8e\u026ati\u02d0n f\u02c8\u0254\u02d0\u0279\u027ei \u02c8e\u026at, \u02c8\u025bd\u0261\u025a\u0279 \u02c8\u00e6l\u0259n p\u02c8o\u028a w\u02c8\u028cnd\u025ad \u026af \u00f0\u0259 m\u02c8o\u028ast d\u02c8\u026ast\u0259nt l\u02c8a\u026at h\u0250z s\u02c8\u026ampli n\u02cc\u0251\u02d0t \u0279\u02c8i\u02d0t\u0283t \u02cc\u028cs j\u02c8\u025bt."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 131.33,
+"t1": 132.882,
+"text": "Light takes time to travel.",
+"ph": "l\u02c8a\u026at t\u02c8e\u026aks t\u02c8a\u026am t\u0259 t\u0279\u02c8\u00e6v\u0259l."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 133.182,
+"t1": 136.777,
+"text": "And our universe is only thirteen point eight billion years old.",
+"ph": "\u00e6nd \u02cca\u028a\u025a j\u02c8u\u02d0n\u026av\u02cc\u025c\u02d0s \u026az \u02c8o\u028anli \u03b8\u02c8\u025c\u02d0ti\u02d0n p\u02c8\u0254\u026ant \u02c8e\u026at b\u02c8\u026ali\u0259n j\u02c8\u026a\u0279z \u02c8o\u028ald."
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 137.077,
+"t1": 139.202,
+"text": "So imagine all the stars switching on.",
+"ph": "s\u02cco\u028a \u026am\u02c8\u00e6d\u0292\u026an \u02c8\u0254\u02d0l \u00f0\u0259 st\u02c8\u0251\u02d0\u0279z sw\u02c8\u026at\u0283\u026a\u014b \u02c8\u0254n."
+},
+{
+"id": "f2",
+"i": 3,
+"t0": 139.502,
+"t1": 143.029,
+"text": "Each one stays invisible to us until its light arrives.",
+"ph": "\u02c8i\u02d0t\u0283 w\u02c8\u028cn st\u02c8e\u026az \u026anv\u02c8\u026az\u1d7bb\u0259l t\u028a \u02cc\u028cs \u028cnt\u02c8\u026al \u026ats l\u02c8a\u026at \u025a\u0279\u02c8a\u026avz."
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 143.629,
+"t1": 145.659,
+"text": "We only see what is inside this bubble.",
+"ph": "wi\u02d0 \u02c8o\u028anli s\u02c8i\u02d0 w\u028ct \u026az \u026ans\u02c8a\u026ad \u00f0\u026as b\u02c8\u028cb\u0259l."
+},
+{
+"id": "f3",
+"i": 1,
+"t0": 145.959,
+"t1": 148.262,
+"text": "Outside it, the stars may go on forever.",
+"ph": "a\u028ats\u02c8a\u026ad \u026at, \u00f0\u0259 st\u02c8\u0251\u02d0\u0279z m\u02c8e\u026a \u0261\u02cco\u028a \u02cc\u0254n f\u025a\u0279\u02c8\u025bv\u025a."
+},
+{
+"id": "f3",
+"i": 2,
+"t0": 148.562,
+"t1": 150.305,
+"text": "But their light is still on its way.",
+"ph": "b\u02cc\u028ct \u00f0\u025b\u0279 l\u02c8a\u026at \u026az st\u02c8\u026al \u02cc\u0254n \u026ats w\u02c8e\u026a."
+},
+{
+"id": "f4",
+"i": 0,
+"t0": 151.105,
+"t1": 152.79,
+"text": "And our bubble is far too small.",
+"ph": "\u00e6nd \u02cca\u028a\u025a b\u02c8\u028cb\u0259l \u026az f\u02c8\u0251\u02d0\u0279 t\u02c8u\u02d0 sm\u02c8\u0254\u02d0l."
+},
+{
+"id": "f4",
+"i": 1,
+"t0": 153.09,
+"t1": 157.588,
+"text": "To close every gap, we would need to see about ten trillion trillion light years.",
+"ph": "t\u0259 kl\u02c8o\u028az \u02c8\u025bv\u0279i \u0261\u02c8\u00e6p, wi\u02d0 w\u028ad n\u02c8i\u02d0d t\u0259 s\u02c8i\u02d0 \u0250b\u02cca\u028at t\u02c8\u025bn t\u0279\u02c8\u026ali\u0259n t\u0279\u02c8\u026ali\u0259n l\u02c8a\u026at j\u02c8\u026a\u0279z."
+},
+{
+"id": "f4",
+"i": 2,
+"t0": 157.888,
+"t1": 165.202,
+"text": "It is as if you can see just one step into the forest, and the wall of trees is a hundred times farther away than Neptune.",
+"ph": "\u026a\u027e \u026az \u00e6z \u026af ju\u02d0 k\u00e6n s\u02c8i\u02d0 d\u0292\u02c8\u028cst w\u02c8\u028cn st\u02c8\u025bp \u02cc\u026ant\u028a \u00f0\u0259 f\u02c8\u0254\u02d0\u0279\u026ast, \u00e6nd \u00f0\u0259 w\u02c8\u0254\u02d0l \u028cv t\u0279\u02c8i\u02d0z \u026az \u0250 h\u02c8\u028cnd\u0279\u026ad t\u02c8a\u026amz f\u02c8\u0251\u02d0\u0279\u00f0\u025a\u0279 \u0250w\u02c8e\u026a \u00f0\u0250n n\u02c8\u025bptu\u02d0n."
+},
+{
+"id": "f5",
+"i": 0,
+"t0": 166.002,
+"t1": 167.284,
+"text": "Waiting will not help.",
+"ph": "w\u02c8e\u026a\u027e\u026a\u014b w\u026al n\u02cc\u0251\u02d0t h\u02c8\u025blp."
+},
+{
+"id": "f5",
+"i": 1,
+"t0": 167.584,
+"t1": 171.82,
+"text": "Even the longest lived stars will burn out about a trillion times too soon.",
+"ph": "\u02c8i\u02d0v\u0259n \u00f0\u0259 l\u02c8\u0254\u014b\u0261\u026ast l\u02c8\u026avd st\u02c8\u0251\u02d0\u0279z w\u026al b\u02c8\u025c\u02d0n \u02c8a\u028at \u0250b\u02cca\u028at \u0250 t\u0279\u02c8\u026ali\u0259n t\u02c8a\u026amz t\u02c8u\u02d0 s\u02c8u\u02d0n."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 172.92,
+"t1": 175.504,
+"text": "So is there nothing in the dark between the stars?",
+"ph": "s\u02cco\u028a \u026az \u00f0\u025b\u0279 n\u02c8\u028c\u03b8\u026a\u014b \u026an\u00f0\u0259 d\u02c8\u0251\u02d0\u0279k b\u1d7btw\u02cci\u02d0n \u00f0\u0259 st\u02c8\u0251\u02d0\u0279z?"
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 175.804,
+"t1": 176.72,
+"text": "Look closer.",
+"ph": "l\u02c8\u028ak kl\u02c8o\u028az\u025a."
+},
+{
+"id": "g1",
+"i": 2,
+"t0": 177.02,
+"t1": 179.485,
+"text": "Looking far away means looking back in time.",
+"ph": "l\u02c8\u028ak\u026a\u014b f\u02c8\u0251\u02d0\u0279 \u0250w\u02c8e\u026a m\u02c8i\u02d0nz l\u02c8\u028ak\u026a\u014b b\u02c8\u00e6k \u026an t\u02c8a\u026am."
+},
+{
+"id": "g1",
+"i": 3,
+"t0": 179.785,
+"t1": 181.591,
+"text": "Past the most distant galaxies.",
+"ph": "p\u02c8\u00e6st \u00f0\u0259 m\u02c8o\u028ast d\u02c8\u026ast\u0259nt \u0261\u02c8\u00e6l\u0250ksiz."
+},
+{
+"id": "g1",
+"i": 4,
+"t0": 181.891,
+"t1": 183.447,
+"text": "Past the very first stars.",
+"ph": "p\u02c8\u00e6st \u00f0\u0259 v\u02c8\u025b\u0279i f\u02c8\u025c\u02d0st st\u02c8\u0251\u02d0\u0279z."
+},
+{
+"id": "g1",
+"i": 5,
+"t0": 183.747,
+"t1": 189.435,
+"text": "To a time when all of space was filled with a glowing fog, as hot as the wire in a light bulb.",
+"ph": "t\u028a \u0250 t\u02c8a\u026am w\u025bn \u02c8\u0254\u02d0l \u028cv sp\u02c8e\u026as w\u028cz f\u02c8\u026ald w\u026a\u00f0 \u0250 \u0261l\u02c8o\u028a\u026a\u014b f\u02c8\u0251\u02d0\u0261, \u00e6z h\u02c8\u0251\u02d0t \u00e6z \u00f0\u0259 w\u02c8a\u026a\u025a\u0279 \u026an \u0250 l\u02c8a\u026at b\u02c8\u028clb."
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 190.235,
+"t1": 192.92,
+"text": "So every line of sight does end on something bright.",
+"ph": "s\u02cco\u028a \u02c8\u025bv\u0279i l\u02c8a\u026an \u028cv s\u02c8a\u026at d\u02c8\u028cz \u02c8\u025bnd \u02cc\u0254n s\u02c8\u028cm\u03b8\u026a\u014b b\u0279\u02c8a\u026at."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 193.22,
+"t1": 195.643,
+"text": "By rights, our night sky should glow orange.",
+"ph": "ba\u026a \u0279\u02c8a\u026ats, \u02cca\u028a\u025a n\u02c8a\u026at sk\u02c8a\u026a \u0283\u02cc\u028ad \u0261l\u02c8o\u028a \u02c8\u0254\u0279\u026and\u0292."
+},
+{
+"id": "g3",
+"i": 0,
+"t0": 196.443,
+"t1": 201.052,
+"text": "But while that light was on its way, space stretched, by about eleven hundred times.",
+"ph": "b\u02cc\u028ct w\u02cca\u026al \u00f0\u00e6t l\u02c8a\u026at w\u028cz \u02cc\u0254n \u026ats w\u02c8e\u026a, sp\u02c8e\u026as st\u0279\u02c8\u025bt\u0283t, ba\u026a \u0250b\u02cca\u028at \u1d7bl\u02c8\u025bv\u0259n h\u02c8\u028cnd\u0279\u026ad t\u02c8a\u026amz."
+},
+{
+"id": "g3",
+"i": 1,
+"t0": 201.352,
+"t1": 206.145,
+"text": "The light was stretched too, until it became microwaves, which our eyes cannot see.",
+"ph": "\u00f0\u0259 l\u02c8a\u026at w\u028cz st\u0279\u02c8\u025bt\u0283t t\u02c8u\u02d0, \u028cnt\u02c8\u026al \u026at b\u026ak\u02cce\u026am m\u02c8a\u026ak\u0279o\u028aw\u02cce\u026avz, w\u02cc\u026at\u0283 \u02cca\u028a\u025a\u0279 \u02c8a\u026az k\u00e6n\u02c8\u0251\u02d0t s\u02c8i\u02d0."
+},
+{
+"id": "g4",
+"i": 0,
+"t0": 206.945,
+"t1": 210.672,
+"text": "If you had eyes for microwaves, the sky would never go dark.",
+"ph": "\u026af ju\u02d0 h\u00e6d \u02c8a\u026az f\u0254\u02d0\u0279 m\u02c8a\u026ak\u0279o\u028aw\u02cce\u026avz, \u00f0\u0259 sk\u02c8a\u026a w\u028ad n\u02c8\u025bv\u025a \u0261\u02cco\u028a d\u02c8\u0251\u02d0\u0279k."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 211.972,
+"t1": 213.869,
+"text": "So, why is the sky dark at night?",
+"ph": "s\u02c8o\u028a, w\u02cca\u026a \u026az \u00f0\u0259 sk\u02c8a\u026a d\u02c8\u0251\u02d0\u0279k \u00e6t n\u02c8a\u026at?"
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 214.169,
+"t1": 215.814,
+"text": "Because the universe had a beginning.",
+"ph": "b\u026ak\u02c8\u028cz \u00f0\u0259 j\u02c8u\u02d0n\u026av\u02cc\u025c\u02d0s h\u00e6d \u0250 b\u026a\u0261\u02c8\u026an\u026a\u014b."
+},
+{
+"id": "h1",
+"i": 2,
+"t0": 216.114,
+"t1": 218.841,
+"text": "Starlight has not had enough time to fill the sky.",
+"ph": "st\u02c8\u0251\u02d0\u0279la\u026at h\u0259zn\u0251\u02d0t h\u00e6d \u026an\u02c8\u028cf t\u02c8a\u026am t\u0259 f\u02c8\u026al \u00f0\u0259 sk\u02c8a\u026a."
+},
+{
+"id": "h1",
+"i": 3,
+"t0": 219.141,
+"t1": 222.027,
+"text": "And the glow of the beginning has been stretched out of sight.",
+"ph": "\u00e6nd \u00f0\u0259 \u0261l\u02c8o\u028a \u028cv\u00f0\u0259 b\u026a\u0261\u02c8\u026an\u026a\u014b h\u02c8\u00e6zbi\u02d0n st\u0279\u02c8\u025bt\u0283t \u02cca\u028a\u027e\u0259v s\u02c8a\u026at."
+},
+{
+"id": "h2",
+"i": 0,
+"t0": 222.827,
+"t1": 225.668,
+"text": "Next time you are out at night, look between the stars.",
+"ph": "n\u02c8\u025bkst t\u02c8a\u026am ju\u02d0 \u0251\u02d0\u0279 \u02c8a\u028at \u00e6t n\u02c8a\u026at, l\u02c8\u028ak b\u1d7btw\u02cci\u02d0n \u00f0\u0259 st\u02c8\u0251\u02d0\u0279z."
+},
+{
+"id": "h2",
+"i": 1,
+"t0": 225.968,
+"t1": 230.289,
+"text": "That darkness is one of the simplest clues that our universe had a beginning.",
+"ph": "\u00f0\u00e6t d\u02c8\u0251\u02d0\u0279kn\u0259s \u026az w\u02c8\u028cn \u028cv\u00f0\u0259 s\u02c8\u026amp\u0259l\u026ast kl\u02c8u\u02d0z \u00f0\u00e6t \u02cca\u028a\u025a j\u02c8u\u02d0n\u026av\u02cc\u025c\u02d0s h\u00e6d \u0250 b\u026a\u0261\u02c8\u026an\u026a\u014b."
+}
+]
+}

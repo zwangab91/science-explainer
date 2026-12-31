@@ -45,12 +45,13 @@ This repository holds everything behind each film: the research, the exact promp
 | [The Quantum Eraser](physics/quantum-eraser/opus5.6-medium) | 4:33 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-eraser/opus5.6-medium/quantum-eraser.mp4) | code only so far |
 | [Quantum Teleportation](physics/quantum-teleportation/opus5.6-medium) | 3:59 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-teleportation/opus5.6-medium/quantum-teleportation.mp4) | code only so far |
 | [Quantum Computing](physics/quantum-computing/opus5.6-medium) | 4:22 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-computing/opus5.6-medium/quantum-computing.mp4) | code only so far |
-| [The Aharonov–Bohm Effect](physics/aharonov-bohm/opus5.6-medium) | 4:50 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/aharonov-bohm/opus5.6-medium/aharonov-bohm.mp4) | code only so far |
+| [The Aharonov–Bohm Effect](physics/aharonov-bohm/opus5.6-medium) | 4:50 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/aharonov-bohm/opus5.6-medium/aharonov-bohm.mp4) | [package](physics/aharonov-bohm/opus5.6-medium/utils/README.md) |
 | [Quantum Spin](physics/stern-gerlach/opus5.6-medium) | 3:58 | [corrected](physics/stern-gerlach/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/stern-gerlach/opus5.6-medium/stern-gerlach.mp4) | [package](physics/stern-gerlach/opus5.6-medium/utils/README.md) |
 | [The Pauli Exclusion Principle](physics/pauli-exclusion/opus5.6-medium) | 4:37 | [corrected](physics/pauli-exclusion/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/pauli-exclusion/opus5.6-medium/pauli-exclusion.mp4) | code only so far |
 | [Bose–Einstein Condensate](physics/bose-einstein-condensate/opus5.6-medium) | 4:48 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/bose-einstein-condensate/opus5.6-medium/bose-einstein-condensate.mp4) | code only so far |
 | [Laser Cooling](physics/laser-cooling/opus5.6-medium) | 4:47 | [corrected](physics/laser-cooling/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/laser-cooling/opus5.6-medium/laser-cooling.mp4) | [package](physics/laser-cooling/opus5.6-medium/utils/README.md) |
 | [Superconductivity](physics/superconductivity/opus5.6-medium) | 4:47 | [corrected](physics/superconductivity/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/superconductivity/opus5.6-medium/superconductivity.mp4) | [package](physics/superconductivity/opus5.6-medium/utils/README.md) |
+| [Superfluid Helium](physics/superfluid-helium/opus5.6-medium) | 4:03 | [corrected](physics/superfluid-helium/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/superfluid-helium/opus5.6-medium/superfluid-helium.mp4) | [package](physics/superfluid-helium/opus5.6-medium/utils/README.md) |
 
 ### Atoms and light
 
@@ -86,6 +87,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [Where Elements Come From](physics/where-elements-come-from/opus5.6-medium) | 4:02 | [corrected](physics/where-elements-come-from/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/where-elements-come-from/opus5.6-medium/where-elements-come-from.mp4) | [package](physics/where-elements-come-from/opus5.6-medium/utils/README.md) |
 | [What Holds Up a Dead Star?](physics/dead-stars/opus5.6-medium) | 4:48 | [corrected](physics/dead-stars/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/dead-stars/opus5.6-medium/dead-stars.mp4) | [package](physics/dead-stars/opus5.6-medium/utils/README.md) |
 | [The Expanding Universe](physics/expanding-universe/opus5.6-medium) | 4:15 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/expanding-universe/opus5.6-medium/expanding-universe.mp4) | [package](physics/expanding-universe/opus5.6-medium/utils/README.md) |
+| [Olbers' Paradox](physics/olbers-paradox/opus5.6-medium) | 3:54 | [corrected](physics/olbers-paradox/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/olbers-paradox/opus5.6-medium/olbers-paradox.mp4) | [package](physics/olbers-paradox/opus5.6-medium/utils/README.md) |
 | [Dark Energy](physics/dark-energy/opus5.6-medium) | 4:30 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/dark-energy/opus5.6-medium/dark-energy.mp4) | [package](physics/dark-energy/opus5.6-medium/utils/README.md) |
 | [Dark Matter](physics/dark-matter/opus5.6-medium) | 4:42 | [corrected](physics/dark-matter/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/dark-matter/opus5.6-medium/dark-matter.mp4) | [package](physics/dark-matter/opus5.6-medium/utils/README.md) |
 | [Quantum Fluctuations](physics/quantum-fluctuations/opus5.6-medium) | 4:26 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-fluctuations/opus5.6-medium/quantum-fluctuations.mp4) | [package](physics/quantum-fluctuations/opus5.6-medium/utils/README.md) |
@@ -146,6 +148,6 @@ Also here:
 
 ## Numbers
 
-- 73 films are published here. 40 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $659 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 75 films are published here. 42 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $681 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026.

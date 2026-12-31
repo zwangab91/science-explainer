@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-31 of 73 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+34 of 75 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -13,6 +13,7 @@ The films are made by programs. The programs work out the physics, draw every fr
 ## What "exactly" means
 
 - **On the same type of processor with the pinned tools**, the parts that were drawn again came out identical to the originals, byte for byte, unless a film's `BUILD.md` says otherwise.
+- **The last step, compressing the sound to AAC,** can come out very slightly different with Ubuntu's own ffmpeg 6.1.1, because the films were made with a slightly different build of that version. In the one film measured (Falling Into a Black Hole) the difference was about 45 dB quieter than the sound. The uncompressed mix isn't affected. To get the exact published sound, copy it from the film: `ffmpeg -i film.mp4 -map 0:a -c copy sound.m4a`
 - **On another type of processor**, some calculations round differently in the last digit. The film looks and sounds the same, but its checksum differs.
 - **Compare the picture and sound streams, not the whole file.** Copying a film into storage can add a small tag to the file. This command gives comparable checksums: `ffmpeg -i film.mp4 -map 0 -c copy -f streamhash -hash md5 -`
 - **The text that the AI wrote is not repeatable.** Giving the same prompts to the model again would produce a different script and different code. What is repeatable is the step from the published code to the film.
@@ -30,6 +31,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 ## Films rebuilt from start to finish on a second machine
 
 - **The Twin Paradox:** rebuilt in full on another machine of a similar type, from the public package, on 31 December 2026. The sound is identical. Of 8,117 frames, 7,772 are identical pixel for pixel. The other 345 follow the one place where some old, unused frames could not be kept, so they are compressed slightly differently (lowest SSIM 0.992, which the eye can't see).
+- **Falling Into a Black Hole:** rebuilt in full on an empty Ubuntu 24.04 system, from the public package, on 31 December 2026. All 5,976 frames, the compressed picture, the narration and the sound mix are identical, bit for bit. The last step, compressing the sound, came out very slightly different, because the published films used a slightly different build of the same ffmpeg version. The package now includes the published compressed sound, and with it the picture and sound are both identical.
 
 ## Films with a package
 
@@ -40,9 +42,11 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - [Weighing the Earth](../weighing-the-earth/opus5.6-medium/utils/README.md)
 - [Gravitational Waves](../gravitational-waves/opus5.6-medium/utils/README.md)
 - [Falling Into a Black Hole](../black-hole-horizon/opus5.6-medium/utils/README.md)
+- [The Aharonov–Bohm Effect](../aharonov-bohm/opus5.6-medium/utils/README.md)
 - [Quantum Spin](../stern-gerlach/opus5.6-medium/utils/README.md)
 - [Laser Cooling](../laser-cooling/opus5.6-medium/utils/README.md)
 - [Superconductivity](../superconductivity/opus5.6-medium/utils/README.md)
+- [Superfluid Helium](../superfluid-helium/opus5.6-medium/utils/README.md)
 - [Antimatter](../antimatter/opus5.6-medium/utils/README.md)
 - [Fission and Fusion](../fission-and-fusion/opus5.6-medium/utils/README.md)
 - [Asymptotic Freedom](../asymptotic-freedom/opus5.6-medium/utils/README.md)
@@ -50,6 +54,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - [Where Elements Come From](../where-elements-come-from/opus5.6-medium/utils/README.md)
 - [What Holds Up a Dead Star?](../dead-stars/opus5.6-medium/utils/README.md)
 - [The Expanding Universe](../expanding-universe/opus5.6-medium/utils/README.md)
+- [Olbers' Paradox](../olbers-paradox/opus5.6-medium/utils/README.md)
 - [Dark Energy](../dark-energy/opus5.6-medium/utils/README.md)
 - [Dark Matter](../dark-matter/opus5.6-medium/utils/README.md)
 - [Quantum Fluctuations](../quantum-fluctuations/opus5.6-medium/utils/README.md)

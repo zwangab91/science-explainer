@@ -1,0 +1,573 @@
+{
+"dur": 243.34283333333335,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 2.2,
+"t1": 3.72,
+"text": "Watch the bottom of this cup.",
+"ph": "w\u02c8\u0251\u02d0t\u0283 \u00f0\u0259 b\u02c8\u0251\u02d0\u027e\u0259m \u028cv \u00f0\u026as k\u02c8\u028cp."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 4.02,
+"t1": 5.213,
+"text": "Drop after drop.",
+"ph": "d\u0279\u02c8\u0251\u02d0p \u02c8\u00e6ft\u025a d\u0279\u02c8\u0251\u02d0p."
+},
+{
+"id": "a1",
+"i": 2,
+"t0": 5.513,
+"t1": 6.809,
+"text": "But the cup has no hole.",
+"ph": "b\u02cc\u028ct \u00f0\u0259 k\u02c8\u028cp h\u0250z n\u02c8o\u028a h\u02c8o\u028al."
+},
+{
+"id": "a1",
+"i": 3,
+"t0": 7.109,
+"t1": 7.947,
+"text": "No crack.",
+"ph": "n\u02c8o\u028a k\u0279\u02c8\u00e6k."
+},
+{
+"id": "a1",
+"i": 4,
+"t0": 8.247,
+"t1": 9.591,
+"text": "And nobody is tipping it.",
+"ph": "\u00e6nd n\u02c8o\u028ab\u0251\u02d0di \u026az t\u02c8\u026ap\u026a\u014b \u026at."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 10.291,
+"t1": 14.774,
+"text": "The liquid is climbing up the inside wall, over the rim, and down the outside.",
+"ph": "\u00f0\u0259 l\u02c8\u026akw\u026ad \u026az kl\u02c8a\u026am\u026a\u014b \u02cc\u028cp \u00f0\u026a \u026ans\u02c8a\u026ad w\u02c8\u0254\u02d0l, \u02cco\u028av\u025a \u00f0\u0259 \u0279\u02c8\u026am, \u00e6nd d\u02cca\u028an \u00f0\u026a a\u028ats\u02c8a\u026ad."
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 15.374,
+"t1": 18.651,
+"text": "Leave it for two and a half hours, and the cup empties itself.",
+"ph": "l\u02c8i\u02d0v \u026at f\u0254\u02d0\u0279 t\u02c8u\u02d0 \u00e6nd \u0250 h\u02c8\u00e6f \u02c8a\u028a\u025az, \u00e6nd \u00f0\u0259 k\u02c8\u028cp \u02c8\u025bmptiz \u026ats\u02c8\u025blf."
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 24.251,
+"t1": 26.518,
+"text": "So, what liquid climbs out of its own cup?",
+"ph": "s\u02c8o\u028a, w\u02cc\u028ct l\u02c8\u026akw\u026ad kl\u02c8a\u026amz \u02cca\u028a\u027e\u0259v \u026ats \u02c8o\u028an k\u02c8\u028cp?"
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 26.818,
+"t1": 28.551,
+"text": "You have probably held it on a string.",
+"ph": "ju\u02d0 h\u00e6v p\u0279\u02c8\u0251\u02d0b\u0259bli h\u02c8\u025bld \u026a\u027e \u02cc\u0254n \u0250 st\u0279\u02c8\u026a\u014b."
+},
+{
+"id": "b1",
+"i": 2,
+"t0": 28.851,
+"t1": 29.662,
+"text": "It's helium.",
+"ph": "\u026ats h\u02c8i\u02d0li\u0259m."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 30.462,
+"t1": 33.804,
+"text": "Make helium cold enough, and it turns into a clear liquid.",
+"ph": "m\u02cce\u026ak h\u02c8i\u02d0li\u0259m k\u02c8o\u028ald \u026an\u02c8\u028cf, \u00e6nd \u026at t\u02c8\u025c\u02d0nz \u02cc\u026ant\u028a \u0250 kl\u02c8\u026a\u0279 l\u02c8\u026akw\u026ad."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 34.104,
+"t1": 37.631,
+"text": "At minus two hundred sixty-nine degrees Celsius, it boils.",
+"ph": "\u00e6t m\u02c8a\u026an\u0259s t\u02c8u\u02d0 h\u02c8\u028cnd\u0279\u026ad s\u02c8\u026akstin\u02c8a\u026an d\u1d7b\u0261\u0279\u02c8i\u02d0z s\u02c8\u025bls\u026a\u0259s, \u026at b\u02c8\u0254\u026alz."
+},
+{
+"id": "b2",
+"i": 2,
+"t0": 37.931,
+"t1": 41.318,
+"text": "Keep cooling it, and it goes on bubbling, like a pot of water.",
+"ph": "k\u02c8i\u02d0p k\u02c8u\u02d0l\u026a\u014b \u026at, \u00e6nd \u026at \u0261o\u028az \u02cc\u0254n b\u02c8\u028cbl\u026a\u014b, l\u02c8a\u026ak \u0250 p\u02c8\u0251\u02d0t \u028cv w\u02c8\u0254\u02d0\u027e\u025a."
+},
+{
+"id": "b3",
+"i": 0,
+"t0": 41.918,
+"t1": 44.504,
+"text": "Until about two degrees above absolute zero.",
+"ph": "\u028cnt\u02c8\u026al \u0250b\u02cca\u028at t\u02c8u\u02d0 d\u1d7b\u0261\u0279\u02c8i\u02d0z \u0259b\u02cc\u028cv \u02c8\u00e6bs\u0259l\u02ccu\u02d0t z\u02c8i\u0259\u0279o\u028a."
+},
+{
+"id": "b3",
+"i": 1,
+"t0": 44.804,
+"t1": 46.964,
+"text": "Then, all at once, the bubbling stops.",
+"ph": "\u00f0\u02c8\u025bn, \u02c8\u0254\u02d0l \u0250tw\u02c8\u028cns, \u00f0\u0259 b\u02c8\u028cbl\u026a\u014b st\u02c8\u0251\u02d0ps."
+},
+{
+"id": "b4",
+"i": 0,
+"t0": 49.564,
+"t1": 54.761,
+"text": "Heat now races through the liquid so easily that no spot gets hot enough to make a bubble.",
+"ph": "h\u02c8i\u02d0t n\u02c8a\u028a \u0279\u02c8e\u026as\u1d7bz \u03b8\u0279u\u02d0 \u00f0\u0259 l\u02c8\u026akw\u026ad s\u02cco\u028a \u02c8i\u02d0zili \u00f0\u00e6t n\u02c8o\u028a sp\u02c8\u0251\u02d0t \u0261\u02c8\u025bts h\u02c8\u0251\u02d0t \u026an\u02c8\u028cf t\u0259 m\u02cce\u026ak \u0250 b\u02c8\u028cb\u0259l."
+},
+{
+"id": "b4",
+"i": 1,
+"t0": 55.061,
+"t1": 56.003,
+"text": "It looks calmer.",
+"ph": "\u026at l\u02c8\u028aks k\u02c8\u0251\u02d0m\u025a."
+},
+{
+"id": "b4",
+"i": 2,
+"t0": 56.303,
+"t1": 57.918,
+"text": "But it has turned into something new.",
+"ph": "b\u02cc\u028ct \u026at h\u0250z t\u02c8\u025c\u02d0nd \u02cc\u026ant\u028a s\u02c8\u028cm\u03b8\u026a\u014b n\u02c8u\u02d0."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 58.818,
+"t1": 61.304,
+"text": "Here is a cup with a bottom of porous ceramic.",
+"ph": "h\u02c8\u026a\u0279 \u026az \u0250 k\u02c8\u028cp w\u026a\u00f0 \u0250 b\u02c8\u0251\u02d0\u027e\u0259m \u028cv p\u02c8\u0254\u02d0\u0279\u0259s s\u1d7b\u0279\u02c8\u00e6m\u026ak."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 61.604,
+"t1": 65.996,
+"text": "The holes are so fine that ordinary liquid helium barely gets through.",
+"ph": "\u00f0\u0259 h\u02c8o\u028alz \u0251\u02d0\u0279 s\u02cco\u028a f\u02c8a\u026an \u00f0\u00e6t \u02c8\u0254\u02d0\u0279d\u026an\u02cc\u025b\u0279i l\u02c8\u026akw\u026ad h\u02c8i\u02d0li\u0259m b\u02c8\u025b\u0279li \u0261\u02c8\u025bts \u03b8\u0279\u02c8u\u02d0."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 66.496,
+"t1": 68.396,
+"text": "Now cool it past that same point.",
+"ph": "n\u02c8a\u028a k\u02c8u\u02d0l \u026at p\u02c8\u00e6st \u00f0\u00e6t s\u02c8e\u026am p\u02c8\u0254\u026ant."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 71.196,
+"t1": 72.395,
+"text": "It pours straight through.",
+"ph": "\u026at p\u02c8\u0254\u02d0\u0279z st\u0279\u02c8e\u026at \u03b8\u0279\u02c8u\u02d0."
+},
+{
+"id": "c4",
+"i": 0,
+"t0": 73.395,
+"t1": 82.687,
+"text": "In nineteen thirty-seven, Pyotr Kapitza in Moscow, and John Allen and Don Misener in Cambridge, timed helium squeezing through tiny gaps.",
+"ph": "\u026an n\u02c8a\u026anti\u02d0n \u03b8\u02c8\u025c\u02d0\u027eis\u02c8\u025bv\u0259n, pj\u02c8\u0254\u02d0t\u025a k\u02c8\u0251\u02d0p\u026ats\u0259 \u026an m\u02c8\u0251\u02d0sko\u028a, \u00e6nd d\u0292\u02c8\u0251\u02d0n \u02c8\u00e6l\u0259n \u00e6nd d\u02c8\u0251\u02d0n m\u02c8a\u026azn\u025a\u0279 \u026an k\u02c8e\u026amb\u0279\u026ad\u0292, t\u02c8a\u026amd h\u02c8i\u02d0li\u0259m skw\u02c8i\u02d0z\u026a\u014b \u03b8\u0279u\u02d0 t\u02c8a\u026ani \u0261\u02c8\u00e6ps."
+},
+{
+"id": "c4",
+"i": 1,
+"t0": 82.987,
+"t1": 88.318,
+"text": "The usual stickiness, the inner friction every ordinary liquid has, had all but vanished.",
+"ph": "\u00f0\u0259 j\u02c8u\u02d0\u0292u\u02d0\u0259l st\u02c8\u026akin\u0259s, \u00f0\u026a \u02c8\u026an\u025a f\u0279\u02c8\u026ak\u0283\u0259n \u02c8\u025bv\u0279i \u02c8\u0254\u02d0\u0279d\u026an\u02cc\u025b\u0279i l\u02c8\u026akw\u026ad h\u02c8\u00e6z, h\u00e6d \u02c8\u0254\u02d0l b\u02cc\u028ct v\u02c8\u00e6n\u026a\u0283t."
+},
+{
+"id": "c4",
+"i": 2,
+"t0": 88.618,
+"t1": 89.999,
+"text": "Kapitza gave it a name.",
+"ph": "k\u02c8\u0251\u02d0p\u026ats\u0259 \u0261\u02c8e\u026av \u026a\u027e \u0250 n\u02c8e\u026am."
+},
+{
+"id": "c4",
+"i": 3,
+"t0": 90.299,
+"t1": 91.226,
+"text": "Superfluid.",
+"ph": "s\u02c8u\u02d0p\u025afl\u02ccu\u02d0\u026ad."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 92.226,
+"t1": 94.111,
+"text": "Now, back to our climbing liquid.",
+"ph": "n\u02c8a\u028a, b\u02c8\u00e6k t\u028a \u02cca\u028a\u025a kl\u02c8a\u026am\u026a\u014b l\u02c8\u026akw\u026ad."
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 94.411,
+"t1": 96.557,
+"text": "Zoom in on the wall, above the surface.",
+"ph": "z\u02c8u\u02d0m \u026an \u0254n\u00f0\u0259 w\u02c8\u0254\u02d0l, \u0259b\u02cc\u028cv \u00f0\u0259 s\u02c8\u025c\u02d0f\u026as."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 98.157,
+"t1": 100.502,
+"text": "Glass gently attracts the atoms near it.",
+"ph": "\u0261l\u02c8\u00e6s d\u0292\u02c8\u025bntli \u0250t\u0279\u02c8\u00e6kts \u00f0\u026a \u02c8\u00e6\u027e\u0259mz n\u02c8\u026a\u0279 \u026at."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 100.802,
+"t1": 105.184,
+"text": "So the liquid spreads up the wall, in a film only about a hundred atoms thick.",
+"ph": "s\u02cco\u028a \u00f0\u0259 l\u02c8\u026akw\u026ad sp\u0279\u02c8\u025bdz \u02cc\u028cp \u00f0\u0259 w\u02c8\u0254\u02d0l, \u026an \u0250 f\u02c8\u026alm \u02c8o\u028anli \u0250b\u02cca\u028at \u0250 h\u02c8\u028cnd\u0279\u026ad \u02c8\u00e6\u027e\u0259mz \u03b8\u02c8\u026ak."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 105.884,
+"t1": 107.361,
+"text": "That part is not special.",
+"ph": "\u00f0\u00e6t p\u02c8\u0251\u02d0\u0279t \u026az n\u02cc\u0251\u02d0t sp\u02c8\u025b\u0283\u0259l."
+},
+{
+"id": "d3",
+"i": 1,
+"t0": 107.661,
+"t1": 108.942,
+"text": "Water can do it too.",
+"ph": "w\u02c8\u0254\u02d0\u027e\u025a k\u00e6n d\u02c8u\u02d0 \u026at t\u02c8u\u02d0."
+},
+{
+"id": "d3",
+"i": 2,
+"t0": 109.242,
+"t1": 112.086,
+"text": "But in a film this thin, ordinary friction wins.",
+"ph": "b\u02cc\u028ct \u026an \u0250 f\u02c8\u026alm \u00f0\u026as \u03b8\u02c8\u026an, \u02c8\u0254\u02d0\u0279d\u026an\u02cc\u025b\u0279i f\u0279\u02c8\u026ak\u0283\u0259n w\u02c8\u026anz."
+},
+{
+"id": "d3",
+"i": 3,
+"t0": 112.386,
+"t1": 115.367,
+"text": "Water would creep about a quarter of a millimeter a day.",
+"ph": "w\u02c8\u0254\u02d0\u027e\u025a w\u028ad k\u0279\u02c8i\u02d0p \u0250b\u02cca\u028at \u0250 kw\u02c8\u0254\u02d0\u0279\u027e\u025a\u0279 \u0259v\u0259 m\u02c8\u026al\u026am\u02cci\u02d0\u027e\u025a\u0279 \u0250 d\u02c8e\u026a."
+},
+{
+"id": "d3",
+"i": 4,
+"t0": 115.666,
+"t1": 118.638,
+"text": "Emptying the cup would take more than twenty thousand years.",
+"ph": "\u02c8\u025bmpti\u026a\u014b \u00f0\u0259 k\u02c8\u028cp w\u028ad t\u02c8e\u026ak m\u02c8\u0254\u02d0\u0279 \u00f0\u0250n tw\u02c8\u025bnti \u03b8\u02c8a\u028az\u0259nd j\u02c8\u026a\u0279z."
+},
+{
+"id": "d4",
+"i": 0,
+"t0": 119.338,
+"t1": 121.668,
+"text": "Superfluid helium has no such brake.",
+"ph": "s\u02c8u\u02d0p\u025afl\u02ccu\u02d0\u026ad h\u02c8i\u02d0li\u0259m h\u0250z n\u02c8o\u028a s\u02c8\u028ct\u0283 b\u0279\u02c8e\u026ak."
+},
+{
+"id": "d4",
+"i": 1,
+"t0": 121.968,
+"t1": 126.718,
+"text": "The same thin film slides along at about twenty-five centimeters every second.",
+"ph": "\u00f0\u0259 s\u02c8e\u026am \u03b8\u02c8\u026an f\u02c8\u026alm sl\u02c8a\u026adz \u0250l\u02c8\u0254\u014b \u00e6\u027e \u0250b\u02cca\u028at tw\u02c8\u025bntif\u02c8a\u026av s\u02c8\u025bnt\u026am\u02cci\u02d0\u027e\u025az \u02c8\u025bv\u0279i s\u02c8\u025bk\u0259nd."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 127.918,
+"t1": 129.371,
+"text": "But why would it go up at all?",
+"ph": "b\u02cc\u028ct w\u02cca\u026a w\u028ad \u026at \u0261\u02cco\u028a \u02cc\u028cp \u00e6\u027e \u02c8\u0254\u02d0l?"
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 129.671,
+"t1": 131.798,
+"text": "Because outside, there is a way down.",
+"ph": "b\u026ak\u02c8\u028cz a\u028ats\u02c8a\u026ad, \u00f0\u025b\u0279 \u026az \u0250 w\u02c8e\u026a d\u02c8a\u028an."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 132.099,
+"t1": 133.028,
+"text": "It's a siphon.",
+"ph": "\u026ats \u0250 s\u02c8a\u026af\u0259n."
+},
+{
+"id": "e1",
+"i": 3,
+"t0": 133.328,
+"t1": 138.06,
+"text": "The glass holds the film up over the rim, and the long drop outside keeps it moving.",
+"ph": "\u00f0\u0259 \u0261l\u02c8\u00e6s h\u02c8o\u028aldz \u00f0\u0259 f\u02c8\u026alm \u02cc\u028cp \u02cco\u028av\u025a \u00f0\u0259 \u0279\u02c8\u026am, \u00e6nd \u00f0\u0259 l\u02c8\u0254\u014b d\u0279\u02c8\u0251\u02d0p a\u028ats\u02c8a\u026ad k\u02c8i\u02d0ps \u026at m\u02c8u\u02d0v\u026a\u014b."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 138.76,
+"t1": 140.113,
+"text": "So it isn't free energy.",
+"ph": "s\u02cco\u028a \u026a\u027e \u02cc\u026az\u0259nt f\u0279\u02c8i\u02d0 \u02c8\u025bn\u025ad\u0292i."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 140.413,
+"t1": 144.799,
+"text": "Lower the cup into a pool of the same liquid, and the film runs the other way.",
+"ph": "l\u02c8o\u028a\u025a \u00f0\u0259 k\u02c8\u028cp \u02cc\u026ant\u028a \u0250 p\u02c8u\u02d0l \u028cv\u00f0\u0259 s\u02c8e\u026am l\u02c8\u026akw\u026ad, \u00e6nd \u00f0\u0259 f\u02c8\u026alm \u0279\u02c8\u028cnz \u00f0\u026a \u02c8\u028c\u00f0\u025a w\u02c8e\u026a."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 145.099,
+"t1": 147.518,
+"text": "It climbs in, until the two levels match.",
+"ph": "\u026at kl\u02c8a\u026amz \u02c8\u026an, \u028cnt\u02c8\u026al \u00f0\u0259 t\u02c8u\u02d0 l\u02c8\u025bv\u0259lz m\u02c8\u00e6t\u0283."
+},
+{
+"id": "e2",
+"i": 3,
+"t0": 147.818,
+"t1": 148.786,
+"text": "Then it stops.",
+"ph": "\u00f0\u02c8\u025bn \u026at st\u02c8\u0251\u02d0ps."
+},
+{
+"id": "e3",
+"i": 0,
+"t0": 150.386,
+"t1": 152.615,
+"text": "Lift the cup, and it all runs back out.",
+"ph": "l\u02c8\u026aft \u00f0\u0259 k\u02c8\u028cp, \u00e6nd \u026a\u027e \u02c8\u0254\u02d0l \u0279\u02c8\u028cnz b\u02c8\u00e6k \u02c8a\u028at."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 154.015,
+"t1": 155.431,
+"text": "One question is left.",
+"ph": "w\u02c8\u028cn kw\u02c8\u025bst\u0283\u0259n \u026az l\u02c8\u025bft."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 155.731,
+"t1": 157.01,
+"text": "Where did the friction go?",
+"ph": "w\u02cc\u025b\u0279 d\u02c8\u026ad \u00f0\u0259 f\u0279\u02c8\u026ak\u0283\u0259n \u0261\u02c8o\u028a?"
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 157.81,
+"t1": 160.934,
+"text": "In an ordinary liquid, every atom goes its own way.",
+"ph": "\u026an \u0250n \u02c8\u0254\u02d0\u0279d\u026an\u02cc\u025b\u0279i l\u02c8\u026akw\u026ad, \u02c8\u025bv\u0279i \u02c8\u00e6\u027e\u0259m \u0261o\u028az \u026ats \u02c8o\u028an w\u02c8e\u026a."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 161.234,
+"t1": 162.783,
+"text": "They start out moving together.",
+"ph": "\u00f0e\u026a st\u02c8\u0251\u02d0\u0279t \u02c8a\u028at m\u02c8u\u02d0v\u026a\u014b t\u0259\u0261\u02c8\u025b\u00f0\u025a."
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 163.083,
+"t1": 165.456,
+"text": "But they hit the bumps in the wall, and each other.",
+"ph": "b\u02cc\u028ct \u00f0e\u026a h\u02c8\u026at \u00f0\u0259 b\u02c8\u028cmps \u026an\u00f0\u0259 w\u02c8\u0254\u02d0l, \u00e6nd \u02c8i\u02d0t\u0283 \u02c8\u028c\u00f0\u025a."
+},
+{
+"id": "f2",
+"i": 3,
+"t0": 165.756,
+"t1": 169.186,
+"text": "Bit by bit, the neat flow breaks up into random jiggling.",
+"ph": "b\u02c8\u026at ba\u026a b\u02c8\u026at, \u00f0\u0259 n\u02c8i\u02d0t fl\u02c8o\u028a b\u0279\u02c8e\u026aks \u02cc\u028cp \u02cc\u026ant\u028a \u0279\u02c8\u00e6nd\u0259m d\u0292\u02c8\u026a\u0261l\u026a\u014b."
+},
+{
+"id": "f2",
+"i": 4,
+"t0": 169.486,
+"t1": 170.441,
+"text": "That is friction.",
+"ph": "\u00f0\u00e6t \u026az f\u0279\u02c8\u026ak\u0283\u0259n."
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 171.441,
+"t1": 175.027,
+"text": "In superfluid helium, the atoms stop acting one by one.",
+"ph": "\u026an s\u02c8u\u02d0p\u025afl\u02ccu\u02d0\u026ad h\u02c8i\u02d0li\u0259m, \u00f0\u026a \u02c8\u00e6\u027e\u0259mz st\u02c8\u0251\u02d0p \u02c8\u00e6kt\u026a\u014b w\u02c8\u028cn ba\u026a w\u02cc\u028cn."
+},
+{
+"id": "f3",
+"i": 1,
+"t0": 175.327,
+"t1": 177.466,
+"text": "They flow as a single quantum wave.",
+"ph": "\u00f0e\u026a fl\u02c8o\u028a \u00e6z \u0250 s\u02c8\u026a\u014b\u0261\u0259l kw\u02c8\u0254nt\u0259m w\u02c8e\u026av."
+},
+{
+"id": "f4",
+"i": 0,
+"t0": 178.466,
+"t1": 181.6,
+"text": "And a wave like this can't lose its motion bit by bit.",
+"ph": "\u00e6nd \u0250 w\u02c8e\u026av l\u02c8a\u026ak \u00f0\u026as k\u02c8\u00e6nt l\u02c8u\u02d0z \u026ats m\u02c8o\u028a\u0283\u0259n b\u02c8\u026at ba\u026a b\u02c8\u026at."
+},
+{
+"id": "f4",
+"i": 1,
+"t0": 181.9,
+"t1": 184.947,
+"text": "To slow down, it has to make a ripple or a whirlpool.",
+"ph": "t\u0259 sl\u02c8o\u028a d\u02c8a\u028an, \u026at h\u0250z t\u0259 m\u02cce\u026ak \u0250 \u0279\u02c8\u026ap\u0259l \u0254\u02d0\u0279 \u0250 w\u02c8\u025c\u02d0lpu\u02d0l."
+},
+{
+"id": "f4",
+"i": 2,
+"t0": 185.247,
+"t1": 188.666,
+"text": "Each one costs more energy than a gentle flow can pay.",
+"ph": "\u02c8i\u02d0t\u0283 w\u02c8\u028cn k\u02c8\u0254sts m\u02c8\u0254\u02d0\u0279 \u02c8\u025bn\u025ad\u0292i \u00f0\u02cc\u00e6n\u0259 d\u0292\u02c8\u025bnt\u0259l fl\u02c8o\u028a k\u00e6n p\u02c8e\u026a."
+},
+{
+"id": "f4",
+"i": 3,
+"t0": 188.966,
+"t1": 191.552,
+"text": "So it slips past every bump, and keeps going.",
+"ph": "s\u02cco\u028a \u026at sl\u02c8\u026aps p\u02c8\u00e6st \u02c8\u025bv\u0279i b\u02c8\u028cmp, \u00e6nd k\u02c8i\u02d0ps \u0261\u02c8o\u028a\u026a\u014b."
+},
+{
+"id": "f5",
+"i": 0,
+"t0": 193.152,
+"t1": 195.002,
+"text": "Push it too fast, and it can pay.",
+"ph": "p\u02c8\u028a\u0283 \u026at t\u02c8u\u02d0 f\u02c8\u00e6st, \u00e6nd \u026at k\u00e6n p\u02c8e\u026a."
+},
+{
+"id": "f5",
+"i": 1,
+"t0": 195.302,
+"t1": 197.806,
+"text": "Whirlpools peel away, and friction is back.",
+"ph": "w\u02c8\u025c\u02d0lpu\u02d0lz p\u02c8i\u02d0l \u0250w\u02c8e\u026a, \u00e6nd f\u0279\u02c8\u026ak\u0283\u0259n \u026az b\u02c8\u00e6k."
+},
+{
+"id": "f5",
+"i": 2,
+"t0": 198.106,
+"t1": 202.462,
+"text": "That is why the film has a top speed, and the cup drains at a steady pace.",
+"ph": "\u00f0\u00e6t \u026az w\u02cca\u026a \u00f0\u0259 f\u02c8\u026alm h\u0250z \u0250 t\u02c8\u0251\u02d0p sp\u02c8i\u02d0d, \u00e6nd \u00f0\u0259 k\u02c8\u028cp d\u0279\u02c8e\u026anz \u00e6\u027e\u0259 st\u02c8\u025bdi p\u02c8e\u026as."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 203.862,
+"t1": 205.625,
+"text": "This strange liquid has a job.",
+"ph": "\u00f0\u026as st\u0279\u02c8e\u026and\u0292 l\u02c8\u026akw\u026ad h\u0250z \u0250 d\u0292\u02c8\u0251\u02d0b."
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 205.925,
+"t1": 216.532,
+"text": "Whenever the Large Hadron Collider runs, under the border of France and Switzerland, superfluid helium keeps its magnets at one point nine degrees above absolute zero.",
+"ph": "w\u025bn\u02cc\u025bv\u025a \u00f0\u0259 l\u02c8\u0251\u02d0\u0279d\u0292 h\u02c8\u00e6d\u0279\u0259n k\u0259l\u02c8a\u026ad\u025a \u0279\u02c8\u028cnz, \u02cc\u028cnd\u025a \u00f0\u0259 b\u02c8\u0254\u02d0\u0279d\u025a\u0279 \u028cv f\u0279\u02c8\u00e6ns \u00e6nd sw\u02c8\u026ats\u025al\u0259nd, s\u02c8u\u02d0p\u025afl\u02ccu\u02d0\u026ad h\u02c8i\u02d0li\u0259m k\u02c8i\u02d0ps \u026ats m\u02c8\u00e6\u0261n\u026ats \u00e6t w\u02c8\u028cn p\u02c8\u0254\u026ant n\u02c8a\u026an d\u1d7b\u0261\u0279\u02c8i\u02d0z \u0259b\u02cc\u028cv \u02c8\u00e6bs\u0259l\u02ccu\u02d0t z\u02c8i\u0259\u0279o\u028a."
+},
+{
+"id": "g1",
+"i": 2,
+"t0": 216.832,
+"t1": 218.554,
+"text": "That is colder than outer space.",
+"ph": "\u00f0\u00e6t \u026az k\u02c8o\u028ald\u025a \u00f0\u0250n \u02c8a\u028a\u027e\u025a sp\u02c8e\u026as."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 219.15,
+"t1": 221.417,
+"text": "So, what liquid climbs out of its own cup?",
+"ph": "s\u02c8o\u028a, w\u02cc\u028ct l\u02c8\u026akw\u026ad kl\u02c8a\u026amz \u02cca\u028a\u027e\u0259v \u026ats \u02c8o\u028an k\u02c8\u028cp?"
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 221.717,
+"t1": 224.282,
+"text": "Helium, two degrees above absolute zero.",
+"ph": "h\u02c8i\u02d0li\u0259m, t\u02c8u\u02d0 d\u1d7b\u0261\u0279\u02c8i\u02d0z \u0259b\u02cc\u028cv \u02c8\u00e6bs\u0259l\u02ccu\u02d0t z\u02c8i\u0259\u0279o\u028a."
+},
+{
+"id": "h1",
+"i": 2,
+"t0": 224.582,
+"t1": 228.644,
+"text": "Its atoms move as one wave, so a gentle flow never slows down.",
+"ph": "\u026ats \u02c8\u00e6\u027e\u0259mz m\u02c8u\u02d0v \u00e6z w\u02c8\u028cn w\u02c8e\u026av, s\u02cco\u028a \u0250 d\u0292\u02c8\u025bnt\u0259l fl\u02c8o\u028a n\u02c8\u025bv\u025a sl\u02c8o\u028az d\u02c8a\u028an."
+},
+{
+"id": "h1",
+"i": 3,
+"t0": 228.944,
+"t1": 233.091,
+"text": "A film a hundred atoms thick slips up the glass, over the rim, and away.",
+"ph": "\u0250 f\u02c8\u026alm \u0250 h\u02c8\u028cnd\u0279\u026ad \u02c8\u00e6\u027e\u0259mz \u03b8\u02c8\u026ak sl\u02c8\u026aps \u02cc\u028cp \u00f0\u0259 \u0261l\u02c8\u00e6s, \u02cco\u028av\u025a \u00f0\u0259 \u0279\u02c8\u026am, \u00e6nd \u0250w\u02c8e\u026a."
+},
+{
+"id": "h2",
+"i": 0,
+"t0": 234.091,
+"t1": 236.211,
+"text": "Many liquids can grow a film like that.",
+"ph": "m\u02c8\u025bni l\u02c8\u026akw\u026adz k\u00e6n \u0261\u0279\u02c8o\u028a \u0250 f\u02c8\u026alm l\u02c8a\u026ak \u00f0\u02c8\u00e6t."
+},
+{
+"id": "h2",
+"i": 1,
+"t0": 236.511,
+"t1": 237.843,
+"text": "In this one, it flows.",
+"ph": "\u026an \u00f0\u02c8\u026asw\u02cc\u028cn, \u026at fl\u02c8o\u028az."
+}
+]
+}

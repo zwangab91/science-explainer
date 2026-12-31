@@ -1,0 +1,14 @@
+bpy==5.3.1
+numpy==2.5.3
+numba==0.68.1
+llvmlite==0.50.0
+scipy==1.18.1
+opencv-python-headless==5.1.0.95
+pillow==13.0.0.post1
+OpenEXR==3.5.5
+soundfile==0.14.0
+kokoro-onnx==0.7.0
+onnxruntime==1.29.0
+sherpa-onnx==2.0.4
+espeakng-loader==0.2.4
+phonemizer==3.6.0

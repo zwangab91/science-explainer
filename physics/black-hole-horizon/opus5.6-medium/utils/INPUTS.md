@@ -9,5 +9,5 @@
 | downloads/voices-v1.0.bin | voice "af_heart", same use | https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin | bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d | as above | no, setup.sh with VOICE=1 |
 | downloads/whisper/ | optional transcript check (src/asr.py), not part of the film | https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-base.en.tar.bz2 | per file, in setup.sh | see the model's page | no, setup.sh with CHECK=1 |
 
-Made for this film and included: recorded/voice/*.flac (the 40 narration lines), recorded/mix.flac (final sound, 24-bit), recorded/captions.srt.
+Made for this film and included: recorded/voice/*.flac (the 40 narration lines), recorded/mix.flac (final sound, 24-bit), recorded/mix.m4a (the same sound as compressed in the published film), recorded/captions.srt.
 No picture, clip, music or sound effect in the film comes from anywhere else.

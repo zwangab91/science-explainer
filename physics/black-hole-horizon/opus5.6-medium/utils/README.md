@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [black-hole-horizon-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/black-hole-horizon/opus5.6-medium/black-hole-horizon-rebuild.tar.gz) (57 MB, SHA-256 `f96519a3a46d1c802a7f86adec1613ab7b831d166b54177d8a3363e6db170d61`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [black-hole-horizon-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/black-hole-horizon/opus5.6-medium/black-hole-horizon-rebuild.tar.gz) (67 MB, SHA-256 `41e1a1be939b5c9cafec47e2aa33abe7a5e1c88e3fbc35a60a9a55c14dbbe6a6`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 
 [INPUTS.md](INPUTS.md) lists every outside file with its source and licence, including those that are fetched rather than shared. The exact tool versions are in [versions.txt](versions.txt). General notes are in [Rebuilding a film](../../../shared/REBUILDING.md).
@@ -12,6 +12,7 @@ Everything needed to make this film again, frame by frame. The film is drawn by 
 | File | Kind | Size | SHA-256 (first 16) |
 |---|---|---|---|
 | `recorded/mix.flac` | other | 37,324 kB | `a2d724cb3c184425` |
+| `recorded/mix.m4a` | other | 9,396 kB | `8d889ed87568b57b` |
 | `recorded/voice/a1.flac` | other | 90 kB | `2f89343dbf1f088a` |
 | `recorded/voice/a2.flac` | other | 62 kB | `6632a8ea336a8ae3` |
 | `recorded/voice/a3.flac` | other | 151 kB | `6c5d15d58ef4479b` |

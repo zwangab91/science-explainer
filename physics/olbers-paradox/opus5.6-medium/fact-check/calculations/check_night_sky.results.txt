@@ -1,0 +1,10 @@
+Sirius      azimuth 214.5 altitude  20.3  right of centre -0.490 widths, above horizon 0.297 widths
+Rigel       azimuth 239.1 altitude  16.2  right of centre -0.146 widths, above horizon 0.190 widths
+Betelgeuse  azimuth 240.6 altitude  34.7  right of centre -0.129 widths, above horizon 0.452 widths
+Alnilam     azimuth 238.9 altitude  25.0  right of centre -0.148 widths, above horizon 0.306 widths
+Aldebaran   azimuth 264.6 altitude  28.4  right of centre +0.143 widths, above horizon 0.354 widths
+Pleiades    azimuth 279.5 altitude  25.1  right of centre +0.332 widths, above horizon 0.337 widths
+Procyon     azimuth 209.4 altitude  45.6  right of centre -0.587 widths, above horizon 0.887 widths
+10 Mar: Sun altitude -38, azimuth 312
+6 Apr: Sun altitude -15, azimuth 297
+29 Apr: Sun altitude 5, azimuth 286

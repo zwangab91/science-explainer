@@ -1,0 +1,2 @@
+speed 0.2 mean push -0.0001 biggest 0.002 lowest density 0.58
+speed 0.92 mean push 1.2217 biggest 1.617 lowest density 0.0

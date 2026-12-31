@@ -1,0 +1,33 @@
+1. LAYERS: window opening 656.6 x 656.9 px, first star radius 170 px
+    1 layers: average cover for randomly placed stars 21%
+    2 layers: average cover for randomly placed stars 38%
+    4 layers: average cover for randomly placed stars 61%
+   17 layers: average cover for randomly placed stars 98%
+   18 layers: average cover for randomly placed stars 99%
+2. HOW FAR UNTIL A LINE OF SIGHT MEETS A STAR: 1/(area of star discs per volume)
+   all starlight made, 1.6e35 W/Mpc3 (Driver 2008): 4.2e+08 Suns/Mpc3; all stars at the Sun's temperature: mean 4.9e+24 ly, 99% of gaps closed at 2.3e+25 ly
+   all starlight made, 1.6e35 W/Mpc3 (Driver 2008): 4.2e+08 Suns/Mpc3; cooler real mix, about 4,500 K: mean 1.8e+24 ly, 99% of gaps closed at 8.3e+24 ly
+   starlight escaping dust, 0.9e35: 2.4e+08 Suns/Mpc3; all stars at the Sun's temperature: mean 8.7e+24 ly, 99% of gaps closed at 4.0e+25 ly
+   starlight escaping dust, 0.9e35: 2.4e+08 Suns/Mpc3; cooler real mix, about 4,500 K: mean 3.2e+24 ly, 99% of gaps closed at 1.5e+25 ly
+   share of sky covered by a distance d, 1-exp(-d/1e25 ly): 1e+24 ly: 10%, 3e+24 ly: 26%, 1e+25 ly: 63%, 2e+25 ly: 90%, 7e+25 ly: 100%
+3. BRIGHTNESS
+   Sun covers 6.79e-05 sr; a full half-sky of Sun surface / overhead Sun = 46,240
+   Sun disc luminance above the air: 1.96e+09 cd/m2
+   full Moon 0.25 lux: covered share 4.1e-11, reached at 4.1e+14 ly
+   midday 100,000 lux: covered share 1.6e-05, reached at 1.6e+20 ly
+   flux from a full half-sky 63 MW/m2; time to boil off 2.7 km of ocean 31 hours; final temperature 5772 K (rock boils near 2,500 to 3,500 K)
+4. STEP INTO THE FOREST
+   distance 3e+24 ly: 0.75 m step scales to 1,090 AU = 36 x Neptune; stars (1.2e13 yr) end 2.5e+11 times too soon
+   distance 1e+25 ly: 0.75 m step scales to 3,633 AU = 121 x Neptune; stars (1.2e13 yr) end 8.3e+11 times too soon
+5. AFTERGLOW
+   stretched x1: T 2970.2 K, strongest at 0.0009757 mm
+   stretched x3: T 990.1 K, strongest at 0.002927 mm
+   stretched x358: T 8.3 K, strongest at 0.3493 mm
+   stretched x1090: T 2.7 K, strongest at 1.063 mm
+   unstretched 2,970 K sky: 3,243 times the heat of overhead sunlight
+   the same sky to the eye: 0.0146 of the Sun's surface brightness, so about 677 times daylight
+6. THE SAME NIGHT IN MICROWAVES: brightness of ground (290 K) against the Big Bang glow (2.725 K)
+   7.35 cm (4.08 GHz, Penzias and Wilson): land/sky with land emissivity 0.9: 99; lake at emissivity 0.5: 53; air that blocks 10%: 10
+   1 cm: land/sky with land emissivity 0.9: 126; lake at emissivity 0.5: 68; air that blocks 10%: 13
+   1.9 mm (strongest per unit of frequency): land/sky with land emissivity 0.9: 528; lake at emissivity 0.5: 283; air that blocks 10%: 55
+   1.06 mm (strongest per unit of wavelength): land/sky with land emissivity 0.9: 2,714; lake at emissivity 0.5: 1,454; air that blocks 10%: 280

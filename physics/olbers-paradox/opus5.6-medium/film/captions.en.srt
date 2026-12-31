@@ -1,0 +1,361 @@
+1
+00:00:01,600 --> 00:00:03,640
+Here is a question a child might ask.
+
+2
+00:00:03,940 --> 00:00:05,577
+Why is the sky dark at night?
+
+3
+00:00:06,277 --> 00:00:08,241
+Because the Sun has set, you might say.
+
+4
+00:00:08,541 --> 00:00:10,192
+But every star is a sun too.
+
+5
+00:00:10,492 --> 00:00:12,084
+And if space went on forever,
+
+6
+00:00:12,084 --> 00:00:15,322
+with stars all the way out,
+there would be no night at all.
+
+7
+00:00:15,622 --> 00:00:18,507
+The whole sky would blaze
+like the surface of the Sun.
+
+8
+00:00:19,207 --> 00:00:20,762
+This is Olbers' paradox.
+
+9
+00:00:21,062 --> 00:00:24,156
+And solving it takes us back to
+the beginning of the universe.
+
+10
+00:00:26,756 --> 00:00:27,993
+Start in a small wood.
+
+11
+00:00:28,293 --> 00:00:30,137
+Between the trees, you can see out.
+
+12
+00:00:31,037 --> 00:00:32,843
+Add more trees, and the gaps shrink.
+
+13
+00:00:33,143 --> 00:00:35,415
+Make the forest big
+enough, and they are gone.
+
+14
+00:00:35,715 --> 00:00:38,352
+Whichever way you look,
+your eye lands on a tree.
+
+15
+00:00:39,052 --> 00:00:40,829
+Now swap the trees for stars.
+
+16
+00:00:41,129 --> 00:00:44,585
+If they went on forever, every
+line of sight would end on a star.
+
+17
+00:00:45,485 --> 00:00:48,219
+But surely the distant stars
+are too faint to matter?
+
+18
+00:00:48,519 --> 00:00:49,376
+Let's check.
+
+19
+00:00:49,676 --> 00:00:51,360
+Here is one star in a window.
+
+20
+00:00:51,660 --> 00:00:55,515
+Move it twice as far away, and it
+fills only a quarter of the space.
+
+21
+00:00:56,115 --> 00:00:59,840
+But at twice the distance, the
+window takes in four times the area.
+
+22
+00:01:00,140 --> 00:01:02,361
+So it holds four times as many stars.
+
+23
+00:01:02,661 --> 00:01:04,609
+A quarter of the size, times four.
+
+24
+00:01:04,909 --> 00:01:06,222
+The same amount of light.
+
+25
+00:01:06,822 --> 00:01:10,584
+So every layer of space adds as
+much light as the one before it.
+
+26
+00:01:10,884 --> 00:01:13,859
+Stack up enough layers, and
+the window is solid star.
+
+27
+00:01:14,859 --> 00:01:16,501
+Let's do that to the real sky.
+
+28
+00:01:16,801 --> 00:01:19,274
+We will let our eyes
+reach farther and farther,
+
+29
+00:01:19,274 --> 00:01:21,063
+through an endless crowd of stars.
+
+30
+00:01:22,263 --> 00:01:25,012
+Soon, the stars light the
+ground like a full Moon.
+
+31
+00:01:26,412 --> 00:01:29,007
+Farther out, they light it
+like the middle of the day.
+
+32
+00:01:30,307 --> 00:01:31,415
+And it keeps going.
+
+33
+00:01:31,715 --> 00:01:33,570
+By the time the last gaps close,
+
+34
+00:01:33,570 --> 00:01:37,454
+the light is more than forty thousand
+times stronger than sunlight.
+
+35
+00:01:37,754 --> 00:01:38,835
+The oceans boil.
+
+36
+00:01:39,135 --> 00:01:40,154
+Then the rocks do.
+
+37
+00:01:41,654 --> 00:01:43,232
+That is clearly not our sky.
+
+38
+00:01:43,532 --> 00:01:44,538
+So what is wrong?
+
+39
+00:01:45,238 --> 00:01:47,203
+Maybe dust is blocking the light.
+
+40
+00:01:47,503 --> 00:01:51,210
+That was the answer Heinrich Olbers
+gave, in eighteen twenty three.
+
+41
+00:01:51,510 --> 00:01:53,959
+But dust that soaks up
+starlight gets warm.
+
+42
+00:01:54,259 --> 00:01:55,625
+And given endless time,
+
+43
+00:01:55,625 --> 00:01:59,664
+it would warm up until it glowed as
+brightly as the stars behind it.
+
+44
+00:02:00,564 --> 00:02:04,027
+One of the first people to
+print the right idea was a poet.
+
+45
+00:02:04,327 --> 00:02:05,758
+In eighteen forty eight,
+
+46
+00:02:05,758 --> 00:02:07,906
+Edgar Allan Poe wondered if the most
+
+47
+00:02:07,906 --> 00:02:10,530
+distant light has simply
+not reached us yet.
+
+48
+00:02:11,330 --> 00:02:12,882
+Light takes time to travel.
+
+49
+00:02:13,182 --> 00:02:16,777
+And our universe is only thirteen
+point eight billion years old.
+
+50
+00:02:17,077 --> 00:02:19,202
+So imagine all the stars switching on.
+
+51
+00:02:19,502 --> 00:02:23,029
+Each one stays invisible to
+us until its light arrives.
+
+52
+00:02:23,629 --> 00:02:25,659
+We only see what is inside this bubble.
+
+53
+00:02:25,959 --> 00:02:28,262
+Outside it, the stars may go on forever.
+
+54
+00:02:28,562 --> 00:02:30,305
+But their light is still on its way.
+
+55
+00:02:31,105 --> 00:02:32,790
+And our bubble is far too small.
+
+56
+00:02:33,090 --> 00:02:34,158
+To close every gap,
+
+57
+00:02:34,158 --> 00:02:37,588
+we would need to see about ten
+trillion trillion light years.
+
+58
+00:02:37,888 --> 00:02:41,152
+It is as if you can see just
+one step into the forest,
+
+59
+00:02:41,152 --> 00:02:45,202
+and the wall of trees is a hundred
+times farther away than Neptune.
+
+60
+00:02:46,002 --> 00:02:47,284
+Waiting will not help.
+
+61
+00:02:47,584 --> 00:02:51,820
+Even the longest lived stars will burn
+out about a trillion times too soon.
+
+62
+00:02:52,920 --> 00:02:55,504
+So is there nothing in the
+dark between the stars?
+
+63
+00:02:55,804 --> 00:02:56,720
+Look closer.
+
+64
+00:02:57,020 --> 00:02:59,485
+Looking far away means
+looking back in time.
+
+65
+00:02:59,785 --> 00:03:01,591
+Past the most distant galaxies.
+
+66
+00:03:01,891 --> 00:03:03,447
+Past the very first stars.
+
+67
+00:03:03,747 --> 00:03:07,294
+To a time when all of space
+was filled with a glowing fog,
+
+68
+00:03:07,294 --> 00:03:09,435
+as hot as the wire in a light bulb.
+
+69
+00:03:10,235 --> 00:03:12,920
+So every line of sight does
+end on something bright.
+
+70
+00:03:13,220 --> 00:03:15,643
+By rights, our night
+sky should glow orange.
+
+71
+00:03:16,443 --> 00:03:18,442
+But while that light was on its way,
+
+72
+00:03:18,442 --> 00:03:21,052
+space stretched, by about
+eleven hundred times.
+
+73
+00:03:21,352 --> 00:03:22,989
+The light was stretched too,
+
+74
+00:03:22,989 --> 00:03:26,145
+until it became microwaves,
+which our eyes cannot see.
+
+75
+00:03:26,945 --> 00:03:30,672
+If you had eyes for microwaves,
+the sky would never go dark.
+
+76
+00:03:31,972 --> 00:03:33,869
+So, why is the sky dark at night?
+
+77
+00:03:34,169 --> 00:03:35,814
+Because the universe had a beginning.
+
+78
+00:03:36,114 --> 00:03:38,841
+Starlight has not had enough
+time to fill the sky.
+
+79
+00:03:39,141 --> 00:03:42,027
+And the glow of the beginning
+has been stretched out of sight.
+
+80
+00:03:42,827 --> 00:03:45,668
+Next time you are out at
+night, look between the stars.
+
+81
+00:03:45,968 --> 00:03:50,289
+That darkness is one of the simplest
+clues that our universe had a beginning.

@@ -2,10 +2,10 @@ import sys,json; sys.path.insert(0,'/tmp/w/tools'); from build import *
 A='/home/user/science-explainer'; res=json.load(open('/tmp/w/res.json'))
 G=[('Relativity',['light-speed','twin-paradox','muon-time-dilation','simultaneity','michelson-morley','emc2']),
 ('Gravity and black holes',['general-relativity','weighing-the-earth','equivalence-principle','eclipse-1919','gps-and-einstein','gravitational-waves','black-hole-horizon','photographing-black-hole','hawking-radiation']),
-('Quantum physics',['double-slit','uncertainty-principle','quantum-tunnelling','schrodingers-cat','entanglement','quantum-eraser','quantum-teleportation','quantum-computing','aharonov-bohm','stern-gerlach','pauli-exclusion','bose-einstein-condensate','laser-cooling','superconductivity']),
+('Quantum physics',['double-slit','uncertainty-principle','quantum-tunnelling','schrodingers-cat','entanglement','quantum-eraser','quantum-teleportation','quantum-computing','aharonov-bohm','stern-gerlach','pauli-exclusion','bose-einstein-condensate','laser-cooling','superconductivity','superfluid-helium']),
 ('Atoms and light',['photoelectric-effect','blackbody-radiation','atomic-spectra','lasers','rutherford-gold-foil']),
 ('Particles and forces',['standard-model','feynman-diagrams','higgs-field','antimatter','why-there-is-something','fission-and-fusion','asymptotic-freedom','parity','half-life','neutrino-oscillation']),
-('The universe and empty space',['first-three-minutes','cmb-afterglow','where-elements-come-from','dead-stars','expanding-universe','dark-energy','dark-matter','quantum-fluctuations','casimir-effect']),
+('The universe and empty space',['first-three-minutes','cmb-afterglow','where-elements-come-from','dead-stars','expanding-universe','olbers-paradox','dark-energy','dark-matter','quantum-fluctuations','casimir-effect']),
 ('What would I see?',['atom-film','electron-film','molecule','neutrino','collider-proton','neutron-star-surface','falling-into-the-sun','shrinking']),
 ('Matter, symmetry and mathematics',['magnets','renormalization','quantum-hall-effect','transistor','entropy','maxwells-demon','brownian-motion','least-action','symmetry','gradient-and-curl','maxwells-equations','nash-equilibrium'])]
 assert sorted(sum([b for a,b in G],[]))==sorted(M)
@@ -156,6 +156,7 @@ The films are made by programs. The programs work out the physics, draw every fr
 ## What "exactly" means
 
 - **On the same type of processor with the pinned tools**, the parts that were drawn again came out identical to the originals, byte for byte, unless a film's `BUILD.md` says otherwise.
+- **The last step, compressing the sound to AAC,** can come out very slightly different with Ubuntu's own ffmpeg 6.1.1, because the films were made with a slightly different build of that version. In the one film measured (Falling Into a Black Hole) the difference was about 45 dB quieter than the sound. The uncompressed mix isn't affected. To get the exact published sound, copy it from the film: `ffmpeg -i film.mp4 -map 0:a -c copy sound.m4a`
 - **On another type of processor**, some calculations round differently in the last digit. The film looks and sounds the same, but its checksum differs.
 - **Compare the picture and sound streams, not the whole file.** Copying a film into storage can add a small tag to the file. This command gives comparable checksums: `ffmpeg -i film.mp4 -map 0 -c copy -f streamhash -hash md5 -`
 - **The text that the AI wrote is not repeatable.** Giving the same prompts to the model again would produce a different script and different code. What is repeatable is the step from the published code to the film.

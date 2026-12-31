@@ -1,0 +1,6 @@
+69 s: bright share of the window above the plant and books 61%
+72 s: bright share of the window above the plant and books 92%
+73.5 s: bright share of the window above the plant and books 97%
+210 s: mean pixel value of sky 165
+210 s: mean pixel value of land 84
+210 s: mean pixel value of lake 40

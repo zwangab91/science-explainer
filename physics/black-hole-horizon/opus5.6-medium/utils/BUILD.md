@@ -44,7 +44,7 @@ from the frame number (film.py, post.c), test rays 1 unless given (verify.py).
 ## What comes out identical
 
 On an Intel processor of the Sapphire Rapids kind, or one with the same instructions (AVX-512 FP16, AVX-VNNI, AMX), with the versions in
-`versions.txt`, the picture pieces, the narration and the sound came out identical in our tests. `build.sh` recognises such a processor
+`versions.txt`, the picture, the narration and the sound mix came out identical in our tests. `build.sh` recognises such a processor
 and prints the checksums of the published film beside yours.
 On other processors the ray tracer is compiled for that processor and rounds differently in the last digits. The eye cannot see it: pieces
 compiled for a different Intel type matched the originals with SSIM 0.997 to 0.999. The compressed file, and so its checksum, then differs.
@@ -53,10 +53,20 @@ checksums printed by build.sh ignore it.
 
 ## Tested
 
-In new empty folders with different paths, on 4 cores:
+**The whole film, on an empty Ubuntu 24.04 system** (31 December 2026, 4 cores, an Intel processor of the kind named above). It had no compiler, ffmpeg,
+Python or voice model. `VOICE=1 bash setup.sh` installed everything in 39 seconds, and `REMAKE=1 bash build.sh` then made the film again from
+nothing in 37 minutes:
 
-- 8 two-second pieces from across the film were rendered again: those starting at
-  0:02, 0:10, 0:30, 0:50, 1:16, 1:32, 2:04 and 3:20. All 8 are byte for byte the same as the pieces in the film.
+- Picture: all 5,976 frames, and the compressed video stream, are identical to the published film, bit for bit.
+- Narration: all 40 lines spoken again are identical to the recordings.
+- Music, effects and mix: every sample is identical.
+- The one difference is the last step, which compresses the finished mix to AAC. The published film used a slightly different build of the same ffmpeg version.
+  The two versions differ by a signal about 45 dB quieter than the sound. The published AAC is therefore in `recorded/mix.m4a`, and a normal `bash build.sh` uses it.
+  Run that way on the same empty system, reusing the pieces it had just drawn, it gave a film whose picture and sound are both identical to the published one.
+
+Smaller tests, in new empty folders with different paths:
+
+- 8 two-second pieces: all byte for byte the same.
 - Single frames compared with the published, compressed mp4 (the difference is the compression of stars and grain, since the pieces are identical):
 
   | Time | SSIM | PSNR |
@@ -69,18 +79,8 @@ In new empty folders with different paths, on 4 cores:
   | 3:20 | 0.943 | 42.6 dB |
   | 4:00 | 0.980 | 40.2 dB |
 
-- Narration: all 40 lines made again, every sample identical to the recordings.
-- Sound: music and effects made again and mixed, every sample identical; the AAC file is identical too.
-- All files in `assets/` made by prep.py, and the captions, are identical.
 - One piece was also encoded with Ubuntu's own ffmpeg and x264 packages: identical.
-
-Nothing needed to make the film is missing from this package, apart from the public downloads that `setup.sh` fetches.
 
 ## Not yet tested
 
-Nothing is missing here. These points simply have not been tried yet:
-
-- The whole film was not rendered again from this package in one go. The 8 pieces above are 16 of its 249 seconds.
-- setup.sh was tested on the machine that already had the Ubuntu packages and the voice model; the lines that install the packages with apt and
-  download the models were not run on a bare machine. The addresses of the models were checked.
-- Results on AMD or ARM processors were not tested. ARM is not supported by setup.sh.
+- AMD and ARM processors. ARM is not supported by setup.sh.

@@ -1,0 +1,344 @@
+1
+00:00:02,200 --> 00:00:03,720
+Watch the bottom of this cup.
+
+2
+00:00:04,020 --> 00:00:05,213
+Drop after drop.
+
+3
+00:00:05,513 --> 00:00:06,809
+But the cup has no hole.
+
+4
+00:00:07,109 --> 00:00:07,947
+No crack.
+
+5
+00:00:08,247 --> 00:00:09,591
+And nobody is tipping it.
+
+6
+00:00:10,291 --> 00:00:14,774
+The liquid is climbing up the inside
+wall, over the rim, and down the outside.
+
+7
+00:00:15,374 --> 00:00:18,651
+Leave it for two and a half hours,
+and the cup empties itself.
+
+8
+00:00:24,251 --> 00:00:26,518
+So, what liquid climbs out of its own cup?
+
+9
+00:00:26,818 --> 00:00:28,551
+You have probably held it on a string.
+
+10
+00:00:28,851 --> 00:00:29,662
+It's helium.
+
+11
+00:00:30,462 --> 00:00:33,804
+Make helium cold enough, and
+it turns into a clear liquid.
+
+12
+00:00:34,104 --> 00:00:37,631
+At minus two hundred sixty-nine
+degrees Celsius, it boils.
+
+13
+00:00:37,931 --> 00:00:41,318
+Keep cooling it, and it goes on
+bubbling, like a pot of water.
+
+14
+00:00:41,918 --> 00:00:44,504
+Until about two degrees
+above absolute zero.
+
+15
+00:00:44,804 --> 00:00:46,964
+Then, all at once, the bubbling stops.
+
+16
+00:00:49,564 --> 00:00:52,075
+Heat now races through
+the liquid so easily
+
+17
+00:00:52,075 --> 00:00:54,761
+that no spot gets hot
+enough to make a bubble.
+
+18
+00:00:55,061 --> 00:00:56,003
+It looks calmer.
+
+19
+00:00:56,303 --> 00:00:57,918
+But it has turned into something new.
+
+20
+00:00:58,818 --> 00:01:01,304
+Here is a cup with a
+bottom of porous ceramic.
+
+21
+00:01:01,604 --> 00:01:05,996
+The holes are so fine that ordinary
+liquid helium barely gets through.
+
+22
+00:01:06,496 --> 00:01:08,396
+Now cool it past that same point.
+
+23
+00:01:11,196 --> 00:01:12,395
+It pours straight through.
+
+24
+00:01:13,395 --> 00:01:16,836
+In nineteen thirty-seven,
+Pyotr Kapitza in Moscow,
+
+25
+00:01:16,836 --> 00:01:19,865
+and John Allen and Don
+Misener in Cambridge,
+
+26
+00:01:19,865 --> 00:01:22,687
+timed helium squeezing through tiny gaps.
+
+27
+00:01:22,987 --> 00:01:24,259
+The usual stickiness,
+
+28
+00:01:24,259 --> 00:01:28,318
+the inner friction every ordinary
+liquid has, had all but vanished.
+
+29
+00:01:28,618 --> 00:01:29,999
+Kapitza gave it a name.
+
+30
+00:01:30,299 --> 00:01:31,226
+Superfluid.
+
+31
+00:01:32,226 --> 00:01:34,111
+Now, back to our climbing liquid.
+
+32
+00:01:34,411 --> 00:01:36,557
+Zoom in on the wall, above the surface.
+
+33
+00:01:38,157 --> 00:01:40,502
+Glass gently attracts the atoms near it.
+
+34
+00:01:40,802 --> 00:01:45,184
+So the liquid spreads up the wall, in a
+film only about a hundred atoms thick.
+
+35
+00:01:45,884 --> 00:01:47,361
+That part is not special.
+
+36
+00:01:47,661 --> 00:01:48,942
+Water can do it too.
+
+37
+00:01:49,242 --> 00:01:52,086
+But in a film this thin,
+ordinary friction wins.
+
+38
+00:01:52,386 --> 00:01:55,367
+Water would creep about a
+quarter of a millimeter a day.
+
+39
+00:01:55,666 --> 00:01:58,638
+Emptying the cup would take more
+than twenty thousand years.
+
+40
+00:01:59,338 --> 00:02:01,668
+Superfluid helium has no such brake.
+
+41
+00:02:01,968 --> 00:02:06,718
+The same thin film slides along at about
+twenty-five centimeters every second.
+
+42
+00:02:07,918 --> 00:02:09,371
+But why would it go up at all?
+
+43
+00:02:09,671 --> 00:02:11,798
+Because outside, there is a way down.
+
+44
+00:02:12,099 --> 00:02:13,028
+It's a siphon.
+
+45
+00:02:13,328 --> 00:02:15,665
+The glass holds the film up over the rim,
+
+46
+00:02:15,665 --> 00:02:18,060
+and the long drop outside keeps it moving.
+
+47
+00:02:18,760 --> 00:02:20,113
+So it isn't free energy.
+
+48
+00:02:20,413 --> 00:02:24,799
+Lower the cup into a pool of the same
+liquid, and the film runs the other way.
+
+49
+00:02:25,099 --> 00:02:27,518
+It climbs in, until the two levels match.
+
+50
+00:02:27,818 --> 00:02:28,786
+Then it stops.
+
+51
+00:02:30,386 --> 00:02:32,615
+Lift the cup, and it all runs back out.
+
+52
+00:02:34,015 --> 00:02:35,431
+One question is left.
+
+53
+00:02:35,731 --> 00:02:37,010
+Where did the friction go?
+
+54
+00:02:37,810 --> 00:02:40,934
+In an ordinary liquid,
+every atom goes its own way.
+
+55
+00:02:41,234 --> 00:02:42,783
+They start out moving together.
+
+56
+00:02:43,083 --> 00:02:45,456
+But they hit the bumps in
+the wall, and each other.
+
+57
+00:02:45,756 --> 00:02:49,186
+Bit by bit, the neat flow
+breaks up into random jiggling.
+
+58
+00:02:49,486 --> 00:02:50,441
+That is friction.
+
+59
+00:02:51,441 --> 00:02:55,027
+In superfluid helium, the
+atoms stop acting one by one.
+
+60
+00:02:55,327 --> 00:02:57,466
+They flow as a single quantum wave.
+
+61
+00:02:58,466 --> 00:03:01,600
+And a wave like this can't
+lose its motion bit by bit.
+
+62
+00:03:01,900 --> 00:03:04,947
+To slow down, it has to make
+a ripple or a whirlpool.
+
+63
+00:03:05,247 --> 00:03:08,666
+Each one costs more energy
+than a gentle flow can pay.
+
+64
+00:03:08,966 --> 00:03:11,552
+So it slips past every
+bump, and keeps going.
+
+65
+00:03:13,152 --> 00:03:15,002
+Push it too fast, and it can pay.
+
+66
+00:03:15,302 --> 00:03:17,806
+Whirlpools peel away,
+and friction is back.
+
+67
+00:03:18,106 --> 00:03:22,462
+That is why the film has a top speed,
+and the cup drains at a steady pace.
+
+68
+00:03:23,862 --> 00:03:25,625
+This strange liquid has a job.
+
+69
+00:03:25,925 --> 00:03:31,325
+Whenever the Large Hadron Collider runs,
+under the border of France and Switzerland,
+
+70
+00:03:31,325 --> 00:03:33,768
+superfluid helium keeps its magnets at
+
+71
+00:03:33,768 --> 00:03:36,532
+one point nine degrees
+above absolute zero.
+
+72
+00:03:36,832 --> 00:03:38,554
+That is colder than outer space.
+
+73
+00:03:39,150 --> 00:03:41,417
+So, what liquid climbs out of its own cup?
+
+74
+00:03:41,717 --> 00:03:44,282
+Helium, two degrees above absolute zero.
+
+75
+00:03:44,582 --> 00:03:48,644
+Its atoms move as one wave, so
+a gentle flow never slows down.
+
+76
+00:03:48,944 --> 00:03:53,091
+A film a hundred atoms thick slips up
+the glass, over the rim, and away.
+
+77
+00:03:54,091 --> 00:03:56,211
+Many liquids can grow a film like that.
+
+78
+00:03:56,511 --> 00:03:57,843
+In this one, it flows.

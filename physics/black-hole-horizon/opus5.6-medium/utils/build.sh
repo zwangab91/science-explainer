@@ -27,9 +27,9 @@ if [ "$REMAKE" = 1 ]; then $PY src/tts.py af_heart 0.97
 else for f in recorded/voice/*.flac; do ffmpeg -v error -y -i "$f" -c:a pcm_s16le "out/voice/$(basename "$f" .flac).wav"; done; fi
 
 step "4 music, effects and mix"
-if [ -n "$REMAKE" ]; then $PY src/audio.py; $PY src/mix.py
-else ffmpeg -v error -y -i recorded/mix.flac -c:a pcm_s24le out/mix.wav; fi
-ffmpeg -v error -y -i out/mix.wav -af volume=-0.7dB -c:a aac -b:a 320k out/mix.m4a
+if [ -n "$REMAKE" ]; then # the mix comes out identical; the last sound compression can differ slightly with the ffmpeg build
+  $PY src/audio.py; $PY src/mix.py; ffmpeg -v error -y -i out/mix.wav -af volume=-0.7dB -c:a aac -b:a 320k out/mix.m4a
+else cp recorded/mix.m4a out/mix.m4a; fi # the compressed sound of the published film
 $PY src/srt.py
 [ "${STOP:-}" = prepare ] && exit 0
 
