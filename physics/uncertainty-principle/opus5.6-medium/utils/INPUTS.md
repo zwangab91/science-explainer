@@ -1,0 +1,29 @@
+# Inputs
+
+Everything else in the film (laser table, piano, waves, tennis ball, hair, molecule, atom, music, effects) is made by the code in `src/`. No photos, textures or 3D models were used.
+
+| File | Where used | Address | SHA-256 | Licence | Included |
+|---|---|---|---|---|---|
+| cormorant-garamond-latin-400-normal.ttf | titles | https://registry.npmjs.org/@fontsource/cormorant-garamond/-/cormorant-garamond-6.0.2.tgz, file files/cormorant-garamond-latin-400-normal.woff2, unpacked to TTF | `25783352675a412612e5e9eecb232ef8c64aadb7dbe24d6c997a693331be8351` | SIL OFL 1.1 | yes, `fonts/` |
+| cormorant-garamond-latin-500-italic.ttf | titles | https://registry.npmjs.org/@fontsource/cormorant-garamond/-/cormorant-garamond-6.0.2.tgz, file files/cormorant-garamond-latin-500-italic.woff2, unpacked to TTF | `cb1408260e52aa391f874b50089a232852014c1bf4ea656d6b15538c5617ad64` | SIL OFL 1.1 | yes, `fonts/` |
+| cormorant-garamond-latin-500-normal.ttf | titles | https://registry.npmjs.org/@fontsource/cormorant-garamond/-/cormorant-garamond-6.0.2.tgz, file files/cormorant-garamond-latin-500-normal.woff2, unpacked to TTF | `7305bfb75f8a742657cf7c3e826e0dfc2dbc685a8fac8f254a843bb9ae107f2e` | SIL OFL 1.1 | yes, `fonts/` |
+| cormorant-garamond-latin-600-normal.ttf | titles | https://registry.npmjs.org/@fontsource/cormorant-garamond/-/cormorant-garamond-6.0.2.tgz, file files/cormorant-garamond-latin-600-normal.woff2, unpacked to TTF | `1c076e57de46a878705a1df878ab4212215e0d996ce4a127d293de439a9b78fa` | SIL OFL 1.1 | yes, `fonts/` |
+| dejavu.ttf | the sign ≥ | https://registry.npmjs.org/dejavu-fonts-ttf/-/dejavu-fonts-ttf-2.37.3.tgz, file ttf/DejaVuSans.ttf | `7da195a74c55bef988d0d48f9508bd5d849425c1770dba5d7bfc6ce9ed848954` | DejaVu (Bitstream Vera) licence | yes, `fonts/` |
+| inter-ext.ttf | the letter ħ | https://registry.npmjs.org/@fontsource/inter/-/inter-6.0.2.tgz, file files/inter-latin-ext-400-normal.woff2, unpacked to TTF | `73cae11a08cd8ff5287fcffaf506265a057c7da66c3d3ebf893e9f6ac8448b9c` | SIL OFL 1.1 | yes, `fonts/` |
+| inter-greek-400-normal.ttf | Greek letters | https://registry.npmjs.org/@fontsource/inter/-/inter-6.0.2.tgz, file files/inter-greek-400-normal.woff2, unpacked to TTF | `fe39d426fbb48a92b3fd0253acc8d12b4aca1c27fb8566ae157b371f231dc535` | SIL OFL 1.1 | yes, `fonts/` |
+| inter-latin-400-normal.ttf | labels | https://registry.npmjs.org/@fontsource/inter/-/inter-6.0.2.tgz, file files/inter-latin-400-normal.woff2, unpacked to TTF | `253f4598e87e373847a3b37e31adef161f52d0ab82e06de658e87f0de860baa3` | SIL OFL 1.1 | yes, `fonts/` |
+| inter-latin-500-normal.ttf | labels | https://registry.npmjs.org/@fontsource/inter/-/inter-6.0.2.tgz, file files/inter-latin-500-normal.woff2, unpacked to TTF | `4f72af58344495955d46ec41fe08e46974ff57e9722d9f680d8e5dd3a17ec862` | SIL OFL 1.1 | yes, `fonts/` |
+| inter-latin-600-normal.ttf | labels | https://registry.npmjs.org/@fontsource/inter/-/inter-6.0.2.tgz, file files/inter-latin-600-normal.woff2, unpacked to TTF | `8fbce8860d2bdf7744544449621c51ada483c7f47c472569a1238c7eaad97c26` | SIL OFL 1.1 | yes, `fonts/` |
+| cormorant-garamond-6.0.2.tgz | source of the title fonts | https://registry.npmjs.org/@fontsource/cormorant-garamond/-/cormorant-garamond-6.0.2.tgz | `dea27f7f4bdd9e68244d7f3cfb3275eb1ad956310bf336b717858c3aaaf20984` | SIL OFL 1.1 | no, not needed |
+| inter-6.0.2.tgz | source of the label fonts | https://registry.npmjs.org/@fontsource/inter/-/inter-6.0.2.tgz | `e94234968678d0e7497ad748ed703996ec1a10f794e23c134b2dcfdf161e55a0` | SIL OFL 1.1 | no, not needed |
+| dejavu-fonts-ttf-2.37.3.tgz | source of dejavu.ttf | https://registry.npmjs.org/dejavu-fonts-ttf/-/dejavu-fonts-ttf-2.37.3.tgz | `b7013ac58f9225250619db82cfb72e99c37ca8195f2b5a06a9e6a95bc5e1c84a` | DejaVu (Bitstream Vera) licence | no, not needed |
+| kokoro-v1.0.onnx | narration voice (af_heart) | https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx | `7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5` | Apache 2.0 | no, `setup.sh` fetches it |
+| voices-v1.0.bin | narration voice (af_heart) | https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin | `bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d` | Apache 2.0 | no, `setup.sh` fetches it |
+| audio/narration.flac | voice track, made by `src/vo.py` | this folder | `2af9eb82bc7748c0f235e0d7b54ad11669256d580219de4bbf46484be7bc198e` | made for this film | yes |
+| audio/mix-before-limiter.flac | finished mix from `src/audio.py`, before the gain and limiter in `build.sh` (24-bit copy) | this folder | `6fb5df5bfc3156c22ccb77ce1ad5617a7db242d3d958026b4bf529b21e123ec7` | made for this film | yes |
+| audio/film-sound.m4a | the sound stream of the published film, copied out of the mp4 | this folder | `230ab40df5cbd86b050cfaacce7e4e316b51fcdcc8a14a6c2ad4b41d90ca3095` | made for this film | yes |
+| cues.json | time of every sentence, made by `src/vo.py` | this folder | `6ce789dba94d7bbeee5d1a42464f9b834af46fbad13277ad8307da06d57c3292` | made for this film | yes |
+| cache/laser.npz | light through the gap, made by `src/phys.py laser` | this folder | `ae3bb21449719796d6dff805c188cd2ee359f94f27a78879603c6e82f4221f21` | made for this film | yes |
+| cache/atom.npz | squeezed hydrogen atom, `src/phys.py atom` | this folder | `65961786b4bda99cd081fa5d6c0328ecdf3ad06cd10cfa41519ad003d27a9775` | made for this film | yes |
+| cache/c70.npz | C70 molecule shape, `src/phys.py c70` | this folder | `33e0395d74681d86eaa9d9833b8b220b877ef0b55942d0ec4ac9f1b4fbec5f31` | made for this film | yes |
+| cache/slit.npz | molecule beam model, `src/phys.py slitmodel` | this folder | `ddfee71fa776eeb04b97bb9c0ddbed0b459e97478128a944801c60b08b541ac2` | made for this film | yes |

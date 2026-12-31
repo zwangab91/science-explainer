@@ -1,5 +1,6 @@
+# Compares the pitches in the finished sound with the piano-key glow in the film: venv/bin/python checks/check-tones.py
 import numpy as np,soundfile as sf
-w,s=sf.read('audio/mix.wav');w=w.mean(1)
+w,s=sf.read('audio/mix-before-limiter.flac');w=w.mean(1)
 for tc,sg in((73.65,.5),(84.85,.06),(86.75,.004),(89.35,.0003)):
     h=5*sg+.002;x=w[int((tc-h)*s):int((tc+h)*s)];F=np.abs(np.fft.rfft(x,2**19))**2;f=np.fft.rfftfreq(2**19,1/s);m=(f<4000);p=F[m]/F[m].sum();f=f[m]
     keys=440*2.**((np.arange(45,94)-69)/12);k=np.interp(keys,f,F[m]/F[m].max());sf_=1/(4*np.pi*sg);S=lambda f:(np.exp(-(f-440)**2/4/sf_**2)+np.exp(-(f+440)**2/4/sf_**2))**2;th=S(keys)/S(np.arange(1.,4000)).max()

@@ -35,7 +35,7 @@ L=[
 ("h3","The answer is not a secret. There is no answer to know.",7.0),
 ]
 PH={}
-T=Tokenizer();k=Kokoro("/tmp/kok/kokoro-v1.0.onnx","/tmp/kok/voices-v1.0.bin")
+T=Tokenizer();k=Kokoro("models/kokoro-v1.0.onnx","models/voices-v1.0.bin")
 sr=24000;t=4.8;out=[np.zeros(int(t*sr))];cues=[]
 for id,tx,gap in L:
     ss=re.split(r'(?<=[.?!]) ',tx)

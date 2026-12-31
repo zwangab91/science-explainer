@@ -175,7 +175,7 @@ def s_hair(t):
     text('the ball’s drift in 13.8 billion years, at the limit: 4 micrometers',960,840,30,'i',tCY,k,'m');text('a human hair, about 70 micrometers across',960,215,30,'i',tW,win(t,202.8,209),'m')
 ge=np.random.default_rng(6).standard_normal((2600,3))
 def s_elec(t):
-    w=win(t,208.6,216.2,.7,.7);T=max(0,t-212.2);cam=Cam((0,.5,9),(0,0,0),36);s=np.sqrt(.03**2+(.62*T)**2);p=ge*s;xy,z=cam(p);dots(xy,cam.px(z)*(.045 if T>0 else .09),(CY*(1-min(1,T))+AM*min(1,T))*w*(.05+.55*min(1,s/.4))*(1-.9*ss(855,915,xy[:,1])*(1-ss(985,1035,xy[:,1]))*ss(212.4,213.2,t))[:,None])
+    w=win(t,208.6,216.2,.7,.7);T=max(0,t-212.2);cam=Cam((0,.5,9),(0,0,0),36);s=np.sqrt(.03**2+(.62*T)**2);p=ge*s;xy,z=cam(p);dots(xy,cam.px(z)*(.045 if T>0 else .09),(CY*(1-min(1,T))+AM*min(1,T))*w*(.05+.55*min(1,s/.4))*(1-.9*ss(855,915,xy[:,1])*(1-ss(985,1035,xy[:,1]))*ss(212.4,213.2,t)*(t<216))[:,None])
     c=cam((0,0,0))[0]
     if T<.8: f=1-ss(0,.8,T);dots(c[None],60,CY*w*1.2*f);dots(c[None],14,np.ones(3)*w*2.5*f)
     k=win(t,209.4,212.1,.5,.25);a=np.linspace(0,TAU,120);R=60+160*(1-ss(209.2,211.6,t))
