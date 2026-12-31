@@ -24,6 +24,7 @@ This repository holds everything behind each film: the research, the exact promp
 | Film | Length | Independent fact-check | Watch | Rebuild |
 |---|---|---|---|---|
 | [General Relativity](physics/general-relativity/opus5.6-medium) | 3:58 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/general-relativity/opus5.6-medium/general-relativity.mp4) | code only so far |
+| [Weighing the Earth](physics/weighing-the-earth/opus5.6-medium) | 4:19 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/weighing-the-earth/opus5.6-medium/weighing-the-earth.mp4) | [package](physics/weighing-the-earth/opus5.6-medium/utils/README.md) |
 | [The Equivalence Principle](physics/equivalence-principle/opus5.6-medium) | 4:15 | [corrected](physics/equivalence-principle/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/equivalence-principle/opus5.6-medium/equivalence-principle.mp4) | code only so far |
 | [The 1919 Eclipse](physics/eclipse-1919/opus5.6-medium) | 4:17 | [corrected](physics/eclipse-1919/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/eclipse-1919/opus5.6-medium/eclipse-1919.mp4) | code only so far |
 | [GPS and Einstein](physics/gps-and-einstein/opus5.6-medium) | 4:05 | [corrected](physics/gps-and-einstein/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/gps-and-einstein/opus5.6-medium/gps-and-einstein.mp4) | code only so far |
@@ -138,6 +139,6 @@ Also here:
 
 ## Numbers
 
-- 66 films are published here. 33 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $579 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 67 films are published here. 33 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $591 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026.

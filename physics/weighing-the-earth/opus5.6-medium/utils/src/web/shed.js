@@ -1,0 +1,19 @@
+import * as THREE from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';import {V,rng,NOI,sm} from './kit.js';
+export const RB=.9309,OFF=.22479,PHI=Math.asin(OFF/RB);   // big balls stop 8.85 in from the arm's line
+export async function Shed(K){const sc=new THREE.Scene();sc.background=new THREE.Color(.0015,.0015,.002);sc.environment=K.env;sc.environmentIntensity=.22;
+ const g=(await new GLTFLoader().loadAsync('/m/shed.glb')).scene,S=await(await fetch('/m/lm.json')).json(),O={};
+ const day={value:1},lamp={value:0},tint={value:new THREE.Color(1,.93,.82)},tl={value:new THREE.Color(1,.60,.27)};
+ for(const n of['room','case','panel','arm','wts','tel','wire','lens']){const o=g.getObjectByName(n);O[n]=o;const base=K.mk();let td,tn;if(S['day_'+n]){td=await K.TL.loadAsync(`/m/day_${n}.png`);tn=await K.TL.loadAsync(`/m/lamp_${n}.png`);td.flipY=tn.flipY=false;td.colorSpace=tn.colorSpace=THREE.SRGBColorSpace}
+  o.traverse(m=>{if(!m.isMesh)return;m.castShadow=n!='lens'&&n!='tel';m.receiveShadow=true;const a=base[m.material.name].clone();a.nm=m.material.name;m.material=a;
+   if(td&&m.geometry.attributes.uv1){a.onBeforeCompile=s=>{Object.assign(s.uniforms,{LD:{value:td},LN:{value:tn},gd:day,gn:lamp,cd:tint,cn:tl,sd:{value:S['day_'+n]},sn:{value:S['lamp_'+n]}});
+     s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\n'+(s.vertexShader.includes('attribute vec2 uv1')?'':'attribute vec2 uv1;')+'varying vec2 vL;').replace('#include <begin_vertex>','#include <begin_vertex>\nvL=uv1;');
+     s.fragmentShader=s.fragmentShader.replace('#include <common>','#include <common>\nvarying vec2 vL;uniform sampler2D LD,LN;uniform float gd,gn,sd,sn;uniform vec3 cd,cn;').replace('#include <lights_fragment_maps>','#include <lights_fragment_maps>\nirradiance+=PI*(texture2D(LD,vL).rgb*sd*gd*cd+texture2D(LN,vL).rgb*sn*gn*cn)*1.;')};a.customProgramCacheKey=()=>'lm'}
+  })}
+ sc.add(g);const {arm,wts,panel,lens}=O;
+ // the arm hangs from the wire: turn about the vertical axis. angles: + turns the +x ball toward +z (toward the viewer)
+ const kd=K.key(sc,[-1.2,2.3,1.5],[.2,.9,-.3],30,0xffe9cc,{a:.95,pe:.8,r:7});
+ const kl=[1,-1].map(s=>K.key(sc,[s*1.5,1.355,0],[s*.7,1.06,0],5,0xffa04c,{a:.42,pe:.7,r:4,ms:1024,n:.03,f:4,nb:.004}));
+ const fill=new THREE.PointLight(0x7f9fd0,.6,0,2);fill.position.set(.3,1.9,1.5);sc.add(fill);
+ // faint beams from the lamps
+ const bm=[1,-1].map(s=>{const m=new THREE.Mesh(new THREE.ConeGeometry(.24,.85,40,1,true).translate(0,-.425,0),new THREE.ShaderMaterial({transparent:true,depthWrite:false,side:2,blending:THREE.AdditiveBlending,uniforms:{g:{value:0},t:{value:0}},vertexShader:'varying vec3 p,n,v;void main(){p=position;vec4 w=modelMatrix*vec4(position,1.);n=normalize(mat3(modelMatrix)*normal);v=normalize(cameraPosition-w.xyz);gl_Position=projectionMatrix*viewMatrix*w;}',fragmentShader:NOI+'varying vec3 p,n,v;uniform float g,t;void main(){float e=pow(abs(dot(normalize(n),normalize(v))),1.6);float k=-p.y/.85;gl_FragColor=vec4(vec3(1.,.62,.27)*e*(1.-k)*(1.-k)*smoothstep(0.,.05,k)*(.6+.6*fbm(p*9.+vec3(0.,t*.05,t*.03)))*g*.16,1.);}'}));m.position.set(s*1.56,1.36,0);m.quaternion.setFromUnitVectors(V(0,-1,0),V(-s*.85,-.30,0).normalize());sc.add(m);return m});
+ return{sc,O,set({th=0,ph=Math.PI/2,open=1,d=1,l=0,t=0,w=1,panelY=0,fillI=.6,lm=null,cs=1,top=0}){O.room.visible=O.tel.visible=O.lens.visible=!top;sc.background.setRGB(...(top?[.012,.013,.017]:[.0015,.0015,.002]));wts.traverse(m=>{if(m.isMesh)m.visible=!top||m.material.nm=='lead'});O.case.visible=!!cs;arm.rotation.y=-th;wts.rotation.y=-ph;wts.visible=!!w;panel.visible=open<1;panel.position.z=.9*open*open;panel.position.x=0;panel.position.y=panelY;day.value=(lm??d);lamp.value=l*1.2;kd.intensity=30*d;kl.forEach(q=>q.intensity=5*l);bm.forEach(b=>{b.material.uniforms.g.value=l;b.material.uniforms.t.value=t});lens.traverse(m=>m.material&&(m.material.emissiveIntensity=.05+7*l));fill.intensity=fillI},kd,kl,fill,bm}}

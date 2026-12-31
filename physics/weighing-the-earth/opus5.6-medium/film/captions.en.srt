@@ -1,0 +1,359 @@
+1
+00:00:01,600 --> 00:00:04,576
+In 1797, in a garden near London, a man
+
+2
+00:00:04,576 --> 00:00:08,238
+shut a wooden arm inside a dark little building.
+
+3
+00:00:08,688 --> 00:00:12,529
+Then he stayed outside, put his eye to a telescope, and weighed the planet.
+
+4
+00:00:17,729 --> 00:00:18,989
+How would you even try?
+
+5
+00:00:18,989 --> 00:00:22,058
+A scale tells you how hard the Earth pulls on something.
+
+6
+00:00:22,058 --> 00:00:24,359
+But put the Earth itself on the scale, and
+
+7
+00:00:24,359 --> 00:00:27,263
+there is no bigger planet underneath to pull it down.
+
+8
+00:00:27,263 --> 00:00:28,578
+The needle sits at zero.
+
+9
+00:00:29,178 --> 00:00:31,353
+Isaac Newton had left a clue, though.
+
+10
+00:00:31,353 --> 00:00:33,703
+Gravity isn't something only planets do.
+
+11
+00:00:33,703 --> 00:00:35,525
+Everything pulls on everything.
+
+12
+00:00:35,525 --> 00:00:37,289
+The teapot pulls on the chair.
+
+13
+00:00:37,289 --> 00:00:38,934
+The chair pulls on the lamp.
+
+14
+00:00:38,934 --> 00:00:42,108
+And you pull on all of them, far too gently to notice.
+
+15
+00:00:42,808 --> 00:00:44,035
+So here's the plan.
+
+16
+00:00:44,035 --> 00:00:45,844
+Take one small ball of lead.
+
+17
+00:00:45,844 --> 00:00:47,394
+The Earth pulls it down.
+
+18
+00:00:47,394 --> 00:00:49,784
+Now put a big ball of lead beside it.
+
+19
+00:00:49,784 --> 00:00:51,592
+That pulls it too, sideways.
+
+20
+00:00:51,992 --> 00:00:53,652
+And the big ball, you can weigh.
+
+21
+00:00:53,652 --> 00:00:57,282
+So if you could compare those two pulls, you could work out the Earth.
+
+22
+00:00:57,982 --> 00:00:58,896
+There's a catch.
+
+23
+00:00:58,896 --> 00:01:01,296
+The big ball weighs as much as two people.
+
+24
+00:01:01,296 --> 00:01:03,525
+But its pull on the little one is about
+
+25
+00:01:03,525 --> 00:01:05,925
+the weight of a single grain of fine sand.
+
+26
+00:01:06,425 --> 00:01:08,182
+Newton thought it was hopeless.
+
+27
+00:01:08,182 --> 00:01:12,035
+Even a whole mountain, he reckoned, would pull too weakly to notice.
+
+28
+00:01:12,835 --> 00:01:15,626
+But a clergyman named John Michell saw a way.
+
+29
+00:01:15,626 --> 00:01:17,921
+And when he died, his machine came to
+
+30
+00:01:17,921 --> 00:01:21,766
+Henry Cavendish, who was shy, rich, and fantastically careful.
+
+31
+00:01:22,266 --> 00:01:24,595
+Hang a six foot wooden arm from one thin
+
+32
+00:01:24,595 --> 00:01:26,982
+wire, with a small lead ball at each end.
+
+33
+00:01:26,982 --> 00:01:30,300
+The two balls balance, so the Earth's pull can't turn it.
+
+34
+00:01:30,300 --> 00:01:34,085
+All that holds the arm in place now is the stiffness of the wire.
+
+35
+00:01:34,085 --> 00:01:37,112
+And a long, thin wire twists at the slightest touch.
+
+36
+00:01:37,612 --> 00:01:40,290
+Now bring in two big balls, on opposite sides.
+
+37
+00:01:40,290 --> 00:01:44,832
+Each one tugs on its little neighbor, and both tugs turn the arm the same way.
+
+38
+00:01:45,532 --> 00:01:49,361
+It was so delicate that the faintest warm draft could spoil it.
+
+39
+00:01:49,361 --> 00:01:51,610
+So Cavendish closed the arm in a box,
+
+40
+00:01:51,610 --> 00:01:54,467
+shut the room, and ran everything from outside.
+
+41
+00:01:54,467 --> 00:01:56,291
+A rope to swing the big balls.
+
+42
+00:01:56,291 --> 00:01:58,053
+A lamp to light a tiny ruler.
+
+43
+00:01:58,053 --> 00:02:00,120
+And a telescope, through the wall.
+
+44
+00:02:00,720 --> 00:02:01,870
+He pulls the rope.
+
+45
+00:02:01,870 --> 00:02:03,339
+The big balls swing in.
+
+46
+00:02:03,339 --> 00:02:06,214
+And in the telescope, the arm begins to move.
+
+47
+00:02:07,414 --> 00:02:07,805
+Slowly.
+
+48
+00:02:07,805 --> 00:02:09,536
+Each swing takes seven minutes.
+
+49
+00:02:09,536 --> 00:02:11,770
+But the middle of the swing has shifted.
+
+50
+00:02:11,770 --> 00:02:16,238
+Then he moves the big balls to the other side, and it shifts back the other way.
+
+51
+00:02:16,838 --> 00:02:20,354
+It's only about eight millimeters, from one side to the other.
+
+52
+00:02:20,354 --> 00:02:22,282
+But that is lead, pulling on lead.
+
+53
+00:02:22,782 --> 00:02:25,180
+The walls pull on the arm too, of course.
+
+54
+00:02:25,180 --> 00:02:26,526
+But the walls stay put.
+
+55
+00:02:26,526 --> 00:02:29,977
+Only the big balls move, so any change must come from them.
+
+56
+00:02:30,777 --> 00:02:32,311
+So how strong is that pull?
+
+57
+00:02:32,311 --> 00:02:33,959
+The slow swing gives it away.
+
+58
+00:02:33,959 --> 00:02:36,572
+A stiff wire would snap the arm straight back.
+
+59
+00:02:36,572 --> 00:02:39,981
+This one takes seven minutes, so it must be incredibly weak.
+
+60
+00:02:39,981 --> 00:02:43,276
+Work out how weak, and you know the force that twisted it.
+
+61
+00:02:43,776 --> 00:02:46,813
+The answer: if the big ball's pull is one grain
+
+62
+00:02:46,813 --> 00:02:49,849
+of sand, the Earth's pull is a whole mug of it.
+
+63
+00:02:49,849 --> 00:02:51,529
+47 million times stronger.
+
+64
+00:02:52,229 --> 00:02:55,001
+So is the Earth just 47 million big balls?
+
+65
+00:02:55,001 --> 00:02:58,235
+No, because the big ball has an unfair advantage.
+
+66
+00:02:58,235 --> 00:03:00,743
+It's right there, 22 centimeters away.
+
+67
+00:03:00,743 --> 00:03:03,119
+The Earth pulls as if all of it were
+
+68
+00:03:03,119 --> 00:03:06,749
+gathered at its center, more than 6000 kilometers down.
+
+69
+00:03:06,749 --> 00:03:08,861
+That's 28 million times farther.
+
+70
+00:03:09,361 --> 00:03:11,518
+And distance hurts twice over.
+
+71
+00:03:11,518 --> 00:03:15,042
+Go twice as far, and the pull drops to a quarter.
+
+72
+00:03:15,042 --> 00:03:20,292
+Go 28 million times as far, and it drops by 28 million, times 28 million.
+
+73
+00:03:20,792 --> 00:03:25,030
+To win by that much, from that far away, the Earth must be colossal.
+
+74
+00:03:25,030 --> 00:03:30,015
+Multiply it all together, and you get about 6 million billion billion kilograms.
+
+75
+00:03:30,815 --> 00:03:33,104
+Cavendish gave his answer another way.
+
+76
+00:03:33,104 --> 00:03:35,513
+The Earth is about five and a half times
+
+77
+00:03:35,513 --> 00:03:38,103
+heavier than a ball of water the same size.
+
+78
+00:03:38,103 --> 00:03:41,837
+Today's best measurements agree with him to about one percent.
+
+79
+00:03:42,337 --> 00:03:44,228
+And that number held a surprise.
+
+80
+00:03:44,228 --> 00:03:47,598
+Ordinary rock is less than three times as heavy as water.
+
+81
+00:03:47,598 --> 00:03:50,671
+So something much heavier must be hiding down below.
+
+82
+00:03:50,671 --> 00:03:54,927
+Without digging a hole, he had felt the weight of the Earth's iron core.
+
+83
+00:03:55,427 --> 00:03:56,798
+It was a master key, too.
+
+84
+00:03:56,798 --> 00:04:00,911
+Weigh the Earth, and the same law gives you the Moon, the Sun, and Jupiter.
+
+85
+00:04:01,811 --> 00:04:03,954
+So how do you weigh a planet in a shed?
+
+86
+00:04:03,954 --> 00:04:06,317
+You hold a tug of war over one little ball.
+
+87
+00:04:06,317 --> 00:04:07,581
+On one side, the Earth.
+
+88
+00:04:07,581 --> 00:04:09,944
+On the other, a lump of lead you can weigh.
+
+89
+00:04:10,444 --> 00:04:12,557
+And then you wait, very quietly, in the
+
+90
+00:04:12,557 --> 00:04:14,940
+dark, to see who's winning, and by how much.

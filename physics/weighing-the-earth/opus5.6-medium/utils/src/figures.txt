@@ -1,0 +1,10 @@
+small ball 0.7298 kg, big ball 158.04 kg, distance 0.2248 m
+pull 1.52e-07 N = weight of 15.5 micrograms
+quartz grain of that weight: 0.224 mm across
+Earth pull / big ball pull: 4.7e+07
+distance ratio 2.83e+07  product 5.972e+24 kg  from the rounded numbers on screen 5.82e+24 kg
+with his own density 5.448: Earth 5.9e+24 kg, pull ratio 4.65e+07
+sand, 0.73 kg at 1600 kg/m3: 0.46 litres; mug in film 0.43
+one swing 895 s: rest point moves 13.94 scale marks; Cavendish saw 14.1 to 14.3
+one swing 423 s: rest point moves 3.11 scale marks; Cavendish saw 3.1
+29 results, mean 5.448, against 5.513: 1.2%; printed 5.48: 0.6%
