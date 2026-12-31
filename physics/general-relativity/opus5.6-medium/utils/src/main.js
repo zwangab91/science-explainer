@@ -3,6 +3,7 @@ import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';
 import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
 import {ShaderPass} from 'three/addons/postprocessing/ShaderPass.js';
 import {ss,lin,clamp} from './util.js';
+import {frameNo,softGlow} from './history.js';
 import * as S1 from './s_orchard.js';import * as S2 from './s_phone.js';import * as S3 from './s_room.js';import * as S4 from './s_space.js';import * as S5 from './s_map.js';import * as S6 from './s_sky.js';
 const q=new URLSearchParams(location.search),W=+(q.get('w')||1920),H=W*9/16;
 const R=new T.WebGLRenderer({antialias:false,preserveDrawingBuffer:true});R.setSize(W,H);R.setPixelRatio(1);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFShadowMap;R.toneMapping=T.NoToneMapping;R.outputColorSpace=T.LinearSRGBColorSpace;R.autoClear=false;
@@ -32,7 +33,7 @@ function one(t,al){let s=shots[0];for(const x of shots)if(x.t<=t+1e-6)s=x;Object
  R.setRenderTarget(rt);rt.viewport.set(0,0,W,H);rt.scissor.set(0,0,W,H);R.setClearColor(0,1);R.clear();
  s.f(t,t-s.t,s.end-s.t);
  let f=FX.fade;if(s.fi)f*=ss(0,s.fi,t-s.t);if(s.fo)f*=1-ss(s.end-s.fo,s.end,t);
- rt.viewport.set(0,0,W,H);rt.scissor.set(0,0,W,H);if(FX.bloom>0){bloom.strength=FX.bloom;const sf=/earth-arrows|^map|clocks|phone/.test(s.n);bloom.highPassUniforms.luminosityThreshold.value=bloom.threshold=sf?.65:1;bloom.highPassUniforms.smoothWidth.value=sf?.9:.01;R.setRenderTarget(null);bloom.render(R,bloomRT,rt,0,false)}
+ rt.viewport.set(0,0,W,H);rt.scissor.set(0,0,W,H);if(FX.bloom>0){bloom.strength=FX.bloom;const sf=softGlow(s.n,frameNo(t));bloom.highPassUniforms.luminosityThreshold.value=bloom.threshold=sf?.65:1;bloom.highPassUniforms.smoothWidth.value=sf?.9:.01;R.setRenderTarget(null);bloom.render(R,bloomRT,rt,0,false)}
  fin.uniforms.t.value=rt.texture;Object.assign(fin.uniforms.time,{value:t%7.3});for(const k of['exp','vig','sat'])fin.uniforms[k].value=FX[k];fin.uniforms.fade.value=f;R.setRenderTarget(null);R.setViewport(0,0,W,H);R.render(fs,fc);
  g.globalAlpha=al;g.drawImage(R.domElement,0,0,1920,1080);g.globalAlpha=1;api.f=f;return ov}
 function grab(t){let s=shots[0];for(const x of shots)if(x.t<=t+1e-6)s=x;let ov;const n=s.mb&&s.mb(t)?(s.ms||4):1;for(let i=0;i<n;i++){const tt=Math.min(t+i/n*.5/30,s.end-1e-4);ov=one(n>1?tt:t,1/(i+1))}ov.forEach(h=>h());return s.n}

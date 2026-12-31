@@ -1,17 +1,25 @@
-# Utility scripts for "General Relativity"
+# Rebuild "General Relativity"
 
-The code used for the calculations, narration, pictures, sound and final edit. It is published as it was used, as a record: it expects the folders and tools of the cloud machine it ran on, so paths need changing before it runs elsewhere. `PROJECT_FILES` stands for the shared storage folder.
+Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-## Files left out
+1. Download [general-relativity-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/general-relativity/opus5.6-medium/general-relativity-rebuild.tar.gz) (25 MB, SHA-256 `973ad3391601b0848b437f89881ee4d48889401ea1118fd74b890ecc409b148a`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+2. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and the known gaps.
 
-Fonts, 3D models, textures, caches and rendered images are not included, either because they belong to other people or because the scripts make them. See [CREDITS](../../../../CREDITS.md).
+[INPUTS.md](INPUTS.md) lists every outside file with its source and licence, including those that are fetched rather than shared. The exact tool versions are in [versions.txt](versions.txt). General notes are in [Rebuilding a film](../../../shared/REBUILDING.md).
+
+## Files that are only in the download
 
 | File | Kind | Size | SHA-256 (first 16) |
 |---|---|---|---|
-| `web/tex/clouds.png` | picture | 5,039 kB | `b4e9830cfd1a64f7` |
-| `web/tex/earth-blue-marble.jpg` | picture | 1,468 kB | `f3f91e71ce2784a7` |
-| `web/tex/earth-night.jpg` | picture | 721 kB | `e115ac618b57205d` |
-| `web/tex/earth-topology.png` | picture | 384 kB | `b3ccf967bf458bd1` |
-| `web/tex/earth-water.png` | picture | 436 kB | `e2f134534f37af27` |
-| `web/tex/moon.jpg` | picture | 244 kB | `c9ea355fda8491e3` |
-| `web/tex/wood.jpg` | picture | 419 kB | `11e8a226d0610aa5` |
+| `inputs.sha256` | other | 1 kB | `9b5d4ea9f46f4c93` |
+| `src/tex/earth-blue-marble.jpg` | picture | 1,462 kB | `228deba2e4b60014` |
+| `src/tex/earth-night.jpg` | picture | 715 kB | `355ab23dd1323315` |
+| `src/tex/earth-water.png` | picture | 430 kB | `3a8132db56aac4e6` |
+| `audio/final-mix.flac` | other | 15,924 kB | `3be38d8e83846787` |
+| `audio/narration.flac` | other | 5,510 kB | `667abb684f516918` |
+| `fonts/Inter-Medium.otf` | other | 622 kB | `1e65171fccd6f445` |
+| `fonts/Inter-Regular.otf` | other | 605 kB | `be6d709dcb730dda` |
+| `fonts/Inter-SemiBold.otf` | other | 624 kB | `bd68706b7bf8b3c5` |
+| `fonts/InterDisplay-Medium.otf` | other | 618 kB | `cf438d4cd4979fda` |
+| `fonts/InterDisplay-Regular.otf` | other | 603 kB | `42263268dce7a121` |
+| `fonts/InterDisplay-SemiBold.otf` | other | 619 kB | `12aec2b9f93d2c7a` |

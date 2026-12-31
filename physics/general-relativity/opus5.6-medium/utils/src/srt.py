@@ -1,5 +1,5 @@
 import json,re
-L=json.load(open('web/timeline.json'))['lines'];o=[];n=1
+L=json.load(open('timeline.json'))['lines'];o=[];n=1
 f=lambda t:"%02d:%02d:%02d,%03d"%(t//3600,t//60%60,t%60,round(t%1*1000)%1000)
 for l in L:
     s=re.split(r'(?<=[.?!])\s+',l['text']);c=[]
@@ -10,4 +10,4 @@ for l in L:
     tot=sum(map(len,c));t=l['t0'];d=l['t1']-l['t0']
     for x in c:
         e=t+d*len(x)/tot;o.append(f"{n}\n{f(t)} --> {f(e)}\n{x}\n");n+=1;t=e
-open('out/gr.srt','w').write('\n'.join(o))
+open('sub.srt','w').write('\n'.join(o))

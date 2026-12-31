@@ -26,7 +26,7 @@ Each topic has a folder, and inside it one folder per way of making the film. `o
 
 | Film | Length | Independent fact-check | Watch | Rebuild |
 |---|---|---|---|---|
-| [General Relativity](general-relativity/opus5.6-medium) | 3:58 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/general-relativity/opus5.6-medium/general-relativity.mp4) | code only so far |
+| [General Relativity](general-relativity/opus5.6-medium) | 3:58 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/general-relativity/opus5.6-medium/general-relativity.mp4) | [package](general-relativity/opus5.6-medium/utils/README.md) |
 | [Weighing the Earth](weighing-the-earth/opus5.6-medium) | 4:19 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/weighing-the-earth/opus5.6-medium/weighing-the-earth.mp4) | [package](weighing-the-earth/opus5.6-medium/utils/README.md) |
 | [The Equivalence Principle](equivalence-principle/opus5.6-medium) | 4:15 | [corrected](equivalence-principle/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/equivalence-principle/opus5.6-medium/equivalence-principle.mp4) | code only so far |
 | [The 1919 Eclipse](eclipse-1919/opus5.6-medium) | 4:17 | [corrected](eclipse-1919/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/eclipse-1919/opus5.6-medium/eclipse-1919.mp4) | code only so far |

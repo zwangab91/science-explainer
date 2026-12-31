@@ -1,3 +1,0 @@
-import {chromium} from 'playwright-core';
-const b=await chromium.launch({executablePath:'/opt/pw-browsers/chromium_headless_shell-1243/'+(await import('fs')).readdirSync('/opt/pw-browsers/chromium_headless_shell-1243').find(x=>x.startsWith('chrome'))+'/chrome-headless-shell',args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']}).catch(e=>{console.log(e.message)});
-const p=await b.newPage();console.log(await p.evaluate(()=>{const g=document.createElement('canvas').getContext('webgl2');const e=g.getExtension('WEBGL_debug_renderer_info');return [g.getParameter(e.UNMASKED_RENDERER_WEBGL),g.getParameter(g.MAX_SAMPLES),!!g.getExtension('EXT_color_buffer_float')].join()}));await b.close();
