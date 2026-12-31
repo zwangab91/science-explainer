@@ -7,6 +7,14 @@ Everything needed to make this film again, frame by frame. The film is drawn by 
 
 [INPUTS.md](INPUTS.md) lists every outside file with its source and licence, including those that are fetched rather than shared. The exact tool versions are in [versions.txt](versions.txt). General notes are in [Rebuilding a film](../../../shared/REBUILDING.md).
 
+## More downloads for this film
+
+These are too large for the main package. Save each one under the name in the first column. BUILD.md says where to put them.
+
+| Save as | Size | SHA-256 | Purpose |
+|---|---|---|---|
+| [simulation-data.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/dark-matter/opus5.6-medium/dark-matter-simulation-data.tar.gz) | 289 MB | `2b3e7aa438ae6a5a594daa05875df832e969cf653d4aa4d1a72bca54b063e5e5` | optional: recorded simulation results, to skip step 2 |
+
 ## Files that are only in the download
 
 | File | Kind | Size | SHA-256 (first 16) |

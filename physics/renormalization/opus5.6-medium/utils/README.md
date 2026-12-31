@@ -7,6 +7,19 @@ Everything needed to make this film again, frame by frame. The film is drawn by 
 
 [INPUTS.md](INPUTS.md) lists every outside file with its source and licence, including those that are fetched rather than shared. The exact tool versions are in [versions.txt](versions.txt). General notes are in [Rebuilding a film](../../../shared/REBUILDING.md).
 
+## More downloads for this film
+
+These are too large for the main package. Save each one under the name in the first column. BUILD.md says where to put them.
+
+| Save as | Size | SHA-256 | Purpose |
+|---|---|---|---|
+| [render-data.tar.gz.00](https://storage.googleapis.com/science-explainer-films/physics/renormalization/opus5.6-medium/renormalization-render-data.tar.gz.00) | 95 MB | `b8bb0b0a239c098cec0dd4fdd189cd8b01a1905f47a082850e034b14b07f5db3` | recorded simulation results, unpacked by unpack.sh |
+| [render-data.tar.gz.01](https://storage.googleapis.com/science-explainer-films/physics/renormalization/opus5.6-medium/renormalization-render-data.tar.gz.01) | 95 MB | `03a6864808f75620f1121054a0b683cddb65474014f9d8e5c427bada51e7cf32` | recorded simulation results, unpacked by unpack.sh |
+| [render-data.tar.gz.02](https://storage.googleapis.com/science-explainer-films/physics/renormalization/opus5.6-medium/renormalization-render-data.tar.gz.02) | 95 MB | `2296cc8dbe8c395754bd1469aa7f1344ae3d0bc6e69182d97d2573cea02f5b8e` | recorded simulation results, unpacked by unpack.sh |
+| [render-data.tar.gz.03](https://storage.googleapis.com/science-explainer-films/physics/renormalization/opus5.6-medium/renormalization-render-data.tar.gz.03) | 95 MB | `c6af857824d398f98dd4df4ed34177e55d923d56e70dccf4d44b959f3929d897` | recorded simulation results, unpacked by unpack.sh |
+| [render-data.tar.gz.04](https://storage.googleapis.com/science-explainer-films/physics/renormalization/opus5.6-medium/renormalization-render-data.tar.gz.04) | 95 MB | `3f7ba54a27cf0155a133255482635e09a21735adb8aeffe3255f56e20d057244` | recorded simulation results, unpacked by unpack.sh |
+| [render-data.tar.gz.05](https://storage.googleapis.com/science-explainer-films/physics/renormalization/opus5.6-medium/renormalization-render-data.tar.gz.05) | 30 MB | `89004a939b054519eabc652959eec952f29adc70f9466a05b9513ac0932f172e` | recorded simulation results, unpacked by unpack.sh |
+
 ## Files that are only in the download
 
 | File | Kind | Size | SHA-256 (first 16) |
