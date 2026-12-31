@@ -1,0 +1,7 @@
+import {T,ss,win,clamp,lerp} from './kit.js';
+export const E=new T.Color(.16,.60,1.15),M=new T.Color(1.15,.55,.08),TA=new T.Color(1.15,.16,.60),FL=[E,M,TA],CSS=['#58b6ff','#ffb14a','#ff6aae'],NM=['electron','muon','tau'];
+// share bar. P = three probabilities (sum 1)
+export function bar(api,x,y,w,h,P,a,o={}){if(a<=.003)return;const g=api.g;g.save();g.globalAlpha=a;g.shadowColor='rgba(0,0,0,.7)';g.shadowBlur=16;let q=x;const s=P[0]+P[1]+P[2];g.beginPath();g.roundRect(x,y,w,h,h/2);g.fillStyle='#111';g.fill();g.shadowBlur=0;g.clip();for(let i=0;i<3;i++){const d=w*P[i]/s;g.fillStyle=CSS[i];g.fillRect(q,y,d+.6,h);q+=d}g.restore();
+ if(o.lab){q=x;for(let i=0;i<3;i++){const d=w*P[i]/s,k=a*ss(o.min||.085,(o.min||.085)+.05,P[i]);api.text(NM[i],q+d/2,y-28,{s:o.fs||30,c:CSS[i],a:k});if(o.pc)api.text(Math.round(P[i]*100)+'%',q+d/2,y+h/2+1,{s:(o.fs||30),w:600,c:'#0a0f18',sh:0,a:k});q+=d}}}
+// list of suspects: tIn, tOut (struck through)
+export function suspects(api,t,I,O,a){['the count?','the Sun?','the neutrino?'].forEach((s,i)=>{const k=a*ss(I[i],I[i]+.5,t);if(k<=0)return;const y=300+i*120,x=1210;const o=ss(O[i],O[i]+.4,t);api.text(s,x,y,{s:76,f:'Fr',w:600,al:'left',a:k*lerp(1,.5,o)});if(o>0){const g=api.g;g.save();g.font='600 76px Fr';const w=g.measureText(s).width;g.globalAlpha=k*.95;g.strokeStyle='#ff7a5a';g.lineWidth=7;g.lineCap='round';g.beginPath();g.moveTo(x-10,y+6);g.lineTo(x-10+(w+20)*o,y+6);g.stroke();g.restore()}})}

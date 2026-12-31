@@ -1,0 +1,194 @@
+{
+"dur": 218.9,
+"lines": [
+{
+"i": 0,
+"scene": "mine",
+"text": "In the nineteen-sixties, a chemist named Ray Davis took a giant tank of dry-cleaning fluid, and hid it nearly a mile underground.",
+"t0": 1.4,
+"t1": 9.396
+},
+{
+"i": 1,
+"scene": "mine",
+"text": "He was trying to catch pieces of the Sun.",
+"t0": 9.746,
+"t1": 11.696
+},
+{
+"i": 2,
+"scene": "sun",
+"text": "The fire inside the Sun makes neutrinos. Ghostly little particles that fly straight out, and pass through almost anything.",
+"t0": 15.996,
+"t1": 23.522
+},
+{
+"i": 3,
+"scene": "catch",
+"text": "Very rarely, one of them hits an atom of chlorine, and turns it into an atom of argon. So Davis flushed out the tank, and counted the argon, atom by atom.",
+"t0": 24.022,
+"t1": 33.788
+},
+{
+"i": 4,
+"scene": "tally",
+"text": "He expected about three new atoms every two days. He found one.",
+"t0": 34.288,
+"t1": 38.212
+},
+{
+"i": 5,
+"scene": "tally",
+"text": "Two thirds of the Sun's neutrinos were missing. And they stayed missing for thirty years.",
+"t0": 38.911,
+"t1": 43.707
+},
+{
+"i": 6,
+"scene": "sus1",
+"text": "So who's to blame? Maybe he was counting wrong. But other detectors came up short, too.",
+"t0": 44.507,
+"t1": 49.657
+},
+{
+"i": 7,
+"scene": "bell",
+"text": "Maybe we had the Sun wrong. But the Sun rings like a bell, and its ringing showed that our picture of the inside was right.",
+"t0": 50.157,
+"t1": 57.237
+},
+{
+"i": 8,
+"scene": "kinds",
+"text": "That left the strangest suspect. The neutrino itself.",
+"t0": 57.737,
+"t1": 60.998
+},
+{
+"i": 9,
+"scene": "kinds",
+"text": "Neutrinos come in three kinds: electron, muon, and tau. The Sun makes only the electron kind. And Davis's tank could catch only the electron kind.",
+"t0": 61.498,
+"t1": 72.033
+},
+{
+"i": 10,
+"scene": "morph",
+"text": "So what if nothing was missing? What if, somewhere along the way, they had changed into the kinds he couldn't see?",
+"t0": 72.533,
+"t1": 78.728
+},
+{
+"i": 11,
+"scene": "pend",
+"text": "But how can a particle turn into a different one, all by itself? Here are three pendulums, linked by a loose string. Each one stands for a kind of neutrino.",
+"t0": 79.728,
+"t1": 89.027
+},
+{
+"i": 12,
+"scene": "pend",
+"text": "Set just the blue one swinging. Slowly, its swing drains away, into the other two. And if you wait, it comes back.",
+"t0": 89.527,
+"t1": 96.204
+},
+{
+"i": 13,
+"scene": "pend",
+"text": "The swing was never lost. It only moved. Neutrinos do the same thing, and it's called oscillation.",
+"t0": 97.804,
+"t1": 103.756
+},
+{
+"i": 14,
+"scene": "waves",
+"text": "Every neutrino is a blend of three waves, and each wave has a slightly different mass. So as they travel, they slide out of step. The blend keeps changing, and so does the kind of neutrino you'd catch.",
+"t0": 104.656,
+"t1": 117.0
+},
+{
+"i": 15,
+"scene": "japan",
+"text": "In Japan, you can catch them in the act. A machine on the east coast fires muon neutrinos through solid rock, to a detector a hundred and eighty miles away.",
+"t0": 117.9,
+"t1": 127.961
+},
+{
+"i": 16,
+"scene": "japan",
+"text": "The trip takes a thousandth of a second. And when they arrive, at just the right energy, almost none of them are muon neutrinos anymore.",
+"t0": 128.361,
+"t1": 136.682
+},
+{
+"i": 17,
+"scene": "japan",
+"text": "Let them fly twice as far, and nearly all of them would change back.",
+"t0": 137.082,
+"t1": 140.837
+},
+{
+"i": 18,
+"scene": "sno",
+"text": "But is that what happened to the Sun's neutrinos? More than a mile under Canada, scientists filled a giant, clear ball with heavy water. This one could count all three kinds.",
+"t0": 141.837,
+"t1": 152.057
+},
+{
+"i": 19,
+"scene": "jars",
+"text": "First, they counted just the electron kind. One third. Davis had been right all along.",
+"t0": 152.657,
+"t1": 158.037
+},
+{
+"i": 20,
+"scene": "jars",
+"text": "Then they counted every kind. And there they were. As many as the Sun was supposed to make.",
+"t0": 158.837,
+"t1": 164.037
+},
+{
+"i": 21,
+"scene": "insun",
+"text": "So where did the two thirds go? Nowhere. They changed. And for these neutrinos, most of the change happened before they even left the Sun.",
+"t0": 165.237,
+"t1": 173.281
+},
+{
+"i": 22,
+"scene": "insun",
+"text": "On the way out through all that dense matter, each one slowly became a new blend, only one third electron kind. And it stayed that way, all the way here.",
+"t0": 173.681,
+"t1": 183.241
+},
+{
+"i": 23,
+"scene": "mass",
+"text": "And there's a bonus. Waves can only slip out of step like this if their masses are different. So neutrinos, which the textbooks said weighed nothing, must weigh something.",
+"t0": 184.141,
+"t1": 194.142
+},
+{
+"i": 24,
+"scene": "mass",
+"text": "Even the heaviest is at least a million times lighter than an electron. And nobody knows why.",
+"t0": 194.542,
+"t1": 200.192
+},
+{
+"i": 25,
+"scene": "end",
+"text": "In two thousand and two, at the age of eighty-eight, Ray Davis collected the Nobel Prize.",
+"t0": 201.192,
+"t1": 206.606
+},
+{
+"i": 26,
+"scene": "end",
+"text": "His neutrinos had never gone missing. They all arrived, right on time. Two out of three had just become something he couldn't see.",
+"t0": 207.106,
+"t1": 214.703
+}
+]
+}
