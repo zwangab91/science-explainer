@@ -10,4 +10,4 @@ for l in L:
     tot=sum(map(len,c));t=l['t0'];d=l['t1']-l['t0']
     for x in c:
         e=t+d*len(x)/tot;o.append(f"{n}\n{f(t)} --> {f(e)}\n{x}\n");n+=1;t=e
-open('out/qt.srt','w').write('\n'.join(o))
+open('sub.srt','w').write('\n'.join(o))

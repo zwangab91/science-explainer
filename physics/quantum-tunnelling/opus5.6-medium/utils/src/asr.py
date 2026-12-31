@@ -1,5 +1,5 @@
 import sherpa_onnx,soundfile as sf,json,sys,re,difflib
-d='asr/sherpa-onnx-whisper-base.en/base.en-'
+d='../models/sherpa-onnx-whisper-base.en/base.en-'
 r=sherpa_onnx.OfflineRecognizer.from_whisper(encoder=d+'encoder.int8.onnx',decoder=d+'decoder.int8.onnx',tokens=d+'tokens.txt',num_threads=2)
 a,sr=sf.read(sys.argv[1],dtype='float32');a=a if a.ndim==1 else a.mean(1)
 n=lambda s:re.sub(r"[^a-z0-9' ]",' ',s.lower()).split()
