@@ -1,0 +1,364 @@
+1
+00:00:01,600 --> 00:00:05,621
+About thirty-five thousand years ago,
+in a cave in the south of France,
+
+2
+00:00:05,621 --> 00:00:07,999
+someone picked up a burnt stick, and drew.
+
+3
+00:00:08,599 --> 00:00:10,115
+Nobody wrote down the date.
+
+4
+00:00:10,415 --> 00:00:11,939
+But the charcoal kept time.
+
+5
+00:00:12,239 --> 00:00:13,673
+There is a clock inside it.
+
+6
+00:00:14,173 --> 00:00:15,755
+And it's a very strange clock.
+
+7
+00:00:16,055 --> 00:00:18,854
+Every one of its parts goes
+off completely at random.
+
+8
+00:00:23,054 --> 00:00:25,804
+This light stands for
+one atom of carbon 14.
+
+9
+00:00:26,104 --> 00:00:30,030
+One day it will suddenly turn into
+nitrogen, and the light will go out.
+
+10
+00:00:31,330 --> 00:00:31,853
+When?
+
+11
+00:00:32,153 --> 00:00:33,262
+It could be tonight.
+
+12
+00:00:33,562 --> 00:00:35,381
+It could be in twenty thousand years.
+
+13
+00:00:35,681 --> 00:00:36,903
+Nobody can tell you.
+
+14
+00:00:37,203 --> 00:00:41,256
+And as far as physics knows, nothing
+inside the atom is counting down.
+
+15
+00:00:41,956 --> 00:00:43,301
+A candle is different.
+
+16
+00:00:43,601 --> 00:00:46,492
+It wears away, so you can
+see how long it has left.
+
+17
+00:00:46,792 --> 00:00:48,016
+An atom doesn't wear.
+
+18
+00:00:48,316 --> 00:00:52,438
+After ten thousand years, it's exactly
+as fresh as the day it was made.
+
+19
+00:00:53,038 --> 00:00:54,313
+All it has is a chance.
+
+20
+00:00:54,613 --> 00:00:57,086
+In any one year, about
+one in eight thousand.
+
+21
+00:00:57,386 --> 00:01:00,068
+The same chance this year,
+next year, every year.
+
+22
+00:01:00,868 --> 00:01:02,743
+That sounds useless for telling time.
+
+23
+00:01:03,043 --> 00:01:04,386
+So let's watch a crowd.
+
+24
+00:01:04,686 --> 00:01:07,535
+Here are about a thousand carbon 14 atoms,
+
+25
+00:01:07,535 --> 00:01:10,791
+and every second, nearly
+a thousand years go by.
+
+26
+00:01:11,391 --> 00:01:13,307
+You can never guess which one goes next.
+
+27
+00:01:13,607 --> 00:01:17,083
+But after fifty-seven hundred
+years, about half of them are out.
+
+28
+00:01:17,583 --> 00:01:19,254
+Now wait the same time again.
+
+29
+00:01:19,554 --> 00:01:20,911
+The other half doesn't go.
+
+30
+00:01:21,211 --> 00:01:22,900
+Only half of what's left goes.
+
+31
+00:01:23,200 --> 00:01:24,324
+Then half of that.
+
+32
+00:01:25,224 --> 00:01:27,198
+Why don't the survivors run out of luck?
+
+33
+00:01:27,498 --> 00:01:28,982
+Because they never got old.
+
+34
+00:01:29,282 --> 00:01:31,313
+It's as if each atom tosses a coin.
+
+35
+00:01:31,613 --> 00:01:32,609
+Heads, you stay.
+
+36
+00:01:32,909 --> 00:01:33,886
+Tails, you go.
+
+37
+00:01:34,186 --> 00:01:36,313
+And everyone who stayed, tosses again.
+
+38
+00:01:37,013 --> 00:01:40,348
+The time it takes for half of them
+to go is called the half-life.
+
+39
+00:01:41,248 --> 00:01:42,605
+But is that a good clock?
+
+40
+00:01:42,905 --> 00:01:44,642
+With ten atoms, it's hopeless.
+
+41
+00:01:44,942 --> 00:01:47,980
+Run it three times, and you
+get three different stories.
+
+42
+00:01:48,579 --> 00:01:51,258
+With a hundred atoms, the
+stories start to agree.
+
+43
+00:01:51,558 --> 00:01:54,165
+With ten thousand, they're
+almost the same line.
+
+44
+00:01:54,865 --> 00:01:56,281
+The luck never went away.
+
+45
+00:01:56,581 --> 00:02:00,212
+But in a big crowd, the early ones
+and the late ones balance out.
+
+46
+00:02:00,712 --> 00:02:03,139
+And a single gram of carbon from a living
+
+47
+00:02:03,139 --> 00:02:05,862
+tree holds about sixty
+billion of these atoms.
+
+48
+00:02:06,162 --> 00:02:10,118
+With that many, luck shifts the count
+by just a few parts in a million.
+
+49
+00:02:11,018 --> 00:02:12,644
+So here's how the clock works.
+
+50
+00:02:12,944 --> 00:02:16,139
+A living tree keeps taking
+in carbon from the air,
+
+51
+00:02:16,139 --> 00:02:18,375
+and a tiny part of it is carbon 14.
+
+52
+00:02:18,675 --> 00:02:22,302
+When the tree dies, the supply stops,
+and the lights start going out.
+
+53
+00:02:22,902 --> 00:02:23,710
+Half left?
+
+54
+00:02:24,010 --> 00:02:25,678
+Fifty-seven hundred years.
+
+55
+00:02:25,978 --> 00:02:26,919
+A quarter left?
+
+56
+00:02:27,219 --> 00:02:28,787
+Eleven thousand four hundred.
+
+57
+00:02:29,087 --> 00:02:31,738
+Bury it, freeze it, even
+burn it to charcoal.
+
+58
+00:02:32,038 --> 00:02:33,874
+The odds don't noticeably change.
+
+59
+00:02:34,574 --> 00:02:40,550
+In nineteen forty-nine, Willard Libby's team
+tested this on wood whose age was already known,
+
+60
+00:02:40,550 --> 00:02:43,891
+from a giant redwood to the
+tombs of Egyptian kings.
+
+61
+00:02:44,191 --> 00:02:47,302
+Within the error of the count,
+the atoms agreed with history.
+
+62
+00:02:47,802 --> 00:02:51,838
+Today, dates are also corrected
+with tree rings and other records,
+
+63
+00:02:51,838 --> 00:02:55,262
+because the supply in the air
+has drifted over the ages.
+
+64
+00:02:56,062 --> 00:02:56,885
+And the cave?
+
+65
+00:02:57,185 --> 00:03:01,975
+In that charcoal, only about one
+carbon 14 atom in seventy is left.
+
+66
+00:03:02,275 --> 00:03:04,016
+Six halvings, and a little more.
+
+67
+00:03:04,316 --> 00:03:05,828
+Thirty-five thousand years.
+
+68
+00:03:06,828 --> 00:03:07,627
+But wait.
+
+69
+00:03:07,927 --> 00:03:10,716
+Nobody sat there for
+fifty-seven hundred years.
+
+70
+00:03:11,016 --> 00:03:12,638
+So how do we know the half-life?
+
+71
+00:03:12,938 --> 00:03:13,798
+You don't wait.
+
+72
+00:03:14,098 --> 00:03:14,834
+You count.
+
+73
+00:03:15,334 --> 00:03:18,369
+Take one gram of uranium 238.
+
+74
+00:03:18,669 --> 00:03:21,806
+It holds about two and a
+half billion trillion atoms,
+
+75
+00:03:21,806 --> 00:03:24,824
+and every second, about
+twelve thousand of them go.
+
+76
+00:03:25,124 --> 00:03:27,290
+Work out how long half of them would take,
+
+77
+00:03:27,290 --> 00:03:29,457
+and you get four and a half billion years.
+
+78
+00:03:30,057 --> 00:03:31,666
+That's about the age of the Earth.
+
+79
+00:03:31,966 --> 00:03:37,579
+So roughly half of the uranium 238 our
+planet was born with is still here.
+
+80
+00:03:38,579 --> 00:03:41,692
+So ask one atom when it will
+go, and there is no answer.
+
+81
+00:03:41,992 --> 00:03:45,548
+But ask billions of them how long
+it's been, and they can tell you.
+
+82
+00:03:46,248 --> 00:03:47,623
+Each one is pure chance.
+
+83
+00:03:47,923 --> 00:03:49,250
+Together, they're a clock.

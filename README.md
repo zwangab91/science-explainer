@@ -68,6 +68,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [Antimatter](physics/antimatter/opus5.6-medium) | 4:36 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/antimatter/opus5.6-medium/antimatter.mp4) |
 | [Asymptotic Freedom](physics/asymptotic-freedom/opus5.6-medium) | 4:26 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/asymptotic-freedom/opus5.6-medium/asymptotic-freedom.mp4) |
 | [Parity Violation](physics/parity/opus5.6-medium) | 4:06 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/parity/opus5.6-medium/parity.mp4) |
+| [Radioactive Half-Life](physics/half-life/opus5.6-medium) | 3:55 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/half-life/opus5.6-medium/half-life.mp4) |
 
 ### The universe and empty space
 
@@ -125,6 +126,6 @@ Also here:
 
 ## Numbers
 
-- 54 films are published here. 27 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $471 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 55 films are published here. 27 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $477 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026.

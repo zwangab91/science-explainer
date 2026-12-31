@@ -1,0 +1,605 @@
+{
+"dur": 235.24991666666668,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 1.6,
+"t1": 7.999,
+"text": "About thirty-five thousand years ago, in a cave in the south of France, someone picked up a burnt stick, and drew.",
+"ph": "\u0250b\u02cca\u028at \u03b8\u02c8\u025c\u02d0\u027eif\u02c8a\u026av \u03b8\u02c8a\u028az\u0259nd j\u02c8\u026a\u0279z \u0250\u0261\u02c8o\u028a, \u026an \u0250 k\u02c8e\u026av \u026an\u00f0\u0259 s\u02c8a\u028a\u03b8 \u028cv f\u0279\u02c8\u00e6ns, s\u02c8\u028cmw\u028cn p\u02c8\u026akt \u02cc\u028cp \u0250 b\u02c8\u025c\u02d0nt st\u02c8\u026ak, \u00e6nd d\u0279\u02c8u\u02d0."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 8.599,
+"t1": 10.115,
+"text": "Nobody wrote down the date.",
+"ph": "n\u02c8o\u028ab\u0251\u02d0di \u0279\u02c8o\u028at d\u02cca\u028an \u00f0\u0259 d\u02c8e\u026at."
+},
+{
+"id": "a2",
+"i": 1,
+"t0": 10.415,
+"t1": 11.939,
+"text": "But the charcoal kept time.",
+"ph": "b\u02cc\u028ct \u00f0\u0259 t\u0283\u02c8\u0251\u02d0\u0279ko\u028al k\u02c8\u025bpt t\u02c8a\u026am."
+},
+{
+"id": "a2",
+"i": 2,
+"t0": 12.239,
+"t1": 13.673,
+"text": "There is a clock inside it.",
+"ph": "\u00f0\u025b\u0279 \u026az \u0250 kl\u02c8\u0251\u02d0k \u026ans\u02c8a\u026ad \u026at."
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 14.173,
+"t1": 15.755,
+"text": "And it's a very strange clock.",
+"ph": "\u00e6nd \u026ats \u0250 v\u02c8\u025b\u0279i st\u0279\u02c8e\u026and\u0292 kl\u02c8\u0251\u02d0k."
+},
+{
+"id": "a3",
+"i": 1,
+"t0": 16.055,
+"t1": 18.854,
+"text": "Every one of its parts goes off completely at random.",
+"ph": "\u02c8\u025bv\u0279i w\u02c8\u028cn \u028cv \u026ats p\u02c8\u0251\u02d0\u0279ts \u0261o\u028az \u02c8\u0254f k\u0259mpl\u02c8i\u02d0tli \u00e6t \u0279\u02c8\u00e6nd\u0259m."
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 23.054,
+"t1": 25.804,
+"text": "This light stands for one atom of carbon 14.",
+"ph": "\u00f0\u026as l\u02c8a\u026at st\u02c8\u00e6ndz f\u0254\u02d0\u0279 w\u02c8\u028cn \u02c8\u00e6\u027e\u0259m \u028cv k\u02c8\u0251\u02d0\u0279b\u0259n f\u02c8\u0254\u02d0\u0279ti\u02d0n."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 26.104,
+"t1": 30.03,
+"text": "One day it will suddenly turn into nitrogen, and the light will go out.",
+"ph": "w\u02c8\u028cn d\u02c8e\u026a \u026at w\u026al s\u02c8\u028cd\u0259nli t\u02c8\u025c\u02d0n \u02cc\u026ant\u028a n\u02c8a\u026at\u0279\u0259d\u0292\u0259n, \u00e6nd \u00f0\u0259 l\u02c8a\u026at w\u026al \u0261\u02cco\u028a \u02c8a\u028at."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 31.33,
+"t1": 31.853,
+"text": "When?",
+"ph": "w\u02cc\u025bn?"
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 32.153,
+"t1": 33.262,
+"text": "It could be tonight.",
+"ph": "\u026at k\u028ad bi\u02d0 t\u0259n\u02c8a\u026at."
+},
+{
+"id": "b2",
+"i": 2,
+"t0": 33.562,
+"t1": 35.381,
+"text": "It could be in twenty thousand years.",
+"ph": "\u026at k\u028ad bi\u02d0 \u026an tw\u02c8\u025bnti \u03b8\u02c8a\u028az\u0259nd j\u02c8\u026a\u0279z."
+},
+{
+"id": "b2",
+"i": 3,
+"t0": 35.681,
+"t1": 36.903,
+"text": "Nobody can tell you.",
+"ph": "n\u02c8o\u028ab\u0251\u02d0di k\u00e6n t\u02c8\u025bl ju\u02d0."
+},
+{
+"id": "b2",
+"i": 4,
+"t0": 37.203,
+"t1": 41.256,
+"text": "And as far as physics knows, nothing inside the atom is counting down.",
+"ph": "\u00e6nd \u00e6z f\u02c8\u0251\u02d0\u0279 \u00e6z f\u02c8\u026az\u026aks n\u02c8o\u028az, n\u02c8\u028c\u03b8\u026a\u014b \u026ans\u02c8a\u026ad \u00f0\u026a \u02c8\u00e6\u027e\u0259m \u026az k\u02c8a\u028ant\u026a\u014b d\u02c8a\u028an."
+},
+{
+"id": "b3",
+"i": 0,
+"t0": 41.956,
+"t1": 43.301,
+"text": "A candle is different.",
+"ph": "\u0250 k\u02c8\u00e6nd\u0259l \u026az d\u02c8\u026af\u0279\u0259nt."
+},
+{
+"id": "b3",
+"i": 1,
+"t0": 43.601,
+"t1": 46.492,
+"text": "It wears away, so you can see how long it has left.",
+"ph": "\u026at w\u02c8\u025b\u0279z \u0250w\u02c8e\u026a, s\u02cco\u028a ju\u02d0 k\u00e6n s\u02c8i\u02d0 h\u02cca\u028a l\u02c8\u0254\u014b \u026at h\u0250z l\u02c8\u025bft."
+},
+{
+"id": "b3",
+"i": 2,
+"t0": 46.792,
+"t1": 48.016,
+"text": "An atom doesn't wear.",
+"ph": "\u0250n \u02c8\u00e6\u027e\u0259m d\u02c8\u028cz\u0259nt w\u02c8\u025b\u0279."
+},
+{
+"id": "b3",
+"i": 3,
+"t0": 48.316,
+"t1": 52.438,
+"text": "After ten thousand years, it's exactly as fresh as the day it was made.",
+"ph": "\u02c8\u00e6ft\u025a t\u02c8\u025bn \u03b8\u02c8a\u028az\u0259nd j\u02c8\u026a\u0279z, \u026ats \u025b\u0261z\u02c8\u00e6ktli \u00e6z f\u0279\u02c8\u025b\u0283 \u00e6z \u00f0\u0259 d\u02c8e\u026a \u026at w\u028cz m\u02c8e\u026ad."
+},
+{
+"id": "b4",
+"i": 0,
+"t0": 53.038,
+"t1": 54.313,
+"text": "All it has is a chance.",
+"ph": "\u02c8\u0254\u02d0l \u026at h\u0250z \u026az \u0250 t\u0283\u02c8\u00e6ns."
+},
+{
+"id": "b4",
+"i": 1,
+"t0": 54.613,
+"t1": 57.086,
+"text": "In any one year, about one in eight thousand.",
+"ph": "\u026an \u02cc\u025bni w\u02c8\u028cn j\u02c8\u026a\u0279, \u0250b\u02cca\u028at w\u02c8\u028cn \u026an \u02c8e\u026at \u03b8\u02c8a\u028az\u0259nd."
+},
+{
+"id": "b4",
+"i": 2,
+"t0": 57.386,
+"t1": 60.068,
+"text": "The same chance this year, next year, every year.",
+"ph": "\u00f0\u0259 s\u02c8e\u026am t\u0283\u02c8\u00e6ns \u00f0\u026as j\u02c8\u026a\u0279, n\u02c8\u025bkst j\u02c8\u026a\u0279, \u02c8\u025bv\u0279i j\u02c8\u026a\u0279."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 60.868,
+"t1": 62.743,
+"text": "That sounds useless for telling time.",
+"ph": "\u00f0\u00e6t s\u02c8a\u028andz j\u02c8u\u02d0sl\u0259s f\u0254\u02d0\u0279 t\u02c8\u025bl\u026a\u014b t\u02c8a\u026am."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 63.043,
+"t1": 64.386,
+"text": "So let's watch a crowd.",
+"ph": "s\u02cco\u028a l\u02c8\u025bts w\u02c8\u0251\u02d0t\u0283 \u0250 k\u0279\u02c8a\u028ad."
+},
+{
+"id": "c1",
+"i": 2,
+"t0": 64.686,
+"t1": 70.791,
+"text": "Here are about a thousand carbon 14 atoms, and every second, nearly a thousand years go by.",
+"ph": "h\u02c8\u026a\u0279 \u0251\u02d0\u0279 \u0250b\u02cca\u028at \u0250 \u03b8\u02c8a\u028az\u0259nd k\u02c8\u0251\u02d0\u0279b\u0259n f\u02c8\u0254\u02d0\u0279ti\u02d0n \u02c8\u00e6\u027e\u0259mz, \u00e6nd \u02c8\u025bv\u0279i s\u02c8\u025bk\u0259nd, n\u02cc\u026a\u0279li \u0250 \u03b8\u02c8a\u028az\u0259nd j\u02c8\u026a\u0279z \u0261\u02cco\u028a b\u02c8a\u026a."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 71.391,
+"t1": 73.307,
+"text": "You can never guess which one goes next.",
+"ph": "ju\u02d0 k\u00e6n n\u02c8\u025bv\u025a \u0261\u02c8\u025bs w\u02cc\u026at\u0283 w\u02c8\u028cn \u0261o\u028az n\u02c8\u025bkst."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 73.607,
+"t1": 77.083,
+"text": "But after fifty-seven hundred years, about half of them are out.",
+"ph": "b\u02cc\u028ct \u02c8\u00e6ft\u025a f\u02c8\u026aftis\u02c8\u025bv\u0259n h\u02c8\u028cnd\u0279\u026ad j\u02c8\u026a\u0279z, \u0250b\u02cca\u028at h\u02c8\u00e6f \u028cv \u00f0\u02cc\u025bm \u0251\u02d0\u0279 \u02c8a\u028at."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 77.583,
+"t1": 79.254,
+"text": "Now wait the same time again.",
+"ph": "n\u02c8a\u028a w\u02c8e\u026at \u00f0\u0259 s\u02c8e\u026am t\u02c8a\u026am \u0250\u0261\u02c8\u025bn."
+},
+{
+"id": "c3",
+"i": 1,
+"t0": 79.554,
+"t1": 80.911,
+"text": "The other half doesn't go.",
+"ph": "\u00f0\u026a \u02c8\u028c\u00f0\u025a h\u02c8\u00e6f d\u02c8\u028cz\u0259nt \u0261\u02c8o\u028a."
+},
+{
+"id": "c3",
+"i": 2,
+"t0": 81.211,
+"t1": 82.9,
+"text": "Only half of what's left goes.",
+"ph": "\u02c8o\u028anli h\u02c8\u00e6f \u028cv w\u028cts l\u02c8\u025bft \u0261\u02c8o\u028az."
+},
+{
+"id": "c3",
+"i": 3,
+"t0": 83.2,
+"t1": 84.324,
+"text": "Then half of that.",
+"ph": "\u00f0\u02c8\u025bn h\u02c8\u00e6f \u028cv \u00f0\u02c8\u00e6t."
+},
+{
+"id": "c4",
+"i": 0,
+"t0": 85.224,
+"t1": 87.198,
+"text": "Why don't the survivors run out of luck?",
+"ph": "w\u02cca\u026a d\u02c8o\u028ant \u00f0\u0259 s\u025av\u02c8a\u026av\u025az \u0279\u02c8\u028cn \u02cca\u028a\u027e\u0259v l\u02c8\u028ck?"
+},
+{
+"id": "c4",
+"i": 1,
+"t0": 87.498,
+"t1": 88.982,
+"text": "Because they never got old.",
+"ph": "b\u026ak\u02c8\u028cz \u00f0e\u026a n\u02c8\u025bv\u025a \u0261\u0251\u02d0t \u02c8o\u028ald."
+},
+{
+"id": "c4",
+"i": 2,
+"t0": 89.282,
+"t1": 91.313,
+"text": "It's as if each atom tosses a coin.",
+"ph": "\u026ats \u00e6z \u026af \u02c8i\u02d0t\u0283 \u02c8\u00e6\u027e\u0259m t\u02c8\u0254s\u1d7bz \u0250 k\u02c8\u0254\u026an."
+},
+{
+"id": "c4",
+"i": 3,
+"t0": 91.613,
+"t1": 92.609,
+"text": "Heads, you stay.",
+"ph": "h\u02c8\u025bdz, ju\u02d0 st\u02c8e\u026a."
+},
+{
+"id": "c4",
+"i": 4,
+"t0": 92.909,
+"t1": 93.886,
+"text": "Tails, you go.",
+"ph": "t\u02c8e\u026alz, ju\u02d0 \u0261\u02c8o\u028a."
+},
+{
+"id": "c4",
+"i": 5,
+"t0": 94.186,
+"t1": 96.313,
+"text": "And everyone who stayed, tosses again.",
+"ph": "\u00e6nd \u02c8\u025bv\u0279\u026aw\u02cc\u028cn h\u02ccu\u02d0 st\u02c8e\u026ad, t\u02c8\u0254s\u1d7bz \u0250\u0261\u02c8\u025bn."
+},
+{
+"id": "c5",
+"i": 0,
+"t0": 97.013,
+"t1": 100.348,
+"text": "The time it takes for half of them to go is called the half-life.",
+"ph": "\u00f0\u0259 t\u02c8a\u026am \u026at t\u02c8e\u026aks f\u0254\u02d0\u0279 h\u02c8\u00e6f \u028cv \u00f0\u02cc\u025bm t\u0259 \u0261\u02cco\u028a \u026az k\u02c8\u0254\u02d0ld \u00f0\u0259 h\u02c8\u00e6fl\u02c8a\u026af."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 101.248,
+"t1": 102.605,
+"text": "But is that a good clock?",
+"ph": "b\u02cc\u028ct \u026az \u00f0\u02cc\u00e6\u027e\u0259 \u0261\u02c8\u028ad kl\u02c8\u0251\u02d0k?"
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 102.905,
+"t1": 104.642,
+"text": "With ten atoms, it's hopeless.",
+"ph": "w\u026a\u00f0 t\u02c8\u025bn \u02c8\u00e6\u027e\u0259mz, \u026ats h\u02c8o\u028apl\u0259s."
+},
+{
+"id": "d1",
+"i": 2,
+"t0": 104.942,
+"t1": 107.98,
+"text": "Run it three times, and you get three different stories.",
+"ph": "\u0279\u02c8\u028cn \u026at \u03b8\u0279\u02c8i\u02d0 t\u02c8a\u026amz, \u00e6nd ju\u02d0 \u0261\u025bt \u03b8\u0279\u02c8i\u02d0 d\u02c8\u026af\u0279\u0259nt st\u02c8\u0254\u02d0\u0279iz."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 108.579,
+"t1": 111.258,
+"text": "With a hundred atoms, the stories start to agree.",
+"ph": "w\u026a\u00f0 \u0250 h\u02c8\u028cnd\u0279\u026ad \u02c8\u00e6\u027e\u0259mz, \u00f0\u0259 st\u02c8\u0254\u02d0\u0279iz st\u02c8\u0251\u02d0\u0279t t\u028a \u0250\u0261\u0279\u02c8i\u02d0."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 111.558,
+"t1": 114.165,
+"text": "With ten thousand, they're almost the same line.",
+"ph": "w\u026a\u00f0 t\u02c8\u025bn \u03b8\u02c8a\u028az\u0259nd, \u00f0e\u026a\u025a\u0279 \u02c8\u0254\u02d0lmo\u028ast \u00f0\u0259 s\u02c8e\u026am l\u02c8a\u026an."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 114.865,
+"t1": 116.281,
+"text": "The luck never went away.",
+"ph": "\u00f0\u0259 l\u02c8\u028ck n\u02c8\u025bv\u025a w\u025bnt \u0250w\u02c8e\u026a."
+},
+{
+"id": "d3",
+"i": 1,
+"t0": 116.581,
+"t1": 120.212,
+"text": "But in a big crowd, the early ones and the late ones balance out.",
+"ph": "b\u02cc\u028ct \u026an \u0250 b\u02c8\u026a\u0261 k\u0279\u02c8a\u028ad, \u00f0\u026a \u02c8\u025c\u02d0li w\u02c8\u028cnz \u00e6nd \u00f0\u0259 l\u02c8e\u026at w\u02c8\u028cnz b\u02c8\u00e6l\u0259ns \u02c8a\u028at."
+},
+{
+"id": "d4",
+"i": 0,
+"t0": 120.712,
+"t1": 125.862,
+"text": "And a single gram of carbon from a living tree holds about sixty billion of these atoms.",
+"ph": "\u00e6nd \u0250 s\u02c8\u026a\u014b\u0261\u0259l \u0261\u0279\u02c8\u00e6m \u028cv k\u02c8\u0251\u02d0\u0279b\u0259n f\u0279\u028cm \u0250 l\u02c8\u026av\u026a\u014b t\u0279\u02c8i\u02d0 h\u02c8o\u028aldz \u0250b\u02cca\u028at s\u02c8\u026aksti b\u02c8\u026ali\u0259n \u028cv \u00f0i\u02d0z \u02c8\u00e6\u027e\u0259mz."
+},
+{
+"id": "d4",
+"i": 1,
+"t0": 126.162,
+"t1": 130.118,
+"text": "With that many, luck shifts the count by just a few parts in a million.",
+"ph": "w\u026a\u00f0 \u00f0\u00e6t m\u02c8\u025bni, l\u02c8\u028ck \u0283\u02c8\u026afts \u00f0\u0259 k\u02c8a\u028ant ba\u026a d\u0292\u02c8\u028cst \u0250 fj\u02c8u\u02d0 p\u02c8\u0251\u02d0\u0279ts \u026an \u0250 m\u02c8\u026ali\u0259n."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 131.018,
+"t1": 132.644,
+"text": "So here's how the clock works.",
+"ph": "s\u02cco\u028a h\u02c8\u026a\u0279z h\u02cca\u028a \u00f0\u0259 kl\u02c8\u0251\u02d0k w\u02c8\u025c\u02d0ks."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 132.944,
+"t1": 138.375,
+"text": "A living tree keeps taking in carbon from the air, and a tiny part of it is carbon 14.",
+"ph": "\u0250 l\u02c8\u026av\u026a\u014b t\u0279\u02c8i\u02d0 k\u02c8i\u02d0ps t\u02c8e\u026ak\u026a\u014b \u026an k\u02c8\u0251\u02d0\u0279b\u0259n f\u0279\u028cm\u00f0\u026a \u02c8\u025b\u0279, \u00e6nd \u0250 t\u02c8a\u026ani p\u02c8\u0251\u02d0\u0279t \u028cv \u026a\u027e \u026az k\u02c8\u0251\u02d0\u0279b\u0259n f\u02c8\u0254\u02d0\u0279ti\u02d0n."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 138.675,
+"t1": 142.302,
+"text": "When the tree dies, the supply stops, and the lights start going out.",
+"ph": "w\u02cc\u025bn \u00f0\u0259 t\u0279\u02c8i\u02d0 d\u02c8a\u026az, \u00f0\u0259 s\u0259pl\u02c8a\u026a st\u02c8\u0251\u02d0ps, \u00e6nd \u00f0\u0259 l\u02c8a\u026ats st\u02c8\u0251\u02d0\u0279t \u0261\u02cco\u028a\u026a\u014b \u02c8a\u028at."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 142.902,
+"t1": 143.71,
+"text": "Half left?",
+"ph": "h\u02c8\u00e6f l\u02c8\u025bft?"
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 144.01,
+"t1": 145.678,
+"text": "Fifty-seven hundred years.",
+"ph": "f\u02c8\u026aftis\u02c8\u025bv\u0259n h\u02c8\u028cnd\u0279\u026ad j\u02c8\u026a\u0279z."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 145.978,
+"t1": 146.919,
+"text": "A quarter left?",
+"ph": "\u0250 kw\u02c8\u0254\u02d0\u0279\u027e\u025a l\u02c8\u025bft?"
+},
+{
+"id": "e2",
+"i": 3,
+"t0": 147.219,
+"t1": 148.787,
+"text": "Eleven thousand four hundred.",
+"ph": "\u1d7bl\u02c8\u025bv\u0259n \u03b8\u02c8a\u028az\u0259nd f\u02c8\u0254\u02d0\u0279 h\u02c8\u028cnd\u0279\u026ad."
+},
+{
+"id": "e2",
+"i": 4,
+"t0": 149.087,
+"t1": 151.738,
+"text": "Bury it, freeze it, even burn it to charcoal.",
+"ph": "b\u02c8\u025b\u0279i \u026at, f\u0279\u02c8i\u02d0z \u026at, \u02c8i\u02d0v\u0259n b\u02c8\u025c\u02d0n \u026at t\u0259 t\u0283\u02c8\u0251\u02d0\u0279ko\u028al."
+},
+{
+"id": "e2",
+"i": 5,
+"t0": 152.038,
+"t1": 153.874,
+"text": "The odds don't noticeably change.",
+"ph": "\u00f0\u026a \u02c8\u0251\u02d0dz d\u02c8o\u028ant n\u02c8o\u028a\u027e\u026as\u0259bli t\u0283\u02c8e\u026and\u0292."
+},
+{
+"id": "e3",
+"i": 0,
+"t0": 154.574,
+"t1": 163.891,
+"text": "In nineteen forty-nine, Willard Libby's team tested this on wood whose age was already known, from a giant redwood to the tombs of Egyptian kings.",
+"ph": "\u026an n\u02c8a\u026anti\u02d0n f\u02c8\u0254\u02d0\u0279tin\u02c8a\u026an, w\u02c8\u026al\u0251\u02d0\u0279d l\u02c8\u026abiz t\u02c8i\u02d0m t\u02c8\u025bst\u1d7bd \u00f0\u026as \u02cc\u0254n w\u02c8\u028ad h\u02ccu\u02d0z \u02c8e\u026ad\u0292 w\u028cz \u0254\u02d0l\u0279\u02cc\u025bdi n\u02c8o\u028an, f\u0279\u028cm \u0250 d\u0292\u02c8a\u026a\u0259nt \u0279\u02c8\u025bdw\u028ad t\u0259 \u00f0\u0259 t\u02c8u\u02d0mz \u028cv \u026ad\u0292\u02c8\u026ap\u0283\u0259n k\u02c8\u026a\u014bz."
+},
+{
+"id": "e3",
+"i": 1,
+"t0": 164.191,
+"t1": 167.302,
+"text": "Within the error of the count, the atoms agreed with history.",
+"ph": "w\u026a\u00f0\u02cc\u026an \u00f0\u026a \u02c8\u025b\u0279\u025a\u0279 \u028cv\u00f0\u0259 k\u02c8a\u028ant, \u00f0\u026a \u02c8\u00e6\u027e\u0259mz \u0250\u0261\u0279\u02c8i\u02d0d w\u026a\u00f0 h\u02c8\u026ast\u025a\u0279i."
+},
+{
+"id": "e4",
+"i": 0,
+"t0": 167.802,
+"t1": 175.262,
+"text": "Today, dates are also corrected with tree rings and other records, because the supply in the air has drifted over the ages.",
+"ph": "t\u0259d\u02c8e\u026a, d\u02c8e\u026ats \u0251\u02d0\u0279 \u02c8\u0254\u02d0lso\u028a k\u025a\u0279\u02c8\u025bkt\u1d7bd w\u026a\u00f0 t\u0279\u02c8i\u02d0 \u0279\u02c8\u026a\u014bz \u00e6nd \u02c8\u028c\u00f0\u025a \u0279\u02c8\u025bk\u025adz, b\u026ak\u02c8\u028cz \u00f0\u0259 s\u0259pl\u02c8a\u026a \u026an\u00f0\u026a \u02c8\u025b\u0279 h\u0250z d\u0279\u02c8\u026aft\u1d7bd \u02cco\u028av\u025a \u00f0\u026a \u02c8e\u026ad\u0292\u1d7bz."
+},
+{
+"id": "e5",
+"i": 0,
+"t0": 176.062,
+"t1": 176.885,
+"text": "And the cave?",
+"ph": "\u00e6nd \u00f0\u0259 k\u02c8e\u026av?"
+},
+{
+"id": "e5",
+"i": 1,
+"t0": 177.185,
+"t1": 181.975,
+"text": "In that charcoal, only about one carbon 14 atom in seventy is left.",
+"ph": "\u026an \u00f0\u00e6t t\u0283\u02c8\u0251\u02d0\u0279ko\u028al, \u02c8o\u028anli \u0250b\u02cca\u028at w\u02c8\u028cn k\u02c8\u0251\u02d0\u0279b\u0259n f\u02c8\u0254\u02d0\u0279ti\u02d0n \u02c8\u00e6\u027e\u0259m \u026an s\u02c8\u025bv\u0259nti \u026az l\u02c8\u025bft."
+},
+{
+"id": "e5",
+"i": 2,
+"t0": 182.275,
+"t1": 184.016,
+"text": "Six halvings, and a little more.",
+"ph": "s\u02c8\u026aks h\u02c8\u00e6v\u026a\u014bz, \u00e6nd \u0250 l\u02c8\u026a\u027e\u0259l m\u02c8\u0254\u02d0\u0279."
+},
+{
+"id": "e5",
+"i": 3,
+"t0": 184.316,
+"t1": 185.828,
+"text": "Thirty-five thousand years.",
+"ph": "\u03b8\u02c8\u025c\u02d0\u027eif\u02c8a\u026av \u03b8\u02c8a\u028az\u0259nd j\u02c8\u026a\u0279z."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 186.828,
+"t1": 187.627,
+"text": "But wait.",
+"ph": "b\u02cc\u028ct w\u02c8e\u026at."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 187.927,
+"t1": 190.716,
+"text": "Nobody sat there for fifty-seven hundred years.",
+"ph": "n\u02c8o\u028ab\u0251\u02d0di s\u02c8\u00e6t \u00f0\u025b\u0279 f\u0254\u02d0\u0279 f\u02c8\u026aftis\u02c8\u025bv\u0259n h\u02c8\u028cnd\u0279\u026ad j\u02c8\u026a\u0279z."
+},
+{
+"id": "f1",
+"i": 2,
+"t0": 191.016,
+"t1": 192.638,
+"text": "So how do we know the half-life?",
+"ph": "s\u02cco\u028a h\u02cca\u028a d\u02c8u\u02d0 wi\u02d0 n\u02c8o\u028a \u00f0\u0259 h\u02c8\u00e6fl\u02c8a\u026af?"
+},
+{
+"id": "f1",
+"i": 3,
+"t0": 192.938,
+"t1": 193.798,
+"text": "You don't wait.",
+"ph": "ju\u02d0 d\u02c8o\u028ant w\u02c8e\u026at."
+},
+{
+"id": "f1",
+"i": 4,
+"t0": 194.098,
+"t1": 194.834,
+"text": "You count.",
+"ph": "ju\u02d0 k\u02c8a\u028ant."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 195.334,
+"t1": 198.369,
+"text": "Take one gram of uranium 238.",
+"ph": "t\u02c8e\u026ak w\u02c8\u028cn \u0261\u0279\u02c8\u00e6m \u028cv j\u028a\u0279\u0279\u02c8e\u026ani\u0259m t\u02c8u\u02d0h\u02c8\u028cnd\u0279\u026ad \u03b8\u02c8\u025c\u02d0\u027ei \u02c8e\u026at."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 198.669,
+"t1": 204.824,
+"text": "It holds about two and a half billion trillion atoms, and every second, about twelve thousand of them go.",
+"ph": "\u026at h\u02c8o\u028aldz \u0250b\u02cca\u028at t\u02c8u\u02d0 \u00e6nd \u0250 h\u02c8\u00e6f b\u02c8\u026ali\u0259n t\u0279\u02c8\u026ali\u0259n \u02c8\u00e6\u027e\u0259mz, \u00e6nd \u02c8\u025bv\u0279i s\u02c8\u025bk\u0259nd, \u0250b\u02cca\u028at tw\u02c8\u025blv \u03b8\u02c8a\u028az\u0259nd \u028cv \u00f0\u02cc\u025bm \u0261\u02c8o\u028a."
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 205.124,
+"t1": 209.457,
+"text": "Work out how long half of them would take, and you get four and a half billion years.",
+"ph": "w\u02c8\u025c\u02d0k \u02c8a\u028at h\u02cca\u028a l\u02c8\u0254\u014b h\u02c8\u00e6f \u028cv \u00f0\u02cc\u025bm w\u028ad t\u02c8e\u026ak, \u00e6nd ju\u02d0 \u0261\u025bt f\u02c8\u0254\u02d0\u0279 \u00e6nd \u0250 h\u02c8\u00e6f b\u02c8\u026ali\u0259n j\u02c8\u026a\u0279z."
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 210.057,
+"t1": 211.666,
+"text": "That's about the age of the Earth.",
+"ph": "\u00f0\u00e6ts \u0250b\u02cca\u028at \u00f0\u026a \u02c8e\u026ad\u0292 \u028cv\u00f0\u026a \u02c8\u025c\u02d0\u03b8."
+},
+{
+"id": "f3",
+"i": 1,
+"t0": 211.966,
+"t1": 217.579,
+"text": "So roughly half of the uranium 238 our planet was born with is still here.",
+"ph": "s\u02cco\u028a \u0279\u02c8\u028cfli h\u02c8\u00e6f \u028cv\u00f0\u0259 j\u028a\u0279\u0279\u02c8e\u026ani\u0259m t\u02c8u\u02d0h\u02c8\u028cnd\u0279\u026ad \u03b8\u02c8\u025c\u02d0\u027ei \u02c8e\u026at \u02cca\u028a\u025a pl\u02c8\u00e6n\u026at w\u028cz b\u02c8\u0254\u02d0\u0279n w\u026a\u00f0 \u026az st\u02c8\u026al h\u02c8\u026a\u0279."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 218.579,
+"t1": 221.692,
+"text": "So ask one atom when it will go, and there is no answer.",
+"ph": "s\u02cco\u028a \u02c8\u00e6sk w\u02c8\u028cn \u02c8\u00e6\u027e\u0259m w\u025bn \u026at w\u026al \u0261\u02c8o\u028a, \u00e6nd \u00f0\u025b\u0279 \u026az n\u02c8o\u028a \u02c8\u00e6ns\u025a."
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 221.992,
+"t1": 225.548,
+"text": "But ask billions of them how long it's been, and they can tell you.",
+"ph": "b\u02cc\u028ct \u02c8\u00e6sk b\u02c8\u026ali\u0259nz \u028cv \u00f0\u02cc\u025bm h\u02cca\u028a l\u02c8\u0254\u014b \u026ats b\u02cc\u026an, \u00e6nd \u00f0e\u026a k\u00e6n t\u02c8\u025bl ju\u02d0."
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 226.248,
+"t1": 227.623,
+"text": "Each one is pure chance.",
+"ph": "\u02c8i\u02d0t\u0283 w\u02c8\u028cn \u026az pj\u02c8\u028a\u0279 t\u0283\u02c8\u00e6ns."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 227.923,
+"t1": 229.25,
+"text": "Together, they're a clock.",
+"ph": "t\u0259\u0261\u02c8\u025b\u00f0\u025a, \u00f0e\u026a\u025a\u0279 \u0250 kl\u02c8\u0251\u02d0k."
+}
+]
+}
