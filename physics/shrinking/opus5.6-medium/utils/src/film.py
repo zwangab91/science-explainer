@@ -9,7 +9,12 @@ KW=[(0,.34),(2.2,.32),(5.6,.27),(7.0,4.2e-2),(7.5,3.6e-2),(8.9,4.6e-3),(9.5,4.0e
  (239.9,4.4e-19),(241.0,6e-19),(246.0,.27),(253,.31)]
 _t=np.array([k[0] for k in KW]);_l=lg(np.array([k[1] for k in KW]))
 from scipy.interpolate import PchipInterpolator
-_w=PchipInterpolator(_t,_l)
+_w=_new=PchipInterpolator(_t,_l)
+# Pieces 8, 9 and 14 (seconds 32 to 40 and 56 to 60) of the finished film were drawn before the key at 45.0 s was changed from 5.6e-4 to 9.2e-4.
+_old=PchipInterpolator(_t,np.where(_t==45.0,lg(5.6e-4),_l))
+def curve(piece):
+    global _w
+    _w=_old if piece in(8,9,14) else _new
 def Wt(t): return float(10**_w(np.clip(t,0,_t[-1])))
 def bl(W,a,b): return float(ss(0,1,(lg(W)-lg(a))/(lg(b)-lg(a))))  # 0 at W=a, 1 at W=b
 # ============ plates

@@ -67,6 +67,8 @@ if __name__=='__main__':
     if sys.argv[1]=='r':
         for i in map(int,sys.argv[3:]):
             bs.subsurface_method='BURLEY';bs.inputs['Subsurface Weight'].default_value=.5;bs.inputs['Subsurface Scale'].default_value=min(.12,.09*WS[i]);cy.max_bounces=4;plate(WS[i],f'plates/p{i:02d}',1920,int(sys.argv[2]))
+    elif sys.argv[1]=='s':
+        for i in map(int,sys.argv[3:]): plate(WS[i],f'plates/p{i:02d}',1920,int(sys.argv[2]))
     elif sys.argv[1]=='t':
         for i in map(int,sys.argv[2:]): plate(WS[i],f'plates/t{i:02d}',960,16)
     else:
