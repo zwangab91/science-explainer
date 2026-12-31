@@ -1,0 +1,16 @@
+bpy==5.3.1
+brotli==1.2.1
+fonttools==4.69.1
+glcontext==3.3.0
+kokoro-onnx==0.7.0
+espeakng-loader==0.2.4
+phonemizer==3.6.0
+onnxruntime==1.29.0
+moderngl==5.13.0
+networkx==3.7
+numpy==2.5.3
+pillow==13.0.0
+scikit-image==0.26.0
+scipy==1.18.1
+soundfile==0.14.0
+trimesh==5.2.6

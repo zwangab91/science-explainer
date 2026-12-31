@@ -1,24 +1,23 @@
-# Utility scripts for "Maxwell's Demon"
+# Rebuild "Maxwell's Demon"
 
-The code used for the calculations, narration, pictures, sound and final edit. It is published as it was used, as a record: it expects the folders and tools of the cloud machine it ran on, so paths need changing before it runs elsewhere. `PROJECT_FILES` stands for the shared storage folder.
+Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-## Files left out
+1. Download [maxwells-demon-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/maxwells-demon/opus5.6-medium/maxwells-demon-rebuild.tar.gz) (37 MB, SHA-256 `5088ae3435623f2e581a6df3504f772a15f3f6447a34933e9b0d05630e450e66`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+2. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and the known gaps.
 
-Fonts, 3D models, textures, caches and rendered images are not included, either because they belong to other people or because the scripts make them. See [CREDITS](../../../../CREDITS.md).
+[INPUTS.md](INPUTS.md) lists every outside file with its source and licence, including those that are fetched rather than shared. The exact tool versions are in [versions.txt](versions.txt). General notes are in [Rebuilding a film](../../../shared/REBUILDING.md).
+
+## Files that are only in the download
 
 | File | Kind | Size | SHA-256 (first 16) |
 |---|---|---|---|
-| `web/head.bin` | binary data | 1,043 kB | `260c39913a949e5f` |
-| `web/horn.bin` | binary data | 442 kB | `74988fc8b809c452` |
-| `web/torso.bin` | binary data | 882 kB | `9280cbe566de1e99` |
-| `web/sim/flap.bin` | binary data | 2,615 kB | `ac0f1edcefd15ab9` |
-| `web/sim/hook.bin` | binary data | 2,615 kB | `3bf9bd3d68fd429a` |
-| `web/sim/open.bin` | binary data | 4,647 kB | `550ec9e7c63af6ad` |
-| `web/sim/open2.bin` | binary data | 4,647 kB | `5d0d6402b5714ded` |
-| `web/sim/sort.bin` | binary data | 4,067 kB | `a187b0f3717c5935` |
-| `sim/d1.bin` | binary data | 6,971 kB | `856fb48b9ec0c412` |
-| `sim/d2.bin` | binary data | 6,971 kB | `9eeb7fb2c93785e3` |
-| `sim/d3.bin` | binary data | 6,971 kB | `5cbbdafd07e98ca2` |
-| `sim/f1.bin` | binary data | 87,121 kB | `59941d27bb56d426` |
-| `sim/gas` | other | 30 kB | `8227e8488eb74eee` |
-| `sim/gq` | other | 31 kB | `f2f9fec3b28a2dd5` |
+| `data/head.bin` | binary data | 1,043 kB | `260c39913a949e5f` |
+| `data/horn.bin` | binary data | 442 kB | `74988fc8b809c452` |
+| `data/mix.flac` | other | 16,246 kB | `46c9f4e0b840781b` |
+| `data/torso.bin` | binary data | 882 kB | `9280cbe566de1e99` |
+| `data/vo.flac` | other | 6,209 kB | `a59c2f59cc37da71` |
+| `data/sim/flap.bin` | binary data | 2,615 kB | `ac0f1edcefd15ab9` |
+| `data/sim/hook.bin` | binary data | 2,615 kB | `3bf9bd3d68fd429a` |
+| `data/sim/open.bin` | binary data | 4,647 kB | `550ec9e7c63af6ad` |
+| `data/sim/open2.bin` | binary data | 4,647 kB | `5d0d6402b5714ded` |
+| `data/sim/sort.bin` | binary data | 4,067 kB | `a187b0f3717c5935` |
