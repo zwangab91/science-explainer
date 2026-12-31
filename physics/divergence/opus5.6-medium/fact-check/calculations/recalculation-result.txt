@@ -1,0 +1,22 @@
+1. Pond. Divergence of the water at 2,000 random spots (away from the drain), by central differences
+   largest 1.1e-07 | typical speed 0.28
+   liters a second missing in each box on screen: [0.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0]
+   specks expected in, out: first box (45, 45) (film 48, 49); drain box (60, 18) (film 54, 16)
+2. Balloon. Share of air left when heated from 60 C at constant pressure: {74: '96.0%', 88: '92.2%', 102: '88.8%', 110: '87.0%'}
+3. Spring. Box between two spheres, radii 1 to 2: area ratio 4.0 speed ratio 0.25
+   share of the water passing the box 0.0792 | divergence of the flow outside the spring, largest of 1,000 spots 1.1e-08
+   specks expected each way (72 a second) 102 (film 105, 105)
+4. Charges at (-2.1,0,0) and (2.1,0,0): flux out of the three boxes on screen, in units of 4 pi
+   plus 1.0
+   minus -1.0
+   between 0.0
+5. Magnet as two charged end discs plus its own magnetisation (the film uses current loops)
+   film lines against my field: angle off, middle 0.0 largest 0.0 degrees | lines 36 | gap between start and end of a line 0.0
+   box at the north end: lines out 36, in 36 | my flux out 0.4274, in 0.4254
+   box at the south end: lines out 36, in 36 | my flux out 0.4254, in 0.4274
+   box above: lines out 6, in 6 | my flux out 0.0742, in 0.0742
+   box to the right: lines out 3, in 3 | my flux out 0.0502, in 0.0502
+6. Two maps. Flow rebuilt at 200 random spots by adding up the maps square by square, against the original
+   largest difference 0.01% of the top speed
+   springs and drains add up to 0.0 | at the four spots the map reads [6.1, 4.9, -6.1, -4.9] | whirl map [3.8, -4.1, -3.6, 3.2, -2.7]
+   hill height at the springs and drains [1.47, 1.08, -1.53, -1.01] (springs are hills, drains are pits)

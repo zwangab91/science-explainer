@@ -1,0 +1,749 @@
+{
+"dur": 239.366,
+"cues": [
+{
+"id": "h1",
+"i": 0,
+"t0": 1.6,
+"t1": 2.764,
+"text": "This pond looks still.",
+"ph": "\u00f0\u026as p\u02c8\u0251\u02d0nd l\u02c8\u028aks st\u02c8\u026al."
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 3.064,
+"t1": 5.863,
+"text": "But somewhere on the bottom, there's an open drain.",
+"ph": "b\u02cc\u028ct s\u02c8\u028cmw\u025b\u0279 \u0254n\u00f0\u0259 b\u02c8\u0251\u02d0\u027e\u0259m, \u00f0\u025b\u0279z \u0250n \u02c8o\u028ap\u0259n d\u0279\u02c8e\u026an."
+},
+{
+"id": "h2",
+"i": 0,
+"t0": 6.563,
+"t1": 7.562,
+"text": "You can't see it.",
+"ph": "ju\u02d0 k\u02c8\u00e6nt s\u02c8i\u02d0 \u026at."
+},
+{
+"id": "h2",
+"i": 1,
+"t0": 7.862,
+"t1": 9.239,
+"text": "It's buried under the gravel.",
+"ph": "\u026ats b\u02c8\u025b\u0279id \u02cc\u028cnd\u025a \u00f0\u0259 \u0261\u0279\u02c8\u00e6v\u0259l."
+},
+{
+"id": "h2",
+"i": 2,
+"t0": 9.539,
+"t1": 13.595,
+"text": "And the water swirls every which way, so you can't just follow the current.",
+"ph": "\u00e6nd \u00f0\u0259 w\u02c8\u0254\u02d0\u027e\u025a sw\u02c8\u025c\u02d0lz \u02c8\u025bv\u0279i w\u02cc\u026at\u0283 w\u02c8e\u026a, s\u02cco\u028a ju\u02d0 k\u02c8\u00e6nt d\u0292\u02c8\u028cst f\u02c8\u0251\u02d0lo\u028a \u00f0\u0259 k\u02c8\u025c\u02d0\u0279\u0259nt."
+},
+{
+"id": "h3",
+"i": 0,
+"t0": 14.495,
+"t1": 15.651,
+"text": "How would you find it?",
+"ph": "h\u02cca\u028a w\u028ad ju\u02d0 f\u02c8a\u026and \u026at?"
+},
+{
+"id": "h4",
+"i": 0,
+"t0": 17.151,
+"t1": 19.036,
+"text": "All you need is an empty box.",
+"ph": "\u02c8\u0254\u02d0l ju\u02d0 n\u02c8i\u02d0d \u026az \u0250n \u02c8\u025bmpti b\u02c8\u0251\u02d0ks."
+},
+{
+"id": "h4",
+"i": 1,
+"t0": 19.336,
+"t1": 20.554,
+"text": "Just a wire frame.",
+"ph": "d\u0292\u02c8\u028cst \u0250 w\u02c8a\u026a\u025a f\u0279\u02c8e\u026am."
+},
+{
+"id": "h4",
+"i": 2,
+"t0": 20.854,
+"t1": 22.188,
+"text": "And the patience to count.",
+"ph": "\u00e6nd \u00f0\u0259 p\u02c8e\u026a\u0283\u0259ns t\u0259 k\u02c8a\u028ant."
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 23.788,
+"t1": 25.162,
+"text": "Watch the glowing specks.",
+"ph": "w\u02c8\u0251\u02d0t\u0283 \u00f0\u0259 \u0261l\u02c8o\u028a\u026a\u014b sp\u02c8\u025bks."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 25.462,
+"t1": 27.072,
+"text": "Some drift in through the sides.",
+"ph": "s\u02cc\u028cm d\u0279\u02c8\u026aft \u026an \u03b8\u0279u\u02d0 \u00f0\u0259 s\u02c8a\u026adz."
+},
+{
+"id": "b1",
+"i": 2,
+"t0": 27.372,
+"t1": 28.387,
+"text": "Some drift out.",
+"ph": "s\u02cc\u028cm d\u0279\u02c8\u026aft \u02c8a\u028at."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 30.587,
+"t1": 33.815,
+"text": "And water hardly squeezes, so it can't pile up inside.",
+"ph": "\u00e6nd w\u02c8\u0254\u02d0\u027e\u025a h\u02c8\u0251\u02d0\u0279dli skw\u02c8i\u02d0z\u1d7bz, s\u02cco\u028a \u026at k\u02c8\u00e6nt p\u02c8a\u026al \u02cc\u028cp \u026ans\u02c8a\u026ad."
+},
+{
+"id": "b3",
+"i": 0,
+"t0": 34.615,
+"t1": 36.61,
+"text": "Here, as much leaves as arrives.",
+"ph": "h\u02c8\u026a\u0279, \u00e6z m\u02c8\u028ct\u0283 l\u02c8i\u02d0vz \u00e6z \u025a\u0279\u02c8a\u026avz."
+},
+{
+"id": "b3",
+"i": 1,
+"t0": 36.91,
+"t1": 38.589,
+"text": "The water is only passing through.",
+"ph": "\u00f0\u0259 w\u02c8\u0254\u02d0\u027e\u025a\u0279 \u026az \u02c8o\u028anli p\u02c8\u00e6s\u026a\u014b \u03b8\u0279\u02c8u\u02d0."
+},
+{
+"id": "b4",
+"i": 0,
+"t0": 40.189,
+"t1": 41.355,
+"text": "Now try over here.",
+"ph": "n\u02c8a\u028a t\u0279\u02c8a\u026a \u02cco\u028av\u025a h\u02c8\u026a\u0279."
+},
+{
+"id": "b4",
+"i": 1,
+"t0": 41.655,
+"t1": 43.377,
+"text": "Water comes in from all around.",
+"ph": "w\u02c8\u0254\u02d0\u027e\u025a k\u02c8\u028cmz \u026an f\u0279\u028cm \u02c8\u0254\u02d0l \u025a\u0279\u02c8a\u028and."
+},
+{
+"id": "b4",
+"i": 2,
+"t0": 43.677,
+"t1": 45.01,
+"text": "And less of it comes out.",
+"ph": "\u00e6nd l\u02c8\u025bs \u028cv \u026at k\u02c8\u028cmz \u02c8a\u028at."
+},
+{
+"id": "b5",
+"i": 0,
+"t0": 47.01,
+"t1": 48.639,
+"text": "It can only have gone one way.",
+"ph": "\u026at k\u00e6n \u02c8o\u028anli h\u00e6v \u0261\u0254n w\u02c8\u028cn w\u02c8e\u026a."
+},
+{
+"id": "b5",
+"i": 1,
+"t0": 48.939,
+"t1": 50.652,
+"text": "The drain is inside the box.",
+"ph": "\u00f0\u0259 d\u0279\u02c8e\u026an \u026az \u026ans\u02c8a\u026ad \u00f0\u0259 b\u02c8\u0251\u02d0ks."
+},
+{
+"id": "s1",
+"i": 0,
+"t0": 52.252,
+"t1": 53.707,
+"text": "And you don't have to get lucky.",
+"ph": "\u00e6nd ju\u02d0 d\u02c8o\u028ant h\u00e6v t\u0259 \u0261\u025bt l\u02c8\u028cki."
+},
+{
+"id": "s1",
+"i": 1,
+"t0": 54.007,
+"t1": 58.164,
+"text": "Put one big box around half of the search area, and count at its walls.",
+"ph": "p\u02cc\u028at w\u02c8\u028cn b\u02c8\u026a\u0261 b\u02c8\u0251\u02d0ks \u025a\u0279\u02c8a\u028and h\u02c8\u00e6f \u028cv\u00f0\u0259 s\u02c8\u025c\u02d0t\u0283 \u02c8\u025b\u0279i\u0259, \u00e6nd k\u02c8a\u028ant \u00e6\u027e \u026ats w\u02c8\u0254\u02d0lz."
+},
+{
+"id": "s2",
+"i": 0,
+"t0": 58.864,
+"t1": 59.871,
+"text": "Nothing missing.",
+"ph": "n\u02c8\u028c\u03b8\u026a\u014b m\u02c8\u026as\u026a\u014b."
+},
+{
+"id": "s2",
+"i": 1,
+"t0": 60.171,
+"t1": 61.849,
+"text": "So the drain is in the other half.",
+"ph": "s\u02cco\u028a \u00f0\u0259 d\u0279\u02c8e\u026an \u026az \u026an\u00f0\u026a \u02c8\u028c\u00f0\u025a h\u02c8\u00e6f."
+},
+{
+"id": "s3",
+"i": 0,
+"t0": 62.749,
+"t1": 63.79,
+"text": "Cut that in half.",
+"ph": "k\u02c8\u028ct \u00f0\u00e6t \u026an h\u02c8\u00e6f."
+},
+{
+"id": "s3",
+"i": 1,
+"t0": 64.09,
+"t1": 64.794,
+"text": "And again.",
+"ph": "\u00e6nd \u0250\u0261\u02c8\u025bn."
+},
+{
+"id": "s3",
+"i": 2,
+"t0": 65.094,
+"t1": 65.799,
+"text": "And again.",
+"ph": "\u00e6nd \u0250\u0261\u02c8\u025bn."
+},
+{
+"id": "s4",
+"i": 0,
+"t0": 69.399,
+"t1": 70.7,
+"text": "You never looked inside.",
+"ph": "ju\u02d0 n\u02c8\u025bv\u025a l\u02c8\u028akt \u026ans\u02c8a\u026ad."
+},
+{
+"id": "s4",
+"i": 1,
+"t0": 71.0,
+"t1": 72.588,
+"text": "The walls told you everything.",
+"ph": "\u00f0\u0259 w\u02c8\u0254\u02d0lz t\u02c8o\u028ald ju\u02d0 \u02c8\u025bv\u0279\u026a\u03b8\u02cc\u026a\u014b."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 74.388,
+"t1": 76.511,
+"text": "Now shrink the box, down to a dot.",
+"ph": "n\u02c8a\u028a \u0283\u0279\u02c8\u026a\u014bk \u00f0\u0259 b\u02c8\u0251\u02d0ks, d\u02cca\u028an t\u028a \u0250 d\u02c8\u0251\u02d0t."
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 76.811,
+"t1": 81.561,
+"text": "Count what comes out, take away what goes in, and that one spot gets its own number.",
+"ph": "k\u02c8a\u028ant w\u028ct k\u02c8\u028cmz \u02c8a\u028at, t\u02c8e\u026ak \u0250w\u02c8e\u026a w\u028ct \u0261o\u028az \u02c8\u026an, \u00e6nd \u00f0\u02c8\u00e6tw\u02cc\u028cn sp\u02c8\u0251\u02d0t \u0261\u02c8\u025bts \u026ats \u02c8o\u028an n\u02c8\u028cmb\u025a."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 82.361,
+"t1": 83.785,
+"text": "It's called the divergence.",
+"ph": "\u026ats k\u02c8\u0254\u02d0ld \u00f0\u0259 da\u026av\u02c8\u025c\u02d0d\u0292\u0259ns."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 85.585,
+"t1": 86.63,
+"text": "More out than in?",
+"ph": "m\u02c8\u0254\u02d0\u0279 \u02c8a\u028at \u00f0\u0250n \u02c8\u026an?"
+},
+{
+"id": "d3",
+"i": 1,
+"t0": 86.93,
+"t1": 87.864,
+"text": "That's a spring.",
+"ph": "\u00f0\u00e6ts \u0250 sp\u0279\u02c8\u026a\u014b."
+},
+{
+"id": "d3",
+"i": 2,
+"t0": 88.164,
+"t1": 89.092,
+"text": "More in than out?",
+"ph": "m\u02c8\u0254\u02d0\u0279 \u026an \u00f0\u0250n \u02c8a\u028at?"
+},
+{
+"id": "d3",
+"i": 3,
+"t0": 89.392,
+"t1": 90.113,
+"text": "A drain.",
+"ph": "\u0250 d\u0279\u02c8e\u026an."
+},
+{
+"id": "d3",
+"i": 4,
+"t0": 90.413,
+"t1": 91.435,
+"text": "Perfectly even?",
+"ph": "p\u02c8\u025c\u02d0f\u025bktli \u02c8i\u02d0v\u0259n?"
+},
+{
+"id": "d3",
+"i": 5,
+"t0": 91.735,
+"t1": 92.358,
+"text": "Zero.",
+"ph": "z\u02c8i\u0259\u0279o\u028a."
+},
+{
+"id": "a1",
+"i": 0,
+"t0": 94.158,
+"t1": 95.518,
+"text": "Air has one more trick.",
+"ph": "\u02c8\u025b\u0279 h\u0250z w\u02c8\u028cn m\u02c8\u0254\u02d0\u0279 t\u0279\u02c8\u026ak."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 95.818,
+"t1": 98.954,
+"text": "Heat the air in a balloon, and some of it pours out of the mouth.",
+"ph": "h\u02c8i\u02d0t \u00f0\u026a \u02c8\u025b\u0279 \u026an \u0250 b\u0259l\u02c8u\u02d0n, \u00e6nd s\u02cc\u028cm \u028cv \u026at p\u02c8\u0254\u02d0\u0279z \u02cca\u028a\u027e\u0259v \u00f0\u0259 m\u02c8a\u028a\u03b8."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 99.654,
+"t1": 101.522,
+"text": "More out than in, but no spring.",
+"ph": "m\u02c8\u0254\u02d0\u0279 \u02c8a\u028at \u00f0\u0250n \u02c8\u026an, b\u02cc\u028ct n\u02c8o\u028a sp\u0279\u02c8\u026a\u014b."
+},
+{
+"id": "a2",
+"i": 1,
+"t0": 101.822,
+"t1": 103.893,
+"text": "The air inside is simply thinning out.",
+"ph": "\u00f0\u026a \u02c8\u025b\u0279 \u026ans\u02c8a\u026ad \u026az s\u02c8\u026ampli \u03b8\u02c8\u026an\u026a\u014b \u02c8a\u028at."
+},
+{
+"id": "x1",
+"i": 0,
+"t0": 105.893,
+"t1": 107.947,
+"text": "Now, back in the water, watch a spring.",
+"ph": "n\u02c8a\u028a, b\u02c8\u00e6k \u026an\u00f0\u0259 w\u02c8\u0254\u02d0\u027e\u025a, w\u02c8\u0251\u02d0t\u0283 \u0250 sp\u0279\u02c8\u026a\u014b."
+},
+{
+"id": "x1",
+"i": 1,
+"t0": 108.247,
+"t1": 111.414,
+"text": "Everything rushes away from it, spreading out as it goes.",
+"ph": "\u02c8\u025bv\u0279\u026a\u03b8\u02cc\u026a\u014b \u0279\u02c8\u028c\u0283\u1d7bz \u0250w\u02c8e\u026a f\u0279\u028cm \u026at, sp\u0279\u02c8\u025bd\u026a\u014b \u02c8a\u028at \u00e6z \u026at \u0261\u02c8o\u028az."
+},
+{
+"id": "x2",
+"i": 0,
+"t0": 112.214,
+"t1": 114.846,
+"text": "So the divergence must be positive everywhere.",
+"ph": "s\u02cco\u028a \u00f0\u0259 da\u026av\u02c8\u025c\u02d0d\u0292\u0259ns m\u02c8\u028cst bi\u02d0 p\u02c8\u0251\u02d0z\u1d7bt\u02cc\u026av \u02c8\u025bv\u0279\u026aw\u02cc\u025b\u0279."
+},
+{
+"id": "x2",
+"i": 1,
+"t0": 115.146,
+"t1": 115.743,
+"text": "Right?",
+"ph": "\u0279\u02c8a\u026at?"
+},
+{
+"id": "x2",
+"i": 2,
+"t0": 116.043,
+"t1": 117.799,
+"text": "Put a box out here, and count.",
+"ph": "p\u02cc\u028at \u0250 b\u02c8\u0251\u02d0ks \u02c8a\u028at h\u02c8\u026a\u0279, \u00e6nd k\u02c8a\u028ant."
+},
+{
+"id": "x3",
+"i": 0,
+"t0": 119.099,
+"t1": 121.236,
+"text": "Fast water comes in through the small side.",
+"ph": "f\u02c8\u00e6st w\u02c8\u0254\u02d0\u027e\u025a k\u02c8\u028cmz \u026an \u03b8\u0279u\u02d0 \u00f0\u0259 sm\u02c8\u0254\u02d0l s\u02c8a\u026ad."
+},
+{
+"id": "x3",
+"i": 1,
+"t0": 121.536,
+"t1": 123.475,
+"text": "Slow water leaves through the big side.",
+"ph": "sl\u02c8o\u028a w\u02c8\u0254\u02d0\u027e\u025a l\u02c8i\u02d0vz \u03b8\u0279u\u02d0 \u00f0\u0259 b\u02c8\u026a\u0261 s\u02c8a\u026ad."
+},
+{
+"id": "x3",
+"i": 2,
+"t0": 123.775,
+"t1": 124.728,
+"text": "The same amount.",
+"ph": "\u00f0\u0259 s\u02c8e\u026am \u0250m\u02c8a\u028ant."
+},
+{
+"id": "x3",
+"i": 3,
+"t0": 125.028,
+"t1": 125.651,
+"text": "Zero.",
+"ph": "z\u02c8i\u0259\u0279o\u028a."
+},
+{
+"id": "x4",
+"i": 0,
+"t0": 127.151,
+"t1": 130.09,
+"text": "So divergence isn't about arrows spreading apart.",
+"ph": "s\u02cco\u028a da\u026av\u02c8\u025c\u02d0d\u0292\u0259ns \u02cc\u026az\u0259nt \u0250b\u02cca\u028at \u02c8\u00e6\u0279o\u028az sp\u0279\u02c8\u025bd\u026a\u014b \u0250p\u02c8\u0251\u02d0\u0279t."
+},
+{
+"id": "x4",
+"i": 1,
+"t0": 130.39,
+"t1": 132.136,
+"text": "It's about where new water appears.",
+"ph": "\u026ats \u0250b\u02cca\u028at w\u02cc\u025b\u0279 n\u02c8u\u02d0 w\u02c8\u0254\u02d0\u027e\u025a\u0279 \u0250p\u02c8\u026a\u0279z."
+},
+{
+"id": "x4",
+"i": 2,
+"t0": 132.436,
+"t1": 133.856,
+"text": "And that's only at the spring.",
+"ph": "\u00e6nd \u00f0\u00e6ts \u02c8o\u028anli \u00e6t \u00f0\u0259 sp\u0279\u02c8\u026a\u014b."
+},
+{
+"id": "x5",
+"i": 0,
+"t0": 135.356,
+"t1": 136.821,
+"text": "And that has a consequence.",
+"ph": "\u00e6nd \u00f0\u00e6t h\u0250z \u0250 k\u02c8\u0251\u02d0ns\u026akw\u0259ns."
+},
+{
+"id": "x5",
+"i": 1,
+"t0": 137.121,
+"t1": 140.163,
+"text": "Every shell around the spring must carry the same water.",
+"ph": "\u02c8\u025bv\u0279i \u0283\u02c8\u025bl \u025a\u0279\u02c8a\u028and \u00f0\u0259 sp\u0279\u02c8\u026a\u014b m\u02c8\u028cst k\u02c8\u00e6\u0279i \u00f0\u0259 s\u02c8e\u026am w\u02c8\u0254\u02d0\u027e\u025a."
+},
+{
+"id": "x6",
+"i": 0,
+"t0": 140.763,
+"t1": 143.422,
+"text": "Twice as far out, the shell is four times bigger.",
+"ph": "tw\u02c8a\u026as \u00e6z f\u02c8\u0251\u02d0\u0279 \u02c8a\u028at, \u00f0\u0259 \u0283\u02c8\u025bl \u026az f\u02c8\u0254\u02d0\u0279 t\u02c8a\u026amz b\u02c8\u026a\u0261\u025a."
+},
+{
+"id": "x6",
+"i": 1,
+"t0": 143.722,
+"t1": 145.636,
+"text": "So the water moves four times slower.",
+"ph": "s\u02cco\u028a \u00f0\u0259 w\u02c8\u0254\u02d0\u027e\u025a m\u02c8u\u02d0vz f\u02c8\u0254\u02d0\u0279 t\u02c8a\u026amz sl\u02c8o\u028a\u025a."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 147.636,
+"t1": 151.399,
+"text": "Now take the water away, and put an electric charge there instead.",
+"ph": "n\u02c8a\u028a t\u02c8e\u026ak \u00f0\u0259 w\u02c8\u0254\u02d0\u027e\u025a\u0279 \u0250w\u02c8e\u026a, \u00e6nd p\u02cc\u028at \u0250n \u1d7bl\u02c8\u025bkt\u0279\u026ak t\u0283\u02c8\u0251\u02d0\u0279d\u0292 \u00f0\u025b\u0279 \u026anst\u02c8\u025bd."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 151.699,
+"t1": 152.731,
+"text": "Nothing flows.",
+"ph": "n\u02c8\u028c\u03b8\u026a\u014b fl\u02c8o\u028az."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 153.031,
+"t1": 155.532,
+"text": "But the arrows of its push follow the same rule.",
+"ph": "b\u02cc\u028ct \u00f0\u026a \u02c8\u00e6\u0279o\u028az \u028cv \u026ats p\u02c8\u028a\u0283 f\u02c8\u0251\u02d0lo\u028a \u00f0\u0259 s\u02c8e\u026am \u0279\u02c8u\u02d0l."
+},
+{
+"id": "e1",
+"i": 3,
+"t0": 155.832,
+"t1": 157.856,
+"text": "Twice as far, four times weaker.",
+"ph": "tw\u02c8a\u026as \u00e6z f\u02c8\u0251\u02d0\u0279, f\u02c8\u0254\u02d0\u0279 t\u02c8a\u026amz w\u02c8i\u02d0k\u025a."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 158.856,
+"t1": 160.966,
+"text": "A plus charge is a spring of arrows.",
+"ph": "\u0250 pl\u02c8\u028cs t\u0283\u02c8\u0251\u02d0\u0279d\u0292 \u026az \u0250 sp\u0279\u02c8\u026a\u014b \u028cv \u02c8\u00e6\u0279o\u028az."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 161.266,
+"t1": 162.877,
+"text": "A minus charge is a drain.",
+"ph": "\u0250 m\u02c8a\u026an\u0259s t\u0283\u02c8\u0251\u02d0\u0279d\u0292 \u026az \u0250 d\u0279\u02c8e\u026an."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 163.177,
+"t1": 166.314,
+"text": "In the empty space between, the divergence is zero.",
+"ph": "\u026an\u00f0\u026a \u02c8\u025bmpti sp\u02c8e\u026as b\u1d7btw\u02c8i\u02d0n, \u00f0\u0259 da\u026av\u02c8\u025c\u02d0d\u0292\u0259ns \u026az z\u02c8i\u0259\u0279o\u028a."
+},
+{
+"id": "m1",
+"i": 0,
+"t0": 167.914,
+"t1": 169.211,
+"text": "So what about a magnet?",
+"ph": "s\u02cco\u028a w\u028ct \u0250b\u02cca\u028at \u0250 m\u02c8\u00e6\u0261n\u026at?"
+},
+{
+"id": "m1",
+"i": 1,
+"t0": 169.511,
+"t1": 170.574,
+"text": "Box in one end.",
+"ph": "b\u02c8\u0251\u02d0ks \u026an w\u02c8\u028cn \u02c8\u025bnd."
+},
+{
+"id": "m1",
+"i": 2,
+"t0": 170.874,
+"t1": 172.473,
+"text": "Arrows pour out all around.",
+"ph": "\u02c8\u00e6\u0279o\u028az p\u02c8\u0254\u02d0\u0279 \u02c8a\u028at \u02c8\u0254\u02d0l \u025a\u0279\u02c8a\u028and."
+},
+{
+"id": "m1",
+"i": 3,
+"t0": 172.773,
+"t1": 175.741,
+"text": "But just as much comes in, through the magnet itself.",
+"ph": "b\u02cc\u028ct d\u0292\u02c8\u028cst \u00e6z m\u02c8\u028ct\u0283 k\u02c8\u028cmz \u02c8\u026an, \u03b8\u0279u\u02d0 \u00f0\u0259 m\u02c8\u00e6\u0261n\u026at \u026ats\u02c8\u025blf."
+},
+{
+"id": "m2",
+"i": 0,
+"t0": 176.941,
+"t1": 177.565,
+"text": "Zero.",
+"ph": "z\u02c8i\u0259\u0279o\u028a."
+},
+{
+"id": "m2",
+"i": 1,
+"t0": 177.865,
+"t1": 179.323,
+"text": "Put the box anywhere you like.",
+"ph": "p\u02cc\u028at \u00f0\u0259 b\u02c8\u0251\u02d0ks \u02c8\u025bn\u026aw\u02cc\u025b\u0279 ju\u02d0 l\u02c8a\u026ak."
+},
+{
+"id": "m2",
+"i": 2,
+"t0": 179.623,
+"t1": 180.584,
+"text": "Always zero.",
+"ph": "\u02c8\u0254\u02d0lwe\u026az z\u02c8i\u0259\u0279o\u028a."
+},
+{
+"id": "m2",
+"i": 3,
+"t0": 180.884,
+"t1": 183.258,
+"text": "Nobody has ever found a magnetic spring.",
+"ph": "n\u02c8o\u028ab\u0251\u02d0di h\u0250z \u02c8\u025bv\u025a f\u02c8a\u028and \u0250 m\u00e6\u0261n\u02c8\u025b\u027e\u026ak sp\u0279\u02c8\u026a\u014b."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 185.258,
+"t1": 186.457,
+"text": "So now we have three.",
+"ph": "s\u02cco\u028a n\u02c8a\u028a wi\u02d0 h\u00e6v \u03b8\u0279\u02c8i\u02d0."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 186.757,
+"t1": 188.768,
+"text": "The gradient points the steepest way up.",
+"ph": "\u00f0\u0259 \u0261\u0279\u02c8e\u026adi\u0259nt p\u02c8\u0254\u026ants \u00f0\u0259 st\u02c8i\u02d0p\u026ast w\u02c8e\u026a \u02c8\u028cp."
+},
+{
+"id": "f1",
+"i": 2,
+"t0": 189.068,
+"t1": 190.838,
+"text": "The curl shows where a flow spins.",
+"ph": "\u00f0\u0259 k\u02c8\u025c\u02d0l \u0283\u02c8o\u028az w\u02cc\u025b\u0279 \u0250 fl\u02c8o\u028a sp\u02c8\u026anz."
+},
+{
+"id": "f1",
+"i": 3,
+"t0": 191.138,
+"t1": 194.198,
+"text": "And the divergence shows where it begins, and where it ends.",
+"ph": "\u00e6nd \u00f0\u0259 da\u026av\u02c8\u025c\u02d0d\u0292\u0259ns \u0283\u02c8o\u028az w\u02cc\u025b\u0279 \u026at b\u026a\u0261\u02c8\u026anz, \u00e6nd w\u02cc\u025b\u0279 \u026a\u027e \u02c8\u025bndz."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 195.598,
+"t1": 196.498,
+"text": "Is that enough?",
+"ph": "\u026az \u00f0\u00e6t \u026an\u02c8\u028cf?"
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 196.798,
+"t1": 198.524,
+"text": "Take a flow as messy as you like.",
+"ph": "t\u02c8e\u026ak \u0250 fl\u02c8o\u028a \u00e6z m\u02c8\u025bsi \u00e6z ju\u02d0 l\u02c8a\u026ak."
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 198.824,
+"t1": 200.242,
+"text": "Now make just two maps.",
+"ph": "n\u02c8a\u028a m\u02cce\u026ak d\u0292\u02c8\u028cst t\u02c8u\u02d0 m\u02c8\u00e6ps."
+},
+{
+"id": "f2",
+"i": 3,
+"t0": 200.542,
+"t1": 202.353,
+"text": "Where water appears, or vanishes.",
+"ph": "w\u02cc\u025b\u0279 w\u02c8\u0254\u02d0\u027e\u025a\u0279 \u0250p\u02c8\u026a\u0279z, \u0254\u02d0\u0279 v\u02c8\u00e6n\u026a\u0283\u1d7bz."
+},
+{
+"id": "f2",
+"i": 4,
+"t0": 202.653,
+"t1": 203.658,
+"text": "And where it spins.",
+"ph": "\u00e6nd w\u02cc\u025b\u0279 \u026at sp\u02c8\u026anz."
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 205.058,
+"t1": 206.489,
+"text": "Then throw the flow away.",
+"ph": "\u00f0\u02c8\u025bn \u03b8\u0279\u02c8o\u028a \u00f0\u0259 fl\u02c8o\u028a \u0250w\u02c8e\u026a."
+},
+{
+"id": "f4",
+"i": 0,
+"t0": 208.089,
+"t1": 211.447,
+"text": "From the first map, build a hill, and let the water run down it.",
+"ph": "f\u0279\u028cm\u00f0\u0259 f\u02c8\u025c\u02d0st m\u02c8\u00e6p, b\u02c8\u026ald \u0250 h\u02c8\u026al, \u00e6nd l\u02c8\u025bt \u00f0\u0259 w\u02c8\u0254\u02d0\u027e\u025a \u0279\u02c8\u028cn d\u02c8a\u028an \u026at."
+},
+{
+"id": "f4",
+"i": 1,
+"t0": 211.747,
+"t1": 213.777,
+"text": "From the second, set the water spinning.",
+"ph": "f\u0279\u028cm\u00f0\u0259 s\u02c8\u025bk\u0259nd, s\u02c8\u025bt \u00f0\u0259 w\u02c8\u0254\u02d0\u027e\u025a sp\u02c8\u026an\u026a\u014b."
+},
+{
+"id": "f4",
+"i": 2,
+"t0": 214.077,
+"t1": 215.087,
+"text": "Add them together.",
+"ph": "\u02c8\u00e6d \u00f0\u02cc\u025bm t\u0259\u0261\u02c8\u025b\u00f0\u025a."
+},
+{
+"id": "f5",
+"i": 0,
+"t0": 217.487,
+"t1": 218.951,
+"text": "And every arrow is back.",
+"ph": "\u00e6nd \u02c8\u025bv\u0279i \u02c8\u00e6\u0279o\u028a \u026az b\u02c8\u00e6k."
+},
+{
+"id": "f5",
+"i": 1,
+"t0": 219.25,
+"t1": 221.003,
+"text": "Where it springs, and where it spins.",
+"ph": "w\u02cc\u025b\u0279 \u026at sp\u0279\u02c8\u026a\u014bz, \u00e6nd w\u02cc\u025b\u0279 \u026at sp\u02c8\u026anz."
+},
+{
+"id": "f5",
+"i": 2,
+"t0": 221.303,
+"t1": 222.732,
+"text": "There was nothing else to know.",
+"ph": "\u00f0\u025b\u0279w\u02cc\u028cz n\u02c8\u028c\u03b8\u026a\u014b \u02c8\u025bls t\u0259 n\u02c8o\u028a."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 224.932,
+"t1": 226.307,
+"text": "So, if a friend asks.",
+"ph": "s\u02c8o\u028a, \u026af \u0250 f\u0279\u02c8\u025bnd \u02c8\u00e6sks."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 226.607,
+"t1": 230.622,
+"text": "Divergence is what comes out of a tiny box, minus what goes in.",
+"ph": "da\u026av\u02c8\u025c\u02d0d\u0292\u0259ns \u026az w\u028ct k\u02c8\u028cmz \u02cca\u028a\u027e\u0259v \u0250 t\u02c8a\u026ani b\u02c8\u0251\u02d0ks, m\u02c8a\u026an\u0259s w\u028ct \u0261o\u028az \u02c8\u026an."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 231.822,
+"t1": 232.995,
+"text": "Don't look for the drain.",
+"ph": "d\u02c8o\u028ant l\u02c8\u028ak f\u025a\u00f0\u0259 d\u0279\u02c8e\u026an."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 233.295,
+"t1": 234.366,
+"text": "Count what's missing.",
+"ph": "k\u02c8a\u028ant w\u028cts m\u02c8\u026as\u026a\u014b."
+}
+]
+}

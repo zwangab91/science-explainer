@@ -1,0 +1,394 @@
+1
+00:00:01,600 --> 00:00:02,764
+This pond looks still.
+
+2
+00:00:03,064 --> 00:00:05,863
+But somewhere on the bottom,
+there's an open drain.
+
+3
+00:00:06,563 --> 00:00:07,562
+You can't see it.
+
+4
+00:00:07,862 --> 00:00:09,239
+It's buried under the gravel.
+
+5
+00:00:09,539 --> 00:00:13,595
+And the water swirls every which way,
+so you can't just follow the current.
+
+6
+00:00:14,495 --> 00:00:15,651
+How would you find it?
+
+7
+00:00:17,151 --> 00:00:19,036
+All you need is an empty box.
+
+8
+00:00:19,336 --> 00:00:20,554
+Just a wire frame.
+
+9
+00:00:20,854 --> 00:00:22,188
+And the patience to count.
+
+10
+00:00:23,788 --> 00:00:25,162
+Watch the glowing specks.
+
+11
+00:00:25,462 --> 00:00:27,072
+Some drift in through the sides.
+
+12
+00:00:27,372 --> 00:00:28,387
+Some drift out.
+
+13
+00:00:30,587 --> 00:00:33,815
+And water hardly squeezes,
+so it can't pile up inside.
+
+14
+00:00:34,615 --> 00:00:36,610
+Here, as much leaves as arrives.
+
+15
+00:00:36,910 --> 00:00:38,589
+The water is only passing through.
+
+16
+00:00:40,189 --> 00:00:41,355
+Now try over here.
+
+17
+00:00:41,655 --> 00:00:43,377
+Water comes in from all around.
+
+18
+00:00:43,677 --> 00:00:45,010
+And less of it comes out.
+
+19
+00:00:47,010 --> 00:00:48,639
+It can only have gone one way.
+
+20
+00:00:48,939 --> 00:00:50,652
+The drain is inside the box.
+
+21
+00:00:52,252 --> 00:00:53,707
+And you don't have to get lucky.
+
+22
+00:00:54,007 --> 00:00:58,164
+Put one big box around half of the
+search area, and count at its walls.
+
+23
+00:00:58,864 --> 00:00:59,871
+Nothing missing.
+
+24
+00:01:00,171 --> 00:01:01,849
+So the drain is in the other half.
+
+25
+00:01:02,749 --> 00:01:03,790
+Cut that in half.
+
+26
+00:01:04,090 --> 00:01:04,794
+And again.
+
+27
+00:01:05,094 --> 00:01:05,799
+And again.
+
+28
+00:01:09,399 --> 00:01:10,700
+You never looked inside.
+
+29
+00:01:11,000 --> 00:01:12,588
+The walls told you everything.
+
+30
+00:01:14,388 --> 00:01:16,511
+Now shrink the box, down to a dot.
+
+31
+00:01:16,811 --> 00:01:19,386
+Count what comes out,
+take away what goes in,
+
+32
+00:01:19,386 --> 00:01:21,561
+and that one spot gets its own number.
+
+33
+00:01:22,361 --> 00:01:23,785
+It's called the divergence.
+
+34
+00:01:25,585 --> 00:01:26,630
+More out than in?
+
+35
+00:01:26,930 --> 00:01:27,864
+That's a spring.
+
+36
+00:01:28,164 --> 00:01:29,092
+More in than out?
+
+37
+00:01:29,392 --> 00:01:30,113
+A drain.
+
+38
+00:01:30,413 --> 00:01:31,435
+Perfectly even?
+
+39
+00:01:31,735 --> 00:01:32,358
+Zero.
+
+40
+00:01:34,158 --> 00:01:35,518
+Air has one more trick.
+
+41
+00:01:35,818 --> 00:01:38,954
+Heat the air in a balloon, and
+some of it pours out of the mouth.
+
+42
+00:01:39,654 --> 00:01:41,522
+More out than in, but no spring.
+
+43
+00:01:41,822 --> 00:01:43,893
+The air inside is simply thinning out.
+
+44
+00:01:45,893 --> 00:01:47,947
+Now, back in the water, watch a spring.
+
+45
+00:01:48,247 --> 00:01:51,414
+Everything rushes away from
+it, spreading out as it goes.
+
+46
+00:01:52,214 --> 00:01:54,846
+So the divergence must
+be positive everywhere.
+
+47
+00:01:55,146 --> 00:01:55,743
+Right?
+
+48
+00:01:56,043 --> 00:01:57,799
+Put a box out here, and count.
+
+49
+00:01:59,099 --> 00:02:01,236
+Fast water comes in
+through the small side.
+
+50
+00:02:01,536 --> 00:02:03,475
+Slow water leaves through the big side.
+
+51
+00:02:03,775 --> 00:02:04,728
+The same amount.
+
+52
+00:02:05,028 --> 00:02:05,651
+Zero.
+
+53
+00:02:07,151 --> 00:02:10,090
+So divergence isn't about
+arrows spreading apart.
+
+54
+00:02:10,390 --> 00:02:12,136
+It's about where new water appears.
+
+55
+00:02:12,436 --> 00:02:13,856
+And that's only at the spring.
+
+56
+00:02:15,356 --> 00:02:16,821
+And that has a consequence.
+
+57
+00:02:17,121 --> 00:02:20,163
+Every shell around the spring
+must carry the same water.
+
+58
+00:02:20,763 --> 00:02:23,422
+Twice as far out, the
+shell is four times bigger.
+
+59
+00:02:23,722 --> 00:02:25,636
+So the water moves four times slower.
+
+60
+00:02:27,636 --> 00:02:31,399
+Now take the water away, and put
+an electric charge there instead.
+
+61
+00:02:31,699 --> 00:02:32,731
+Nothing flows.
+
+62
+00:02:33,031 --> 00:02:35,532
+But the arrows of its push
+follow the same rule.
+
+63
+00:02:35,832 --> 00:02:37,856
+Twice as far, four times weaker.
+
+64
+00:02:38,856 --> 00:02:40,966
+A plus charge is a spring of arrows.
+
+65
+00:02:41,266 --> 00:02:42,877
+A minus charge is a drain.
+
+66
+00:02:43,177 --> 00:02:46,314
+In the empty space between,
+the divergence is zero.
+
+67
+00:02:47,914 --> 00:02:49,211
+So what about a magnet?
+
+68
+00:02:49,511 --> 00:02:50,574
+Box in one end.
+
+69
+00:02:50,874 --> 00:02:52,473
+Arrows pour out all around.
+
+70
+00:02:52,773 --> 00:02:55,741
+But just as much comes in,
+through the magnet itself.
+
+71
+00:02:56,941 --> 00:02:57,565
+Zero.
+
+72
+00:02:57,865 --> 00:02:59,323
+Put the box anywhere you like.
+
+73
+00:02:59,623 --> 00:03:00,584
+Always zero.
+
+74
+00:03:00,884 --> 00:03:03,258
+Nobody has ever found a magnetic spring.
+
+75
+00:03:05,258 --> 00:03:06,457
+So now we have three.
+
+76
+00:03:06,757 --> 00:03:08,768
+The gradient points the steepest way up.
+
+77
+00:03:09,068 --> 00:03:10,838
+The curl shows where a flow spins.
+
+78
+00:03:11,138 --> 00:03:14,198
+And the divergence shows where
+it begins, and where it ends.
+
+79
+00:03:15,598 --> 00:03:16,498
+Is that enough?
+
+80
+00:03:16,798 --> 00:03:18,524
+Take a flow as messy as you like.
+
+81
+00:03:18,824 --> 00:03:20,242
+Now make just two maps.
+
+82
+00:03:20,542 --> 00:03:22,353
+Where water appears, or vanishes.
+
+83
+00:03:22,653 --> 00:03:23,658
+And where it spins.
+
+84
+00:03:25,058 --> 00:03:26,489
+Then throw the flow away.
+
+85
+00:03:28,089 --> 00:03:31,447
+From the first map, build a hill,
+and let the water run down it.
+
+86
+00:03:31,747 --> 00:03:33,777
+From the second, set the water spinning.
+
+87
+00:03:34,077 --> 00:03:35,087
+Add them together.
+
+88
+00:03:37,487 --> 00:03:38,951
+And every arrow is back.
+
+89
+00:03:39,250 --> 00:03:41,003
+Where it springs, and where it spins.
+
+90
+00:03:41,303 --> 00:03:42,732
+There was nothing else to know.
+
+91
+00:03:44,932 --> 00:03:46,307
+So, if a friend asks.
+
+92
+00:03:46,607 --> 00:03:50,622
+Divergence is what comes out of
+a tiny box, minus what goes in.
+
+93
+00:03:51,822 --> 00:03:52,995
+Don't look for the drain.
+
+94
+00:03:53,295 --> 00:03:54,366
+Count what's missing.

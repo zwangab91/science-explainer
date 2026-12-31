@@ -125,6 +125,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [The Hammer and the Feather](physics/hammer-and-feather/opus5.6-medium) | 3:33 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/hammer-and-feather/opus5.6-medium/hammer-and-feather.mp4) | [package](physics/hammer-and-feather/opus5.6-medium/utils/README.md) |
 | [Symmetry and Generalized Symmetries](physics/symmetry/opus5.6-medium) | 4:11 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/symmetry/opus5.6-medium/symmetry.mp4) | [package](physics/symmetry/opus5.6-medium/utils/README.md) |
 | [Gradient and Curl](physics/gradient-and-curl/opus5.6-medium) | 3:47 | [corrected](physics/gradient-and-curl/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/gradient-and-curl/opus5.6-medium/gradient-and-curl.mp4) | [package](physics/gradient-and-curl/opus5.6-medium/utils/README.md) |
+| [Divergence](physics/divergence/opus5.6-medium) | 3:59 | [corrected](physics/divergence/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/divergence/opus5.6-medium/divergence.mp4) | [package](physics/divergence/opus5.6-medium/utils/README.md) |
 | [Maxwell's Equations](physics/maxwells-equations/opus5.6-medium) | 4:12 | [corrected](physics/maxwells-equations/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/maxwells-equations/opus5.6-medium/maxwells-equations.mp4) | [package](physics/maxwells-equations/opus5.6-medium/utils/README.md) |
 | [The Fourier Transform](physics/fourier-transform/opus5.6-medium) | 4:14 | [corrected](physics/fourier-transform/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/fourier-transform/opus5.6-medium/fourier-transform.mp4) | [package](physics/fourier-transform/opus5.6-medium/utils/README.md) |
 | [False Positives](physics/false-positives/opus5.6-medium) | 3:50 | [corrected](physics/false-positives/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/false-positives/opus5.6-medium/false-positives.mp4) | [package](physics/false-positives/opus5.6-medium/utils/README.md) |
@@ -157,6 +158,6 @@ Also here:
 
 ## Numbers
 
-- 84 films are published here. 50 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $788 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 85 films are published here. 51 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $798 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026.
