@@ -87,5 +87,3 @@ if __name__=='__main__':
         H=np.stack(p.map(one,[(c,k,816,576) for c,k in hi],4));np.save('cache/hi.npy',H)
         rng=np.random.default_rng(2);g5=[R[('g',5)][i] for i in rng.permutation(12672)]
         Lo=np.stack(p.map(one,[(c,'g',208,144) for c in R[('g',4)]+g5],64));np.save('cache/lo.npy',Lo)
-    m=np.vstack([np.hstack([255-cv2.resize(H[i*8+j+(0 if i<3 else 75)],(408,288)) for j in range(8)]) for i in range(5)]);Image.fromarray(m).save('/tmp/l1.png')
-    m=np.vstack([np.hstack([255-Lo[k+i*12+j] for j in range(12)]) for k,q in((0,4),(900,6)) for i in range(q)]);Image.fromarray(m).save('/tmp/l2.png')

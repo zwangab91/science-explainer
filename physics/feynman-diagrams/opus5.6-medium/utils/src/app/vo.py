@@ -13,7 +13,7 @@ for id,tx,gap in L:
         cf='cache/v_'+hashlib.md5(ph.encode()).hexdigest()+'s.npy'
         if os.path.exists(cf): a=np.load(cf)
         else:
-            k=k or Kokoro("../kokoro-v1.0.onnx","../voices-v1.0.bin")
+            k=k or Kokoro("../../models/kokoro-v1.0.onnx","../../models/voices-v1.0.bin")
             a,_=k.create(ph,voice="af_heart",speed=.96,is_phonemes=True);np.save(cf,a)
         nz=np.where(abs(a)>.008)[0];a=a[max(0,nz[0]-600):nz[-1]+1800]
         g=gap if i==len(ss)-1 else (.7 if id in('f2','f3') and p[-1]!=':' else .24 if p[-1]==':' else .40)

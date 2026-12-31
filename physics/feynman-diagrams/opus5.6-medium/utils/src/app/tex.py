@@ -24,4 +24,3 @@ def planks(n,L,c0,c1,var,gap,gw):
     return out
 d=planks(8,0,(.030,.013,.007),(.135,.062,.030),.06,.35,2);np.save('cache/walnut.npy',d.astype('f2'))
 m=planks(36,1,(.40,.225,.095),(.66,.43,.21),.10,.45,1);np.save('cache/maple.npy',m.astype('f2'))
-cv2.imwrite('/tmp/tx.jpg',(np.hstack([d[:1000,:1000],m[:1000,:1000]])**(1/2.2)*255)[...,::-1])
