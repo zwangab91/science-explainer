@@ -4,7 +4,7 @@
 
 > You are a proton. And straight ahead, another proton is coming at you, at almost the speed of light. What does it look like?
 
-**[Film details and link](film/README.md)** · 4:09
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/collider-proton/opus5.6-medium/collider-proton.mp4)** · 4:09
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

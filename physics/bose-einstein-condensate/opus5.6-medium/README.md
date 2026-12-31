@@ -4,7 +4,7 @@
 
 > Inside this glass box is a small cloud of atoms. In about a minute, it will be colder than any place we know of in nature. And then something strange will happen.
 
-**[Film details and link](film/README.md)** · 4:48
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/bose-einstein-condensate/opus5.6-medium/bose-einstein-condensate.mp4)** · 4:48
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

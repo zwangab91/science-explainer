@@ -2,7 +2,7 @@
 
 ![Still from the film](poster.jpg)
 
-The video file is larger than GitHub allows in a repository (100 MB), or close to it, so it is hosted separately. **The link will be added here shortly.**
+[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/first-three-minutes/opus5.6-medium/first-three-minutes.mp4)
 
 | | |
 |---|---|

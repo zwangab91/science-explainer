@@ -4,7 +4,7 @@
 
 > A firefly blinks above a pond. Down in the water, a fish sees it. But look at the path the light takes.
 
-**[Film details and link](film/README.md)** · 3:52
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/least-action/opus5.6-medium/least-action.mp4)** · 3:52
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

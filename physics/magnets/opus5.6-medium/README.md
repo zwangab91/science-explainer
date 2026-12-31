@@ -4,7 +4,7 @@
 
 > This iron nail is hanging from a magnet. Let's heat it up. Three hundred degrees. Nothing. Six hundred. It's glowing red, and it's still holding on.
 
-**[Film details and link](film/README.md)** · 3:55
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/magnets/opus5.6-medium/magnets.mp4)** · 3:55
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

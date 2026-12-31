@@ -4,7 +4,7 @@
 
 > Look at the tip of your finger. Now imagine shrinking. Ten times smaller.
 
-**[Film details and link](film/README.md)** · 4:12
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/shrinking/opus5.6-medium/shrinking.mp4)** · 4:12
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

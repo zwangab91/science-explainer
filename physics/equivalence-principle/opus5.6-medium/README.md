@@ -4,7 +4,7 @@
 
 > Watch the balloon. When this car pulls away, everything inside it gets thrown backward. The charm on the mirror swings back.
 
-**[Film details and link](film/README.md)** · 4:15
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/equivalence-principle/opus5.6-medium/equivalence-principle.mp4)** · 4:15
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

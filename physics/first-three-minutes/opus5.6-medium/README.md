@@ -4,7 +4,7 @@
 
 > Pour yourself a glass of water. Two out of every three atoms in it are hydrogen. And the heart of almost every one of them is older than the oldest star.
 
-**[Film details and link](film/README.md)** · 4:13
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/first-three-minutes/opus5.6-medium/first-three-minutes.mp4)** · 4:13
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

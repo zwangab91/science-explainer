@@ -4,7 +4,7 @@
 
 > On Earth Day, 1990, New York City closed Forty-second Street, a street that was always jammed. Many predicted gridlock. Instead, traffic flow actually improved.
 
-**[Film details and link](film/README.md)** · 4:01
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/nash-equilibrium/opus5.6-medium/nash-equilibrium.mp4)** · 4:01
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

@@ -4,7 +4,7 @@
 
 > Nothing gets out of a black hole. Not even light. So in 1974, Stephen Hawking got a shock. He did a calculation, and it said that black holes glow. At first, he didn't believe it himself.
 
-**[Film details and link](film/README.md)** · 4:37
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/hawking-radiation/opus5.6-medium/hawking-radiation.mp4)** · 4:37
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

@@ -4,7 +4,7 @@
 
 > Shine a laser through a gap. Now, start closing the gap. The spot on the wall gets narrower.
 
-**[Film details and link](film/README.md)** · 4:20
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/uncertainty-principle/opus5.6-medium/uncertainty-principle.mp4)** · 4:20
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

@@ -4,7 +4,7 @@
 
 > Press your finger against a piece of glass. It stops. Obviously. But why does it stop? To find out, we have to go in. Past the ridges of your skin.
 
-**[Film details and link](film/README.md)** · 3:49
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/electron-film/opus5.6-medium/electron-film.mp4)** · 3:49
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

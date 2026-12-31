@@ -4,7 +4,7 @@
 
 > This is an ordinary apple. Now imagine a dial that turns down just one thing: something that empty space does to the apple's electrons. At half strength, every atom in the apple becomes twice as wide.
 
-**[Film details and link](film/README.md)** · 3:37
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/higgs-field/opus5.6-medium/higgs-field.mp4)** · 3:37
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

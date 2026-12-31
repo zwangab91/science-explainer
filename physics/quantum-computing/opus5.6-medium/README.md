@@ -4,7 +4,7 @@
 
 > Here are sixty-four locked boxes. One of them holds a prize, and you have no clues. Try them one by one, and it will take you about thirty-two tries, on average.
 
-**[Film details and link](film/README.md)** · 4:22
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/quantum-computing/opus5.6-medium/quantum-computing.mp4)** · 4:22
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

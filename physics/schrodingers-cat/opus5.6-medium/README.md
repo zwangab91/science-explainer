@@ -4,7 +4,7 @@
 
 > There is a cat in this box. And our best theory of nature seems to say that this cat is alive and dead. Both.
 
-**[Film details and link](film/README.md)** · 3:12
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/schrodingers-cat/opus5.6-medium/schrodingers-cat.mp4)** · 3:12
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

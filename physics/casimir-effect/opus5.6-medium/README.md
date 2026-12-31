@@ -4,7 +4,7 @@
 
 > Here are two metal plates, floating in empty space. No electric charge. No magnets.
 
-**[Film details and link](film/README.md)** · 4:43
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/casimir-effect/opus5.6-medium/casimir-effect.mp4)** · 4:43
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

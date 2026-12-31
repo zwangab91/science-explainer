@@ -4,7 +4,7 @@
 
 > On the twenty-ninth of May, nineteen nineteen, the Moon slid across the Sun, and day turned into night. Around the black disk, a few stars came out. And every one of them was in the wrong place.
 
-**[Film details and link](film/README.md)** · 4:17
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/eclipse-1919/opus5.6-medium/eclipse-1919.mp4)** · 4:17
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

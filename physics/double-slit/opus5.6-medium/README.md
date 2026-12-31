@@ -4,7 +4,7 @@
 
 > This dot is a single electron, hitting a screen. Here's another. And another. They seem to land anywhere.
 
-**[Film details and link](film/README.md)** · 4:16
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/double-slit/opus5.6-medium/double-slit.mp4)** · 4:16
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

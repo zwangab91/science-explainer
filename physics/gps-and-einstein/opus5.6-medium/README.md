@@ -4,7 +4,7 @@
 
 > Your phone knows where you are by listening to clocks in space. And up there, time runs faster than it does for you. So people say, switch off Einstein, and by tomorrow your blue dot would be more than ten kilometers away.
 
-**[Film details and link](film/README.md)** · 4:05
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/gps-and-einstein/opus5.6-medium/gps-and-einstein.mp4)** · 4:05
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

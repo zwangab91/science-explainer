@@ -4,7 +4,7 @@
 
 > Watch this apple fall. Now watch it again. But this time, stay with the apple.
 
-**[Film details and link](film/README.md)** · 3:58
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/general-relativity/opus5.6-medium/general-relativity.mp4)** · 3:58
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

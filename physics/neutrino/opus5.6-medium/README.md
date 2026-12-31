@@ -4,7 +4,7 @@
 
 > Hold your hand up to the Sun. You feel light. You feel warmth.
 
-**[Film details and link](film/README.md)** · 3:56
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/neutrino/opus5.6-medium/neutrino.mp4)** · 3:56
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

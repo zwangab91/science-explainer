@@ -4,7 +4,7 @@
 
 > Right now, you are moving at thirty kilometers per second. That's how fast the Earth circles the Sun. New York to Boston, in ten seconds.
 
-**[Film details and link](film/README.md)** · 4:16
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/michelson-morley/opus5.6-medium/michelson-morley.mp4)** · 4:16
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

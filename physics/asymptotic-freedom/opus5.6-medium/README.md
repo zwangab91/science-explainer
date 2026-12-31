@@ -4,7 +4,7 @@
 
 > Every force you know plays by one rule. Move away, and it fades. Two magnets. Two planets. Distance sets you free. But inside every atom of your body, there is a force that breaks the rule.
 
-**[Film details and link](film/README.md)** · 4:26
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/asymptotic-freedom/opus5.6-medium/asymptotic-freedom.mp4)** · 4:26
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

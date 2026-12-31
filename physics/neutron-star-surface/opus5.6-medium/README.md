@@ -4,7 +4,7 @@
 
 > You're standing on a neutron star. And something is very strange about the sky. That glowing band is the Milky Way. All of it. A complete ring, floating above the ground, all the way around you.
 
-**[Film details and link](film/README.md)** · 3:53
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/neutron-star-surface/opus5.6-medium/neutron-star-surface.mp4)** · 3:53
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

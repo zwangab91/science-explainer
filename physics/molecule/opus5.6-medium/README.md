@@ -4,7 +4,7 @@
 
 > Right now, inside this cup of tea, something is being hit from every side. Trillions of times, every second. It never rests. It never touches the ground. And it has no idea that it's wet.
 
-**[Film details and link](film/README.md)** · 3:46
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/molecule/opus5.6-medium/molecule.mp4)** · 3:46
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

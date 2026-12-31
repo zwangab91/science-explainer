@@ -4,7 +4,7 @@
 
 > In the movies, this is what flying near light speed looks like. Stars, streaking past your window. It's wrong.
 
-**[Film details and link](film/README.md)** · 4:42
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/light-speed/opus5.6-medium/light-speed.mp4)** · 4:42
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

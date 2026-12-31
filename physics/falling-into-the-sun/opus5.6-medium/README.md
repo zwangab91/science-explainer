@@ -4,7 +4,7 @@
 
 > Let's drop you into the Sun. We'll give you a suit that can't burn, and a visor dark enough to look straight at it. Now, let go.
 
-**[Film details and link](film/README.md)** · 4:12
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/falling-into-the-sun/opus5.6-medium/falling-into-the-sun.mp4)** · 4:12
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

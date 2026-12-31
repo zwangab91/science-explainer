@@ -4,7 +4,7 @@
 
 > These two worlds are mirror images of each other. One of them is real. The other cannot exist.
 
-**[Film details and link](film/README.md)** · 4:06
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/parity/opus5.6-medium/parity.mp4)** · 4:06
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

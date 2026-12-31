@@ -4,7 +4,7 @@
 
 > New Jersey, 1964. Two radio astronomers have a giant metal ear, pointed at the sky. And it will not stop hissing.
 
-**[Film details and link](film/README.md)** · 4:02
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/cmb-afterglow/opus5.6-medium/cmb-afterglow.mp4)** · 4:02
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

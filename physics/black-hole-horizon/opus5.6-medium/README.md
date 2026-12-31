@@ -4,7 +4,7 @@
 
 > In the next ten seconds, you're going to fall into a black hole. See if you can spot the moment it happens. That was it. You're inside. And nothing that goes in there, not even light, ever comes back out.
 
-**[Film details and link](film/README.md)** · 4:09
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/black-hole-horizon/opus5.6-medium/black-hole-horizon.mp4)** · 4:09
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

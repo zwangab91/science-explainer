@@ -4,7 +4,7 @@
 
 > In August 1969, astronomers in California fired a red flash of light at the Moon. It landed on a small tray of mirrors that the Apollo 11 astronauts had left behind. Two and a half seconds later, the telescope caught a photon or two.
 
-**[Film details and link](film/README.md)** · 4:02
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/lasers/opus5.6-medium/lasers.mp4)** · 4:02
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

@@ -4,7 +4,7 @@
 
 > In 2017, physicists in Tibet teleported something up to a satellite, as far as fourteen hundred kilometers away. Not a person. Not even a particle.
 
-**[Film details and link](film/README.md)** · 3:59
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/quantum-teleportation/opus5.6-medium/quantum-teleportation.mp4)** · 3:59
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

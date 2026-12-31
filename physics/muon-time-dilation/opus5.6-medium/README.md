@@ -4,7 +4,7 @@
 
 > Hold out your hand. About once every second, a tiny particle, born high in the sky, falls straight through it. You never feel a thing.
 
-**[Film details and link](film/README.md)** · 3:57
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/muon-time-dilation/opus5.6-medium/muon-time-dilation.mp4)** · 3:57
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

@@ -4,7 +4,7 @@
 
 > Here's a warm cup of tea. Follow the rules of nineteenth century physics all the way, and it should be shining brighter than the Sun. And not just the tea.
 
-**[Film details and link](film/README.md)** · 3:59
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/blackbody-radiation/opus5.6-medium/blackbody-radiation.mp4)** · 3:59
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

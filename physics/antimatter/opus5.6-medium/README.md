@@ -4,7 +4,7 @@
 
 > This banana is making antimatter. Not much. But every few hours, one of its potassium atoms breaks down, and shoots out a single particle of antimatter.
 
-**[Film details and link](film/README.md)** · 4:36
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/antimatter/opus5.6-medium/antimatter.mp4)** · 4:36
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

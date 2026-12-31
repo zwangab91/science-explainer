@@ -4,7 +4,7 @@
 
 > These dots are particles of light. Each one hit this screen, and left its mark. No pattern. Just a blur. A few billionths of a second later, somewhere else in the room, each one's twin is measured.
 
-**[Film details and link](film/README.md)** · 4:33
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/quantum-eraser/opus5.6-medium/quantum-eraser.mp4)** · 4:33
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

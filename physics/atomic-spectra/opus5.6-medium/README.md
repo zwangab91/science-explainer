@@ -4,7 +4,7 @@
 
 > This is a star. It is about two hundred and forty trillion kilometers away. Nobody has ever been there, and nobody has ever touched a piece of one.
 
-**[Film details and link](film/README.md)** · 4:42
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/atomic-spectra/opus5.6-medium/atomic-spectra.mp4)** · 4:42
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 

@@ -4,7 +4,7 @@
 
 > Look at this apple. Its skin, its seeds, the table under it, and the hand that will pick it up, are all built from just three kinds of particle. But nature has seventeen in all.
 
-**[Film details and link](film/README.md)** · 4:09
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/standard-model/opus5.6-medium/standard-model.mp4)** · 4:09
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 
