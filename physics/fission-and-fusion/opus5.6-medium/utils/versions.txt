@@ -1,0 +1,157 @@
+# system
+Ubuntu 24.04.5 LTS
+x86_64
+model name	: Intel(R) Xeon(R) Processor @ 2.10GHz
+4
+Python 3.13.18
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+# renderer
+llvmpipe (LLVM 20.1.2, 256 bits) 4.5 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.5
+espeak-ng	1.51+dfsg-12build1
+libegl-mesa0:amd64	25.2.8-0ubuntu0.24.04.5
+libgl1-mesa-dri:amd64	25.2.8-0ubuntu0.24.04.5
+libllvm20:amd64	1:20.1.2-0ubuntu1~24.04.3
+libx264-164:amd64	2:0.164.3108+git31e19f9-1anthropic2
+# blender (python module)
+Name: bpy
+Version: 5.3.1
+# sha256
+7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5  kokoro-v1.0.onnx
+bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d  voices-v1.0.bin
+2f202b6407b9c47bcf390445c663d783280fb4636d44891ad8f902fe91f68959  ame.txt
+7ee0a9b067f813dc86a91a959a3684046cc94f629114e82afa8730e16db473ca  fonts/cormorant-garamond-latin-400-italic.ttf
+25783352675a412612e5e9eecb232ef8c64aadb7dbe24d6c997a693331be8351  fonts/cormorant-garamond-latin-400-normal.ttf
+cb1408260e52aa391f874b50089a232852014c1bf4ea656d6b15538c5617ad64  fonts/cormorant-garamond-latin-500-italic.ttf
+7305bfb75f8a742657cf7c3e826e0dfc2dbc685a8fac8f254a843bb9ae107f2e  fonts/cormorant-garamond-latin-500-normal.ttf
+5c750663bb0fa4539dd1908eb1242518a5d14bb9dd277e3c45740f2d4778a430  fonts/cormorant-garamond-latin-600-italic.ttf
+1c076e57de46a878705a1df878ab4212215e0d996ce4a127d293de439a9b78fa  fonts/cormorant-garamond-latin-600-normal.ttf
+7da195a74c55bef988d0d48f9508bd5d849425c1770dba5d7bfc6ce9ed848954  fonts/dejavu.ttf
+73cae11a08cd8ff5287fcffaf506265a057c7da66c3d3ebf893e9f6ac8448b9c  fonts/inter-ext.ttf
+fe39d426fbb48a92b3fd0253acc8d12b4aca1c27fb8566ae157b371f231dc535  fonts/inter-greek-400-normal.ttf
+6be5d3f8a274b7d2707df23f5342baa17b5cc7e1cfd1bb71a8f8ad5c90d87cd1  fonts/inter-greek-500-normal.ttf
+f10f166d5f9cf7e4a527502de0dac7d38416cea1f47065dac176be43f164e34a  fonts/inter-greek-600-normal.ttf
+253f4598e87e373847a3b37e31adef161f52d0ab82e06de658e87f0de860baa3  fonts/inter-latin-400-normal.ttf
+4f72af58344495955d46ec41fe08e46974ff57e9722d9f680d8e5dd3a17ec862  fonts/inter-latin-500-normal.ttf
+8fbce8860d2bdf7744544449621c51ada483c7f47c472569a1238c7eaad97c26  fonts/inter-latin-600-normal.ttf
+e8130d5f65624d6579a9484a36d31d26447c9bf717a8e760c7632500c9363cfe  plate/coal.png
+9ea8100430b0162d188ee1cd6ffff3959d19b804dc60e787b745733286ca4dcc  cache/fis.npz
+0feb163e4ee04fc981e4b8b3e3684ed6d48432954bf5402486ab0b8ca834d71b  cache/sim.npz
+265307183eb062fee4116788daa02f2a2412f4c3fc284017c99533d9fef921ba  cache/terr.npy
+# pip freeze (machine that made the film; its Pillow is a local build, the public 13.0.0 gives identical frames)
+annotated-types==0.8.0
+anyio==4.15.1
+argcomplete==3.1.4
+ast_serialize==0.11.2
+attrs==26.1.0
+beautifulsoup4==4.15.0
+blinker==1.7.0
+bpy @ file:///tmp/bpyw/bpy-5.3.1-cp313-cp313-manylinux_2_28_x86_64.whl#sha256=840909a6f9295f38a9316372300cf2c98aa27831e1a75bf9e94d41c786c01177
+brotli==1.2.1
+cattrs==26.2.1
+certifi==2026.10.19.post1
+cffi==2.1.1
+charset-normalizer==3.5.1
+claude-agent-sdk==0.2.192
+click==8.5.0
+cloudpickle==3.1.3
+colorama==0.4.6
+conan==2.32.0
+cryptography==50.0.1
+Cython==3.3.2
+dbus-python==1.3.2
+defusedxml==0.7.1
+distro==1.9.0
+dlinfo==2.0.0
+espeakng-loader==0.2.4
+et_xmlfile==2.0.0
+fasteners==0.20
+flatbuffers==25.12.19
+fonttools==4.69.1
+glcontext==3.3.0
+h11==0.16.0
+httpcore2==2.13.1
+httplib2==0.20.4
+httpx2==2.13.1
+idna==3.19
+iniconfig==2.3.1
+Jinja2==3.1.6
+joblib==1.6.0
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+kokoro-onnx==0.7.0
+launchpadlib==1.11.0
+lazr.restfulclient==0.14.6
+lazr.uri==1.0.6
+librt==0.15.0
+llvmlite==0.50.0
+lxml==6.1.3
+magika==1.0.3
+markdownify==1.2.4
+markitdown==0.1.9
+MarkupSafe==3.0.4
+mcp==2.3.0
+mcp-types==2.3.0
+moderngl==5.13.0
+mypy==2.3.1
+mypy_extensions==1.1.0
+numba==0.68.1
+numpy==2.5.3
+oauthlib==3.2.2
+onnxruntime==1.29.0
+openpyxl==3.1.5
+opentelemetry-api==1.45.0
+packaging==26.3
+pandas==3.0.5
+patch-ng==1.19.1
+pathspec==1.1.1
+pdfminer.six==20260107
+pdfplumber==0.11.11
+phonemizer==3.6.0
+pillow==13.0.0.post1
+pluggy==1.6.0
+protobuf==7.36.2
+pycparser==3.12
+pydantic==2.13.5
+pydantic_core==2.46.5
+Pygments==2.21.0
+PyGObject==3.48.2
+PyJWT==2.15.0
+pyparsing==3.1.1
+pypdf==6.21.4
+pypdfium2==5.15.2
+pytest==9.1.1
+python-apt==2.7.7+ubuntu5.3
+python-dateutil==2.9.0.post0
+python-docx==1.2.0
+python-dotenv==1.2.4
+python-multipart==0.0.36
+python-pptx==1.0.2
+PyYAML==6.0.3
+referencing==0.37.0
+reportlab==5.1.3
+requests==2.34.2
+rpds-py==2026.9.1
+scipy==1.18.1
+setuptools==68.1.2
+sherpa-onnx-core==2.0.4
+sherpa_onnx==2.0.4
+six==1.17.0
+sniffio==1.3.1
+soundfile==0.14.0
+soupsieve==4.1.3
+sse-starlette==3.4.11
+starlette==1.7.0
+toml==0.10.2
+truststore==0.10.5
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+urllib3==2.8.1
+uvicorn==0.55.0
+wadllib==1.3.6
+wheel==0.42.0
+xlsxwriter==3.3.5
+xmltodict==0.13.0
+yq==3.1.0
+zstandard==0.26.0

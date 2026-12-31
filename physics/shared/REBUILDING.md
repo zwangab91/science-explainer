@@ -1,0 +1,39 @@
+# Rebuilding a film
+
+The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
+
+4 of 63 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+
+## How to do it
+
+1. Open the film's `utils/` folder and download the package named there (20 to 100 MB each). Check its SHA-256.
+2. Use a Linux machine (Ubuntu 24.04, x86-64, 4 or more processor cores, 16 GB of memory). No graphics card is needed.
+3. Follow `BUILD.md`. In most packages that means `./setup.sh`, then `./build.sh`. A film takes from 15 minutes to a few hours.
+
+## What "exactly" means
+
+- **On the same type of processor with the pinned tools**, the parts that were drawn again came out identical to the originals, byte for byte, unless a film's `BUILD.md` says otherwise.
+- **On another type of processor**, some calculations round differently in the last digit. The film looks and sounds the same, but its checksum differs.
+- **Compare the picture and sound streams, not the whole file.** Copying a film into storage can add a small tag to the file. This command gives comparable checksums: `ffmpeg -i film.mp4 -map 0 -c copy -f streamhash -hash md5 -`
+- **The text that the AI wrote is not repeatable.** Giving the same prompts to the model again would produce a different script and different code. What is repeatable is the step from the published code to the film.
+
+Each `BUILD.md` lists what its maker tested and the known gaps.
+
+## What is fetched instead of shared
+
+`setup.sh` downloads these from their own homes and checks each file:
+
+- the Kokoro voice model, and the Whisper model used only to check the narration
+- Chrome for Testing, three.js, and the Python packages
+- any picture or data whose licence does not allow sharing, or whose origin is not stated
+
+## Films rebuilt from start to finish on a second machine
+
+None yet. This test is under way.
+
+## Films with a package
+
+- [The Twin Paradox](../twin-paradox/opus5.6-medium/utils/README.md)
+- [Falling Into a Black Hole](../black-hole-horizon/opus5.6-medium/utils/README.md)
+- [Quantum Spin](../stern-gerlach/opus5.6-medium/utils/README.md)
+- [Fission and Fusion](../fission-and-fusion/opus5.6-medium/utils/README.md)

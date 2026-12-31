@@ -1,6 +1,6 @@
 # Credits
 
-Data, images and tools by other people that were used to make the films. Each film's own notes in its `research` folder say what was used where. The files themselves are not redistributed in this repository, apart from small public data tables.
+Data, images and tools by other people that were used to make the films. Each film's own notes in its `research` folder say what was used where. The rebuild packages include files by others only where their licence allows sharing. Each package's `INPUTS.md` names the source and licence of every such file, and gives the address of the ones that are not included.
 
 ## Data
 

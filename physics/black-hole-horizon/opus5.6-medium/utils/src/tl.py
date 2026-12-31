@@ -1,7 +1,7 @@
 import soundfile as sf,sys
-sys.path.insert(0,'/root/bh/src')
+from paths import ROOT
 from script import L
-VO='/root/bh/out/vo_af_heart/'
+VO=ROOT+'/out/voice/'
 dur={i:sf.info(VO+i+'.wav').duration for i,_,_ in L};text={i:t for i,t,_ in L};gap={i:p for i,_,p in L}
 S={}
 def seq(ids,t):

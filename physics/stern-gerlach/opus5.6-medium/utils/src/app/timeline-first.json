@@ -1,0 +1,208 @@
+{
+"dur": 229.65,
+"lines": [
+{
+"i": 0,
+"scene": "hook",
+"text": "Every electron in your body has something called spin. It never speeds up. It never slows down. It can never stop.",
+"t0": 1.6,
+"t1": 8.728
+},
+{
+"i": 1,
+"scene": "hook",
+"text": "And yet, nothing is actually turning.",
+"t0": 9.428,
+"t1": 11.542
+},
+{
+"i": 2,
+"scene": "hook",
+"text": "The first clue was a thin beam of silver, that split in two.",
+"t0": 12.642,
+"t1": 15.908
+},
+{
+"i": 3,
+"scene": "lab",
+"text": "Frankfurt, Germany, nineteen twenty-two. Otto Stern and Walther Gerlach heat silver in a small oven, until atoms fly off. Narrow slits trim them into a beam, thinner than a hair.",
+"t0": 19.608,
+"t1": 31.467
+},
+{
+"i": 4,
+"scene": "lab",
+"text": "The beam skims past a magnet, and lands on a glass plate.",
+"t0": 31.967,
+"t1": 35.4
+},
+{
+"i": 5,
+"scene": "mag",
+"text": "The magnet has an odd shape. One side is a sharp ridge. The other is a groove. So the field is much stronger near the ridge.",
+"t0": 36.3,
+"t1": 43.916
+},
+{
+"i": 6,
+"scene": "force",
+"text": "Now, every silver atom is itself a tiny magnet. In an even field, the pull on one end cancels the pull on the other.",
+"t0": 44.615,
+"t1": 52.259
+},
+{
+"i": 7,
+"scene": "force",
+"text": "But here, the end nearer the ridge feels more. Point up, and the atom is pulled up. Point down, and it's pushed down. Lie sideways, and it goes straight through.",
+"t0": 52.859,
+"t1": 62.21
+},
+{
+"i": 8,
+"scene": "sort",
+"text": "So this magnet sorts atoms by which way they point. And atoms from an oven point every which way.",
+"t0": 63.01,
+"t1": 69.051
+},
+{
+"i": 9,
+"scene": "sort",
+"text": "So on the glass, you'd expect a smear.",
+"t0": 69.451,
+"t1": 71.542
+},
+{
+"i": 10,
+"scene": "plate",
+"text": "When they first looked, they saw nothing at all. But Stern smoked cheap cigars, full of sulfur. And as he leaned in, the story goes, the smoke slowly turned the silver black.",
+"t0": 73.542,
+"t1": 84.288
+},
+{
+"i": 11,
+"scene": "plate",
+"text": "Two lines. With a gap in the middle.",
+"t0": 85.688,
+"t1": 87.547
+},
+{
+"i": 12,
+"scene": "two",
+"text": "It was as if every atom pointed fully up, or fully down. Never in between.",
+"t0": 89.047,
+"t1": 93.87
+},
+{
+"i": 13,
+"scene": "turn",
+"text": "Were they just made that way? Then turn the magnet on its side. Now the beam splits left and right. Two again. Tilt it any way you like. Always two.",
+"t0": 95.07,
+"t1": 104.578
+},
+{
+"i": 14,
+"scene": "chain",
+"text": "It gets stranger. Keep only the atoms that went up, and send them through a second magnet. They all go up again. Fine.",
+"t0": 105.778,
+"t1": 112.983
+},
+{
+"i": 15,
+"scene": "chain",
+"text": "Now turn that second magnet sideways. Half go left. Half go right.",
+"t0": 113.583,
+"t1": 117.922
+},
+{
+"i": 16,
+"scene": "chain2",
+"text": "Keep only the right ones, and ask again. Up, or down? These atoms all said up, a moment ago.",
+"t0": 118.622,
+"t1": 124.503
+},
+{
+"i": 17,
+"scene": "chain2",
+"text": "Now half of them say down.",
+"t0": 125.703,
+"t1": 127.234
+},
+{
+"i": 18,
+"scene": "chain2",
+"text": "Asking about left and right wiped out the answer about up and down. An atom can't hold both answers at once.",
+"t0": 128.834,
+"t1": 135.665
+},
+{
+"i": 19,
+"scene": "atom",
+"text": "So what is this thing, with only two answers? Stern and Gerlach thought it was an electron's orbit. It wasn't. In silver, forty-six of the forty-seven electrons cancel out. What's left is the magnetism built into just one.",
+"t0": 136.765,
+"t1": 151.206
+},
+{
+"i": 20,
+"scene": "ball",
+"text": "In nineteen twenty-five, two young physicists, George Uhlenbeck and Samuel Goudsmit, made a bold guess. The electron must be spinning, like a tiny ball.",
+"t0": 152.006,
+"t1": 161.942
+},
+{
+"i": 21,
+"scene": "ball",
+"text": "But do the math. For a ball the size they had in mind, the surface would have to move more than a hundred times faster than light. And nothing can.",
+"t0": 162.542,
+"t1": 171.138
+},
+{
+"i": 22,
+"scene": "ball2",
+"text": "And a ball can spin faster, or slower, or stop. An electron can't. Every electron has exactly the same spin, always.",
+"t0": 171.838,
+"t1": 180.02
+},
+{
+"i": 23,
+"scene": "rod",
+"text": "So is spin just a word? No. Hang a thin iron wire on a thread, and flip the spins of the electrons inside it.",
+"t0": 180.92,
+"t1": 188.195
+},
+{
+"i": 24,
+"scene": "rod",
+"text": "The whole wire starts to turn.",
+"t0": 189.195,
+"t1": 190.844
+},
+{
+"i": 25,
+"scene": "rod",
+"text": "So the twist is real. There's just no little ball doing the twisting. An electron simply has it, the way it has electric charge.",
+"t0": 192.844,
+"t1": 200.805
+},
+{
+"i": 26,
+"scene": "use",
+"text": "It's why a magnet sticks to your fridge: countless electron spins, lined up. And it's how an M R I scan sees inside you, by tipping the spins in your body's hydrogen.",
+"t0": 201.805,
+"t1": 212.64
+},
+{
+"i": 27,
+"scene": "end",
+"text": "So if a friend asks you what spin is, tell them this. It's a twist that's built in, and never runs down.",
+"t0": 213.74,
+"t1": 219.764
+},
+{
+"i": 28,
+"scene": "end",
+"text": "And whichever way you measure an electron's spin, you only ever get one of two answers.",
+"t0": 220.364,
+"t1": 225.151
+}
+]
+}

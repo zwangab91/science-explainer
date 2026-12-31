@@ -1,0 +1,8 @@
+numpy==2.6.0
+scipy==1.18.1
+pillow==13.0.0
+skia-python==144.1
+soundfile==0.14.0
+cffi==2.1.1
+pycparser==3.12
+typing_extensions==4.16.0

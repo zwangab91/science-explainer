@@ -1,7 +1,7 @@
 """Independent check of the renderer. Shares no equations with bh.c: photons are integrated in
 Cartesian ingoing Kerr-Schild coordinates with Hamilton's equations (DOP853, rtol 1e-11), and the
 observer's frame is built numerically by Gram-Schmidt from the metric."""
-import sys;sys.path.insert(0,'/root/bh/src')
+import sys;from paths import ROOT
 import numpy as np,math,ctypes as C
 from scipy.integrate import solve_ivp
 from eng import lib,P,D,dp,crit

@@ -1,7 +1,7 @@
-import sys,os,subprocess;sys.path.insert(0,'/root/bh/src')
+import sys,os,subprocess;from paths import ROOT
 from film import *
 from multiprocessing import Pool
-SEG=48;N=int(round(END*FPS));OUT='/root/bh/out/seg/';os.makedirs(OUT,exist_ok=True)
+SEG=48;N=int(round(END*FPS));OUT=ROOT+'/out/seg/';os.makedirs(OUT,exist_ok=True)
 def do(s):
     fn=f'{OUT}{s:04d}.mp4'
     if os.path.exists(fn):return

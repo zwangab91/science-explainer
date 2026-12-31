@@ -1,10 +1,10 @@
 import sherpa_onnx as s,soundfile as sf,numpy as np,glob,sys
-sys.path.insert(0,'/root/bh/src')
+from paths import ROOT
 from tl import *
 from scipy.signal import resample_poly
-d='/root/bh/dl/whisper/sherpa-onnx-whisper-base.en/base.en-'
+d=ROOT+'/downloads/whisper/sherpa-onnx-whisper-base.en/base.en-'
 r=s.OfflineRecognizer.from_whisper(encoder=d+'encoder.int8.onnx',decoder=d+'decoder.int8.onnx',tokens=d+'tokens.txt',num_threads=2)
-m,_=sf.read('/root/bh/out/mix.wav');m=m.mean(1)
+m,_=sf.read(ROOT+'/out/mix.wav');m=m.mean(1)
 import re
 n=lambda x:re.sub(r'[^a-z ]','',x.lower().replace('-',' ')).split()
 for k,t in S.items():

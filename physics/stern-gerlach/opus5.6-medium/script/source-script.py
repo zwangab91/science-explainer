@@ -2,16 +2,16 @@
 S=[
 ("hook","Every electron in your body has something called spin. It never speeds up. It never slows down. It can never stop.",.7),
 ("hook","And yet, nothing is actually turning.",1.1),
-("hook","One famous clue was a thin beam of silver, that split in two.",3.7),
-("lab","Frankfurt, Germany, nineteen twenty-one. Otto Stern and Walther Gerlach heat silver in a small oven, until atoms fly off. Narrow slits trim them into a beam, thinner than a hair.",.5),
+("hook","The first clue was a thin beam of silver, that split in two.",3.7),
+("lab","Frankfurt, Germany, nineteen twenty-two. Otto Stern and Walther Gerlach heat silver in a small oven, until atoms fly off. Narrow slits trim them into a beam, thinner than a hair.",.5),
 ("lab","The beam skims past a magnet, and lands on a glass plate.",.9),
 ("mag","The magnet has an odd shape. One side is a sharp ridge. The other is a groove. So the field is much stronger near the ridge.",.7),
 ("force","Now, every silver atom is itself a tiny magnet. In an even field, the pull on one end cancels the pull on the other.",.6),
 ("force","But here, the end nearer the ridge feels more. Point up, and the atom is pulled up. Point down, and it's pushed down. Lie sideways, and it goes straight through.",.8),
 ("sort","So this magnet sorts atoms by which way they point. And atoms from an oven point every which way.",.4),
 ("sort","So on the glass, you'd expect a smear.",2.0),
-("plate","When they first looked, they saw nothing at all. But Stern smoked cheap cigars, full of sulfur. And as he leaned in, the story goes, the smoke slowly turned the silver black. And there it was: a trace of the beam.",1.4),
-("plate","They sharpened the beam. Then, one night in February, nineteen twenty-two, Gerlach saw it. | Two lines. With a gap in the middle.",1.5),
+("plate","When they first looked, they saw nothing at all. But Stern smoked cheap cigars, full of sulfur. And as he leaned in, the story goes, the smoke slowly turned the silver black.",1.4),
+("plate","Two lines. With a gap in the middle.",1.5),
 ("two","It was as if every atom pointed fully up, or fully down. Never in between.",1.2),
 ("turn","Were they just made that way? Then turn the magnet on its side. Now the beam splits left and right. Two again. Tilt it any way you like. Always two.",1.2),
 ("chain","It gets stranger. Keep only the atoms that went up, and send them through a second magnet. They all go up again. Fine.",.6),
@@ -30,6 +30,4 @@ S=[
 ("end","So if a friend asks you what spin is, tell them this. It's a twist that's built in, and never runs down.",.6),
 ("end","And whichever way you measure an electron's spin, you only ever get one of two answers.",4.5),
 ]
-# start times kept from the first cut, so that unchanged scenes keep their frames
-PIN={3:19.608,4:31.967,**{}}
 FIX=[('dʒˈɜːlætʃ','ɡˈɛɹlɑːk'),('wˈɔlðɚ','vˈɑːltɚ')]

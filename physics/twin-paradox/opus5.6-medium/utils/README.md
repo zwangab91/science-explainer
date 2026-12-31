@@ -1,3 +1,25 @@
-# Utility scripts for "The Twin Paradox"
+# Rebuild "The Twin Paradox"
 
-The code used for the calculations, narration, pictures, sound and final edit. It is published as it was used, as a record: it expects the folders and tools of the cloud machine it ran on, so paths need changing before it runs elsewhere. `PROJECT_FILES` stands for the shared storage folder.
+Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
+
+1. Download [twin-paradox-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/twin-paradox/opus5.6-medium/twin-paradox-rebuild.tar.gz) (30 MB, SHA-256 `9f8dcccaa18f32945ce5d1549025b0b074dca1e78f3a72801c41c5f116ef6c08`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+2. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and the known gaps.
+
+[INPUTS.md](INPUTS.md) lists every outside file with its source and licence, including those that are fetched rather than shared. The exact tool versions are in [versions.txt](versions.txt). General notes are in [Rebuilding a film](../../../shared/REBUILDING.md).
+
+## Files that are only in the download
+
+| File | Kind | Size | SHA-256 (first 16) |
+|---|---|---|---|
+| `inputs.sha256` | other | 2 kB | `61dea000daa0c9b8` |
+| `audio/final-mix.flac` | other | 20,537 kB | `c230b7e81faf57a1` |
+| `audio/narration.flac` | other | 6,406 kB | `68ab5ef3764d9cd7` |
+| `fonts/Inter-Regular.otf` | other | 605 kB | `be6d709dcb730dda` |
+| `fonts/Inter-SemiBold.otf` | other | 624 kB | `bd68706b7bf8b3c5` |
+| `fonts/JetBrainsMono-Regular.ttf` | font | 267 kB | `bb03b32b13f66bb7` |
+| `fonts/fraunces-latin-300-italic.woff2` | font | 23 kB | `2e75a31f73baa1f1` |
+| `fonts/fraunces-latin-300-normal.woff2` | font | 18 kB | `e3e7cc0a1ab66b9d` |
+| `fonts/fraunces-latin-400-normal.woff2` | font | 18 kB | `1a95c6de23c78235` |
+| `textures/earth-blue-marble.jpg` | picture | 1,462 kB | `228deba2e4b60014` |
+| `textures/earth-night.jpg` | picture | 715 kB | `355ab23dd1323315` |
+| `textures/earth-water.png` | picture | 430 kB | `3a8132db56aac4e6` |

@@ -1,0 +1,558 @@
+{
+"dur": 267.50579166666665,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 1.6,
+"t1": 3.946,
+"text": "This little pellet is uranium fuel."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 4.286,
+"t1": 6.199,
+"text": "It is about the size of a fingertip."
+},
+{
+"id": "a1",
+"i": 2,
+"t0": 6.539,
+"t1": 10.947,
+"text": "In a power station, it gives as much heat as burning this whole ton of coal."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 11.397,
+"t1": 13.536,
+"text": "It does it by splitting nuclei apart."
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 14.236,
+"t1": 15.657,
+"text": "The Sun does the opposite."
+},
+{
+"id": "a3",
+"i": 1,
+"t0": 15.997,
+"t1": 18.147,
+"text": "It shines by joining nuclei together."
+},
+{
+"id": "a4",
+"i": 0,
+"t0": 18.747,
+"t1": 19.779,
+"text": "So which is it?"
+},
+{
+"id": "a4",
+"i": 1,
+"t0": 20.119,
+"t1": 25.175,
+"text": "If breaking things apart gives you energy, how can putting them together give you energy too?"
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 29.475,
+"t1": 34.607,
+"text": "At the heart of every atom is a nucleus: a tight cluster of protons and neutrons."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 34.947,
+"t1": 36.898,
+"text": "And two forces are fighting over it."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 37.448,
+"t1": 38.746,
+"text": "The first is a glue."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 39.086,
+"t1": 40.593,
+"text": "The strong nuclear force."
+},
+{
+"id": "b2",
+"i": 2,
+"t0": 40.933,
+"t1": 44.829,
+"text": "It pulls very hard, but only on neighbors that are almost touching."
+},
+{
+"id": "b3",
+"i": 0,
+"t0": 45.429,
+"t1": 46.693,
+"text": "The second is a push."
+},
+{
+"id": "b3",
+"i": 1,
+"t0": 47.033,
+"t1": 49.644,
+"text": "Every proton repels every other proton."
+},
+{
+"id": "b3",
+"i": 2,
+"t0": 49.984,
+"t1": 52.624,
+"text": "It's weaker, but it reaches all the way across."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 53.424,
+"t1": 54.479,
+"text": "Now start small."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 54.819,
+"t1": 57.579,
+"text": "A lone proton has no neighbors, and no glue."
+},
+{
+"id": "c1",
+"i": 2,
+"t0": 57.919,
+"t1": 61.231,
+"text": "But bring a few particles together, and they snap into place."
+},
+{
+"id": "c1",
+"i": 3,
+"t0": 61.571,
+"t1": 65.582,
+"text": "That snap releases energy, just like two magnets clacking together."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 66.082,
+"t1": 71.576,
+"text": "In a small nucleus, almost everyone is on the outside, with bare sides facing nothing."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 71.916,
+"t1": 74.807,
+"text": "Add neighbors, and every particle is held tighter."
+},
+{
+"id": "c2",
+"i": 2,
+"t0": 75.147,
+"t1": 77.071,
+"text": "So for the small, joining pays."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 77.971,
+"t1": 78.865,
+"text": "Now go big."
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 79.205,
+"t1": 80.436,
+"text": "This is uranium."
+},
+{
+"id": "d1",
+"i": 2,
+"t0": 80.776,
+"t1": 83.554,
+"text": "Ninety-two protons, and even more neutrons."
+},
+{
+"id": "d1",
+"i": 3,
+"t0": 83.894,
+"t1": 87.722,
+"text": "A particle deep inside already touches all the neighbors it can."
+},
+{
+"id": "d1",
+"i": 4,
+"t0": 88.062,
+"t1": 90.789,
+"text": "Making the crowd bigger won't give it any more glue."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 91.239,
+"t1": 92.713,
+"text": "But the push keeps adding up."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 93.053,
+"t1": 96.749,
+"text": "Every single proton is being shoved by ninety-one others."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 97.249,
+"t1": 98.42,
+"text": "Now cut it in two."
+},
+{
+"id": "d3",
+"i": 1,
+"t0": 98.76,
+"t1": 100.453,
+"text": "You lose some glue along the cut."
+},
+{
+"id": "d3",
+"i": 2,
+"t0": 100.793,
+"t1": 105.879,
+"text": "But two crowds of protons get away from each other, and that is worth about twice as much."
+},
+{
+"id": "d3",
+"i": 3,
+"t0": 106.219,
+"t1": 108.185,
+"text": "So for the giants, splitting pays."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 109.185,
+"t1": 113.101,
+"text": "So as a nucleus grows, the glue gets better, and the push gets worse."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 113.441,
+"t1": 115.707,
+"text": "Put those two together, and you get a valley."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 116.707,
+"t1": 120.288,
+"text": "This is that valley, built from the measured weights of real nuclei."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 120.628,
+"t1": 121.978,
+"text": "Small ones on the left."
+},
+{
+"id": "f1",
+"i": 2,
+"t0": 122.318,
+"t1": 123.585,
+"text": "Giants on the right."
+},
+{
+"id": "f1",
+"i": 3,
+"t0": 123.925,
+"t1": 127.115,
+"text": "And the height is how heavy each particle is, on average."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 127.615,
+"t1": 128.49,
+"text": "Yes, heavy."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 128.83,
+"t1": 133.387,
+"text": "The same proton weighs a little less inside a nucleus than it does alone."
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 133.727,
+"t1": 138.918,
+"text": "Every step downhill, a nucleus loses a bit of weight, and that weight leaves as energy."
+},
+{
+"id": "f2",
+"i": 3,
+"t0": 139.258,
+"t1": 141.105,
+"text": "That is E equals m c squared."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 141.805,
+"t1": 143.962,
+"text": "Hydrogen sits at the top of a cliff."
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 144.302,
+"t1": 147.871,
+"text": "When it joins up into helium, it falls most of the way down."
+},
+{
+"id": "g1",
+"i": 2,
+"t0": 148.211,
+"t1": 151.845,
+"text": "Its particles get lighter by just seven tenths of one percent."
+},
+{
+"id": "g1",
+"i": 3,
+"t0": 152.185,
+"t1": 153.617,
+"text": "That sliver is sunshine."
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 154.317,
+"t1": 157.367,
+"text": "Uranium sits on the far side, on a gentler hill."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 157.707,
+"t1": 160.154,
+"text": "Split it, and both pieces land lower down."
+},
+{
+"id": "g2",
+"i": 2,
+"t0": 160.494,
+"t1": 164.451,
+"text": "Pound for pound, that gives about an eighth as much as the Sun's trick."
+},
+{
+"id": "g2",
+"i": 3,
+"t0": 164.791,
+"t1": 166.022,
+"text": "But it is still downhill."
+},
+{
+"id": "g3",
+"i": 0,
+"t0": 166.522,
+"t1": 170.176,
+"text": "The pieces land up on the valley's side, then tumble to the floor."
+},
+{
+"id": "g3",
+"i": 1,
+"t0": 170.516,
+"t1": 174.318,
+"text": "That tumbling is much of what makes nuclear waste radioactive."
+},
+{
+"id": "g4",
+"i": 0,
+"t0": 175.118,
+"t1": 176.794,
+"text": "And at the very bottom is iron."
+},
+{
+"id": "g4",
+"i": 1,
+"t0": 177.134,
+"t1": 179.003,
+"text": "You can't get energy by splitting it."
+},
+{
+"id": "g4",
+"i": 2,
+"t0": 179.343,
+"t1": 181.269,
+"text": "You can't get energy by joining it."
+},
+{
+"id": "g4",
+"i": 3,
+"t0": 181.609,
+"t1": 183.761,
+"text": "Iron is the ash of the nuclear world."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 184.561,
+"t1": 187.039,
+"text": "So why hasn't everything rolled down already?"
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 187.379,
+"t1": 189.526,
+"text": "Because there's a bump in front of every step."
+},
+{
+"id": "h1",
+"i": 2,
+"t0": 189.866,
+"t1": 194.625,
+"text": "To join, two protons have to almost touch, and the push keeps throwing them apart."
+},
+{
+"id": "h2",
+"i": 0,
+"t0": 195.025,
+"t1": 196.513,
+"text": "It takes the heart of a star."
+},
+{
+"id": "h2",
+"i": 1,
+"t0": 196.853,
+"t1": 200.781,
+"text": "Fifteen million degrees, and a rare bit of quantum luck, to slip through."
+},
+{
+"id": "h3",
+"i": 0,
+"t0": 202.081,
+"t1": 203.936,
+"text": "Uranium just needs a nudge."
+},
+{
+"id": "h3",
+"i": 1,
+"t0": 204.276,
+"t1": 205.996,
+"text": "One stray neutron drifts in."
+},
+{
+"id": "h3",
+"i": 2,
+"t0": 206.336,
+"t1": 208.868,
+"text": "The nucleus wobbles, stretches, and snaps."
+},
+{
+"id": "h3",
+"i": 3,
+"t0": 209.208,
+"t1": 212.589,
+"text": "Out fly more neutrons, which can split more uranium."
+},
+{
+"id": "h3",
+"i": 4,
+"t0": 212.929,
+"t1": 214.241,
+"text": "That's a chain reaction."
+},
+{
+"id": "i1",
+"i": 0,
+"t0": 215.241,
+"t1": 217.651,
+"text": "But then, who carried uranium up the hill?"
+},
+{
+"id": "i1",
+"i": 1,
+"t0": 217.991,
+"t1": 218.942,
+"text": "Gravity did."
+},
+{
+"id": "i1",
+"i": 2,
+"t0": 219.282,
+"t1": 224.302,
+"text": "When a giant star has filled its core with iron, it has no fuel left to hold itself up."
+},
+{
+"id": "i1",
+"i": 3,
+"t0": 224.642,
+"t1": 230.509,
+"text": "The core collapses, and the iron is smashed back into loose particles, all the way back up the cliff."
+},
+{
+"id": "i2",
+"i": 0,
+"t0": 231.009,
+"t1": 240.198,
+"text": "When two dead stars collide, and perhaps in a few rare collapses, loose neutrons pile up into giants like uranium, and get stuck partway down."
+},
+{
+"id": "i3",
+"i": 0,
+"t0": 240.798,
+"t1": 245.418,
+"text": "So when we split uranium, we are finishing a fall that began with a dying star."
+},
+{
+"id": "j1",
+"i": 0,
+"t0": 246.718,
+"t1": 248.814,
+"text": "So if a friend asks you, tell them this."
+},
+{
+"id": "j1",
+"i": 1,
+"t0": 249.154,
+"t1": 253.17,
+"text": "Small nuclei are short of glue, so joining them releases energy."
+},
+{
+"id": "j1",
+"i": 2,
+"t0": 253.51,
+"t1": 257.458,
+"text": "Giant nuclei have too much push, so splitting them releases energy."
+},
+{
+"id": "j2",
+"i": 0,
+"t0": 257.958,
+"t1": 259.198,
+"text": "They are not opposites."
+},
+{
+"id": "j2",
+"i": 1,
+"t0": 259.538,
+"t1": 263.306,
+"text": "They are two sides of the same valley, and both lead down to iron."
+}
+]
+}

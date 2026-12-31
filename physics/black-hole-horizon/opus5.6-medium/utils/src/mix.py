@@ -1,8 +1,8 @@
-import sys;sys.path.insert(0,'/root/bh/src')
+import sys;from paths import ROOT
 import numpy as np,soundfile as sf
 from scipy import signal as sg
 from tl import *
-SR=48000;bed=np.load('/root/bh/out/bed.npy').astype(float);ir=np.load('/root/bh/out/ir.npy');N=len(bed);cut=int(T7*SR)
+SR=48000;bed=np.load(ROOT+'/out/bed.npy').astype(float);ir=np.load(ROOT+'/out/ir.npy');N=len(bed);cut=int(T7*SR)
 def lp(x,f,o=2):return sg.sosfilt(sg.butter(o,f,fs=SR,output='sos'),x,axis=0)
 def hp(x,f,o=2):return sg.sosfilt(sg.butter(o,f,'high',fs=SR,output='sos'),x,axis=0)
 rms=lambda x:np.sqrt((x**2).mean())
@@ -22,4 +22,4 @@ mix=bd+vo[:,None]+vr*.045
 mix*=float(sys.argv[1]) if len(sys.argv)>1 else 1.6
 a=np.abs(mix).max(1);w=int(.004*SR);from scipy.ndimage import maximum_filter1d,uniform_filter1d
 g=np.minimum(1,.84/uniform_filter1d(maximum_filter1d(a,2*w+1),w).clip(1e-6));mix=np.clip(mix*g[:,None],-.86,.86)
-sf.write('/root/bh/out/mix.wav',mix,SR,subtype='PCM_24')
+sf.write(ROOT+'/out/mix.wav',mix,SR,subtype='PCM_24')

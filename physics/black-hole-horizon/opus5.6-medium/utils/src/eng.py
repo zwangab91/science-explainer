@@ -1,5 +1,6 @@
+from paths import ROOT
 import numpy as np,ctypes as C,math
-A='/root/bh/assets/';lib=C.CDLL('/root/bh/src/libbh.so')
+A=ROOT+'/assets/';lib=C.CDLL(ROOT+'/src/libbh.so')
 class P(C.Structure):
     _fields_=[('W',C.c_int),('H',C.c_int),('ss',C.c_int)]+[(k,C.c_double) for k in('r','lat','lon')]+[('rain',C.c_int)]+[(k,C.c_double) for k in('pitch','yaw','roll','fov','t','expo','disc','sky','star','discT','tw')]+[('dbg',C.c_int)]
 _k=[np.load(A+f+'.npy') for f in('mw','mwl','stars','disc','bb')]
@@ -41,7 +42,7 @@ def tone(x):
     y=x*(t/(m+1e-6))[...,None];y=y+(t[...,None]-y)*k
     y=np.clip(y,0,1);return y
 def srgb(y): return (np.where(y<.0031308,12.92*y,1.055*np.power(np.maximum(y,1e-8),1/2.4)-.055)*255)
-LP=C.CDLL('/root/bh/src/libpost.so')
+LP=C.CDLL(ROOT+'/src/libpost.so')
 def frame(expo=1,bl=.13,seed=0,fade=1,**k):
     q=dict(D);q.update(k);p=P(expo=expo,**{a:b for a,b in q.items() if a!='expo'});o=np.zeros((p.H,p.W,4),np.float32);lib.render(C.byref(p),fp(o))
     return postp(o,expo,bl,seed,fade)

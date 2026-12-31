@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/root/bh/src')
+import sys;from paths import ROOT
 import numpy as np,soundfile as sf,os
 os.environ['Q']='.1'
 from tl import *
@@ -86,4 +86,4 @@ for a,b in((0,cut),(cut,N)):
 bed=dry*.8+wet*.38
 i=int(T1*SR);bed[i-int(.01*SR):i]*=np.linspace(1,0,int(.01*SR))[:,None]
 bed[cut-200:cut]*=np.linspace(1,0,200)[:,None];bed[cut:int(T8*SR)]*=0
-np.save('/root/bh/out/bed.npy',bed.astype(np.float32));np.save('/root/bh/out/ir.npy',ir)
+np.save(ROOT+'/out/bed.npy',bed.astype(np.float32));np.save(ROOT+'/out/ir.npy',ir)

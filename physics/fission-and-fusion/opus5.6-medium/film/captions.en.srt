@@ -1,0 +1,356 @@
+1
+00:00:01,600 --> 00:00:03,946
+This little pellet is uranium fuel.
+
+2
+00:00:04,286 --> 00:00:06,199
+It is about the size of a fingertip.
+
+3
+00:00:06,539 --> 00:00:10,947
+In a power station, it gives as much heat as burning this whole ton of coal.
+
+4
+00:00:11,397 --> 00:00:13,536
+It does it by splitting nuclei apart.
+
+5
+00:00:14,236 --> 00:00:15,657
+The Sun does the opposite.
+
+6
+00:00:15,997 --> 00:00:18,147
+It shines by joining nuclei together.
+
+7
+00:00:18,747 --> 00:00:19,779
+So which is it?
+
+8
+00:00:20,119 --> 00:00:22,647
+If breaking things apart gives you energy, how
+
+9
+00:00:22,647 --> 00:00:25,175
+can putting them together give you energy too?
+
+10
+00:00:29,475 --> 00:00:31,464
+At the heart of every atom is a
+
+11
+00:00:31,464 --> 00:00:34,607
+nucleus: a tight cluster of protons and neutrons.
+
+12
+00:00:34,947 --> 00:00:36,898
+And two forces are fighting over it.
+
+13
+00:00:37,448 --> 00:00:38,746
+The first is a glue.
+
+14
+00:00:39,086 --> 00:00:40,593
+The strong nuclear force.
+
+15
+00:00:40,933 --> 00:00:44,829
+It pulls very hard, but only on neighbors that are almost touching.
+
+16
+00:00:45,429 --> 00:00:46,693
+The second is a push.
+
+17
+00:00:47,033 --> 00:00:49,644
+Every proton repels every other proton.
+
+18
+00:00:49,984 --> 00:00:52,624
+It's weaker, but it reaches all the way across.
+
+19
+00:00:53,424 --> 00:00:54,479
+Now start small.
+
+20
+00:00:54,819 --> 00:00:57,579
+A lone proton has no neighbors, and no glue.
+
+21
+00:00:57,919 --> 00:01:01,231
+But bring a few particles together, and they snap into place.
+
+22
+00:01:01,571 --> 00:01:05,582
+That snap releases energy, just like two magnets clacking together.
+
+23
+00:01:06,082 --> 00:01:08,732
+In a small nucleus, almost everyone is on
+
+24
+00:01:08,732 --> 00:01:11,576
+the outside, with bare sides facing nothing.
+
+25
+00:01:11,916 --> 00:01:14,807
+Add neighbors, and every particle is held tighter.
+
+26
+00:01:15,147 --> 00:01:17,071
+So for the small, joining pays.
+
+27
+00:01:17,971 --> 00:01:18,865
+Now go big.
+
+28
+00:01:19,205 --> 00:01:20,436
+This is uranium.
+
+29
+00:01:20,776 --> 00:01:23,554
+Ninety-two protons, and even more neutrons.
+
+30
+00:01:23,894 --> 00:01:27,722
+A particle deep inside already touches all the neighbors it can.
+
+31
+00:01:28,062 --> 00:01:30,789
+Making the crowd bigger won't give it any more glue.
+
+32
+00:01:31,239 --> 00:01:32,713
+But the push keeps adding up.
+
+33
+00:01:33,053 --> 00:01:36,749
+Every single proton is being shoved by ninety-one others.
+
+34
+00:01:37,249 --> 00:01:38,420
+Now cut it in two.
+
+35
+00:01:38,760 --> 00:01:40,453
+You lose some glue along the cut.
+
+36
+00:01:40,793 --> 00:01:43,307
+But two crowds of protons get away from each
+
+37
+00:01:43,307 --> 00:01:45,879
+other, and that is worth about twice as much.
+
+38
+00:01:46,219 --> 00:01:48,185
+So for the giants, splitting pays.
+
+39
+00:01:49,185 --> 00:01:53,101
+So as a nucleus grows, the glue gets better, and the push gets worse.
+
+40
+00:01:53,441 --> 00:01:55,707
+Put those two together, and you get a valley.
+
+41
+00:01:56,707 --> 00:02:00,288
+This is that valley, built from the measured weights of real nuclei.
+
+42
+00:02:00,628 --> 00:02:01,978
+Small ones on the left.
+
+43
+00:02:02,318 --> 00:02:03,585
+Giants on the right.
+
+44
+00:02:03,925 --> 00:02:07,115
+And the height is how heavy each particle is, on average.
+
+45
+00:02:07,615 --> 00:02:08,490
+Yes, heavy.
+
+46
+00:02:08,830 --> 00:02:13,387
+The same proton weighs a little less inside a nucleus than it does alone.
+
+47
+00:02:13,727 --> 00:02:16,262
+Every step downhill, a nucleus loses a bit
+
+48
+00:02:16,262 --> 00:02:18,918
+of weight, and that weight leaves as energy.
+
+49
+00:02:19,258 --> 00:02:21,105
+That is E equals m c squared.
+
+50
+00:02:21,805 --> 00:02:23,962
+Hydrogen sits at the top of a cliff.
+
+51
+00:02:24,302 --> 00:02:27,871
+When it joins up into helium, it falls most of the way down.
+
+52
+00:02:28,211 --> 00:02:31,845
+Its particles get lighter by just seven tenths of one percent.
+
+53
+00:02:32,185 --> 00:02:33,617
+That sliver is sunshine.
+
+54
+00:02:34,317 --> 00:02:37,367
+Uranium sits on the far side, on a gentler hill.
+
+55
+00:02:37,707 --> 00:02:40,154
+Split it, and both pieces land lower down.
+
+56
+00:02:40,494 --> 00:02:44,451
+Pound for pound, that gives about an eighth as much as the Sun's trick.
+
+57
+00:02:44,791 --> 00:02:46,022
+But it is still downhill.
+
+58
+00:02:46,522 --> 00:02:50,176
+The pieces land up on the valley's side, then tumble to the floor.
+
+59
+00:02:50,516 --> 00:02:54,318
+That tumbling is much of what makes nuclear waste radioactive.
+
+60
+00:02:55,118 --> 00:02:56,794
+And at the very bottom is iron.
+
+61
+00:02:57,134 --> 00:02:59,003
+You can't get energy by splitting it.
+
+62
+00:02:59,343 --> 00:03:01,269
+You can't get energy by joining it.
+
+63
+00:03:01,609 --> 00:03:03,761
+Iron is the ash of the nuclear world.
+
+64
+00:03:04,561 --> 00:03:07,039
+So why hasn't everything rolled down already?
+
+65
+00:03:07,379 --> 00:03:09,526
+Because there's a bump in front of every step.
+
+66
+00:03:09,866 --> 00:03:12,334
+To join, two protons have to almost touch,
+
+67
+00:03:12,334 --> 00:03:14,625
+and the push keeps throwing them apart.
+
+68
+00:03:15,025 --> 00:03:16,513
+It takes the heart of a star.
+
+69
+00:03:16,853 --> 00:03:20,781
+Fifteen million degrees, and a rare bit of quantum luck, to slip through.
+
+70
+00:03:22,081 --> 00:03:23,936
+Uranium just needs a nudge.
+
+71
+00:03:24,276 --> 00:03:25,996
+One stray neutron drifts in.
+
+72
+00:03:26,336 --> 00:03:28,868
+The nucleus wobbles, stretches, and snaps.
+
+73
+00:03:29,208 --> 00:03:32,589
+Out fly more neutrons, which can split more uranium.
+
+74
+00:03:32,929 --> 00:03:34,241
+That's a chain reaction.
+
+75
+00:03:35,241 --> 00:03:37,651
+But then, who carried uranium up the hill?
+
+76
+00:03:37,991 --> 00:03:38,942
+Gravity did.
+
+77
+00:03:39,282 --> 00:03:42,084
+When a giant star has filled its core with iron,
+
+78
+00:03:42,084 --> 00:03:44,302
+it has no fuel left to hold itself up.
+
+79
+00:03:44,642 --> 00:03:47,752
+The core collapses, and the iron is smashed back into
+
+80
+00:03:47,752 --> 00:03:50,509
+loose particles, all the way back up the cliff.
+
+81
+00:03:51,009 --> 00:03:55,636
+When two dead stars collide, and perhaps in a few rare collapses, loose
+
+82
+00:03:55,636 --> 00:04:00,198
+neutrons pile up into giants like uranium, and get stuck partway down.
+
+83
+00:04:00,798 --> 00:04:03,286
+So when we split uranium, we are finishing
+
+84
+00:04:03,286 --> 00:04:05,418
+a fall that began with a dying star.
+
+85
+00:04:06,718 --> 00:04:08,814
+So if a friend asks you, tell them this.
+
+86
+00:04:09,154 --> 00:04:13,170
+Small nuclei are short of glue, so joining them releases energy.
+
+87
+00:04:13,510 --> 00:04:17,458
+Giant nuclei have too much push, so splitting them releases energy.
+
+88
+00:04:17,958 --> 00:04:19,198
+They are not opposites.
+
+89
+00:04:19,538 --> 00:04:23,306
+They are two sides of the same valley, and both lead down to iron.
+

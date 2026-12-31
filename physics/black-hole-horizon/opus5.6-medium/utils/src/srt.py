@@ -1,4 +1,4 @@
-import sys,re;sys.path.insert(0,'/root/bh/src')
+import sys,re;from paths import ROOT
 from tl import *
 f=lambda t:f'{int(t//3600):02d}:{int(t//60)%60:02d}:{int(t)%60:02d},{int(t*1000)%1000:03d}'
 o=[];n=1
@@ -10,4 +10,4 @@ for k,s in sorted(S.items(),key=lambda x:x[1]):
     T=sum(map(len,c));t=s
     for x in c:
         d=dur[k]*len(x)/T;o.append(f'{n}\n{f(t)} --> {f(t+d)}\n{x}\n');n+=1;t+=d
-open('/root/bh/out/captions.srt','w').write('\n'.join(o))
+open(ROOT+'/out/captions.srt','w').write('\n'.join(o))

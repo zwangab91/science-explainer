@@ -1,5 +1,5 @@
 import os,sys;os.environ.setdefault('Q','0.375')
-sys.path.insert(0,'/root/bh/src')
+from paths import ROOT
 from film import *
 from multiprocessing import Pool
 import time

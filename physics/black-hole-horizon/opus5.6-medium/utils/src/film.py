@@ -1,4 +1,4 @@
-import sys;sys.path.insert(0,'/root/bh/src')
+import sys;from paths import ROOT
 import numpy as np,math,skia,os,pickle
 from eng import *
 import tl;from tl import *
@@ -7,7 +7,7 @@ R=math.radians
 Q=float(os.environ.get('Q','1'));W=int(2560*Q);H=int(1440*Q)
 D.update(W=W,H=H,ss=2)
 GOLD=(255,206,120);BLUE=(110,170,255);TEAL=(120,232,214);WHITE=(240,243,250);RED=(255,96,72);DIM=(150,160,180)
-FM=skia.FontMgr();_tf=FM.makeFromFile('/root/bh/dl/jost.ttf')
+FM=skia.FontMgr();_tf=FM.makeFromFile(ROOT+'/inputs/Jost-wght.ttf')
 def tf(w):
     a=skia.FontArguments();c=skia.FontArguments.VariationPosition.Coordinates([skia.FontArguments.VariationPosition.Coordinate(int.from_bytes(b'wght','big'),w)])
     a.setVariationDesignPosition(skia.FontArguments.VariationPosition(c));return _tf.makeClone(a)
@@ -215,7 +215,7 @@ _tab=None
 def tab():
     global _tab
     if _tab is None:
-        fn='/root/bh/assets/fr2.pkl'
+        fn=ROOT+'/assets/fr2.pkl'
         if os.path.exists(fn):_tab=pickle.load(open(fn,'rb'))
         else:
             al,_,_=fdir();ds=np.concatenate([np.geomspace(2000,.02,90)]);o=[]
