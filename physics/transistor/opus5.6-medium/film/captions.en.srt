@@ -1,0 +1,343 @@
+1
+00:00:01,400 --> 00:00:02,282
+This is sand.
+
+2
+00:00:02,282 --> 00:00:04,046
+Mostly silicon and oxygen.
+
+3
+00:00:04,046 --> 00:00:06,693
+It has never had a thought in its life.
+
+4
+00:00:07,493 --> 00:00:10,155
+And yet, right now, something made from sand is
+
+5
+00:00:10,155 --> 00:00:12,817
+choosing the color of every dot on your screen.
+
+6
+00:00:13,717 --> 00:00:15,448
+So how does sand make a decision?
+
+7
+00:00:20,047 --> 00:00:22,062
+Smelt the silicon out of quartz.
+
+8
+00:00:22,062 --> 00:00:26,154
+Clean it until only about one atom in a billion is anything else.
+
+9
+00:00:26,154 --> 00:00:27,854
+And grow a perfect crystal.
+
+10
+00:00:28,391 --> 00:00:31,084
+Every atom holds on to four neighbors, and
+
+11
+00:00:31,084 --> 00:00:33,712
+it takes the electrons to do the holding.
+
+12
+00:00:33,712 --> 00:00:35,571
+Almost none are free to move.
+
+13
+00:00:35,571 --> 00:00:37,751
+So almost no electricity can flow.
+
+14
+00:00:38,651 --> 00:00:41,044
+Now slip in one atom of phosphorus.
+
+15
+00:00:41,044 --> 00:00:43,231
+It brings one electron too many.
+
+16
+00:00:43,231 --> 00:00:48,290
+That extra one has no bond to hold, so it wanders off through the crystal.
+
+17
+00:00:48,989 --> 00:00:51,867
+Or slip in boron, which brings one too few.
+
+18
+00:00:51,867 --> 00:00:53,072
+That leaves a gap.
+
+19
+00:00:53,072 --> 00:00:55,549
+And gaps swallow wandering electrons.
+
+20
+00:00:56,549 --> 00:00:58,682
+So now we can draw with electrons.
+
+21
+00:00:58,682 --> 00:01:00,377
+Here's a patch with plenty.
+
+22
+00:01:00,377 --> 00:01:01,318
+Here's another.
+
+23
+00:01:01,318 --> 00:01:04,016
+And between them, a strip with almost none.
+
+24
+00:01:04,917 --> 00:01:07,282
+This is how that looks to an electron.
+
+25
+00:01:07,282 --> 00:01:10,146
+A lake on each side, and a hill in the middle.
+
+26
+00:01:10,146 --> 00:01:13,196
+It's the real shape, calculated from the physics.
+
+27
+00:01:13,196 --> 00:01:14,441
+Height means energy.
+
+28
+00:01:15,040 --> 00:01:19,019
+The electrons jitter with heat, but hardly any make it over the top.
+
+29
+00:01:19,019 --> 00:01:19,721
+This is off.
+
+30
+00:01:20,921 --> 00:01:22,459
+Now for the clever part.
+
+31
+00:01:22,459 --> 00:01:25,470
+Over the strip, lay a very thin sheet of glass.
+
+32
+00:01:25,470 --> 00:01:27,904
+That's made of silicon and oxygen too.
+
+33
+00:01:27,904 --> 00:01:30,147
+And on the glass, a plate of metal.
+
+34
+00:01:30,147 --> 00:01:31,428
+We call it the gate.
+
+35
+00:01:32,228 --> 00:01:34,208
+Give the plate a positive charge.
+
+36
+00:01:34,208 --> 00:01:37,387
+The electrons feel its pull, right through the glass.
+
+37
+00:01:37,387 --> 00:01:38,527
+And the hill sinks.
+
+38
+00:01:41,927 --> 00:01:43,008
+They pour across.
+
+39
+00:01:43,008 --> 00:01:43,708
+This is on.
+
+40
+00:01:45,908 --> 00:01:48,427
+Take the charge away, and the hill comes back.
+
+41
+00:01:50,027 --> 00:01:50,604
+No lever.
+
+42
+00:01:50,604 --> 00:01:51,630
+No moving parts.
+
+43
+00:01:51,630 --> 00:01:53,617
+Nothing went through the glass.
+
+44
+00:01:53,617 --> 00:01:56,630
+Yet the flow changed by millions of times over.
+
+45
+00:01:57,330 --> 00:01:58,522
+That's a transistor.
+
+46
+00:01:58,522 --> 00:02:00,846
+A hill that rises and sinks on command.
+
+47
+00:02:02,046 --> 00:02:04,430
+But one switch isn't much of a decision.
+
+48
+00:02:04,430 --> 00:02:05,980
+So put two hills in a row.
+
+49
+00:02:06,680 --> 00:02:08,774
+Say an elevator should move only if the
+
+50
+00:02:08,774 --> 00:02:11,405
+door is shut, and someone has pressed the button.
+
+51
+00:02:11,904 --> 00:02:12,530
+Door shut.
+
+52
+00:02:12,530 --> 00:02:13,844
+The first hill sinks.
+
+53
+00:02:13,844 --> 00:02:14,532
+Not enough.
+
+54
+00:02:15,732 --> 00:02:16,568
+Button pressed.
+
+55
+00:02:16,568 --> 00:02:17,738
+Now they get through.
+
+56
+00:02:17,738 --> 00:02:18,351
+That's AND.
+
+57
+00:02:21,551 --> 00:02:24,715
+Put the two hills side by side, and either one will do.
+
+58
+00:02:24,715 --> 00:02:25,290
+That's OR.
+
+59
+00:02:27,890 --> 00:02:30,514
+And here's the part that changes everything.
+
+60
+00:02:30,514 --> 00:02:34,153
+The stream from one transistor can feed the gate of the next.
+
+61
+00:02:34,753 --> 00:02:38,091
+When electrons pile onto that plate, its hill rises.
+
+62
+00:02:38,091 --> 00:02:40,210
+So a yes here becomes a no there.
+
+63
+00:02:40,210 --> 00:02:40,916
+That's NOT.
+
+64
+00:02:42,517 --> 00:02:43,353
+And, or, not.
+
+65
+00:02:43,353 --> 00:02:47,596
+Every calculation a computer does can be built out of those three.
+
+66
+00:02:48,596 --> 00:02:49,812
+Now make them tiny.
+
+67
+00:02:49,812 --> 00:02:54,482
+This is a grain of sand, half a millimeter wide, resting on a phone chip.
+
+68
+00:02:54,482 --> 00:02:59,345
+Under that one grain, there's room for more than thirty million transistors.
+
+69
+00:03:00,145 --> 00:03:02,604
+The whole chip holds about nineteen billion.
+
+70
+00:03:02,604 --> 00:03:05,231
+And they can switch billions of times a second.
+
+71
+00:03:06,131 --> 00:03:09,143
+In this chip, the silicon stands up like a fin,
+
+72
+00:03:09,143 --> 00:03:12,156
+and the gate wraps around it for a firmer grip.
+
+73
+00:03:12,156 --> 00:03:13,758
+But the idea is the same.
+
+74
+00:03:13,758 --> 00:03:14,976
+A hill, and a gate.
+
+75
+00:03:16,281 --> 00:03:18,549
+The first transistor of this kind was
+
+76
+00:03:18,549 --> 00:03:21,184
+built at Bell Labs, in nineteen fifty-nine.
+
+77
+00:03:21,184 --> 00:03:24,003
+It was slow, and the company didn't pursue it.
+
+78
+00:03:24,703 --> 00:03:28,105
+By twenty eighteen, we'd made about thirteen sextillion.
+
+79
+00:03:28,105 --> 00:03:30,779
+By rough estimates, that's more than all the
+
+80
+00:03:30,779 --> 00:03:33,391
+grains of sand on all the beaches on Earth.
+
+81
+00:03:34,592 --> 00:03:36,834
+So how does sand make a decision?
+
+82
+00:03:36,834 --> 00:03:37,989
+A charge arrives.
+
+83
+00:03:37,989 --> 00:03:38,872
+A hill sinks.
+
+84
+00:03:38,872 --> 00:03:41,726
+And electrons pour through, or they don't.
+
+85
+00:03:41,726 --> 00:03:42,473
+Yes, or no.
+
+86
+00:03:43,472 --> 00:03:47,727
+Do that billions of times a second, and sand can tell you a story about sand.
