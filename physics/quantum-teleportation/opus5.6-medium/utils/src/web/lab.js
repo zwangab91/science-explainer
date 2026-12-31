@@ -56,7 +56,7 @@ export async function room(api,mode){ // 0 = Alice's lab on Earth, 1 = Bob's sta
  const s=new T.Scene();s.background=new T.Color(0,0,0);s.environment=envFor(api,mode);s.environmentIntensity=mode?.62:.95;const add=(g,m,x,y,z,o={})=>{const q=new T.Mesh(g,m);q.position.set(x,y,z);if(o.r)q.rotation.set(...o.r);q.castShadow=o.c??true;q.receiveShadow=true;(o.p||s).add(q);return q};const B=(w,h,d)=>new T.BoxGeometry(w,h,d);
  // outside
  if(mode){s.add(marsSky(),mars(-90,90,-110,-6,240,170))}else{s.add(nightSky(),snow(-90,90,-100,-8,260,170))}
- const grain=pixtex(256,256,(x,y)=>{const v=205+50*(fbm(x*18,y*18,4)-.5)+26*(Math.random()-.5);return[v,v,v]});grain.wrapS=grain.wrapT=T.RepeatWrapping;grain.repeat.set(3,3);
+ const gr=rng(59);const grain=pixtex(256,256,(x,y)=>{const v=205+50*(fbm(x*18,y*18,4)-.5)+26*(gr()-.5);return[v,v,v]});grain.wrapS=grain.wrapT=T.RepeatWrapping;grain.repeat.set(3,3);
  const wall=mode?std('#8f949b',.55,0,{map:grain}):std('#4a3a30',.8,0,{map:grain}),dark=mode?std('#6e737b',.5,.3):std('#1d1a1c',.6,.2),brass=std('#c9973f',.28,1),steel=std('#aeb6c0',.3,1);
  add(B(12,.2,9),mode?std('#54585f',.45,.2,{map:grain}):std('#3a2a20',.6,0,{map:wood}),0,-.1,0);add(B(12,.2,9),mode?std('#cfd3d8',.6):std('#2a2320',.8),0,3.2,0);
  const zw=-3.1;add(B(12,.95,.2),wall,0,.475,zw);add(B(12,.36,.2),wall,0,2.96,zw);for(const k of[-1,1]){add(B(2.6,3.1,.2),wall,k*4.5,1.55,zw);add(B(.2,3.2,9),wall,k*5.2,1.6,0)}

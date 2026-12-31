@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-81 of 86 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+82 of 86 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -67,6 +67,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - [Schrödinger's Cat](../schrodingers-cat/opus5.6-medium/utils/README.md)
 - [Entanglement and Bell's Theorem](../entanglement/opus5.6-medium/utils/README.md)
 - [The Quantum Eraser](../quantum-eraser/opus5.6-medium/utils/README.md)
+- [Quantum Teleportation](../quantum-teleportation/opus5.6-medium/utils/README.md)
 - [Quantum Computing](../quantum-computing/opus5.6-medium/utils/README.md)
 - [The Aharonov–Bohm Effect](../aharonov-bohm/opus5.6-medium/utils/README.md)
 - [Quantum Spin](../stern-gerlach/opus5.6-medium/utils/README.md)

@@ -6,7 +6,7 @@ def say(q):
     global k
     p='tc/'+hashlib.md5((V+q).encode()).hexdigest()+'.npy'
     if not os.path.exists(p):
-        k=k or Kokoro('m/kokoro-v1.0.onnx','m/voices-v1.0.bin');x,_=k.create(q,voice=V,speed=1.0,lang='en-us');e=np.where(abs(x)>.008)[0];np.save(p,x[max(0,e[0]-300):e[-1]+1800])
+        k=k or Kokoro('../models/kokoro-v1.0.onnx','../models/voices-v1.0.bin');x,_=k.create(q,voice=V,speed=1.0,lang='en-us');e=np.where(abs(x)>.008)[0];np.save(p,x[max(0,e[0]-300):e[-1]+1800])
     return np.load(p)
 t=0;F=[];L=[]
 for r in S:

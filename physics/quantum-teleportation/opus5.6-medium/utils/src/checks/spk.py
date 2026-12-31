@@ -1,8 +1,9 @@
 # hard speck finder: pixels differing strongly from BOTH neighbours, where neighbours agree
+# run from src/ : python checks/spk.py
 import numpy as np,sys;from PIL import Image
 from concurrent.futures import ProcessPoolExecutor as X
 def ld(i):
-    m=Image.open(f'/root/w/film/fr/{i:06d}.jpg');m.draft('L',(960,540));return np.asarray(m.convert('L'),np.int16)
+    m=Image.open(f'fr/{i:06d}.jpg');m.draft('L',(960,540));return np.asarray(m.convert('L'),np.int16)
 def job(r):
     o=[];a,b=ld(r[0]-1),ld(r[0])
     for i in r:

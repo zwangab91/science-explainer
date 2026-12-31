@@ -1,0 +1,379 @@
+1
+00:00:01,000 --> 00:00:04,663
+In 2017, physicists in Tibet teleported something up to
+
+2
+00:00:04,663 --> 00:00:08,393
+a satellite, as far as fourteen hundred kilometers away.
+
+3
+00:00:08,893 --> 00:00:09,720
+Not a person.
+
+4
+00:00:09,720 --> 00:00:10,991
+Not even a particle.
+
+5
+00:00:10,991 --> 00:00:13,217
+The original never left the ground.
+
+6
+00:00:13,717 --> 00:00:14,718
+So what got there?
+
+7
+00:00:19,318 --> 00:00:20,764
+Meet Alice, on Earth.
+
+8
+00:00:20,764 --> 00:00:21,935
+And Bob, on Mars.
+
+9
+00:00:22,435 --> 00:00:23,964
+Alice has one tiny particle.
+
+10
+00:00:23,964 --> 00:00:28,278
+It works like a little arrow, and that arrow can point in any direction at all.
+
+11
+00:00:28,678 --> 00:00:30,915
+She doesn't know which way it points.
+
+12
+00:00:30,915 --> 00:00:32,667
+But she wants Bob to have it.
+
+13
+00:00:32,667 --> 00:00:33,151
+Exactly.
+
+14
+00:00:33,751 --> 00:00:35,438
+Why not just look, and tell him?
+
+15
+00:00:35,438 --> 00:00:36,966
+Because nature won't let her.
+
+16
+00:00:37,366 --> 00:00:40,579
+You can only pick a line and ask: this end, or that end?
+
+17
+00:00:40,579 --> 00:00:43,562
+You get one answer, and the arrow snaps to match it.
+
+18
+00:00:43,562 --> 00:00:45,341
+The original direction is lost.
+
+19
+00:00:45,841 --> 00:00:48,114
+And she can't make a copy to practice on.
+
+20
+00:00:48,114 --> 00:00:50,831
+Quantum physics forbids copying an unknown state.
+
+21
+00:00:51,831 --> 00:00:54,712
+But Alice and Bob prepared something in advance.
+
+22
+00:00:54,712 --> 00:00:56,513
+A pair of entangled particles.
+
+23
+00:00:56,513 --> 00:00:58,014
+One for her, one for him.
+
+24
+00:00:58,514 --> 00:01:00,423
+Neither has an arrow of its own.
+
+25
+00:01:00,423 --> 00:01:02,689
+But ask them both along the same line,
+
+26
+00:01:02,689 --> 00:01:05,552
+any line, and they always give opposite answers.
+
+27
+00:01:06,352 --> 00:01:07,178
+Now, the trick.
+
+28
+00:01:07,178 --> 00:01:09,988
+Alice doesn't ask her particle which way it points.
+
+29
+00:01:09,988 --> 00:01:12,247
+She puts it next to her half of the pair,
+
+30
+00:01:12,247 --> 00:01:14,726
+and asks the two of them: how do you compare?
+
+31
+00:01:15,726 --> 00:01:17,980
+Say the answer is, exactly opposite.
+
+32
+00:01:18,480 --> 00:01:19,830
+Then follow the chain.
+
+33
+00:01:19,830 --> 00:01:22,345
+The original is opposite to Alice's half.
+
+34
+00:01:22,345 --> 00:01:24,431
+Alice's half is opposite to Bob's.
+
+35
+00:01:24,431 --> 00:01:27,437
+And the opposite of the opposite is the original.
+
+36
+00:01:27,937 --> 00:01:29,506
+Bob's particle has the arrow.
+
+37
+00:01:30,406 --> 00:01:33,080
+And Alice still has no idea which way it points.
+
+38
+00:01:33,080 --> 00:01:37,034
+She learned how two particles compare, and nothing about the direction.
+
+39
+00:01:37,034 --> 00:01:38,594
+That's why it isn't spoiled.
+
+40
+00:01:39,394 --> 00:01:40,262
+There's a catch.
+
+41
+00:01:40,262 --> 00:01:41,781
+She can't choose the answer.
+
+42
+00:01:41,781 --> 00:01:45,035
+There are four, and each one comes up a quarter of the time.
+
+43
+00:01:45,435 --> 00:01:46,920
+One is exactly opposite.
+
+44
+00:01:46,920 --> 00:01:49,518
+The other three are opposite with a twist:
+
+45
+00:01:49,518 --> 00:01:52,240
+a half turn, around one of three directions.
+
+46
+00:01:52,640 --> 00:01:56,387
+So Bob's arrow is either right, or off by one of three half turns.
+
+47
+00:01:56,987 --> 00:01:58,494
+And Bob can't tell which.
+
+48
+00:01:58,494 --> 00:02:00,845
+Those four arrows cancel out perfectly.
+
+49
+00:02:00,845 --> 00:02:03,256
+Whatever he checks, he sees a coin toss.
+
+50
+00:02:03,256 --> 00:02:05,065
+For him, nothing has happened.
+
+51
+00:02:05,665 --> 00:02:06,826
+Until Alice calls.
+
+52
+00:02:06,826 --> 00:02:08,117
+“It's number three.”
+
+53
+00:02:08,717 --> 00:02:10,419
+That call can't outrun light.
+
+54
+00:02:10,419 --> 00:02:13,413
+To Mars, that's about fourteen minutes, on average.
+
+55
+00:02:13,413 --> 00:02:16,231
+So no message ever gets there faster than light.
+
+56
+00:02:16,931 --> 00:02:18,080
+The call comes in.
+
+57
+00:02:18,080 --> 00:02:19,611
+Bob makes one half turn.
+
+58
+00:02:21,511 --> 00:02:22,398
+And there it is.
+
+59
+00:02:22,398 --> 00:02:24,337
+The exact state Alice started with.
+
+60
+00:02:25,137 --> 00:02:25,726
+And hers?
+
+61
+00:02:25,726 --> 00:02:26,054
+Gone.
+
+62
+00:02:26,054 --> 00:02:29,458
+Her two particles are now entangled with each other.
+
+63
+00:02:29,458 --> 00:02:32,011
+Neither one has any trace of the arrow.
+
+64
+00:02:32,411 --> 00:02:33,629
+So this isn't copying.
+
+65
+00:02:33,629 --> 00:02:36,121
+There was one before, and there is one after.
+
+66
+00:02:36,721 --> 00:02:38,240
+What moved wasn't matter.
+
+67
+00:02:38,240 --> 00:02:40,366
+Bob's particle was there all along.
+
+68
+00:02:40,366 --> 00:02:41,885
+What moved was the state.
+
+69
+00:02:41,885 --> 00:02:44,437
+And two particles of the same kind, in the
+
+70
+00:02:44,437 --> 00:02:47,110
+same state, can't be told apart by any test.
+
+71
+00:02:48,010 --> 00:02:49,012
+And this is real.
+
+72
+00:02:49,012 --> 00:02:52,960
+In Tibet, one photon of an entangled pair flew up to the satellite.
+
+73
+00:02:52,960 --> 00:02:57,438
+It took on the state of a different photon, one that stayed on the mountain.
+
+74
+00:02:58,038 --> 00:03:00,461
+In 2014, a team in Delft teleported
+
+75
+00:03:00,461 --> 00:03:03,853
+a state between two diamonds, three meters apart.
+
+76
+00:03:04,253 --> 00:03:07,971
+Without the call, it came out right fifty percent of the time.
+
+77
+00:03:07,971 --> 00:03:08,690
+A coin toss.
+
+78
+00:03:08,690 --> 00:03:10,429
+With the call, seventy-seven.
+
+79
+00:03:10,429 --> 00:03:14,027
+Without entanglement, the best anyone can do is sixty-seven.
+
+80
+00:03:14,627 --> 00:03:17,644
+In 2026, it worked over thirty kilometers
+
+81
+00:03:17,644 --> 00:03:21,543
+of fiber under Berlin, right alongside ordinary data.
+
+82
+00:03:21,943 --> 00:03:24,132
+The goal is to link quantum computers.
+
+83
+00:03:24,132 --> 00:03:25,688
+They can't copy their data.
+
+84
+00:03:25,688 --> 00:03:27,128
+But they can teleport it.
+
+85
+00:03:27,928 --> 00:03:29,072
+Could it ever be you?
+
+86
+00:03:29,072 --> 00:03:33,376
+The matter for the new you would have to be waiting on Mars, already entangled.
+
+87
+00:03:33,376 --> 00:03:35,174
+The original you would be erased.
+
+88
+00:03:35,174 --> 00:03:37,244
+And the phone call, at a trillion bits
+
+89
+00:03:37,244 --> 00:03:40,131
+a second, would take over four hundred million years.
+
+90
+00:03:41,131 --> 00:03:42,738
+So, here's how to tell a friend.
+
+91
+00:03:43,138 --> 00:03:45,031
+Teleportation doesn't send a thing.
+
+92
+00:03:45,031 --> 00:03:46,979
+It sends the state that thing is in.
+
+93
+00:03:47,479 --> 00:03:48,936
+The original is erased.
+
+94
+00:03:48,936 --> 00:03:50,647
+A phone call has to follow.
+
+95
+00:03:51,147 --> 00:03:54,718
+And far away, a particle that was there all along, becomes it.
