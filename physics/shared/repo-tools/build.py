@@ -138,7 +138,9 @@ def film(f):
     for r,ds,fs in os.walk(base):
         ds[:]=[x for x in ds if x not in('node_modules','__pycache__','.git')]
         for a in sorted(fs):
-            p=os.path.join(r,a); rel=os.path.relpath(p,base); e=os.path.splitext(a)[1].lower(); z=os.path.getsize(p)
+            p=os.path.join(r,a)
+            if os.path.islink(p): continue
+            rel=os.path.relpath(p,base); e=os.path.splitext(a)[1].lower(); z=os.path.getsize(p)
             if os.path.islink(p) or e=='.pyc': continue
             bad=e not in TXT or 'whisper' in rel or z>200_000
             if not bad:
