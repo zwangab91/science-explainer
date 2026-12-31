@@ -1,0 +1,635 @@
+{
+"dur": 253.07183333333333,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 1.6,
+"t1": 3.372,
+"text": "Pour yourself a glass of water."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 3.872,
+"t1": 6.443,
+"text": "Two out of every three atoms in it are hydrogen."
+},
+{
+"id": "a2",
+"i": 1,
+"t0": 6.783,
+"t1": 10.565,
+"text": "And the heart of almost every one of them is older than the oldest star."
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 11.065,
+"t1": 13.481,
+"text": "It was made in the first moments of the universe."
+},
+{
+"id": "a3",
+"i": 1,
+"t0": 13.821,
+"t1": 15.368,
+"text": "So let's go back, and watch."
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 19.968,
+"t1": 22.429,
+"text": "We'll start the clock at ten millionths of a second."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 22.769,
+"t1": 23.721,
+"text": "What would you see?"
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 24.421,
+"t1": 25.018,
+"text": "Glare."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 25.358,
+"t1": 29.096,
+"text": "Just a blinding, blue-white glare, the same in every direction."
+},
+{
+"id": "b3",
+"i": 0,
+"t0": 29.696,
+"t1": 34.839,
+"text": "So let's dim the light, slow down time, and shrink, until we can see single particles."
+},
+{
+"id": "b4",
+"i": 0,
+"t0": 35.839,
+"t1": 37.359,
+"text": "It is two trillion degrees."
+},
+{
+"id": "b4",
+"i": 1,
+"t0": 37.699,
+"t1": 39.875,
+"text": "In this heat, nothing can hold together."
+},
+{
+"id": "b4",
+"i": 2,
+"t0": 40.215,
+"t1": 41.358,
+"text": "There are no atoms."
+},
+{
+"id": "b4",
+"i": 3,
+"t0": 41.698,
+"t1": 43.34,
+"text": "There are not even any protons."
+},
+{
+"id": "b4",
+"i": 4,
+"t0": 43.68,
+"t1": 46.01,
+"text": "Only the pieces that protons are made of."
+},
+{
+"id": "b4",
+"i": 5,
+"t0": 46.35,
+"t1": 47.76,
+"text": "Quarks, in a boiling soup."
+},
+{
+"id": "b5",
+"i": 0,
+"t0": 48.56,
+"t1": 50.012,
+"text": "But space is expanding."
+},
+{
+"id": "b5",
+"i": 1,
+"t0": 50.352,
+"t1": 51.908,
+"text": "And as it expands, it cools."
+},
+{
+"id": "b5",
+"i": 2,
+"t0": 52.248,
+"t1": 54.179,
+"text": "So here is the one rule you need."
+},
+{
+"id": "b5",
+"i": 3,
+"t0": 54.519,
+"t1": 56.668,
+"text": "Too hot, and everything breaks apart."
+},
+{
+"id": "b5",
+"i": 4,
+"t0": 57.008,
+"t1": 58.993,
+"text": "Cool it down, and things start to stick."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 59.893,
+"t1": 61.179,
+"text": "The quarks go first."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 61.519,
+"t1": 65.59,
+"text": "Within a few hundred-thousandths of a second, they lock together, in threes."
+},
+{
+"id": "c1",
+"i": 2,
+"t0": 65.93,
+"t1": 67.159,
+"text": "Some make protons."
+},
+{
+"id": "c1",
+"i": 3,
+"t0": 67.499,
+"t1": 68.679,
+"text": "Some make neutrons."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 69.279,
+"t1": 72.309,
+"text": "And a proton is the heart of a hydrogen atom."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 72.649,
+"t1": 74.025,
+"text": "That's what is in your glass."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 74.925,
+"t1": 76.086,
+"text": "But there is a twist."
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 76.426,
+"t1": 77.959,
+"text": "Half of these are antimatter."
+},
+{
+"id": "d1",
+"i": 2,
+"t0": 78.299,
+"t1": 83.212,
+"text": "And when a particle meets its antimatter twin, both of them vanish, in a flash of light."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 84.412,
+"t1": 86.351,
+"text": "Almost everything gets wiped out."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 86.691,
+"t1": 90.646,
+"text": "But for every billion pairs, there were a few extra particles of matter."
+},
+{
+"id": "d2",
+"i": 2,
+"t0": 90.986,
+"t1": 92.243,
+"text": "Nobody knows why."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 93.143,
+"t1": 96.541,
+"text": "Those few leftovers became everything you have ever touched."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 97.741,
+"t1": 98.621,
+"text": "One second."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 98.961,
+"t1": 100.274,
+"text": "Ten billion degrees."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 100.614,
+"t1": 107.507,
+"text": "Every galaxy we can see today is still packed into a ball that would reach from here to Sirius, one of our nearest stars."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 108.707,
+"t1": 110.345,
+"text": "And now, a race begins."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 110.685,
+"t1": 112.908,
+"text": "A proton can last practically forever."
+},
+{
+"id": "f1",
+"i": 2,
+"t0": 113.248,
+"t1": 117.644,
+"text": "But a neutron on its own falls apart, usually within about fifteen minutes."
+},
+{
+"id": "f1",
+"i": 3,
+"t0": 117.984,
+"t1": 120.881,
+"text": "Its only way out is to find a proton, and stick."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 121.581,
+"t1": 122.484,
+"text": "And they try."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 122.824,
+"t1": 124.459,
+"text": "A neutron meets a proton."
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 124.799,
+"t1": 125.564,
+"text": "They stick."
+},
+{
+"id": "f2",
+"i": 3,
+"t0": 125.904,
+"t1": 127.615,
+"text": "And the light smashes them apart."
+},
+{
+"id": "f2",
+"i": 4,
+"t0": 127.955,
+"t1": 129.081,
+"text": "Again, and again."
+},
+{
+"id": "f2",
+"i": 5,
+"t0": 129.421,
+"t1": 130.656,
+"text": "It is still too hot."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 131.656,
+"t1": 132.449,
+"text": "One minute."
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 132.789,
+"t1": 133.867,
+"text": "Nothing lasts."
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 134.767,
+"t1": 135.542,
+"text": "Two minutes."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 135.882,
+"t1": 137.367,
+"text": "The neutrons are running out."
+},
+{
+"id": "g3",
+"i": 0,
+"t0": 138.267,
+"t1": 139.112,
+"text": "Three minutes."
+},
+{
+"id": "g3",
+"i": 1,
+"t0": 139.452,
+"t1": 143.225,
+"text": "Only about one neutron is left for every seven protons."
+},
+{
+"id": "g4",
+"i": 0,
+"t0": 144.225,
+"t1": 147.673,
+"text": "And then, just before four minutes, it is finally cool enough."
+},
+{
+"id": "g4",
+"i": 1,
+"t0": 148.013,
+"t1": 148.942,
+"text": "The pairs hold."
+},
+{
+"id": "g5",
+"i": 0,
+"t0": 149.542,
+"t1": 151.945,
+"text": "And suddenly, everything happens at once."
+},
+{
+"id": "g5",
+"i": 1,
+"t0": 152.285,
+"t1": 153.562,
+"text": "Pairs become threes."
+},
+{
+"id": "g5",
+"i": 2,
+"t0": 153.902,
+"t1": 155.244,
+"text": "Threes become fours."
+},
+{
+"id": "g5",
+"i": 3,
+"t0": 155.584,
+"t1": 157.457,
+"text": "Two protons, two neutrons."
+},
+{
+"id": "g5",
+"i": 4,
+"t0": 157.797,
+"t1": 158.496,
+"text": "Helium."
+},
+{
+"id": "g6",
+"i": 0,
+"t0": 159.196,
+"t1": 164.472,
+"text": "About a minute later, almost every neutron left in the universe is safe inside helium."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 165.672,
+"t1": 166.908,
+"text": "Now, count with me."
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 167.248,
+"t1": 170.381,
+"text": "For every two neutrons, there are fourteen protons."
+},
+{
+"id": "h1",
+"i": 2,
+"t0": 170.721,
+"t1": 174.23,
+"text": "The two neutrons grab two protons, and make one helium."
+},
+{
+"id": "h1",
+"i": 3,
+"t0": 174.57,
+"t1": 177.81,
+"text": "The other twelve protons are left over, as hydrogen."
+},
+{
+"id": "h2",
+"i": 0,
+"t0": 178.61,
+"t1": 180.218,
+"text": "That's four parts out of sixteen."
+},
+{
+"id": "h2",
+"i": 1,
+"t0": 180.558,
+"t1": 183.496,
+"text": "So a quarter of all this matter, by weight, should be helium."
+},
+{
+"id": "h3",
+"i": 0,
+"t0": 184.296,
+"t1": 184.894,
+"text": "Is it?"
+},
+{
+"id": "h3",
+"i": 1,
+"t0": 185.234,
+"t1": 191.994,
+"text": "Astronomers looked for the most untouched gas they could find, in small galaxies where few stars have ever lived."
+},
+{
+"id": "h3",
+"i": 2,
+"t0": 192.334,
+"t1": 193.599,
+"text": "They measured the helium."
+},
+{
+"id": "h4",
+"i": 0,
+"t0": 194.199,
+"t1": 195.059,
+"text": "It's a quarter."
+},
+{
+"id": "i1",
+"i": 0,
+"t0": 196.659,
+"t1": 198.111,
+"text": "And then, the cooking stops."
+},
+{
+"id": "i1",
+"i": 1,
+"t0": 198.451,
+"t1": 202.636,
+"text": "By now this matter is thinner than the air you breathe, and it is cooling fast."
+},
+{
+"id": "i1",
+"i": 2,
+"t0": 202.976,
+"t1": 203.897,
+"text": "No carbon."
+},
+{
+"id": "i1",
+"i": 3,
+"t0": 204.237,
+"t1": 205.238,
+"text": "No oxygen."
+},
+{
+"id": "i1",
+"i": 4,
+"t0": 205.578,
+"t1": 209.422,
+"text": "Those have to wait for the stars, about a hundred million years later."
+},
+{
+"id": "j1",
+"i": 0,
+"t0": 210.722,
+"t1": 212.185,
+"text": "So look at your glass again."
+},
+{
+"id": "j1",
+"i": 1,
+"t0": 212.525,
+"t1": 214.259,
+"text": "The oxygen came from stars."
+},
+{
+"id": "j1",
+"i": 2,
+"t0": 214.599,
+"t1": 216.527,
+"text": "The hydrogen came from the beginning."
+},
+{
+"id": "j2",
+"i": 0,
+"t0": 217.327,
+"t1": 221.945,
+"text": "And about one in every six thousand of those hydrogens is carrying a neutron."
+},
+{
+"id": "j2",
+"i": 1,
+"t0": 222.285,
+"t1": 225.201,
+"text": "That's a pair that stuck, but never made it into helium."
+},
+{
+"id": "j2",
+"i": 2,
+"t0": 225.541,
+"t1": 227.244,
+"text": "And stars only use them up."
+},
+{
+"id": "j2",
+"i": 3,
+"t0": 227.584,
+"t1": 231.601,
+"text": "So those neutrons beat the clock, almost fourteen billion years ago."
+},
+{
+"id": "k1",
+"i": 0,
+"t0": 232.801,
+"t1": 234.628,
+"text": "What happened in the first three minutes?"
+},
+{
+"id": "k1",
+"i": 1,
+"t0": 234.968,
+"t1": 236.886,
+"text": "It was too hot for anything to stick."
+},
+{
+"id": "k1",
+"i": 2,
+"t0": 237.226,
+"t1": 238.894,
+"text": "Then it cooled, and things stuck."
+},
+{
+"id": "k1",
+"i": 3,
+"t0": 239.234,
+"t1": 240.559,
+"text": "Quarks into protons."
+},
+{
+"id": "k1",
+"i": 4,
+"t0": 240.899,
+"t1": 243.065,
+"text": "Protons and neutrons into helium."
+},
+{
+"id": "k1",
+"i": 5,
+"t0": 243.405,
+"t1": 244.722,
+"text": "And then, it was over."
+},
+{
+"id": "k2",
+"i": 0,
+"t0": 245.822,
+"t1": 247.572,
+"text": "You have been drinking it ever since."
+}
+]
+}

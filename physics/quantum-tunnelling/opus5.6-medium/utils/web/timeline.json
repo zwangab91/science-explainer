@@ -1,0 +1,173 @@
+{
+"dur": 229.7935416666667,
+"lines": [
+{
+"i": 0,
+"scene": "sun",
+"text": "The Sun has a problem. By the everyday rules of physics, it shouldn't be shining.",
+"t0": 0.7,
+"t1": 5.232
+},
+{
+"i": 1,
+"scene": "core",
+"text": "Sunlight begins deep in the core, when two protons fuse. But protons repel each other. And the closer they get, the harder they push.",
+"t0": 9.832,
+"t1": 18.236
+},
+{
+"i": 2,
+"scene": "core",
+"text": "To ram them together, you'd need billions of degrees. The core of the Sun is only at fifteen million.",
+"t0": 18.836,
+"t1": 25.015
+},
+{
+"i": 3,
+"scene": "gap",
+"text": "So two protons race in, slow down, and get turned back, more than a hundred proton widths apart. By the old rules, not one pair in the entire Sun would ever touch.",
+"t0": 25.715,
+"t1": 36.58
+},
+{
+"i": 4,
+"scene": "gap",
+"text": "So how do they get through?",
+"t0": 37.48,
+"t1": 38.841
+},
+{
+"i": 5,
+"scene": "hill",
+"text": "Think of that repulsion as a hill. Roll a ball at it too slowly, and it climbs partway, stops, and rolls back. Every single time.",
+"t0": 40.041,
+"t1": 48.391
+},
+{
+"i": 6,
+"scene": "wave",
+"text": "But a proton isn't a tiny ball. Like everything very small, it moves as a wave.",
+"t0": 49.391,
+"t1": 54.706
+},
+{
+"i": 7,
+"scene": "wave",
+"text": "So let's send a wave at a wall. It doesn't have enough energy to go over the top.",
+"t0": 55.306,
+"t1": 59.927
+},
+{
+"i": 8,
+"scene": "inside",
+"text": "Most of it bounces off. But look closely. The wave doesn't stop dead at the surface. It fades away, inside the wall.",
+"t0": 63.127,
+"t1": 70.528
+},
+{
+"i": 9,
+"scene": "inside",
+"text": "And if the wall is thin enough, it hasn't faded completely by the time it reaches the other side. A little gets through.",
+"t0": 71.328,
+"t1": 78.325
+},
+{
+"i": 10,
+"scene": "dots",
+"text": "What does that mean? The particle doesn't split in two. The wave gives the odds of where you'll find it.",
+"t0": 79.725,
+"t1": 85.261
+},
+{
+"i": 11,
+"scene": "dots",
+"text": "Send in a hundred particles, one at a time. About ninety bounce back. About ten turn up on the far side. Whole, and with the same energy they came in with.",
+"t0": 85.861,
+"t1": 95.945
+},
+{
+"i": 12,
+"scene": "dots",
+"text": "They didn't climb the wall. They didn't break it. This is quantum tunnelling.",
+"t0": 96.845,
+"t1": 100.802
+},
+{
+"i": 13,
+"scene": "thick",
+"text": "So why can't you walk through a wall? Because the wave fades incredibly fast. Make the wall a little thicker, and one in ten becomes one in a hundred. A little thicker again, one in a thousand.",
+"t0": 102.302,
+"t1": 114.425
+},
+{
+"i": 14,
+"scene": "ball",
+"text": "For a tennis ball and a brick wall, the odds start with zero point zero, zero, zero, and keep going, with more zeros than there are atoms in your body.",
+"t0": 115.225,
+"t1": 125.216
+},
+{
+"i": 15,
+"scene": "volcano",
+"text": "But protons are tiny, and the hill between them is thin. When two fast ones meet in the Sun, the wave leaks through roughly once in ten thousand tries.",
+"t0": 126.416,
+"t1": 135.837
+},
+{
+"i": 16,
+"scene": "volcano",
+"text": "Even then, they nearly always spring apart. Only very rarely does one proton turn into a neutron, so that the pair can stick. A typical proton in the core waits billions of years.",
+"t0": 136.637,
+"t1": 148.66
+},
+{
+"i": 17,
+"scene": "sun2",
+"text": "That's why the Sun burns slowly, instead of all at once. But it has so many protons that this still happens more than a hundred trillion trillion trillion times, every second.",
+"t0": 149.46,
+"t1": 160.351
+},
+{
+"i": 18,
+"scene": "alpha",
+"text": "Tunnelling also works from the inside out. In a uranium nucleus, a small clump of protons and neutrons is trapped behind the same kind of hill.",
+"t0": 161.651,
+"t1": 171.172
+},
+{
+"i": 19,
+"scene": "alpha",
+"text": "It hits the wall about a billion trillion times a second. And then, after billions of years, one day, it's simply outside. That's one kind of radioactivity.",
+"t0": 171.772,
+"t1": 182.224
+},
+{
+"i": 20,
+"scene": "flash",
+"text": "And there's tunnelling in your pocket. Your phone stores photos by trapping electrons behind a wall of glass, only a few dozen atoms thick.",
+"t0": 183.424,
+"t1": 191.69
+},
+{
+"i": 21,
+"scene": "flash",
+"text": "To save a picture, the chip applies a voltage. That thins the wall, and electrons tunnel through. Switch it off, the wall is thick again, and they stay there for years.",
+"t0": 192.29,
+"t1": 202.421
+},
+{
+"i": 22,
+"scene": "recap",
+"text": "So here's the whole idea. Tiny things move as waves. A wave doesn't stop dead at a wall. It fades inside. And if the wall is thin enough, sometimes the particle turns up on the other side.",
+"t0": 203.721,
+"t1": 216.236
+},
+{
+"i": 23,
+"scene": "end",
+"text": "So the next time you feel the Sun on your face, remember: that warmth began with two particles getting through a wall they could never climb.",
+"t0": 217.436,
+"t1": 225.294
+}
+]
+}

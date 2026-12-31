@@ -1,0 +1,1 @@
+cd ~/film/web; for k in 0 1 2 3; do (for r in 9.3:18.65 25.35:48.95 79.3:101.95 161.2:171.5; do node render.mjs out=../f w=1920 fps=30 start=${r%:*} end=${r#*:} n=4 k=$k force=1; done > ../q$k.log 2>&1) & done; wait; touch ../redo.done

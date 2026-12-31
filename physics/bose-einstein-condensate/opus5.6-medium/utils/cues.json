@@ -1,0 +1,717 @@
+{
+"dur": 288.90045833333335,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 1.6,
+"t1": 4.655,
+"text": "Inside this glass box is a small cloud of atoms.",
+"ph": "\u026ans\u02c8a\u026ad \u00f0\u026as \u0261l\u02c8\u00e6s b\u02c8\u0251\u02d0ks \u026az \u0250 sm\u02c8\u0254\u02d0l kl\u02c8a\u028ad \u028cv \u02c8\u00e6\u027e\u0259mz."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 4.955,
+"t1": 8.79,
+"text": "In about a minute, it will be colder than any place we know of in nature.",
+"ph": "\u026an \u0250b\u02cca\u028at \u0250 m\u02c8\u026an\u026at, \u026at w\u026al bi\u02d0 k\u02c8o\u028ald\u025a \u00f0\u0250n \u02cc\u025bni pl\u02c8e\u026as wi\u02d0 n\u02c8o\u028a \u028cv \u026an n\u02c8e\u026at\u0283\u025a."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 9.59,
+"t1": 11.44,
+"text": "And then something strange will happen.",
+"ph": "\u00e6nd \u00f0\u02c8\u025bn s\u02c8\u028cm\u03b8\u026a\u014b st\u0279\u02c8e\u026and\u0292 w\u026al h\u02c8\u00e6p\u0259n."
+},
+{
+"id": "a2",
+"i": 1,
+"t0": 11.74,
+"t1": 15.388,
+"text": "Thousands of atoms will stop behaving like thousands of things.",
+"ph": "\u03b8\u02c8a\u028az\u0259ndz \u028cv \u02c8\u00e6\u027e\u0259mz w\u026al st\u02c8\u0251\u02d0p b\u1d7bh\u02c8e\u026av\u026a\u014b l\u02c8a\u026ak \u03b8\u02c8a\u028az\u0259ndz \u028cv \u03b8\u02c8\u026a\u014bz."
+},
+{
+"id": "a2",
+"i": 2,
+"t0": 15.688,
+"t1": 17.006,
+"text": "They will behave like one.",
+"ph": "\u00f0e\u026a w\u026al b\u1d7bh\u02c8e\u026av l\u02c8a\u026ak w\u02cc\u028cn."
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 22.406,
+"t1": 25.957,
+"text": "To see how, start with a fact that sounds made up, but isn't.",
+"ph": "t\u0259 s\u02c8i\u02d0 h\u02c8a\u028a, st\u02c8\u0251\u02d0\u0279t w\u026a\u00f0 \u0250 f\u02c8\u00e6kt \u00f0\u00e6t s\u02c8a\u028andz m\u02cce\u026ad \u02c8\u028cp, b\u02cc\u028ct \u02c8\u026az\u0259nt."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 26.256,
+"t1": 27.969,
+"text": "Every atom is also a wave.",
+"ph": "\u02c8\u025bv\u0279i \u02c8\u00e6\u027e\u0259m \u026az \u02c8\u0254\u02d0lso\u028a \u0250 w\u02c8e\u026av."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 28.769,
+"t1": 32.604,
+"text": "At room temperature, atoms fly around as fast as a jet plane.",
+"ph": "\u00e6t \u0279\u02c8u\u02d0m t\u02c8\u025bmp\u0279\u026at\u0283\u025a, \u02c8\u00e6\u027e\u0259mz fl\u02c8a\u026a \u025a\u0279\u02c8a\u028and \u00e6z f\u02c8\u00e6st \u00e6z \u0250 d\u0292\u02c8\u025bt pl\u02c8e\u026an."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 32.904,
+"t1": 35.726,
+"text": "And the faster an atom moves, the shorter its wave.",
+"ph": "\u00e6nd \u00f0\u0259 f\u02c8\u00e6st\u025a\u0279 \u0250n \u02c8\u00e6\u027e\u0259m m\u02c8u\u02d0vz, \u00f0\u0259 \u0283\u02c8\u0254\u02d0\u0279\u027e\u025a\u0279 \u026ats w\u02c8e\u026av."
+},
+{
+"id": "b2",
+"i": 2,
+"t0": 36.026,
+"t1": 38.964,
+"text": "Here, the wave is far smaller than the atom itself.",
+"ph": "h\u02c8\u026a\u0279, \u00f0\u0259 w\u02c8e\u026av \u026az f\u02c8\u0251\u02d0\u0279 sm\u02c8\u0254\u02d0l\u025a \u00f0\u0250n \u00f0\u026a \u02c8\u00e6\u027e\u0259m \u026ats\u02c8\u025blf."
+},
+{
+"id": "b2",
+"i": 3,
+"t0": 39.264,
+"t1": 40.561,
+"text": "So you never notice it.",
+"ph": "s\u02cco\u028a ju\u02d0 n\u02c8\u025bv\u025a n\u02c8o\u028a\u027e\u026as \u026at."
+},
+{
+"id": "b3",
+"i": 0,
+"t0": 41.361,
+"t1": 44.307,
+"text": "But slow the atom down, and its wave stretches out.",
+"ph": "b\u02cc\u028ct sl\u02c8o\u028a \u00f0\u026a \u02c8\u00e6\u027e\u0259m d\u02c8a\u028an, \u00e6nd \u026ats w\u02c8e\u026av st\u0279\u02c8\u025bt\u0283\u1d7bz \u02c8a\u028at."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 47.507,
+"t1": 49.288,
+"text": "So, let's make our atoms slow.",
+"ph": "s\u02c8o\u028a, l\u02c8\u025bts m\u02cce\u026ak \u02cca\u028a\u025a\u0279 \u02c8\u00e6\u027e\u0259mz sl\u02c8o\u028a."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 49.588,
+"t1": 54.047,
+"text": "First, laser light pushes against them, and takes away most of their speed.",
+"ph": "f\u02c8\u025c\u02d0st, l\u02c8e\u026az\u025a l\u02c8a\u026at p\u02c8\u028a\u0283\u1d7bz \u0250\u0261\u02c8\u025bnst \u00f0\u02cc\u025bm, \u00e6nd t\u02c8e\u026aks \u0250w\u02c8e\u026a m\u02c8o\u028ast \u0259v \u00f0\u025b\u0279 sp\u02c8i\u02d0d."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 54.747,
+"t1": 57.314,
+"text": "Then a magnetic field holds them, like a bowl.",
+"ph": "\u00f0\u02c8\u025bn \u0250 m\u00e6\u0261n\u02c8\u025b\u027e\u026ak f\u02c8i\u02d0ld h\u02c8o\u028aldz \u00f0\u02cc\u025bm, l\u02c8a\u026ak \u0250 b\u02c8o\u028al."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 57.614,
+"t1": 59.631,
+"text": "And they cool the way hot coffee does.",
+"ph": "\u00e6nd \u00f0e\u026a k\u02c8u\u02d0l \u00f0\u0259 w\u02c8e\u026a h\u02c8\u0251\u02d0t k\u02c8\u0254fi d\u02c8\u028cz."
+},
+{
+"id": "c2",
+"i": 2,
+"t0": 59.931,
+"t1": 61.264,
+"text": "The hottest ones escape.",
+"ph": "\u00f0\u0259 h\u02c8\u0251\u02d0\u027e\u026ast w\u02c8\u028cnz \u025bsk\u02c8e\u026ap."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 62.164,
+"t1": 64.905,
+"text": "Lower the rim, and the fastest atoms jump out.",
+"ph": "l\u02c8o\u028a\u025a \u00f0\u0259 \u0279\u02c8\u026am, \u00e6nd \u00f0\u0259 f\u02c8\u00e6st\u026ast \u02c8\u00e6\u027e\u0259mz d\u0292\u02c8\u028cmp \u02c8a\u028at."
+},
+{
+"id": "c3",
+"i": 1,
+"t0": 65.205,
+"t1": 67.341,
+"text": "The rest settle down, a little colder.",
+"ph": "\u00f0\u0259 \u0279\u02c8\u025bst s\u02c8\u025b\u027e\u0259l d\u02c8a\u028an, \u0250 l\u02c8\u026a\u027e\u0259l k\u02c8o\u028ald\u025a."
+},
+{
+"id": "c3",
+"i": 2,
+"t0": 67.641,
+"t1": 68.57,
+"text": "Lower it again.",
+"ph": "l\u02c8o\u028a\u025a\u0279 \u026a\u027e \u0250\u0261\u02c8\u025bn."
+},
+{
+"id": "c3",
+"i": 3,
+"t0": 68.87,
+"t1": 69.575,
+"text": "And again.",
+"ph": "\u00e6nd \u0250\u0261\u02c8\u025bn."
+},
+{
+"id": "c4",
+"i": 0,
+"t0": 71.175,
+"t1": 75.554,
+"text": "Until the atoms are less than a millionth of a degree above absolute zero.",
+"ph": "\u028cnt\u02c8\u026al \u00f0\u026a \u02c8\u00e6\u027e\u0259mz \u0251\u02d0\u0279 l\u02c8\u025bs \u00f0\u02cc\u00e6n\u0259 m\u02c8\u026ali\u0259n\u03b8 \u0259v\u0259 d\u1d7b\u0261\u0279\u02c8i\u02d0 \u0259b\u02cc\u028cv \u02c8\u00e6bs\u0259l\u02ccu\u02d0t z\u02c8i\u0259\u0279o\u028a."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 76.554,
+"t1": 80.222,
+"text": "Now each wave is about a thousand times wider than its atom.",
+"ph": "n\u02c8a\u028a \u02c8i\u02d0t\u0283 w\u02c8e\u026av \u026az \u0250b\u02cca\u028at \u0250 \u03b8\u02c8a\u028az\u0259nd t\u02c8a\u026amz w\u02c8a\u026ad\u025a \u00f0\u0250n \u026ats \u02c8\u00e6\u027e\u0259m."
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 80.522,
+"t1": 82.404,
+"text": "Wider than the gap to the next atom.",
+"ph": "w\u02c8a\u026ad\u025a \u00f0\u0250n \u00f0\u0259 \u0261\u02c8\u00e6p t\u0259 \u00f0\u0259 n\u02c8\u025bkst \u02c8\u00e6\u027e\u0259m."
+},
+{
+"id": "d1",
+"i": 2,
+"t0": 82.704,
+"t1": 83.899,
+"text": "The waves overlap.",
+"ph": "\u00f0\u0259 w\u02c8e\u026avz \u02cco\u028av\u025al\u02c8\u00e6p."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 84.799,
+"t1": 87.388,
+"text": "And one simple question stops making sense.",
+"ph": "\u00e6nd w\u02c8\u028cn s\u02c8\u026amp\u0259l kw\u02c8\u025bst\u0283\u0259n st\u02c8\u0251\u02d0ps m\u02cce\u026ak\u026a\u014b s\u02c8\u025bns."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 87.688,
+"t1": 88.917,
+"text": "Which atom is which?",
+"ph": "w\u02cc\u026at\u0283 \u02c8\u00e6\u027e\u0259m \u026az w\u02c8\u026at\u0283?"
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 90.417,
+"t1": 92.161,
+"text": "That sounds like a technicality.",
+"ph": "\u00f0\u00e6t s\u02c8a\u028andz l\u02c8a\u026ak \u0250 t\u02c8\u025bkn\u026ak\u02c8\u00e6l\u1d7b\u027ei."
+},
+{
+"id": "d3",
+"i": 1,
+"t0": 92.461,
+"t1": 93.799,
+"text": "It changes everything.",
+"ph": "\u026at t\u0283\u02c8e\u026and\u0292\u1d7bz \u02c8\u025bv\u0279\u026a\u03b8\u02cc\u026a\u014b."
+},
+{
+"id": "d3",
+"i": 2,
+"t0": 94.099,
+"t1": 95.833,
+"text": "And you can see why with two coins.",
+"ph": "\u00e6nd ju\u02d0 k\u00e6n s\u02c8i\u02d0 w\u02cca\u026a w\u026a\u00f0 t\u02c8u\u02d0 k\u02c8\u0254\u026anz."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 96.833,
+"t1": 98.431,
+"text": "Toss two ordinary coins.",
+"ph": "t\u02c8\u0254s t\u02c8u\u02d0 \u02c8\u0254\u02d0\u0279d\u026an\u02cc\u025b\u0279i k\u02c8\u0254\u026anz."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 98.731,
+"t1": 99.466,
+"text": "Two heads.",
+"ph": "t\u02c8u\u02d0 h\u02c8\u025bdz."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 99.766,
+"t1": 100.572,
+"text": "Two tails.",
+"ph": "t\u02c8u\u02d0 t\u02c8e\u026alz."
+},
+{
+"id": "e1",
+"i": 3,
+"t0": 100.872,
+"t1": 101.794,
+"text": "Heads, tails.",
+"ph": "h\u02c8\u025bdz, t\u02c8e\u026alz."
+},
+{
+"id": "e1",
+"i": 4,
+"t0": 102.094,
+"t1": 103.149,
+"text": "Or tails, heads.",
+"ph": "\u0254\u02d0\u0279 t\u02c8e\u026alz, h\u02c8\u025bdz."
+},
+{
+"id": "e1",
+"i": 5,
+"t0": 103.449,
+"t1": 105.502,
+"text": "Four results, all equally likely.",
+"ph": "f\u02c8\u0254\u02d0\u0279 \u0279\u026az\u02c8\u028clts, \u02c8\u0254\u02d0l \u02c8i\u02d0kw\u0259li l\u02c8a\u026akli."
+},
+{
+"id": "e1",
+"i": 6,
+"t0": 105.802,
+"t1": 107.565,
+"text": "So the coins match half the time.",
+"ph": "s\u02cco\u028a \u00f0\u0259 k\u02c8\u0254\u026anz m\u02c8\u00e6t\u0283 h\u02c8\u00e6f \u00f0\u0259 t\u02c8a\u026am."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 108.465,
+"t1": 110.2,
+"text": "Now make the coins identical.",
+"ph": "n\u02c8a\u028a m\u02cce\u026ak \u00f0\u0259 k\u02c8\u0254\u026anz a\u026ad\u02c8\u025bnt\u026ak\u0259l."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 110.5,
+"t1": 111.793,
+"text": "Not just very similar.",
+"ph": "n\u02cc\u0251\u02d0t d\u0292\u02c8\u028cst v\u02c8\u025b\u0279i s\u02c8\u026am\u026al\u025a."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 112.093,
+"t1": 115.911,
+"text": "So identical that nothing in the universe can tell which is which.",
+"ph": "s\u02cco\u028a a\u026ad\u02c8\u025bnt\u026ak\u0259l \u00f0\u00e6t n\u02c8\u028c\u03b8\u026a\u014b \u026an\u00f0\u0259 j\u02c8u\u02d0n\u026av\u02cc\u025c\u02d0s k\u00e6n t\u02c8\u025bl w\u02cc\u026at\u0283 \u026az w\u02c8\u026at\u0283."
+},
+{
+"id": "e3",
+"i": 0,
+"t0": 116.511,
+"t1": 118.796,
+"text": "Then these two results are not two results.",
+"ph": "\u00f0\u02c8\u025bn \u00f0i\u02d0z t\u02c8u\u02d0 \u0279\u026az\u02c8\u028clts \u0251\u02d0\u0279 n\u02cc\u0251\u02d0t t\u02c8u\u02d0 \u0279\u026az\u02c8\u028clts."
+},
+{
+"id": "e3",
+"i": 1,
+"t0": 119.096,
+"t1": 120.189,
+"text": "They are the same one.",
+"ph": "\u00f0e\u026a \u0251\u02d0\u0279 \u00f0\u0259 s\u02c8e\u026am w\u02cc\u028cn."
+},
+{
+"id": "e4",
+"i": 0,
+"t0": 121.689,
+"t1": 122.681,
+"text": "That leaves three.",
+"ph": "\u00f0\u00e6t l\u02c8i\u02d0vz \u03b8\u0279\u02c8i\u02d0."
+},
+{
+"id": "e4",
+"i": 1,
+"t0": 122.981,
+"t1": 125.254,
+"text": "And in two of the three, the coins match.",
+"ph": "\u00e6nd \u026an t\u02c8u\u02d0 \u028cv\u00f0\u0259 \u03b8\u0279\u02c8i\u02d0, \u00f0\u0259 k\u02c8\u0254\u026anz m\u02c8\u00e6t\u0283."
+},
+{
+"id": "e4",
+"i": 2,
+"t0": 125.554,
+"t1": 126.981,
+"text": "Nothing pushed them together.",
+"ph": "n\u02c8\u028c\u03b8\u026a\u014b p\u02c8\u028a\u0283t \u00f0\u02cc\u025bm t\u0259\u0261\u02c8\u025b\u00f0\u025a."
+},
+{
+"id": "e4",
+"i": 3,
+"t0": 127.281,
+"t1": 129.869,
+"text": "Being identical is enough to tip the odds.",
+"ph": "b\u02cci\u02d0\u026a\u014b a\u026ad\u02c8\u025bnt\u026ak\u0259l \u026az \u026an\u02c8\u028cf t\u0259 t\u02c8\u026ap \u00f0\u026a \u02c8\u0251\u02d0dz."
+},
+{
+"id": "e5",
+"i": 0,
+"t0": 130.869,
+"t1": 132.532,
+"text": "With two coins, it's a nudge.",
+"ph": "w\u026a\u00f0 t\u02c8u\u02d0 k\u02c8\u0254\u026anz, \u026ats \u0250 n\u02c8\u028cd\u0292."
+},
+{
+"id": "e5",
+"i": 1,
+"t0": 132.832,
+"t1": 134.652,
+"text": "With a hundred, it's an avalanche.",
+"ph": "w\u026a\u00f0 \u0250 h\u02c8\u028cnd\u0279\u026ad, \u026ats \u0250n \u02c8\u00e6v\u0259l\u02cc\u00e6n\u0283."
+},
+{
+"id": "e6",
+"i": 0,
+"t0": 135.352,
+"t1": 141.226,
+"text": "A hundred ordinary coins will all land heads about once in a million trillion trillion tosses.",
+"ph": "\u0250 h\u02c8\u028cnd\u0279\u026ad \u02c8\u0254\u02d0\u0279d\u026an\u02cc\u025b\u0279i k\u02c8\u0254\u026anz w\u026al \u02c8\u0254\u02d0l l\u02c8\u00e6nd h\u02c8\u025bdz \u0250b\u02cca\u028at w\u02c8\u028cns \u026an \u0250 m\u02c8\u026ali\u0259n t\u0279\u02c8\u026ali\u0259n t\u0279\u02c8\u026ali\u0259n t\u02c8\u0254s\u1d7bz."
+},
+{
+"id": "e7",
+"i": 0,
+"t0": 142.226,
+"t1": 143.864,
+"text": "A hundred identical ones?",
+"ph": "\u0250 h\u02c8\u028cnd\u0279\u026ad a\u026ad\u02c8\u025bnt\u026ak\u0259l w\u02cc\u028cnz?"
+},
+{
+"id": "e7",
+"i": 1,
+"t0": 144.164,
+"t1": 145.725,
+"text": "Once in a hundred and one.",
+"ph": "w\u02c8\u028cns \u026an \u0250 h\u02c8\u028cnd\u0279\u026ad \u00e6nd w\u02cc\u028cn."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 148.525,
+"t1": 150.863,
+"text": "Not every particle plays by these odds.",
+"ph": "n\u02cc\u0251\u02d0t \u02c8\u025bv\u0279i p\u02c8\u0251\u02d0\u0279\u027e\u026ak\u0259l pl\u02c8e\u026az ba\u026a \u00f0i\u02d0z \u02c8\u0251\u02d0dz."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 151.163,
+"t1": 158.428,
+"text": "The ones that do are called bosons, after Satyendra Nath Bose, who found this way of counting in nineteen twenty-four.",
+"ph": "\u00f0\u0259 w\u02c8\u028cnz \u00f0\u00e6t d\u02c8u\u02d0 \u0251\u02d0\u0279 k\u02c8\u0254\u02d0ld b\u02c8o\u028az\u0251\u02d0nz, \u02c8\u00e6ft\u025a s\u0259tj\u02c8\u025bnd\u0279\u0259 n\u02c8\u0251\u02d0t b\u02c8o\u028as, h\u02ccu\u02d0 f\u02c8a\u028and \u00f0\u026as w\u02c8e\u026a \u028cv k\u02c8a\u028ant\u026a\u014b \u026an n\u02c8a\u026anti\u02d0n tw\u02c8\u025bntif\u02c8\u0254\u02d0\u0279."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 159.128,
+"t1": 162.507,
+"text": "Albert Einstein applied it to atoms, and saw where it led.",
+"ph": "\u02c8\u00e6lb\u025at \u02c8a\u026ansta\u026an \u0250pl\u02c8a\u026ad \u026at t\u028a \u02c8\u00e6\u027e\u0259mz, \u00e6nd s\u02c8\u0254\u02d0 w\u02cc\u025b\u0279 \u026at l\u02c8\u025bd."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 162.807,
+"t1": 168.264,
+"text": "Make them cold enough, and they should pile into one single state, with no force pulling them there.",
+"ph": "m\u02cce\u026ak \u00f0\u02cc\u025bm k\u02c8o\u028ald \u026an\u02c8\u028cf, \u00e6nd \u00f0e\u026a \u0283\u02cc\u028ad p\u02c8a\u026al \u02cc\u026ant\u028a w\u02c8\u028cn s\u02c8\u026a\u014b\u0261\u0259l st\u02c8e\u026at, w\u026a\u00f0 n\u02c8o\u028a f\u02c8\u0254\u02d0\u0279s p\u02c8\u028al\u026a\u014b \u00f0\u02cc\u025bm \u00f0\u02c8\u025b\u0279."
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 168.564,
+"t1": 169.762,
+"text": "He wrote to a friend:",
+"ph": "hi\u02d0 \u0279\u02c8o\u028at t\u028a \u0250 f\u0279\u02c8\u025bnd:"
+},
+{
+"id": "f2",
+"i": 3,
+"t0": 170.062,
+"t1": 173.407,
+"text": "the theory is beautiful, but does it also have some truth?",
+"ph": "\u00f0\u0259 \u03b8\u02c8i\u0259\u0279i \u026az bj\u02c8u\u02d0\u027eif\u0259l, b\u02cc\u028ct d\u02c8\u028cz \u026a\u027e \u02c8\u0254\u02d0lso\u028a h\u00e6v s\u02cc\u028cm t\u0279\u02c8u\u02d0\u03b8?"
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 174.707,
+"t1": 179.079,
+"text": "Here is what the theory says, calculated for two hundred thousand atoms.",
+"ph": "h\u02c8\u026a\u0279 \u026az w\u028ct \u00f0\u0259 \u03b8\u02c8i\u0259\u0279i s\u02c8\u025bz, k\u02c8\u00e6lkj\u028al\u02cce\u026a\u027e\u1d7bd f\u0254\u02d0\u0279 t\u02c8u\u02d0 h\u02c8\u028cnd\u0279\u026ad \u03b8\u02c8a\u028az\u0259nd \u02c8\u00e6\u027e\u0259mz."
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 179.379,
+"t1": 181.693,
+"text": "At first, their waves make a choppy sea.",
+"ph": "\u00e6t f\u02c8\u025c\u02d0st, \u00f0\u025b\u0279 w\u02c8e\u026avz m\u02cce\u026ak \u0250 t\u0283\u02c8\u0251\u02d0pi s\u02c8i\u02d0."
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 182.893,
+"t1": 183.75,
+"text": "Keep cooling.",
+"ph": "k\u02c8i\u02d0p k\u02c8u\u02d0l\u026a\u014b."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 184.05,
+"t1": 186.319,
+"text": "And out of the noise, one wave rises.",
+"ph": "\u00e6nd \u02cca\u028a\u027e\u0259v \u00f0\u0259 n\u02c8\u0254\u026az, w\u02c8\u028cn w\u02c8e\u026av \u0279\u02c8a\u026az\u1d7bz."
+},
+{
+"id": "g3",
+"i": 0,
+"t0": 189.719,
+"t1": 191.051,
+"text": "It isn't just the cold.",
+"ph": "\u026a\u027e \u02cc\u026az\u0259nt d\u0292\u02c8\u028cst \u00f0\u0259 k\u02c8o\u028ald."
+},
+{
+"id": "g3",
+"i": 1,
+"t0": 191.351,
+"t1": 197.242,
+"text": "Ordinary atoms at this temperature would still be scattered over more than a hundred thousand different states.",
+"ph": "\u02c8\u0254\u02d0\u0279d\u026an\u02cc\u025b\u0279i \u02c8\u00e6\u027e\u0259mz \u00e6t \u00f0\u026as t\u02c8\u025bmp\u0279\u026at\u0283\u025a w\u028ad st\u02c8\u026al bi\u02d0 sk\u02c8\u00e6\u027e\u025ad \u02cco\u028av\u025a m\u02c8\u0254\u02d0\u0279 \u00f0\u02cc\u00e6n\u0259 h\u02c8\u028cnd\u0279\u026ad \u03b8\u02c8a\u028az\u0259nd d\u02c8\u026af\u0279\u0259nt st\u02c8e\u026ats."
+},
+{
+"id": "g3",
+"i": 2,
+"t0": 197.542,
+"t1": 199.586,
+"text": "It's the counting that brings them together.",
+"ph": "\u026ats \u00f0\u0259 k\u02c8a\u028ant\u026a\u014b \u00f0\u00e6t b\u0279\u02c8\u026a\u014bz \u00f0\u02cc\u025bm t\u0259\u0261\u02c8\u025b\u00f0\u025a."
+},
+{
+"id": "g4",
+"i": 0,
+"t0": 200.386,
+"t1": 202.211,
+"text": "And they are not squeezed into a dot.",
+"ph": "\u00e6nd \u00f0e\u026a \u0251\u02d0\u0279 n\u02cc\u0251\u02d0t skw\u02c8i\u02d0zd \u02cc\u026ant\u028a \u0250 d\u02c8\u0251\u02d0t."
+},
+{
+"id": "g4",
+"i": 1,
+"t0": 202.511,
+"t1": 204.734,
+"text": "Every atom is spread across the whole wave.",
+"ph": "\u02c8\u025bv\u0279i \u02c8\u00e6\u027e\u0259m \u026az sp\u0279\u02c8\u025bd \u0259k\u0279\u02cc\u0251\u02d0s \u00f0\u0259 h\u02c8o\u028al w\u02c8e\u026av."
+},
+{
+"id": "g4",
+"i": 2,
+"t0": 205.034,
+"t1": 206.186,
+"text": "All of them, in step.",
+"ph": "\u02c8\u0254\u02d0l \u028cv \u00f0\u02cc\u025bm, \u026an st\u02c8\u025bp."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 207.986,
+"t1": 209.717,
+"text": "It took seventy years to make one.",
+"ph": "\u026at t\u02c8\u028ak s\u02c8\u025bv\u0259nti j\u02c8\u026a\u0279z t\u0259 m\u02c8e\u026ak w\u02cc\u028cn."
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 210.017,
+"t1": 220.879,
+"text": "In June of nineteen ninety-five, in Boulder, Colorado, Eric Cornell, Carl Wieman and their team cooled a cloud of rubidium, let it fly apart, and photographed its shadow.",
+"ph": "\u026an d\u0292\u02c8u\u02d0n \u028cv n\u02c8a\u026anti\u02d0n n\u02c8a\u026antif\u02c8a\u026av, \u026an b\u02c8o\u028ald\u025a, k\u02cc\u0251\u02d0l\u025a\u0279\u02c8\u00e6do\u028a, \u02c8\u025b\u0279\u026ak k\u0254\u02d0\u0279n\u02c8\u025bl, k\u02c8\u0251\u02d0\u0279l w\u02c8i\u02d0m\u0259n \u00e6nd \u00f0\u025b\u0279 t\u02c8i\u02d0m k\u02c8u\u02d0ld \u0250 kl\u02c8a\u028ad \u028cv \u0279u\u02d0b\u02c8\u026adi\u0259m, l\u02c8\u025bt \u026at fl\u02c8a\u026a \u0250p\u02c8\u0251\u02d0\u0279t, \u00e6nd f\u02c8o\u028a\u027e\u0259\u0261\u0279\u02cc\u00e6ft \u026ats \u0283\u02c8\u00e6do\u028a."
+},
+{
+"id": "h2",
+"i": 0,
+"t0": 221.679,
+"t1": 226.491,
+"text": "Just too warm, the atoms fly off every which way, and make a wide, round hill.",
+"ph": "d\u0292\u02c8\u028cst t\u02c8u\u02d0 w\u02c8\u0254\u02d0\u0279m, \u00f0\u026a \u02c8\u00e6\u027e\u0259mz fl\u02c8a\u026a \u02c8\u0254f \u02c8\u025bv\u0279i w\u02cc\u026at\u0283 w\u02c8e\u026a, \u00e6nd m\u02cce\u026ak \u0250 w\u02c8a\u026ad, \u0279\u02c8a\u028and h\u02c8\u026al."
+},
+{
+"id": "h2",
+"i": 1,
+"t0": 226.791,
+"t1": 228.978,
+"text": "A little colder, and a spike appears.",
+"ph": "\u0250 l\u02c8\u026a\u027e\u0259l k\u02c8o\u028ald\u025a, \u00e6nd \u0250 sp\u02c8a\u026ak \u0250p\u02c8\u026a\u0279z."
+},
+{
+"id": "h2",
+"i": 2,
+"t0": 229.278,
+"t1": 231.057,
+"text": "Those atoms are hardly moving.",
+"ph": "\u00f0o\u028az \u02c8\u00e6\u027e\u0259mz \u0251\u02d0\u0279 h\u02c8\u0251\u02d0\u0279dli m\u02c8u\u02d0v\u026a\u014b."
+},
+{
+"id": "h2",
+"i": 3,
+"t0": 231.357,
+"t1": 234.293,
+"text": "Colder still, and the spike is nearly all there is.",
+"ph": "k\u02c8o\u028ald\u025a st\u02c8\u026al, \u00e6nd \u00f0\u0259 sp\u02c8a\u026ak \u026az n\u02cc\u026a\u0279li \u02c8\u0254\u02d0l \u00f0\u025b\u0279\u02c8\u026az."
+},
+{
+"id": "h2",
+"i": 4,
+"t0": 234.593,
+"t1": 237.238,
+"text": "About two thousand atoms, sharing one wave.",
+"ph": "\u0250b\u02cca\u028at t\u02c8u\u02d0 \u03b8\u02c8a\u028az\u0259nd \u02c8\u00e6\u027e\u0259mz, \u0283\u02c8\u025b\u0279\u026a\u014b w\u02c8\u028cn w\u02c8e\u026av."
+},
+{
+"id": "i1",
+"i": 0,
+"t0": 238.438,
+"t1": 239.809,
+"text": "But is it really a wave?",
+"ph": "b\u02cc\u028ct \u026az \u026at \u0279\u02c8i\u0259li \u0250 w\u02c8e\u026av?"
+},
+{
+"id": "i1",
+"i": 1,
+"t0": 240.109,
+"t1": 241.503,
+"text": "There is a beautiful test.",
+"ph": "\u00f0\u025b\u0279 \u026az \u0250 bj\u02c8u\u02d0\u027eif\u0259l t\u02c8\u025bst."
+},
+{
+"id": "i1",
+"i": 2,
+"t0": 241.803,
+"t1": 244.387,
+"text": "Make two of them, and let them run into each other.",
+"ph": "m\u02cce\u026ak t\u02c8u\u02d0 \u028cv \u00f0\u02cc\u025bm, \u00e6nd l\u02c8\u025bt \u00f0\u02cc\u025bm \u0279\u02c8\u028cn \u02cc\u026ant\u028a \u02c8i\u02d0t\u0283 \u02c8\u028c\u00f0\u025a."
+},
+{
+"id": "i2",
+"i": 0,
+"t0": 245.187,
+"t1": 247.16,
+"text": "Ordinary atoms would just pile up.",
+"ph": "\u02c8\u0254\u02d0\u0279d\u026an\u02cc\u025b\u0279i \u02c8\u00e6\u027e\u0259mz w\u028ad d\u0292\u02c8\u028cst p\u02c8a\u026al \u02c8\u028cp."
+},
+{
+"id": "i2",
+"i": 1,
+"t0": 247.46,
+"t1": 251.899,
+"text": "But in nineteen ninety-seven, Wolfgang Ketterle's team at MIT saw this.",
+"ph": "b\u02cc\u028ct \u026an n\u02c8a\u026anti\u02d0n n\u02c8a\u026antis\u02c8\u025bv\u0259n, w\u02c8\u028alf\u0261\u00e6\u014b k\u02c8\u025bt\u025al\u0259z t\u02c8i\u02d0m \u00e6\u027e \u02cc\u025bm\u02cca\u026at\u02c8i\u02d0 s\u02c8\u0254\u02d0 \u00f0\u02c8\u026as."
+},
+{
+"id": "i3",
+"i": 0,
+"t0": 254.899,
+"t1": 255.644,
+"text": "Stripes.",
+"ph": "st\u0279\u02c8a\u026aps."
+},
+{
+"id": "i3",
+"i": 1,
+"t0": 255.944,
+"t1": 259.216,
+"text": "Bands full of atoms, and between them, bands with almost none.",
+"ph": "b\u02c8\u00e6ndz f\u02c8\u028al \u028cv \u02c8\u00e6\u027e\u0259mz, \u00e6nd b\u1d7btw\u02c8i\u02d0n \u00f0\u02cc\u025bm, b\u02c8\u00e6ndz w\u026a\u00f0 \u02c8\u0254\u02d0lmo\u028ast n\u02c8\u028cn."
+},
+{
+"id": "i3",
+"i": 2,
+"t0": 259.516,
+"t1": 261.523,
+"text": "Atoms plus atoms, making gaps.",
+"ph": "\u02c8\u00e6\u027e\u0259mz pl\u02c8\u028cs \u02c8\u00e6\u027e\u0259mz, m\u02cce\u026ak\u026a\u014b \u0261\u02c8\u00e6ps."
+},
+{
+"id": "i3",
+"i": 3,
+"t0": 261.823,
+"t1": 263.222,
+"text": "Only waves can do that.",
+"ph": "\u02c8o\u028anli w\u02c8e\u026avz k\u00e6n d\u02c8u\u02d0 \u00f0\u02c8\u00e6t."
+},
+{
+"id": "j1",
+"i": 0,
+"t0": 264.622,
+"t1": 266.938,
+"text": "So, that is a Bose Einstein condensate.",
+"ph": "s\u02c8o\u028a, \u00f0\u00e6t \u026az \u0250 b\u02c8o\u028as \u02c8a\u026ansta\u026an k\u0259nd\u02c8\u025bnse\u026at."
+},
+{
+"id": "j1",
+"i": 1,
+"t0": 267.238,
+"t1": 270.062,
+"text": "Cool a gas until the waves of its atoms overlap.",
+"ph": "k\u02c8u\u02d0l \u0250 \u0261\u02c8\u00e6s \u028cnt\u02c8\u026al \u00f0\u0259 w\u02c8e\u026avz \u028cv \u026ats \u02c8\u00e6\u027e\u0259mz \u02cco\u028av\u025al\u02c8\u00e6p."
+},
+{
+"id": "j1",
+"i": 2,
+"t0": 270.362,
+"t1": 272.179,
+"text": "Being identical tips the odds.",
+"ph": "b\u02cci\u02d0\u026a\u014b a\u026ad\u02c8\u025bnt\u026ak\u0259l t\u02c8\u026aps \u00f0\u026a \u02c8\u0251\u02d0dz."
+},
+{
+"id": "j1",
+"i": 3,
+"t0": 272.479,
+"t1": 275.538,
+"text": "And thousands of atoms fall into one single wave.",
+"ph": "\u00e6nd \u03b8\u02c8a\u028az\u0259ndz \u028cv \u02c8\u00e6\u027e\u0259mz f\u02c8\u0254\u02d0l \u02cc\u026ant\u028a w\u02c8\u028cn s\u02c8\u026a\u014b\u0261\u0259l w\u02c8e\u026av."
+},
+{
+"id": "j2",
+"i": 0,
+"t0": 276.338,
+"t1": 280.014,
+"text": "Quantum physics usually hides in things far too small to see.",
+"ph": "kw\u02c8\u0254nt\u0259m f\u02c8\u026az\u026aks j\u02c8u\u02d0\u0292u\u02d0\u0259li h\u02c8a\u026adz \u026an \u03b8\u02c8\u026a\u014bz f\u02c8\u0251\u02d0\u0279 t\u02c8u\u02d0 sm\u02c8\u0254\u02d0l t\u0259 s\u02c8i\u02d0."
+},
+{
+"id": "j2",
+"i": 1,
+"t0": 280.314,
+"t1": 282.9,
+"text": "This is a piece of it, big enough to photograph.",
+"ph": "\u00f0\u026as \u026az \u0250 p\u02c8i\u02d0s \u028cv \u026at, b\u02c8\u026a\u0261 \u026an\u02c8\u028cf t\u0259 f\u02c8o\u028a\u027e\u0259\u0261\u0279\u02cc\u00e6f."
+}
+]
+}

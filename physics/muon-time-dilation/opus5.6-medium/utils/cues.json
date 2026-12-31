@@ -1,0 +1,453 @@
+{
+"dur": 237.02,
+"cues": [
+{
+"id": "h1",
+"i": 0,
+"t0": 4.6,
+"t1": 5.725,
+"text": "Hold out your hand."
+},
+{
+"id": "h2",
+"i": 0,
+"t0": 6.225,
+"t1": 11.505,
+"text": "About once every second, a tiny particle, born high in the sky, falls straight through it."
+},
+{
+"id": "h2",
+"i": 1,
+"t0": 11.845,
+"t1": 13.068,
+"text": "You never feel a thing."
+},
+{
+"id": "h3",
+"i": 0,
+"t0": 13.768,
+"t1": 14.867,
+"text": "It's called a muon."
+},
+{
+"id": "h3",
+"i": 1,
+"t0": 15.207,
+"t1": 18.787,
+"text": "And by every ordinary rule, it should have died on the way down."
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 20.387,
+"t1": 21.9,
+"text": "Here is where they come from."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 22.24,
+"t1": 27.121,
+"text": "Fast particles from deep space slam into the air, about fifteen kilometers up."
+},
+{
+"id": "b1",
+"i": 2,
+"t0": 27.461,
+"t1": 30.661,
+"text": "The wreckage rains down on us at almost the speed of light."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 31.461,
+"t1": 32.772,
+"text": "But muons don't last."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 33.112,
+"t1": 36.874,
+"text": "On average, a muon lives for about two millionths of a second."
+},
+{
+"id": "b2",
+"i": 2,
+"t0": 37.214,
+"t1": 38.549,
+"text": "Then it falls apart."
+},
+{
+"id": "b3",
+"i": 0,
+"t0": 39.249,
+"t1": 44.8,
+"text": "Even at the speed of light, that is only enough time to travel about six hundred and sixty meters."
+},
+{
+"id": "b3",
+"i": 1,
+"t0": 45.14,
+"t1": 47.468,
+"text": "The ground is fifteen thousand meters down."
+},
+{
+"id": "b4",
+"i": 0,
+"t0": 48.268,
+"t1": 51.312,
+"text": "At that rate, fewer than one in a billion should ever reach you."
+},
+{
+"id": "b4",
+"i": 1,
+"t0": 51.652,
+"t1": 53.204,
+"text": "So what are they doing in your hand?"
+},
+{
+"id": "m1",
+"i": 0,
+"t0": 54.804,
+"t1": 61.429,
+"text": "In the early nineteen sixties, two physicists, David Frisch and James Smith, turned this puzzle into a race."
+},
+{
+"id": "m1",
+"i": 1,
+"t0": 61.769,
+"t1": 65.606,
+"text": "The starting line was the top of Mount Washington, in New Hampshire."
+},
+{
+"id": "m1",
+"i": 2,
+"t0": 65.946,
+"t1": 69.361,
+"text": "The finish line was sea level, nineteen hundred meters below."
+},
+{
+"id": "m2",
+"i": 0,
+"t0": 70.361,
+"t1": 73.999,
+"text": "When a muon dies is pure luck, so one muon tells you nothing."
+},
+{
+"id": "m2",
+"i": 1,
+"t0": 74.339,
+"t1": 76.027,
+"text": "But a crowd of them is a clock."
+},
+{
+"id": "m2",
+"i": 2,
+"t0": 76.367,
+"t1": 79.923,
+"text": "Every one and a half millionths of a second, half the crowd is gone."
+},
+{
+"id": "m3",
+"i": 0,
+"t0": 80.923,
+"t1": 86.289,
+"text": "On the summit, they counted muons moving at ninety nine point five percent of the speed of light."
+},
+{
+"id": "m3",
+"i": 1,
+"t0": 86.629,
+"t1": 89.808,
+"text": "On average, five hundred and sixty three every hour."
+},
+{
+"id": "m4",
+"i": 0,
+"t0": 90.508,
+"t1": 94.537,
+"text": "From there down to the sea takes a little over six millionths of a second."
+},
+{
+"id": "m4",
+"i": 1,
+"t0": 94.877,
+"t1": 97.983,
+"text": "That's time for the crowd to be cut in half four times."
+},
+{
+"id": "m4",
+"i": 2,
+"t0": 98.323,
+"t1": 100.768,
+"text": "So at the bottom, about thirty should be left."
+},
+{
+"id": "m5",
+"i": 0,
+"t0": 101.668,
+"t1": 105.167,
+"text": "Then they took the detector down to sea level, and counted again."
+},
+{
+"id": "m6",
+"i": 0,
+"t0": 106.667,
+"t1": 108.001,
+"text": "Four hundred and eight."
+},
+{
+"id": "m7",
+"i": 0,
+"t0": 110.001,
+"t1": 113.906,
+"text": "The clocks on the ground said six millionths of a second had gone by."
+},
+{
+"id": "m7",
+"i": 1,
+"t0": 114.246,
+"t1": 116.345,
+"text": "But the crowd had aged by less than one."
+},
+{
+"id": "m7",
+"i": 2,
+"t0": 116.685,
+"t1": 120.75,
+"text": "For the falling muons, time itself had run almost nine times slower."
+},
+{
+"id": "w1",
+"i": 0,
+"t0": 122.35,
+"t1": 124.029,
+"text": "Why would speed slow down time?"
+},
+{
+"id": "w1",
+"i": 1,
+"t0": 124.369,
+"t1": 126.42,
+"text": "Let's build the simplest clock there is."
+},
+{
+"id": "w1",
+"i": 2,
+"t0": 126.76,
+"t1": 129.467,
+"text": "A flash of light, bouncing from side to side."
+},
+{
+"id": "w1",
+"i": 3,
+"t0": 129.807,
+"t1": 132.116,
+"text": "Now let it fall, right beside the muon."
+},
+{
+"id": "w2",
+"i": 0,
+"t0": 132.916,
+"t1": 135.171,
+"text": "Here is the strange rule at the heart of it all."
+},
+{
+"id": "w2",
+"i": 1,
+"t0": 135.511,
+"t1": 139.329,
+"text": "Light always moves at the same speed, no matter who is measuring."
+},
+{
+"id": "w3",
+"i": 0,
+"t0": 139.929,
+"t1": 144.196,
+"text": "So, seen from the ground, this flash has a fixed amount of speed to spend."
+},
+{
+"id": "w3",
+"i": 1,
+"t0": 144.536,
+"t1": 148.599,
+"text": "Just to keep up with the muon, it spends nearly all of it going down."
+},
+{
+"id": "w3",
+"i": 2,
+"t0": 148.939,
+"t1": 151.922,
+"text": "For going across, only a tenth of its speed is left."
+},
+{
+"id": "w4",
+"i": 0,
+"t0": 152.522,
+"t1": 154.764,
+"text": "So every tick takes ten times as long."
+},
+{
+"id": "w5",
+"i": 0,
+"t0": 155.564,
+"t1": 157.078,
+"text": "And it can't be only this clock."
+},
+{
+"id": "w5",
+"i": 1,
+"t0": 157.418,
+"t1": 164.622,
+"text": "If the muon's own clock didn't slow down in step, the two would disagree, and the muon could tell that it was the one moving."
+},
+{
+"id": "w5",
+"i": 2,
+"t0": 164.962,
+"t1": 166.797,
+"text": "Nothing in nature can do that."
+},
+{
+"id": "r1",
+"i": 0,
+"t0": 168.297,
+"t1": 169.097,
+"text": "But wait."
+},
+{
+"id": "r1",
+"i": 1,
+"t0": 169.437,
+"t1": 170.863,
+"text": "Ride along with the muon."
+},
+{
+"id": "r1",
+"i": 2,
+"t0": 171.203,
+"t1": 172.397,
+"text": "It doesn't feel slow."
+},
+{
+"id": "r1",
+"i": 3,
+"t0": 172.737,
+"t1": 178.703,
+"text": "To the muon, its own clock is perfectly normal, and it still has only its two millionths of a second."
+},
+{
+"id": "r1",
+"i": 4,
+"t0": 179.043,
+"t1": 180.469,
+"text": "So how does it make it down?"
+},
+{
+"id": "r2",
+"i": 0,
+"t0": 181.469,
+"t1": 182.524,
+"text": "Look at the mountain."
+},
+{
+"id": "r2",
+"i": 1,
+"t0": 182.864,
+"t1": 189.508,
+"text": "From here, the muon is standing still, and it's the mountain that is racing upward, at almost the speed of light."
+},
+{
+"id": "r2",
+"i": 2,
+"t0": 189.848,
+"t1": 192.946,
+"text": "And things that move are shorter, along the way they move."
+},
+{
+"id": "r3",
+"i": 0,
+"t0": 193.646,
+"t1": 198.115,
+"text": "To the muon, those nineteen hundred meters are only a little over two hundred."
+},
+{
+"id": "r3",
+"i": 1,
+"t0": 198.455,
+"t1": 199.452,
+"text": "An easy trip."
+},
+{
+"id": "r4",
+"i": 0,
+"t0": 200.452,
+"t1": 202.291,
+"text": "We say the muon's time was stretched."
+},
+{
+"id": "r4",
+"i": 1,
+"t0": 202.631,
+"t1": 204.679,
+"text": "The muon says the mountain was squashed."
+},
+{
+"id": "r4",
+"i": 2,
+"t0": 205.019,
+"t1": 207.376,
+"text": "And both agree on who makes it to the bottom."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 208.976,
+"t1": 211.154,
+"text": "So this was never really about muons."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 211.494,
+"t1": 214.258,
+"text": "Any clock that moves past you ticks slower than your own."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 214.598,
+"t1": 216.041,
+"text": "Cars, planes, people."
+},
+{
+"id": "e1",
+"i": 3,
+"t0": 216.381,
+"t1": 220.272,
+"text": "It's just that at our speeds, the difference is far too small to notice."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 221.272,
+"t1": 222.999,
+"text": "So, hold out your hand again."
+},
+{
+"id": "e3",
+"i": 0,
+"t0": 224.699,
+"t1": 227.442,
+"text": "That one should have died, kilometers above your head."
+},
+{
+"id": "e4",
+"i": 0,
+"t0": 228.642,
+"t1": 231.024,
+"text": "It's here, because its time is not your time."
+}
+]
+}

@@ -1,0 +1,30 @@
+import * as T from 'three';import {V,canvasTex,rng,clamp,ss,lerp,tex} from './util.js';import {css} from './phys.js';
+let envs={};
+export function env(R,k=1,cool=false){const id=k+'_'+cool;if(envs[id])return envs[id];const s=new T.Scene();s.background=new T.Color(cool?.012:.016,cool?.016:.014,cool?.028:.013).multiplyScalar(k);
+ const box=(x,y,z,w,h,c,i)=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(c).multiplyScalar(i*k),side:T.DoubleSide}));m.position.set(x,y,z);m.lookAt(0,0,0);s.add(m)};
+ box(0,9,3,9,3,0xcfdcff,3.2);box(-10,3,2,2,7,0xffc890,2.4);box(9,4,-6,3,6,0x9fc0ff,2);box(0,2,11,10,1.2,0xffffff,.7);
+ const p=new T.PMREMGenerator(R);return envs[id]=p.fromScene(s,.02).texture}
+const FR=`varying vec3 n,p;void main(){vec4 q=modelViewMatrix*vec4(position,1.);n=normalize(normalMatrix*normal);p=q.xyz;gl_Position=projectionMatrix*q;}`;
+export function glassMat(c=0xbfd6ff,k=.5,pw=2.6){return new T.ShaderMaterial({uniforms:{c:{value:new T.Color(c)},k:{value:k},pw:{value:pw},tint:{value:new T.Color(0)}},transparent:true,depthWrite:false,side:T.DoubleSide,blending:T.AdditiveBlending,vertexShader:FR,
+ fragmentShader:`varying vec3 n,p;uniform vec3 c,tint;uniform float k,pw;void main(){vec3 N=normalize(n),v=normalize(-p);if(dot(N,v)<0.)N=-N;float f=pow(1.-dot(N,v),pw);vec3 r=reflect(-v,N);float s=smoothstep(.93,.985,dot(r,normalize(vec3(.15,.9,.35))))*.55+smoothstep(.95,.99,dot(r,normalize(vec3(-.7,.45,.5))))*.3;gl_FragColor=vec4((c*f+tint*(f+.02))*k+vec3(s)*k,1.);}`})}
+export function beamMat(){return new T.ShaderMaterial({uniforms:{c:{value:new T.Color(1,0,0)},k:{value:0}},transparent:true,depthWrite:false,side:T.DoubleSide,blending:T.AdditiveBlending,
+ vertexShader:`varying vec3 n,p;varying vec2 u;void main(){u=uv;vec4 q=modelViewMatrix*vec4(position,1.);n=normalize(normalMatrix*normal);p=q.xyz;gl_Position=projectionMatrix*q;}`,
+ fragmentShader:`varying vec3 n,p;varying vec2 u;uniform vec3 c;uniform float k;void main(){float f=abs(dot(normalize(n),normalize(-p)));gl_FragColor=vec4(c*k*pow(f,1.8)*(.35+.65*u.y),1.);}`})}
+export function sprite(c,k=1){const m=new T.SpriteMaterial({map:glowTex(),color:new T.Color(c).multiplyScalar(k),transparent:true,depthWrite:false,blending:T.AdditiveBlending});return new T.Sprite(m)}
+let gt;export function glowTex(){return gt||(gt=canvasTex(128,128,(g,w)=>{const r=g.createRadialGradient(64,64,0,64,64,64);r.addColorStop(0,'rgba(255,255,255,1)');r.addColorStop(.18,'rgba(255,255,255,.45)');r.addColorStop(.5,'rgba(255,255,255,.08)');r.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle='#000';g.fillRect(0,0,128,128);g.fillStyle=r;g.fillRect(0,0,128,128)}))}
+// point cloud whose positions are rewritten each frame
+export function dots(max,size,H=1080){const g=new T.BufferGeometry();const P=new Float32Array(max*3),C=new Float32Array(max*3),S=new Float32Array(max);g.setAttribute('position',new T.BufferAttribute(P,3));g.setAttribute('col',new T.BufferAttribute(C,3));g.setAttribute('sz',new T.BufferAttribute(S,1));
+ const m=new T.Points(g,new T.ShaderMaterial({uniforms:{s:{value:size*H}},transparent:true,depthWrite:false,blending:T.AdditiveBlending,vertexShader:`attribute vec3 col;attribute float sz;varying vec3 c;uniform float s;void main(){c=col;vec4 q=modelViewMatrix*vec4(position,1.);gl_Position=projectionMatrix*q;gl_PointSize=s*sz*projectionMatrix[1][1]/-q.z;}`,fragmentShader:`varying vec3 c;void main(){float d=length(gl_PointCoord-.5)*2.;if(d>1.)discard;gl_FragColor=vec4(c*(exp(-d*d*5.)*.55+smoothstep(.42,.28,d)*1.1),1.);}`}));m.frustumCulled=false;let n=0;
+ m.begin=()=>n=0;m.put=(x,y,z,c,k,s=1)=>{if(n>=max)return;P.set([x,y,z],n*3);C.set([c[0]*k,c[1]*k,c[2]*k],n*3);S[n]=s;n++};m.end=()=>{g.setDrawRange(0,n);for(const a of['position','col','sz'])g.attributes[a].needsUpdate=true};return m}
+export const ECOL=[1,.86,.5];
+// photon: sine wave under a Gaussian envelope, length along +y (travel direction), wavelength w
+export function packetGeo(w,L,amp,r=.02){const pts=[];const N=160,LL=L*1.9;for(let i=0;i<=N;i++){const y=(i/N-.5)*LL;pts.push(V(Math.sin(y/w*6.2832)*amp*Math.exp(-y*y/(L*L*.22)),y,0))}const g=new T.TubeGeometry(new T.CatmullRomCurve3(pts),N*2,r,8),P=g.attributes.position,nr=9;for(let i=0;i<P.count;i+=nr){let c=[0,0,0];for(let k=0;k<8;k++){c[0]+=P.getX(i+k)/8;c[1]+=P.getY(i+k)/8;c[2]+=P.getZ(i+k)/8}const f=Math.max(.02,Math.min(1,1.35*Math.exp(-c[1]*c[1]/(L*L*.2))));for(let k=0;k<nr;k++)P.setXYZ(i+k,c[0]+(P.getX(i+k)-c[0])*f,c[1]+(P.getY(i+k)-c[1])*f,c[2]+(P.getZ(i+k)-c[2])*f)}return g}
+export function pill(api,s,y,a,o={}){if(a<=0)return;const g=api.g;g.save();g.globalAlpha=a*.72;g.font='600 40px "Inter Display"';const w=g.measureText(s).width+64;rr(g,960-w/2,y-34,w,68,16);g.fillStyle='rgb(8,10,16)';g.fill();g.restore();api.text(s,960,y+2,{s:40,a,ns:1,...o})}
+export async function table(){const t=await tex('wood.jpg');t.wrapS=t.wrapT=T.RepeatWrapping;t.repeat.set(5,3);const m=new T.Mesh(new T.PlaneGeometry(40,24),new T.MeshStandardMaterial({map:t,color:0x6a4a34,roughness:.42,metalness:0,envMapIntensity:.5}));m.rotation.x=-Math.PI/2;m.receiveShadow=true;return m}
+// ---- 2D overlay helpers (1920x1080 space)
+export function rr(g,x,y,w,h,r){g.beginPath();g.roundRect(x,y,w,h,r)}
+export function bar(api,x,y,w,label,v,a,o={}){const g=api.g;if(a<=0)return;g.save();g.globalAlpha=a;const h=20;
+ rr(g,x-34,y-66,w+68,122,18);g.fillStyle='rgba(8,10,16,.72)';g.fill();
+ rr(g,x,y,w,h,10);if(o.spec){const q=g.createLinearGradient(x,0,x+w,0);for(let i=0;i<=24;i++)q.addColorStop(i/24,css(o.spec[0]+(o.spec[1]-o.spec[0])*i/24));g.fillStyle=q;g.fill()}else{g.fillStyle='rgba(255,255,255,.16)';g.fill();rr(g,x,y,Math.max(20,w*clamp(v)),h,10);g.fillStyle=o.c||'#fff';g.fill()}
+ if(!o.nk){g.beginPath();g.arc(x+w*clamp(v),y+h/2,19,0,7);g.fillStyle='#fff';g.shadowColor='rgba(0,0,0,.6)';g.shadowBlur=12;g.fill()}
+ g.restore();api.text(label,x,y-32,{s:32,al:'left',a,ns:1,w:600});if(o.val)api.text(o.val,x+w,y-32,{s:30,al:'right',a,ns:1,w:500,c:o.vc||'#cfd6e4'})}

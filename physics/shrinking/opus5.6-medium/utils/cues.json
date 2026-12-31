@@ -1,0 +1,629 @@
+{
+"dur": 252.57516666666666,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 2.2,
+"t1": 3.679,
+"text": "Look at the tip of your finger.",
+"ph": "l\u02c8\u028ak \u00e6t \u00f0\u0259 t\u02c8\u026ap \u028cv j\u028a\u0279 f\u02c8\u026a\u014b\u0261\u025a."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 4.099,
+"t1": 5.474,
+"text": "Now imagine shrinking.",
+"ph": "n\u02c8a\u028a \u026am\u02c8\u00e6d\u0292\u026an \u0283\u0279\u02c8\u026a\u014bk\u026a\u014b."
+},
+{
+"id": "a1",
+"i": 2,
+"t0": 5.894,
+"t1": 7.032,
+"text": "Ten times smaller.",
+"ph": "t\u02c8\u025bn t\u02c8a\u026amz sm\u02c8\u0254\u02d0l\u025a."
+},
+{
+"id": "a1",
+"i": 3,
+"t0": 7.452,
+"t1": 9.105,
+"text": "Then ten times smaller again.",
+"ph": "\u00f0\u02c8\u025bn t\u02c8\u025bn t\u02c8a\u026amz sm\u02c8\u0254\u02d0l\u025a\u0279 \u0250\u0261\u02c8\u025bn."
+},
+{
+"id": "a1",
+"i": 4,
+"t0": 9.525,
+"t1": 10.229,
+"text": "And again.",
+"ph": "\u00e6nd \u0250\u0261\u02c8\u025bn."
+},
+{
+"id": "a1",
+"i": 5,
+"t0": 10.649,
+"t1": 11.741,
+"text": "And you never stop.",
+"ph": "\u00e6nd ju\u02d0 n\u02c8\u025bv\u025a st\u02c8\u0251\u02d0p."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 12.541,
+"t1": 14.081,
+"text": "Would you ever reach the bottom?",
+"ph": "w\u028ad ju\u02d0 \u02c8\u025bv\u025a \u0279\u02c8i\u02d0t\u0283 \u00f0\u0259 b\u02c8\u0251\u02d0\u027e\u0259m?"
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 19.681,
+"t1": 21.038,
+"text": "You could not really do it.",
+"ph": "ju\u02d0 k\u028ad n\u02cc\u0251\u02d0t \u0279\u02c8i\u0259li d\u02c8u\u02d0 \u026at."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 21.378,
+"t1": 25.028,
+"text": "You are built from atoms, and atoms don't come in smaller sizes.",
+"ph": "ju\u02d0 \u0251\u02d0\u0279 b\u02c8\u026alt f\u0279\u028cm \u02c8\u00e6\u027e\u0259mz, \u00e6nd \u02c8\u00e6\u027e\u0259mz d\u02c8o\u028ant k\u02c8\u028cm \u026an sm\u02c8\u0254\u02d0l\u025a s\u02c8a\u026az\u1d7bz."
+},
+{
+"id": "b1",
+"i": 2,
+"t0": 25.368,
+"t1": 30.104,
+"text": "So let's send a camera instead, straight down, with everything at its true size.",
+"ph": "s\u02cco\u028a l\u02c8\u025bts s\u02c8\u025bnd \u0250 k\u02c8\u00e6m\u0279\u0259 \u026anst\u02c8\u025bd, st\u0279\u02c8e\u026at d\u02c8a\u028an, w\u026a\u00f0 \u02c8\u025bv\u0279\u026a\u03b8\u02cc\u026a\u014b \u00e6\u027e \u026ats t\u0279\u02c8u\u02d0 s\u02c8a\u026az."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 30.704,
+"t1": 32.463,
+"text": "The ladder on the left keeps count.",
+"ph": "\u00f0\u0259 l\u02c8\u00e6d\u025a\u0279 \u0254n\u00f0\u0259 l\u02c8\u025bft k\u02c8i\u02d0ps k\u02c8a\u028ant."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 32.803,
+"t1": 34.918,
+"text": "Each rung down means ten times smaller.",
+"ph": "\u02c8i\u02d0t\u0283 \u0279\u02c8\u028c\u014b d\u02cca\u028an m\u02c8i\u02d0nz t\u02c8\u025bn t\u02c8a\u026amz sm\u02c8\u0254\u02d0l\u025a."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 35.918,
+"t1": 36.679,
+"text": "Two rungs.",
+"ph": "t\u02c8u\u02d0 \u0279\u02c8\u028c\u014bz."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 37.019,
+"t1": 40.44,
+"text": "The ridges of your fingerprint, about half a millimeter apart.",
+"ph": "\u00f0\u0259 \u0279\u02c8\u026ad\u0292\u1d7bz \u028cv j\u028a\u0279 f\u02c8\u026a\u014b\u0261\u025ap\u0279\u02cc\u026ant, \u0250b\u02cca\u028at h\u02c8\u00e6f \u0250 m\u02c8\u026al\u026am\u02cci\u02d0\u027e\u025a\u0279 \u0250p\u02c8\u0251\u02d0\u0279t."
+},
+{
+"id": "c1",
+"i": 2,
+"t0": 40.78,
+"t1": 43.442,
+"text": "Those little pits are pores, where the sweat comes out.",
+"ph": "\u00f0o\u028az l\u02c8\u026a\u027e\u0259l p\u02c8\u026ats \u0251\u02d0\u0279 p\u02c8\u0254\u02d0\u0279z, w\u02cc\u025b\u0279 \u00f0\u0259 sw\u02c8\u025bt k\u02c8\u028cmz \u02c8a\u028at."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 44.342,
+"t1": 45.154,
+"text": "Three rungs.",
+"ph": "\u03b8\u0279\u02c8i\u02d0 \u0279\u02c8\u028c\u014bz."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 45.494,
+"t1": 47.317,
+"text": "And everything you see here is dead.",
+"ph": "\u00e6nd \u02c8\u025bv\u0279\u026a\u03b8\u02cc\u026a\u014b ju\u02d0 s\u02c8i\u02d0 h\u02c8\u026a\u0279 \u026az d\u02c8\u025bd."
+},
+{
+"id": "c2",
+"i": 2,
+"t0": 47.657,
+"t1": 52.521,
+"text": "The surface of your skin is a wall of flat, empty cells, flaking away all day long.",
+"ph": "\u00f0\u0259 s\u02c8\u025c\u02d0f\u026as \u028cv j\u028a\u0279 sk\u02c8\u026an \u026az \u0250 w\u02c8\u0254\u02d0l \u028cv fl\u02c8\u00e6t, \u02c8\u025bmpti s\u02c8\u025blz, fl\u02c8e\u026ak\u026a\u014b \u0250w\u02c8e\u026a \u02c8\u0254\u02d0l d\u02c8e\u026a l\u02c8\u0254\u014b."
+},
+{
+"id": "c2",
+"i": 3,
+"t0": 52.861,
+"t1": 55.77,
+"text": "To find something alive, we have to go down through it.",
+"ph": "t\u0259 f\u02c8a\u026and s\u02c8\u028cm\u03b8\u026a\u014b \u0250l\u02c8a\u026av, wi\u02d0 h\u00e6v t\u0259 \u0261\u02cco\u028a d\u02cca\u028an \u03b8\u0279\u02c8u\u02d0 \u026at."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 58.37,
+"t1": 58.897,
+"text": "Here.",
+"ph": "h\u02c8\u026a\u0279."
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 59.237,
+"t1": 62.795,
+"text": "A living skin cell, about a hundredth of a millimeter across.",
+"ph": "\u0250 l\u02c8\u026av\u026a\u014b sk\u02c8\u026an s\u02c8\u025bl, \u0250b\u02cca\u028at \u0250 h\u02c8\u028cnd\u0279\u0259d\u03b8 \u0259v\u0259 m\u02c8\u026al\u026am\u02cci\u02d0\u027e\u025a\u0279 \u0259k\u0279\u02c8\u0251\u02d0s."
+},
+{
+"id": "d1",
+"i": 2,
+"t0": 63.135,
+"t1": 66.17,
+"text": "And in the middle, its nucleus, where it keeps your DNA.",
+"ph": "\u00e6nd \u026an\u00f0\u0259 m\u02c8\u026ad\u0259l, \u026ats n\u02c8u\u02d0kl\u026a\u0259s, w\u02cc\u025b\u0279 \u026at k\u02c8i\u02d0ps j\u028a\u0279 d\u02cci\u02d0\u02cc\u025bn\u02c8e\u026a."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 67.17,
+"t1": 69.17,
+"text": "Around the fifth rung, something ends.",
+"ph": "\u025a\u0279\u02c8a\u028and \u00f0\u0259 f\u02c8\u026af\u03b8 \u0279\u02c8\u028c\u014b, s\u02c8\u028cm\u03b8\u026a\u014b \u02c8\u025bndz."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 69.51,
+"t1": 70.617,
+"text": "Ordinary seeing.",
+"ph": "\u02c8\u0254\u02d0\u0279d\u026an\u02cc\u025b\u0279i s\u02c8i\u02d0\u026a\u014b."
+},
+{
+"id": "d2",
+"i": 2,
+"t0": 70.957,
+"t1": 77.093,
+"text": "Waves of visible light are about half a micrometer long, and they can't pick out things much smaller than that.",
+"ph": "w\u02c8e\u026avz \u028cv v\u02c8\u026az\u1d7bb\u0259l l\u02c8a\u026at \u0251\u02d0\u0279 \u0250b\u02cca\u028at h\u02c8\u00e6f \u0250 m\u02c8a\u026ak\u0279o\u028am\u02cci\u02d0\u027e\u025a l\u02c8\u0254\u014b, \u00e6nd \u00f0e\u026a k\u02c8\u00e6nt p\u02c8\u026ak \u02c8a\u028at \u03b8\u02c8\u026a\u014bz m\u02c8\u028ct\u0283 sm\u02c8\u0254\u02d0l\u025a \u00f0\u0250n \u00f0\u02c8\u00e6t."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 77.893,
+"t1": 81.461,
+"text": "So from here down, the shapes and sizes come from other tools.",
+"ph": "s\u02cco\u028a f\u0279\u028cm h\u02c8\u026a\u0279 d\u02c8a\u028an, \u00f0\u0259 \u0283\u02c8e\u026aps \u00e6nd s\u02c8a\u026az\u1d7bz k\u02c8\u028cm f\u0279\u028cm \u02c8\u028c\u00f0\u025a t\u02c8u\u02d0lz."
+},
+{
+"id": "d3",
+"i": 1,
+"t0": 81.801,
+"t1": 84.521,
+"text": "X-rays, electrons, particle colliders.",
+"ph": "\u02c8\u025bks\u0279\u02c8e\u026az, \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0nz, p\u02c8\u0251\u02d0\u0279\u027e\u026ak\u0259l k\u0259l\u02c8a\u026ad\u025az."
+},
+{
+"id": "d3",
+"i": 2,
+"t0": 84.861,
+"t1": 86.226,
+"text": "The colors are invented.",
+"ph": "\u00f0\u0259 k\u02c8\u028cl\u025az \u0251\u02d0\u0279 \u026anv\u02c8\u025bnt\u1d7bd."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 87.226,
+"t1": 90.356,
+"text": "This is your DNA, wound around spools of protein.",
+"ph": "\u00f0\u026as \u026az j\u028a\u0279 d\u02cci\u02d0\u02cc\u025bn\u02c8e\u026a, w\u02c8u\u02d0nd \u025a\u0279\u02c8a\u028and sp\u02c8u\u02d0lz \u028cv p\u0279\u02c8o\u028ati\u02d0n."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 90.696,
+"t1": 93.888,
+"text": "There are about two meters of it, folded into this one cell.",
+"ph": "\u00f0\u025b\u0279\u02cc\u0251\u02d0\u0279 \u0250b\u02cca\u028at t\u02c8u\u02d0 m\u02c8i\u02d0\u027e\u025az \u028cv \u026at, f\u02c8o\u028ald\u1d7bd \u02cc\u026ant\u028a \u00f0\u02c8\u026asw\u02cc\u028cn s\u02c8\u025bl."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 94.788,
+"t1": 95.477,
+"text": "Closer.",
+"ph": "kl\u02c8o\u028as\u025a."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 95.817,
+"t1": 96.94,
+"text": "The double helix.",
+"ph": "\u00f0\u0259 d\u02c8\u028cb\u0259l h\u02c8i\u02d0l\u026aks."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 97.28,
+"t1": 98.881,
+"text": "It is two nanometers wide.",
+"ph": "\u026a\u027e \u026az t\u02c8u\u02d0 n\u02cc\u00e6no\u028am\u02c8i\u02d0\u027e\u025az w\u02c8a\u026ad."
+},
+{
+"id": "e2",
+"i": 3,
+"t0": 99.221,
+"t1": 100.553,
+"text": "And look, it is bumpy.",
+"ph": "\u00e6nd l\u02c8\u028ak, \u026a\u027e \u026az b\u02c8\u028cmpi."
+},
+{
+"id": "e2",
+"i": 4,
+"t0": 100.893,
+"t1": 102.207,
+"text": "Every bump is an atom.",
+"ph": "\u02c8\u025bv\u0279i b\u02c8\u028cmp \u026az \u0250n \u02c8\u00e6\u027e\u0259m."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 103.207,
+"t1": 103.899,
+"text": "Pick one.",
+"ph": "p\u02c8\u026ak w\u02cc\u028cn."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 104.239,
+"t1": 106.437,
+"text": "A carbon atom, nine rungs down.",
+"ph": "\u0250 k\u02c8\u0251\u02d0\u0279b\u0259n \u02c8\u00e6\u027e\u0259m, n\u02c8a\u026an \u0279\u02c8\u028c\u014bz d\u02c8a\u028an."
+},
+{
+"id": "f1",
+"i": 2,
+"t0": 106.777,
+"t1": 108.002,
+"text": "It has no surface.",
+"ph": "\u026at h\u0250z n\u02c8o\u028a s\u02c8\u025c\u02d0f\u026as."
+},
+{
+"id": "f1",
+"i": 3,
+"t0": 108.342,
+"t1": 113.644,
+"text": "What looked solid is a cloud of electrons, dense in the middle, and fading away at the edges.",
+"ph": "w\u02cc\u028ct l\u02c8\u028akt s\u02c8\u0251\u02d0l\u026ad \u026az \u0250 kl\u02c8a\u028ad \u028cv \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0nz, d\u02c8\u025bns \u026an\u00f0\u0259 m\u02c8\u026ad\u0259l, \u00e6nd f\u02c8e\u026ad\u026a\u014b \u0250w\u02c8e\u026a \u00e6t \u00f0\u026a \u02c8\u025bd\u0292\u1d7bz."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 114.444,
+"t1": 115.463,
+"text": "So let's go in.",
+"ph": "s\u02cco\u028a l\u02c8\u025bts \u0261\u02cco\u028a \u02c8\u026an."
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 117.863,
+"t1": 119.001,
+"text": "Ten times smaller.",
+"ph": "t\u02c8\u025bn t\u02c8a\u026amz sm\u02c8\u0254\u02d0l\u025a."
+},
+{
+"id": "f3",
+"i": 1,
+"t0": 119.341,
+"t1": 120.001,
+"text": "Nothing.",
+"ph": "n\u02c8\u028c\u03b8\u026a\u014b."
+},
+{
+"id": "f4",
+"i": 0,
+"t0": 121.601,
+"t1": 123.034,
+"text": "Ten times smaller again.",
+"ph": "t\u02c8\u025bn t\u02c8a\u026amz sm\u02c8\u0254\u02d0l\u025a\u0279 \u0250\u0261\u02c8\u025bn."
+},
+{
+"id": "f4",
+"i": 1,
+"t0": 123.374,
+"t1": 125.965,
+"text": "Still nothing, but a thin haze of electrons.",
+"ph": "st\u02c8\u026al n\u02c8\u028c\u03b8\u026a\u014b, b\u02cc\u028ct \u0250 \u03b8\u02c8\u026an h\u02c8e\u026az \u028cv \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0nz."
+},
+{
+"id": "f5",
+"i": 0,
+"t0": 127.365,
+"t1": 128.744,
+"text": "I'm not skipping anything.",
+"ph": "a\u026am n\u02cc\u0251\u02d0t sk\u02c8\u026ap\u026a\u014b \u02c8\u025bn\u026a\u03b8\u02cc\u026a\u014b."
+},
+{
+"id": "f5",
+"i": 1,
+"t0": 129.084,
+"t1": 131.518,
+"text": "This is what the inside of an atom is like.",
+"ph": "\u00f0\u026as \u026az w\u028ct \u00f0\u026a \u026ans\u02c8a\u026ad \u0259v\u0259n \u02c8\u00e6\u027e\u0259m \u026az l\u02c8a\u026ak."
+},
+{
+"id": "f5",
+"i": 2,
+"t0": 131.858,
+"t1": 133.427,
+"text": "And your finger is made of this.",
+"ph": "\u00e6nd j\u028a\u0279 f\u02c8\u026a\u014b\u0261\u025a\u0279 \u026az m\u02cce\u026ad \u028cv \u00f0\u02c8\u026as."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 135.627,
+"t1": 136.137,
+"text": "There.",
+"ph": "\u00f0\u02c8\u025b\u0279."
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 136.477,
+"t1": 137.361,
+"text": "The nucleus.",
+"ph": "\u00f0\u0259 n\u02c8u\u02d0kl\u026a\u0259s."
+},
+{
+"id": "g1",
+"i": 2,
+"t0": 137.701,
+"t1": 139.779,
+"text": "Six protons and six neutrons.",
+"ph": "s\u02c8\u026aks p\u0279\u02c8o\u028at\u0251\u02d0nz \u00e6nd s\u02c8\u026aks n\u02c8u\u02d0t\u0279\u0251\u02d0nz."
+},
+{
+"id": "g1",
+"i": 3,
+"t0": 140.119,
+"t1": 147.548,
+"text": "It holds more than ninety-nine point nine percent of the atom's mass, and it is tens of thousands of times narrower than the atom.",
+"ph": "\u026at h\u02c8o\u028aldz m\u02c8\u0254\u02d0\u0279 \u00f0\u0250n n\u02c8a\u026antin\u02c8a\u026an p\u02c8\u0254\u026ant n\u02c8a\u026an p\u025as\u02c8\u025bnt \u028cv\u00f0\u026a \u02c8\u00e6\u027e\u0259mz m\u02c8\u00e6s, \u00e6nd \u026a\u027e \u026az t\u02c8\u025bnz \u028cv \u03b8\u02c8a\u028az\u0259ndz \u028cv t\u02c8a\u026amz n\u02c8\u00e6\u0279o\u028a\u025a \u00f0\u0250n \u00f0\u026a \u02c8\u00e6\u027e\u0259m."
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 148.448,
+"t1": 149.936,
+"text": "Now choose one proton.",
+"ph": "n\u02c8a\u028a t\u0283\u02c8u\u02d0z w\u02c8\u028cn p\u0279\u02c8o\u028at\u0251\u02d0n."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 150.276,
+"t1": 151.866,
+"text": "Inside it are three quarks.",
+"ph": "\u026ans\u02c8a\u026ad \u026a\u027e \u0251\u02d0\u0279 \u03b8\u0279\u02c8i\u02d0 kw\u02c8\u0251\u02d0\u0279ks."
+},
+{
+"id": "g2",
+"i": 2,
+"t0": 152.206,
+"t1": 157.129,
+"text": "But add up the masses of those three, and you get only about one percent of the proton.",
+"ph": "b\u02cc\u028ct \u02c8\u00e6d \u02cc\u028cp \u00f0\u0259 m\u02c8\u00e6s\u1d7bz \u028cv \u00f0o\u028az \u03b8\u0279\u02c8i\u02d0, \u00e6nd ju\u02d0 \u0261\u025bt \u02c8o\u028anli \u0250b\u02cca\u028at w\u02c8\u028cn p\u025as\u02c8\u025bnt \u028cv\u00f0\u0259 p\u0279\u02c8o\u028at\u0251\u02d0n."
+},
+{
+"id": "g2",
+"i": 3,
+"t0": 157.469,
+"t1": 158.732,
+"text": "The rest is energy.",
+"ph": "\u00f0\u0259 \u0279\u02c8\u025bst \u026az \u02c8\u025bn\u025ad\u0292i."
+},
+{
+"id": "g2",
+"i": 4,
+"t0": 159.072,
+"t1": 163.116,
+"text": "The energy of quarks in motion, and of the field that holds them together.",
+"ph": "\u00f0\u026a \u02c8\u025bn\u025ad\u0292i \u028cv kw\u02c8\u0251\u02d0\u0279ks \u026an m\u02c8o\u028a\u0283\u0259n, \u00e6nd \u028cv\u00f0\u0259 f\u02c8i\u02d0ld \u00f0\u00e6t h\u02c8o\u028aldz \u00f0\u02cc\u025bm t\u0259\u0261\u02c8\u025b\u00f0\u025a."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 164.116,
+"t1": 165.412,
+"text": "So pick one quark.",
+"ph": "s\u02cco\u028a p\u02c8\u026ak w\u02c8\u028cn kw\u02c8\u0251\u02d0\u0279k."
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 165.752,
+"t1": 166.737,
+"text": "And keep going.",
+"ph": "\u00e6nd k\u02c8i\u02d0p \u0261\u02c8o\u028a\u026a\u014b."
+},
+{
+"id": "h2",
+"i": 0,
+"t0": 170.137,
+"t1": 171.382,
+"text": "It doesn't get any bigger.",
+"ph": "\u026at d\u02c8\u028cz\u0259nt \u0261\u025bt \u02cc\u025bni b\u02c8\u026a\u0261\u025a."
+},
+{
+"id": "h2",
+"i": 1,
+"t0": 171.722,
+"t1": 175.821,
+"text": "However closely we have looked, a quark has shown no size, and no parts.",
+"ph": "ha\u028a\u02c8\u025bv\u025a kl\u02c8o\u028asli wi\u02d0 h\u00e6v l\u02c8\u028akt, \u0250 kw\u02c8\u0251\u02d0\u0279k h\u0250z \u0283\u02c8o\u028an n\u02c8o\u028a s\u02c8a\u026az, \u00e6nd n\u02c8o\u028a p\u02c8\u0251\u02d0\u0279ts."
+},
+{
+"id": "h2",
+"i": 2,
+"t0": 176.161,
+"t1": 180.973,
+"text": "If it were even one thousandth as wide as a proton, our colliders would have noticed.",
+"ph": "\u026af \u026at w\u025c\u02d0\u0279 \u02c8i\u02d0v\u0259n w\u02c8\u028cn \u03b8\u02c8a\u028az\u0259nd\u03b8 \u00e6z w\u02c8a\u026ad \u00e6z \u0250 p\u0279\u02c8o\u028at\u0251\u02d0n, \u02cca\u028a\u025a k\u0259l\u02c8a\u026ad\u025az w\u028adh\u0250v n\u02c8o\u028a\u027e\u026ast."
+},
+{
+"id": "h3",
+"i": 0,
+"t0": 181.873,
+"t1": 183.347,
+"text": "Maybe it really is a point.",
+"ph": "m\u02c8e\u026abi\u02d0 \u026at \u0279\u02c8i\u0259li \u026az \u0250 p\u02c8\u0254\u026ant."
+},
+{
+"id": "h3",
+"i": 1,
+"t0": 183.687,
+"t1": 185.865,
+"text": "Maybe it is made of something smaller still.",
+"ph": "m\u02c8e\u026abi\u02d0 \u026a\u027e \u026az m\u02cce\u026ad \u028cv s\u02c8\u028cm\u03b8\u026a\u014b sm\u02c8\u0254\u02d0l\u025a st\u02c8\u026al."
+},
+{
+"id": "h3",
+"i": 2,
+"t0": 186.205,
+"t1": 187.241,
+"text": "Nobody knows.",
+"ph": "n\u02c8o\u028ab\u0251\u02d0di n\u02c8o\u028az."
+},
+{
+"id": "h3",
+"i": 3,
+"t0": 187.581,
+"t1": 192.163,
+"text": "After about eighteen rungs, this is as far down as any experiment has seen.",
+"ph": "\u02c8\u00e6ft\u025a\u0279 \u0250b\u02cca\u028at \u02c8e\u026ati\u02d0n \u0279\u02c8\u028c\u014bz, \u00f0\u026as \u026az \u00e6z f\u02c8\u0251\u02d0\u0279 d\u02cca\u028an \u00e6z \u02cc\u025bni \u025bksp\u02c8\u025b\u0279\u026am\u0259nt h\u0250z s\u02c8i\u02d0n."
+},
+{
+"id": "i1",
+"i": 0,
+"t0": 193.463,
+"t1": 195.269,
+"text": "But it is not the end of the ladder.",
+"ph": "b\u02cc\u028ct \u026a\u027e \u026az n\u02cc\u0251\u02d0t \u00f0\u026a \u02c8\u025bnd \u028cv\u00f0\u0259 l\u02c8\u00e6d\u025a."
+},
+{
+"id": "i2",
+"i": 0,
+"t0": 198.469,
+"t1": 201.81,
+"text": "To see smaller things, you have to hit them with more energy.",
+"ph": "t\u0259 s\u02c8i\u02d0 sm\u02c8\u0254\u02d0l\u025a \u03b8\u02c8\u026a\u014bz, ju\u02d0 h\u00e6v t\u0259 h\u02c8\u026at \u00f0\u02cc\u025bm w\u026a\u00f0 m\u02c8\u0254\u02d0\u0279 \u02c8\u025bn\u025ad\u0292i."
+},
+{
+"id": "i2",
+"i": 1,
+"t0": 202.15,
+"t1": 209.553,
+"text": "Down here, another sixteen rungs below, one single particle would need as much energy as a full tank of gasoline.",
+"ph": "d\u02cca\u028an h\u02c8\u026a\u0279, \u0250n\u02c8\u028c\u00f0\u025a s\u02c8\u026aksti\u02d0n \u0279\u02c8\u028c\u014bz b\u1d7bl\u02c8o\u028a, w\u02c8\u028cn s\u02c8\u026a\u014b\u0261\u0259l p\u02c8\u0251\u02d0\u0279\u027e\u026ak\u0259l w\u028ad n\u02c8i\u02d0d \u00e6z m\u02c8\u028ct\u0283 \u02c8\u025bn\u025ad\u0292i \u00e6z \u0250 f\u02c8\u028al t\u02c8\u00e6\u014bk \u028cv \u0261\u02c8\u00e6s\u0259l\u02cci\u02d0n."
+},
+{
+"id": "i3",
+"i": 0,
+"t0": 210.453,
+"t1": 216.793,
+"text": "Pack that much energy into so small a spot, and our best theories suggest it collapses into a black hole.",
+"ph": "p\u02c8\u00e6k \u00f0\u00e6t m\u02c8\u028ct\u0283 \u02c8\u025bn\u025ad\u0292i \u02cc\u026ant\u028a s\u02cco\u028a sm\u02c8\u0254\u02d0l \u0250 sp\u02c8\u0251\u02d0t, \u00e6nd \u02cca\u028a\u025a b\u02c8\u025bst \u03b8\u02c8i\u0259\u0279iz s\u0259d\u0292\u02c8\u025bst \u026at k\u0259l\u02c8\u00e6ps\u1d7bz \u02cc\u026ant\u028a \u0250 bl\u02c8\u00e6k h\u02c8o\u028al."
+},
+{
+"id": "i3",
+"i": 1,
+"t0": 217.133,
+"t1": 219.057,
+"text": "The harder you look, the more it hides.",
+"ph": "\u00f0\u0259 h\u02c8\u0251\u02d0\u0279d\u025a ju\u02d0 l\u02c8\u028ak, \u00f0\u0259 m\u02c8\u0254\u02d0\u0279 \u026at h\u02c8a\u026adz."
+},
+{
+"id": "i4",
+"i": 0,
+"t0": 219.938,
+"t1": 221.454,
+"text": "This is called the Planck length.",
+"ph": "\u00f0\u026as \u026az k\u02c8\u0254\u02d0ld \u00f0\u0259 pl\u02c8\u00e6\u014bk l\u02c8\u025b\u014b\u03b8."
+},
+{
+"id": "i4",
+"i": 1,
+"t0": 221.794,
+"t1": 228.011,
+"text": "Here, gravity and quantum physics both matter at once, and we have no tested theory that can handle both.",
+"ph": "h\u02c8\u026a\u0279, \u0261\u0279\u02c8\u00e6v\u1d7b\u027ei \u00e6nd kw\u02c8\u0254nt\u0259m f\u02c8\u026az\u026aks b\u02c8o\u028a\u03b8 m\u02c8\u00e6\u027e\u025a\u0279 \u0250tw\u02c8\u028cns, \u00e6nd wi\u02d0 h\u00e6v n\u02c8o\u028a t\u02c8\u025bst\u1d7bd \u03b8\u02c8i\u0259\u0279i \u00f0\u00e6t k\u00e6n h\u02c8\u00e6nd\u0259l b\u02c8o\u028a\u03b8."
+},
+{
+"id": "i4",
+"i": 2,
+"t0": 228.351,
+"t1": 231.245,
+"text": "Below it, the word smaller may not even mean anything.",
+"ph": "b\u1d7bl\u02c8o\u028a \u026at, \u00f0\u0259 w\u02c8\u025c\u02d0d sm\u02c8\u0254\u02d0l\u025a m\u02c8e\u026a n\u02cc\u0251\u02d0t \u02c8i\u02d0v\u0259n m\u02c8i\u02d0n \u02c8\u025bn\u026a\u03b8\u02cc\u026a\u014b."
+},
+{
+"id": "j1",
+"i": 0,
+"t0": 232.745,
+"t1": 234.608,
+"text": "So, would you ever reach the bottom?",
+"ph": "s\u02c8o\u028a, w\u028ad ju\u02d0 \u02c8\u025bv\u025a \u0279\u02c8i\u02d0t\u0283 \u00f0\u0259 b\u02c8\u0251\u02d0\u027e\u0259m?"
+},
+{
+"id": "j1",
+"i": 1,
+"t0": 234.948,
+"t1": 238.109,
+"text": "We have been down about eighteen rungs, and found no floor.",
+"ph": "wi\u02d0 h\u0250vb\u026an d\u02cca\u028an \u0250b\u02cca\u028at \u02c8e\u026ati\u02d0n \u0279\u02c8\u028c\u014bz, \u00e6nd f\u02c8a\u028and n\u02c8o\u028a fl\u02c8\u0254\u02d0\u0279."
+},
+{
+"id": "j1",
+"i": 2,
+"t0": 238.449,
+"t1": 239.864,
+"text": "The next sixteen are dark.",
+"ph": "\u00f0\u0259 n\u02c8\u025bkst s\u02c8\u026aksti\u02d0n \u0251\u02d0\u0279 d\u02c8\u0251\u02d0\u0279k."
+},
+{
+"id": "j2",
+"i": 0,
+"t0": 240.864,
+"t1": 245.442,
+"text": "And all of it, the quarks, the empty space, and whatever lies beneath, is right here.",
+"ph": "\u00e6nd \u02c8\u0254\u02d0l \u028cv \u026at, \u00f0\u0259 kw\u02c8\u0251\u02d0\u0279ks, \u00f0\u026a \u02c8\u025bmpti sp\u02c8e\u026as, \u00e6nd w\u028ct\u02c8\u025bv\u025a l\u02c8a\u026az b\u1d7bn\u02c8i\u02d0\u03b8, \u026az \u0279\u02c8a\u026at h\u02c8\u026a\u0279."
+},
+{
+"id": "j2",
+"i": 1,
+"t0": 245.782,
+"t1": 247.075,
+"text": "At the tip of your finger.",
+"ph": "\u00e6t \u00f0\u0259 t\u02c8\u026ap \u028cv j\u028a\u0279 f\u02c8\u026a\u014b\u0261\u025a."
+}
+]
+}

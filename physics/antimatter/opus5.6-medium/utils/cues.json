@@ -1,0 +1,733 @@
+{
+"dur": 276.08545833333335,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 2.2,
+"t1": 4.204,
+"text": "This banana is making antimatter.",
+"ph": "\u00f0\u026as b\u0250n\u02c8\u00e6n\u0259 \u026az m\u02cce\u026ak\u026a\u014b \u02c8\u00e6nt\u026am\u02cc\u00e6\u027e\u025a."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 8.804,
+"t1": 9.578,
+"text": "Not much.",
+"ph": "n\u02cc\u0251\u02d0t m\u02c8\u028ct\u0283."
+},
+{
+"id": "a2",
+"i": 1,
+"t0": 9.918,
+"t1": 16.234,
+"text": "But every few hours, one of its potassium atoms breaks down, and shoots out a single particle of antimatter.",
+"ph": "b\u02cc\u028ct \u02c8\u025bv\u0279i fj\u02c8u\u02d0 \u02c8a\u028a\u025az, w\u02c8\u028cn \u028cv \u026ats p\u0259t\u02c8\u00e6si\u0259m \u02c8\u00e6\u027e\u0259mz b\u0279\u02c8e\u026aks d\u02c8a\u028an, \u00e6nd \u0283\u02c8u\u02d0ts \u02c8a\u028at \u0250 s\u02c8\u026a\u014b\u0261\u0259l p\u02c8\u0251\u02d0\u0279\u027e\u026ak\u0259l \u028cv \u02c8\u00e6nt\u026am\u02cc\u00e6\u027e\u025a."
+},
+{
+"id": "a2",
+"i": 2,
+"t0": 16.574,
+"t1": 23.351,
+"text": "It travels barely a millimeter, meets a piece of ordinary matter, and both are gone, in a flash of invisible light.",
+"ph": "\u026at t\u0279\u02c8\u00e6v\u0259lz b\u02c8\u025b\u0279li \u0250 m\u02c8\u026al\u026am\u02cci\u02d0\u027e\u025a, m\u02c8i\u02d0ts \u0250 p\u02c8i\u02d0s \u028cv \u02c8\u0254\u02d0\u0279d\u026an\u02cc\u025b\u0279i m\u02c8\u00e6\u027e\u025a, \u00e6nd b\u02c8o\u028a\u03b8 \u0251\u02d0\u0279 \u0261\u02c8\u0254n, \u026an \u0250 fl\u02c8\u00e6\u0283 \u028cv \u026anv\u02c8\u026az\u1d7bb\u0259l l\u02c8a\u026at."
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 24.151,
+"t1": 25.493,
+"text": "Your body does it too.",
+"ph": "j\u028a\u0279 b\u02c8\u0251\u02d0di d\u02c8\u028cz \u026at t\u02c8u\u02d0."
+},
+{
+"id": "a3",
+"i": 1,
+"t0": 25.833,
+"t1": 27.163,
+"text": "Once or twice a minute.",
+"ph": "w\u02c8\u028cns \u0254\u02d0\u0279 tw\u02c8a\u026as \u0250 m\u02c8\u026an\u026at."
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 28.463,
+"t1": 29.365,
+"text": "So what is it?",
+"ph": "s\u02cco\u028a w\u02c8\u028ct \u026az \u026at?"
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 29.705,
+"t1": 30.808,
+"text": "Take an electron.",
+"ph": "t\u02c8e\u026ak \u0250n \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n."
+},
+{
+"id": "b1",
+"i": 2,
+"t0": 31.148,
+"t1": 35.23,
+"text": "It has a twin, with exactly the same mass, but the opposite charge.",
+"ph": "\u026at h\u0250z \u0250 tw\u02c8\u026an, w\u026a\u00f0 \u025b\u0261z\u02c8\u00e6ktli \u00f0\u0259 s\u02c8e\u026am m\u02c8\u00e6s, b\u02cc\u028ct \u00f0\u026a \u02c8\u0251\u02d0p\u0259z\u02cc\u026at t\u0283\u02c8\u0251\u02d0\u0279d\u0292."
+},
+{
+"id": "b1",
+"i": 3,
+"t0": 35.571,
+"t1": 37.48,
+"text": "The twin is called the positron.",
+"ph": "\u00f0\u0259 tw\u02c8\u026an \u026az k\u02c8\u0254\u02d0ld \u00f0\u0259 p\u02c8\u0251\u02d0z\u026at\u0279\u02cc\u0251\u02d0n."
+},
+{
+"id": "b1",
+"i": 4,
+"t0": 37.82,
+"t1": 38.768,
+"text": "That's antimatter.",
+"ph": "\u00f0\u00e6ts \u02c8\u00e6nt\u026am\u02cc\u00e6\u027e\u025a."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 39.668,
+"t1": 41.173,
+"text": "And here's the strange part.",
+"ph": "\u00e6nd h\u02c8\u026a\u0279z \u00f0\u0259 st\u0279\u02c8e\u026and\u0292 p\u02c8\u0251\u02d0\u0279t."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 41.513,
+"t1": 43.132,
+"text": "Nobody went looking and found it.",
+"ph": "n\u02c8o\u028ab\u0251\u02d0di w\u025bnt l\u02c8\u028ak\u026a\u014b \u00e6nd f\u02c8a\u028and \u026at."
+},
+{
+"id": "b2",
+"i": 2,
+"t0": 43.472,
+"t1": 44.907,
+"text": "It fell out of an equation.",
+"ph": "\u026at f\u02c8\u025bl \u02cca\u028a\u027e\u0259v \u0250n \u1d7bkw\u02c8e\u026a\u0292\u0259n."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 45.907,
+"t1": 48.089,
+"text": "Cambridge, 1928.",
+"ph": "k\u02c8e\u026amb\u0279\u026ad\u0292, n\u02c8a\u026anti\u02d0nh\u02c8\u028cnd\u0279\u026ad tw\u02c8\u025bnti \u02c8e\u026at."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 48.428,
+"t1": 55.35,
+"text": "Paul Dirac writes one equation for the electron that obeys both quantum physics and Einstein's relativity.",
+"ph": "p\u02c8\u0254\u02d0l d\u02c8\u025c\u02d0\u0279\u00e6k \u0279\u02c8a\u026ats w\u02c8\u028cn \u1d7bkw\u02c8e\u026a\u0292\u0259n f\u025a\u00f0\u026a \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n \u00f0\u00e6t o\u028ab\u02c8e\u026az b\u02c8o\u028a\u03b8 kw\u02c8\u0254nt\u0259m f\u02c8\u026az\u026aks \u00e6nd \u02c8a\u026ansta\u026anz \u0279\u02cc\u025bl\u0259t\u02c8\u026av\u1d7b\u027ei."
+},
+{
+"id": "c1",
+"i": 2,
+"t0": 55.69,
+"t1": 56.841,
+"text": "It works beautifully.",
+"ph": "\u026at w\u02c8\u025c\u02d0ks bj\u02c8u\u02d0\u027e\u026af\u0259li."
+},
+{
+"id": "c1",
+"i": 3,
+"t0": 57.181,
+"t1": 58.809,
+"text": "But it gives him too many answers.",
+"ph": "b\u02cc\u028ct \u026at \u0261\u02c8\u026avz h\u02cc\u026am t\u02c8u\u02d0 m\u025bni \u02c8\u00e6ns\u025az."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 59.509,
+"t1": 61.006,
+"text": "You've met this problem at school.",
+"ph": "ju\u02d0v m\u02c8\u025bt \u00f0\u026as p\u0279\u02c8\u0251\u02d0bl\u0259m \u00e6t sk\u02c8u\u02d0l."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 61.346,
+"t1": 63.609,
+"text": "A square room covers nine square meters.",
+"ph": "\u0250 skw\u02c8\u025b\u0279 \u0279\u02c8u\u02d0m k\u02c8\u028cv\u025az n\u02c8a\u026an skw\u02c8\u025b\u0279 m\u02c8i\u02d0\u027e\u025az."
+},
+{
+"id": "c2",
+"i": 2,
+"t0": 63.949,
+"t1": 65.19,
+"text": "How long is each side?",
+"ph": "h\u02cca\u028a l\u02c8\u0254\u014b \u026az \u02c8i\u02d0t\u0283 s\u02c8a\u026ad?"
+},
+{
+"id": "c2",
+"i": 3,
+"t0": 65.53,
+"t1": 66.114,
+"text": "Three.",
+"ph": "\u03b8\u0279\u02c8i\u02d0."
+},
+{
+"id": "c2",
+"i": 4,
+"t0": 66.454,
+"t1": 67.825,
+"text": "But minus three works too.",
+"ph": "b\u02cc\u028ct m\u02c8a\u026an\u0259s \u03b8\u0279\u02c8i\u02d0 w\u02c8\u025c\u02d0ks t\u02c8u\u02d0."
+},
+{
+"id": "c2",
+"i": 5,
+"t0": 68.165,
+"t1": 70.86,
+"text": "Minus three, times minus three, is also nine.",
+"ph": "m\u02c8a\u026an\u0259s \u03b8\u0279\u02c8i\u02d0, t\u02c8a\u026amz m\u02c8a\u026an\u0259s \u03b8\u0279\u02c8i\u02d0, \u026az \u02c8\u0254\u02d0lso\u028a n\u02c8a\u026an."
+},
+{
+"id": "c2",
+"i": 6,
+"t0": 71.2,
+"t1": 75.32,
+"text": "You just throw that answer away, because no room is minus three meters long.",
+"ph": "ju\u02d0 d\u0292\u02c8\u028cst \u03b8\u0279\u02c8o\u028a \u00f0\u00e6t \u02c8\u00e6ns\u025a\u0279 \u0250w\u02c8e\u026a, b\u026ak\u02c8\u028cz n\u02c8o\u028a \u0279\u02c8u\u02d0m \u026az m\u02c8a\u026an\u0259s \u03b8\u0279\u02c8i\u02d0 m\u02c8i\u02d0\u027e\u025az l\u02c8\u0254\u014b."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 76.12,
+"t1": 79.014,
+"text": "Einstein's energy formula has a square in it too.",
+"ph": "\u02c8a\u026ansta\u026anz \u02c8\u025bn\u025ad\u0292i f\u02c8\u0254\u02d0\u0279mj\u028al\u0259 h\u0250z \u0250 skw\u02c8\u025b\u0279 \u026an \u026at t\u02c8u\u02d0."
+},
+{
+"id": "c3",
+"i": 1,
+"t0": 79.354,
+"t1": 84.631,
+"text": "So for every electron with positive energy, the math offers another with negative energy.",
+"ph": "s\u02cco\u028a f\u0254\u02d0\u0279 \u02c8\u025bv\u0279i \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n w\u026a\u00f0 p\u02c8\u0251\u02d0z\u1d7bt\u02cc\u026av \u02c8\u025bn\u025ad\u0292i, \u00f0\u0259 m\u02c8\u00e6\u03b8 \u02c8\u0254f\u025az \u0250n\u02c8\u028c\u00f0\u025a w\u026a\u00f0 n\u02c8\u025b\u0261\u0259t\u02cc\u026av \u02c8\u025bn\u025ad\u0292i."
+},
+{
+"id": "c4",
+"i": 0,
+"t0": 85.231,
+"t1": 87.204,
+"text": "And this one, Dirac can't throw away.",
+"ph": "\u00e6nd \u00f0\u02c8\u026asw\u02cc\u028cn, d\u02c8\u025c\u02d0\u0279\u00e6k k\u02c8\u00e6nt \u03b8\u0279\u02c8o\u028a \u0250w\u02c8e\u026a."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 88.004,
+"t1": 92.814,
+"text": "Because electrons fall to lower energy whenever they can, giving off light on the way.",
+"ph": "b\u026ak\u02c8\u028cz \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0nz f\u02c8\u0254\u02d0l t\u0259 l\u02c8o\u028a\u025a\u0279 \u02c8\u025bn\u025ad\u0292i w\u025bn\u02cc\u025bv\u025a \u00f0e\u026a k\u02c8\u00e6n, \u0261\u02c8\u026av\u026a\u014b \u02c8\u0254f l\u02c8a\u026at \u0254n\u00f0\u0259 w\u02c8e\u026a."
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 93.154,
+"t1": 97.949,
+"text": "If there were empty steps below zero, every electron would tumble down them, forever.",
+"ph": "\u026af \u00f0\u025b\u0279w\u02cc\u025c\u02d0\u0279 \u02c8\u025bmpti st\u02c8\u025bps b\u1d7bl\u02cco\u028a z\u02c8i\u0259\u0279o\u028a, \u02c8\u025bv\u0279i \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n w\u028ad t\u02c8\u028cmb\u0259l d\u02c8a\u028an \u00f0\u02cc\u025bm, f\u025a\u0279\u02c8\u025bv\u025a."
+},
+{
+"id": "d1",
+"i": 2,
+"t0": 98.289,
+"t1": 99.169,
+"text": "No atoms.",
+"ph": "n\u02c8o\u028a \u02c8\u00e6\u027e\u0259mz."
+},
+{
+"id": "d1",
+"i": 3,
+"t0": 99.509,
+"t1": 100.173,
+"text": "No you.",
+"ph": "n\u02c8o\u028a ju\u02d0."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 100.973,
+"t1": 102.728,
+"text": "So Dirac makes a wild guess.",
+"ph": "s\u02cco\u028a d\u02c8\u025c\u02d0\u0279\u00e6k m\u02cce\u026aks \u0250 w\u02c8a\u026ald \u0261\u02c8\u025bs."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 103.068,
+"t1": 104.753,
+"text": "What if those steps are already full?",
+"ph": "w\u02cc\u028ct \u026af \u00f0o\u028az st\u02c8\u025bps \u0251\u02d0\u0279 \u0254\u02d0l\u0279\u02cc\u025bdi f\u02c8\u028al?"
+},
+{
+"id": "d2",
+"i": 2,
+"t0": 105.093,
+"t1": 108.644,
+"text": "Packed with electrons that we never notice, because they're everywhere.",
+"ph": "p\u02c8\u00e6kt w\u026a\u00f0 \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0nz \u00f0\u00e6t wi\u02d0 n\u02c8\u025bv\u025a n\u02c8o\u028a\u027e\u026as, b\u026ak\u02c8\u028cz \u00f0e\u026a\u025a\u0279 \u02c8\u025bv\u0279\u026aw\u02cc\u025b\u0279."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 109.444,
+"t1": 110.629,
+"text": "Now, knock one out.",
+"ph": "n\u02c8a\u028a, n\u02c8\u0251\u02d0k w\u02c8\u028cn \u02c8a\u028at."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 110.969,
+"t1": 111.902,
+"text": "It leaves a hole.",
+"ph": "\u026at l\u02c8i\u02d0vz \u0250 h\u02c8o\u028al."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 112.242,
+"t1": 113.697,
+"text": "And watch what the hole does.",
+"ph": "\u00e6nd w\u02c8\u0251\u02d0t\u0283 w\u028ct \u00f0\u0259 h\u02c8o\u028al d\u02c8\u028cz."
+},
+{
+"id": "e1",
+"i": 3,
+"t0": 114.037,
+"t1": 117.34,
+"text": "Push the electrons to the left, and the hole moves to the right.",
+"ph": "p\u02c8\u028a\u0283 \u00f0\u026a \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0nz t\u0259 \u00f0\u0259 l\u02c8\u025bft, \u00e6nd \u00f0\u0259 h\u02c8o\u028al m\u02c8u\u02d0vz t\u0259 \u00f0\u0259 \u0279\u02c8a\u026at."
+},
+{
+"id": "e1",
+"i": 4,
+"t0": 117.68,
+"t1": 121.067,
+"text": "Exactly as if it were a particle with a positive charge.",
+"ph": "\u025b\u0261z\u02c8\u00e6ktli \u00e6z \u026af \u026at w\u025c\u02d0\u0279 \u0250 p\u02c8\u0251\u02d0\u0279\u027e\u026ak\u0259l w\u026a\u00f0 \u0250 p\u02c8\u0251\u02d0z\u1d7bt\u02cc\u026av t\u0283\u02c8\u0251\u02d0\u0279d\u0292."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 121.967,
+"t1": 124.453,
+"text": "At first, Dirac hoped the hole was a proton.",
+"ph": "\u00e6t f\u02c8\u025c\u02d0st, d\u02c8\u025c\u02d0\u0279\u00e6k h\u02c8o\u028apt \u00f0\u0259 h\u02c8o\u028al w\u028cz\u0250 p\u0279\u02c8o\u028at\u0251\u02d0n."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 124.793,
+"t1": 126.741,
+"text": "But the mass had to match the electron.",
+"ph": "b\u02cc\u028ct \u00f0\u0259 m\u02c8\u00e6s h\u00e6dt\u0259 m\u02c8\u00e6t\u0283 \u00f0\u026a \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 127.081,
+"t1": 129.916,
+"text": "So in 1931, he said it plainly.",
+"ph": "s\u02cco\u028a \u026an n\u02c8a\u026anti\u02d0nh\u02c8\u028cnd\u0279\u026ad \u03b8\u02c8\u025c\u02d0\u027ei w\u02c8\u028cn, hi\u02d0 s\u02c8\u025bd \u026at pl\u02c8e\u026anli."
+},
+{
+"id": "e2",
+"i": 3,
+"t0": 130.256,
+"t1": 134.137,
+"text": "This would be a new kind of particle, unknown to experimental physics.",
+"ph": "\u00f0\u026as w\u028ad bi\u02d0 \u0250 n\u02c8u\u02d0 k\u02c8a\u026and \u028cv p\u02c8\u0251\u02d0\u0279\u027e\u026ak\u0259l, \u028cnn\u02c8o\u028an t\u028a \u025bksp\u02cc\u025b\u0279\u026am\u02c8\u025bnt\u0259l f\u02c8\u026az\u026aks."
+},
+{
+"id": "e2",
+"i": 4,
+"t0": 134.477,
+"t1": 135.721,
+"text": "An anti-electron.",
+"ph": "\u0250n \u02c8\u00e6nta\u026a\u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 136.821,
+"t1": 140.894,
+"text": "A year later, in California, Carl Anderson isn't looking for it at all.",
+"ph": "\u0250 j\u02c8\u026a\u0279 l\u02c8e\u026a\u027e\u025a, \u026an k\u02cc\u00e6l\u026af\u02c8\u0254\u02d0\u0279ni\u0259, k\u02c8\u0251\u02d0\u0279l \u02c8\u00e6nd\u025as\u0259n \u02cc\u026az\u0259nt l\u02c8\u028ak\u026a\u014b f\u0254\u02d0\u0279 \u026a\u027e \u00e6\u027e \u02c8\u0254\u02d0l."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 141.234,
+"t1": 147.0,
+"text": "He's photographing cosmic rays, particles from space, as they fly through a chamber of mist.",
+"ph": "hi\u02d0z f\u02c8o\u028a\u027e\u0259\u0261\u0279\u02cc\u00e6f\u026a\u014b k\u02c8\u0251\u02d0zm\u026ak \u0279\u02c8e\u026az, p\u02c8\u0251\u02d0\u0279\u027e\u026ak\u0259lz f\u0279\u028cm sp\u02c8e\u026as, \u00e6z \u00f0e\u026a fl\u02c8a\u026a \u03b8\u0279u\u02d0 \u0250 t\u0283\u02c8e\u026amb\u025a\u0279 \u028cv m\u02c8\u026ast."
+},
+{
+"id": "f1",
+"i": 2,
+"t0": 147.34,
+"t1": 149.077,
+"text": "Each one leaves a thin white trail.",
+"ph": "\u02c8i\u02d0t\u0283 w\u02c8\u028cn l\u02c8i\u02d0vz \u0250 \u03b8\u02c8\u026an w\u02c8a\u026at t\u0279\u02c8e\u026al."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 149.677,
+"t1": 151.241,
+"text": "A magnet bends the trails.",
+"ph": "\u0250 m\u02c8\u00e6\u0261n\u026at b\u02c8\u025bndz \u00f0\u0259 t\u0279\u02c8e\u026alz."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 151.581,
+"t1": 153.399,
+"text": "Falling electrons curve one way.",
+"ph": "f\u02c8\u0254\u02d0l\u026a\u014b \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0nz k\u02c8\u025c\u02d0v w\u02c8\u028cn w\u02c8e\u026a."
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 153.739,
+"t1": 156.158,
+"text": "Falling positive particles curve the other.",
+"ph": "f\u02c8\u0254\u02d0l\u026a\u014b p\u02c8\u0251\u02d0z\u1d7bt\u02cc\u026av p\u02c8\u0251\u02d0\u0279\u027e\u026ak\u0259lz k\u02c8\u025c\u02d0v \u00f0\u026a \u02c8\u028c\u00f0\u025a."
+},
+{
+"id": "f2",
+"i": 3,
+"t0": 156.498,
+"t1": 159.432,
+"text": "And in August 1932, he gets this.",
+"ph": "\u00e6nd \u026an \u02c8\u0254\u02d0\u0261\u0259st n\u02c8a\u026anti\u02d0nh\u02c8\u028cnd\u0279\u026ad \u03b8\u02c8\u025c\u02d0\u027ei t\u02c8u\u02d0, hi\u02d0 \u0261\u02c8\u025bts \u00f0\u02c8\u026as."
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 161.032,
+"t1": 162.03,
+"text": "So which is it?",
+"ph": "s\u02cco\u028a w\u02c8\u026at\u0283 \u026az \u026at?"
+},
+{
+"id": "f3",
+"i": 1,
+"t0": 162.37,
+"t1": 163.885,
+"text": "An electron, coming down?",
+"ph": "\u0250n \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n, k\u02c8\u028cm\u026a\u014b d\u02c8a\u028an?"
+},
+{
+"id": "f3",
+"i": 2,
+"t0": 164.225,
+"t1": 166.012,
+"text": "Or something positive, going up?",
+"ph": "\u0254\u02d0\u0279 s\u02c8\u028cm\u03b8\u026a\u014b p\u02c8\u0251\u02d0z\u1d7bt\u02cc\u026av, \u0261\u02cco\u028a\u026a\u014b \u02c8\u028cp?"
+},
+{
+"id": "f4",
+"i": 0,
+"t0": 166.712,
+"t1": 168.104,
+"text": "Anderson had set a trap.",
+"ph": "\u02c8\u00e6nd\u025as\u0259n h\u00e6d s\u02c8\u025bt \u0250 t\u0279\u02c8\u00e6p."
+},
+{
+"id": "f4",
+"i": 1,
+"t0": 168.444,
+"t1": 170.233,
+"text": "A plate of lead, across the middle.",
+"ph": "\u0250 pl\u02c8e\u026at \u028cv l\u02c8i\u02d0d, \u0259k\u0279\u02cc\u0251\u02d0s \u00f0\u0259 m\u02c8\u026ad\u0259l."
+},
+{
+"id": "f4",
+"i": 2,
+"t0": 170.573,
+"t1": 174.557,
+"text": "Crossing it costs energy, and a particle with less energy bends more.",
+"ph": "k\u0279\u02c8\u0254s\u026a\u014b \u026at k\u02c8\u0254sts \u02c8\u025bn\u025ad\u0292i, \u00e6nd \u0250 p\u02c8\u0251\u02d0\u0279\u027e\u026ak\u0259l w\u026a\u00f0 l\u02c8\u025bs \u02c8\u025bn\u025ad\u0292i b\u02c8\u025bndz m\u02c8\u0254\u02d0\u0279."
+},
+{
+"id": "f4",
+"i": 3,
+"t0": 174.897,
+"t1": 175.438,
+"text": "Look.",
+"ph": "l\u02c8\u028ak."
+},
+{
+"id": "f4",
+"i": 4,
+"t0": 175.778,
+"t1": 177.318,
+"text": "The bend is tighter on top.",
+"ph": "\u00f0\u0259 b\u02c8\u025bnd \u026az t\u02c8a\u026a\u027e\u025a\u0279 \u02cc\u0254n t\u02c8\u0251\u02d0p."
+},
+{
+"id": "f4",
+"i": 5,
+"t0": 177.658,
+"t1": 179.522,
+"text": "So it crossed from the bottom to the top.",
+"ph": "s\u02cco\u028a \u026at k\u0279\u02c8\u0254st f\u0279\u028cm\u00f0\u0259 b\u02c8\u0251\u02d0\u027e\u0259m t\u0259 \u00f0\u0259 t\u02c8\u0251\u02d0p."
+},
+{
+"id": "f4",
+"i": 6,
+"t0": 179.862,
+"t1": 180.849,
+"text": "It was going up.",
+"ph": "\u026at w\u028cz \u0261\u02cco\u028a\u026a\u014b \u02c8\u028cp."
+},
+{
+"id": "f4",
+"i": 7,
+"t0": 181.189,
+"t1": 182.248,
+"text": "It was positive.",
+"ph": "\u026at w\u028cz p\u02c8\u0251\u02d0z\u1d7bt\u02cc\u026av."
+},
+{
+"id": "f5",
+"i": 0,
+"t0": 183.048,
+"t1": 184.366,
+"text": "Then maybe a proton?",
+"ph": "\u00f0\u02c8\u025bn m\u02c8e\u026abi\u02d0 \u0250 p\u0279\u02c8o\u028at\u0251\u02d0n?"
+},
+{
+"id": "f5",
+"i": 1,
+"t0": 184.706,
+"t1": 185.212,
+"text": "No.",
+"ph": "n\u02c8o\u028a."
+},
+{
+"id": "f5",
+"i": 2,
+"t0": 185.552,
+"t1": 189.596,
+"text": "A proton that bends this much would stop within about half a centimeter.",
+"ph": "\u0250 p\u0279\u02c8o\u028at\u0251\u02d0n \u00f0\u00e6t b\u02c8\u025bndz \u00f0\u026as m\u02c8\u028ct\u0283 w\u028ad st\u02c8\u0251\u02d0p w\u026a\u00f0\u02cc\u026an \u0250b\u02cca\u028at h\u02c8\u00e6f \u0250 s\u02c8\u025bnt\u026am\u02cci\u02d0\u027e\u025a."
+},
+{
+"id": "f5",
+"i": 3,
+"t0": 189.936,
+"t1": 191.925,
+"text": "This trail goes on ten times farther.",
+"ph": "\u00f0\u026as t\u0279\u02c8e\u026al \u0261o\u028az \u02cc\u0254n t\u02c8\u025bn t\u02c8a\u026amz f\u02c8\u0251\u02d0\u0279\u00f0\u025a."
+},
+{
+"id": "f6",
+"i": 0,
+"t0": 192.625,
+"t1": 194.905,
+"text": "It was an electron, with its charge flipped.",
+"ph": "\u026at w\u028cz \u0250n \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n, w\u026a\u00f0 \u026ats t\u0283\u02c8\u0251\u02d0\u0279d\u0292 fl\u02c8\u026apt."
+},
+{
+"id": "f6",
+"i": 1,
+"t0": 195.245,
+"t1": 197.079,
+"text": "The answer you throw away was real.",
+"ph": "\u00f0\u026a \u02c8\u00e6ns\u025a ju\u02d0 \u03b8\u0279\u02c8o\u028a \u0250w\u02c8e\u026a w\u028cz \u0279\u02c8i\u02d0\u0259l."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 198.479,
+"t1": 201.596,
+"text": "And when a positron meets an electron, both disappear.",
+"ph": "\u00e6nd w\u025bn \u0250 p\u02c8\u0251\u02d0z\u026at\u0279\u02cc\u0251\u02d0n m\u02c8i\u02d0ts \u0250n \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n, b\u02c8o\u028a\u03b8 d\u02cc\u026as\u0250p\u02c8\u026a\u0279."
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 201.936,
+"t1": 207.553,
+"text": "All of their mass becomes gamma rays, usually two of them, flying off in opposite directions.",
+"ph": "\u02c8\u0254\u02d0l \u028cv \u00f0\u025b\u0279 m\u02c8\u00e6s b\u026ak\u02cc\u028cmz \u0261\u02c8\u00e6m\u025a \u0279\u02c8e\u026az, j\u02c8u\u02d0\u0292u\u02d0\u0259li t\u02c8u\u02d0 \u028cv \u00f0\u02cc\u025bm, fl\u02c8a\u026a\u026a\u014b \u02c8\u0254f \u026an \u02c8\u0251\u02d0p\u0259z\u02cc\u026at d\u1d7b\u0279\u02c8\u025bk\u0283\u0259nz."
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 208.353,
+"t1": 210.102,
+"text": "Hospitals use that every day.",
+"ph": "h\u02c8\u0251\u02d0sp\u026a\u027e\u0259lz j\u02c8u\u02d0s \u00f0\u00e6t \u02c8\u025bv\u0279i d\u02c8e\u026a."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 210.442,
+"t1": 214.379,
+"text": "In a PET scan, you're given a sugar that sends out positrons.",
+"ph": "\u026an \u0250 p\u02cci\u02d0\u02cci\u02d0t\u02c8i\u02d0 sk\u02c8\u00e6n, j\u028a\u0279 \u0261\u02c8\u026av\u0259n \u0250 \u0283\u02c8\u028a\u0261\u025a \u00f0\u00e6t s\u02c8\u025bndz \u02c8a\u028at p\u02c8\u0251\u02d0z\u026at\u0279\u02cc\u0251\u02d0nz."
+},
+{
+"id": "g2",
+"i": 2,
+"t0": 214.719,
+"t1": 217.131,
+"text": "Hungry cells, like many tumors, soak it up.",
+"ph": "h\u02c8\u028c\u014b\u0261\u0279i s\u02c8\u025blz, l\u02c8a\u026ak m\u02c8\u025bni t\u02c8u\u02d0m\u025az, s\u02c8o\u028ak \u026a\u027e \u02c8\u028cp."
+},
+{
+"id": "g2",
+"i": 3,
+"t0": 217.471,
+"t1": 219.481,
+"text": "Each pair of gamma rays marks a line.",
+"ph": "\u02c8i\u02d0t\u0283 p\u02c8\u025b\u0279 \u028cv \u0261\u02c8\u00e6m\u025a \u0279\u02c8e\u026az m\u02c8\u0251\u02d0\u0279ks \u0250 l\u02c8a\u026an."
+},
+{
+"id": "g2",
+"i": 4,
+"t0": 219.821,
+"t1": 223.054,
+"text": "Collect millions of lines, and you can see where they came from.",
+"ph": "k\u0259l\u02c8\u025bkt m\u02c8\u026ali\u0259nz \u028cv l\u02c8a\u026anz, \u00e6nd ju\u02d0 k\u00e6n s\u02c8i\u02d0 w\u02cc\u025b\u0279 \u00f0e\u026a k\u02c8e\u026am f\u0279\u028cm."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 224.054,
+"t1": 226.926,
+"text": "Today, CERN makes whole atoms of antihydrogen.",
+"ph": "t\u0259d\u02c8e\u026a, s\u02c8\u025c\u02d0n m\u02cce\u026aks h\u02c8o\u028al \u02c8\u00e6\u027e\u0259mz \u028cv \u02cc\u00e6nt\u026ah\u02c8a\u026ad\u0279\u0259d\u0292\u0259n."
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 227.266,
+"t1": 232.165,
+"text": "They absorb the same colors of light as hydrogen, as precisely as anyone has checked.",
+"ph": "\u00f0e\u026a \u0250bs\u02c8\u0254\u02d0\u0279b \u00f0\u0259 s\u02c8e\u026am k\u02c8\u028cl\u025az \u028cv l\u02c8a\u026at \u00e6z h\u02c8a\u026ad\u0279\u0259d\u0292\u0259n, \u00e6z p\u0279\u026as\u02c8a\u026asli \u00e6z \u02c8\u025bn\u026aw\u02cc\u028cn h\u0250z t\u0283\u02c8\u025bkt."
+},
+{
+"id": "h1",
+"i": 2,
+"t0": 232.505,
+"t1": 234.449,
+"text": "And when you drop them, they fall down.",
+"ph": "\u00e6nd w\u025bn ju\u02d0 d\u0279\u02c8\u0251\u02d0p \u00f0\u02cc\u025bm, \u00f0e\u026a f\u02c8\u0254\u02d0l d\u02c8a\u028an."
+},
+{
+"id": "i1",
+"i": 0,
+"t0": 235.249,
+"t1": 239.311,
+"text": "So, as far as we know, an anti-banana would look just like a banana.",
+"ph": "s\u02c8o\u028a, \u00e6z f\u02c8\u0251\u02d0\u0279 \u00e6z wi\u02d0 n\u02c8o\u028a, \u0250n \u02c8\u00e6nta\u026ab\u0250n\u02c8\u00e6n\u0259 w\u028ad l\u02c8\u028ak d\u0292\u02c8\u028cst l\u02c8a\u026ak \u0250 b\u0250n\u02c8\u00e6n\u0259."
+},
+{
+"id": "i1",
+"i": 1,
+"t0": 239.651,
+"t1": 240.916,
+"text": "Only, don't touch it.",
+"ph": "\u02c8o\u028anli, d\u02c8o\u028ant t\u02c8\u028ct\u0283 \u026at."
+},
+{
+"id": "i1",
+"i": 2,
+"t0": 241.256,
+"t1": 245.157,
+"text": "Together, they would release as much energy as a five megaton bomb.",
+"ph": "t\u0259\u0261\u02c8\u025b\u00f0\u025a, \u00f0e\u026a w\u028ad \u0279\u1d7bl\u02c8i\u02d0s \u00e6z m\u02c8\u028ct\u0283 \u02c8\u025bn\u025ad\u0292i \u00e6z \u0250 f\u02c8a\u026av m\u02c8\u025b\u0261\u0259t\u0259n b\u02c8\u0251\u02d0m."
+},
+{
+"id": "i2",
+"i": 0,
+"t0": 245.957,
+"t1": 247.726,
+"text": "Luckily, nobody can make one.",
+"ph": "l\u02c8\u028ckili, n\u02c8o\u028ab\u0251\u02d0di k\u00e6n m\u02c8e\u026ak w\u02cc\u028cn."
+},
+{
+"id": "i2",
+"i": 1,
+"t0": 248.066,
+"t1": 252.615,
+"text": "All the antiprotons CERN makes in a year would light one bulb for a few seconds.",
+"ph": "\u02c8\u0254\u02d0l \u00f0\u026a \u02cc\u00e6nt\u026ap\u0279\u02c8o\u028at\u0251\u02d0nz s\u02c8\u025c\u02d0n m\u02cce\u026aks \u026an \u0250 j\u02c8\u026a\u0279 w\u028ad l\u02c8a\u026at w\u02c8\u028cn b\u02c8\u028clb f\u025a\u0279\u0259 fj\u02c8u\u02d0 s\u02c8\u025bk\u0259ndz."
+},
+{
+"id": "j1",
+"i": 0,
+"t0": 253.515,
+"t1": 255.669,
+"text": "We no longer need Dirac's hidden steps.",
+"ph": "wi\u02d0 n\u02cco\u028a l\u02c8\u0251\u02d0\u014b\u0261\u025a n\u02c8i\u02d0d d\u02c8\u025c\u02d0\u0279\u00e6kz h\u02c8\u026ad\u0259n st\u02c8\u025bps."
+},
+{
+"id": "j1",
+"i": 1,
+"t0": 256.009,
+"t1": 257.768,
+"text": "But his two answers are still there.",
+"ph": "b\u02cc\u028ct h\u026az t\u02c8u\u02d0 \u02c8\u00e6ns\u025az \u0251\u02d0\u0279 st\u02c8\u026al \u00f0\u02c8\u025b\u0279."
+},
+{
+"id": "j1",
+"i": 2,
+"t0": 258.108,
+"t1": 262.741,
+"text": "Put quantum physics and relativity together, and matter has to come with antimatter.",
+"ph": "p\u02cc\u028at kw\u02c8\u0254nt\u0259m f\u02c8\u026az\u026aks \u00e6nd \u0279\u02cc\u025bl\u0259t\u02c8\u026av\u1d7b\u027ei t\u0259\u0261\u02c8\u025b\u00f0\u025a, \u00e6nd m\u02c8\u00e6\u027e\u025a h\u0250z t\u0259 k\u02c8\u028cm w\u026a\u00f0 \u02c8\u00e6nt\u026am\u02cc\u00e6\u027e\u025a."
+},
+{
+"id": "j2",
+"i": 0,
+"t0": 263.641,
+"t1": 265.327,
+"text": "An equation had two answers.",
+"ph": "\u0250n \u1d7bkw\u02c8e\u026a\u0292\u0259n h\u00e6d t\u02c8u\u02d0 \u02c8\u00e6ns\u025az."
+},
+{
+"id": "j2",
+"i": 1,
+"t0": 265.667,
+"t1": 267.015,
+"text": "One was the world we know.",
+"ph": "w\u02c8\u028cn w\u028cz\u00f0\u0259 w\u02c8\u025c\u02d0ld wi\u02d0 n\u02c8o\u028a."
+},
+{
+"id": "j2",
+"i": 2,
+"t0": 267.355,
+"t1": 269.229,
+"text": "Dirac took the other one seriously.",
+"ph": "d\u02c8\u025c\u02d0\u0279\u00e6k t\u02c8\u028ak \u00f0\u026a \u02c8\u028c\u00f0\u025a w\u02c8\u028cn s\u02c8\u026a\u0279i\u0259sli."
+},
+{
+"id": "j2",
+"i": 3,
+"t0": 269.569,
+"t1": 271.485,
+"text": "And it was sitting in the fruit bowl all along.",
+"ph": "\u00e6nd \u026at w\u028cz s\u02c8\u026a\u027e\u026a\u014b \u026an\u00f0\u0259 f\u0279\u02c8u\u02d0t b\u02c8o\u028al \u02c8\u0254\u02d0l \u0250l\u02c8\u0254\u014b."
+}
+]
+}

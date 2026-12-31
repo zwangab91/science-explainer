@@ -1,0 +1,31 @@
+import json,numpy as np,soundfile as sf,re,hashlib,os
+from kokoro_onnx import Kokoro
+from kokoro_onnx.tokenizer import Tokenizer
+L=[
+("a1","This banana is making antimatter.",4.6),
+("a2","Not much. But every few hours, one of its potassium atoms breaks down, and shoots out a single particle of antimatter. It travels barely a millimeter, meets a piece of ordinary matter, and both are gone, in a flash of invisible light.",.8),
+("a3","Your body does it too. About once a minute.",1.3),
+("b1","So what is it? Take an electron. It has a twin, with exactly the same mass, but the opposite charge. The twin is called the positron. That's antimatter.",.9),
+("b2","And here's the strange part. Nobody went looking and found it. It fell out of an equation.",1.0),
+("c1","Cambridge, 1928. Paul Dirac writes one equation for the electron that obeys both quantum physics and Einstein's relativity. It works beautifully. But it gives him too many answers.",.7),
+("c2","You've met this problem at school. A square room covers nine square meters. How long is each side? Three. But minus three works too. Minus three, times minus three, is also nine. You just throw that answer away, because no room is minus three meters long.",.8),
+("c3","Einstein's energy formula has a square in it too. So for every electron with positive energy, the math offers another with negative energy.",.6),
+("c4","And this one, Dirac can't throw away.",.8),
+("d1","Because electrons fall to lower energy whenever they can, giving off light on the way. If there were empty steps below zero, every electron would tumble down them, forever. No atoms. No you.",.8),
+("d2","So Dirac makes a wild guess. What if those steps are already full? Packed with electrons that we never notice, because they're everywhere.",.8),
+("e1","Now, knock one out. It leaves a hole. And watch what the hole does. Push the electrons to the left, and the hole moves to the right. Exactly as if it were a particle with a positive charge.",.9),
+("e2","At first, Dirac hoped the hole was a proton. But the mass had to match the electron. So in 1931, he said it plainly. This would be a new kind of particle, unknown to experimental physics. An anti-electron.",1.1),
+("f1","A year later, in California, Carl Anderson isn't looking for it at all. He's photographing cosmic rays, particles from space, as they fly through a chamber of mist. Each one leaves a thin white trail.",.6),
+("f2","A magnet bends the trails. Falling electrons curve one way. Falling positive particles curve the other. And in August 1932, he gets this.",1.6),
+("f3","So which is it? An electron, coming down? Or something positive, going up?",.7),
+("f4","Anderson had set a trap. A plate of lead, across the middle. Crossing it costs energy, and a particle with less energy bends more. Look. The bend is tighter on top. So it crossed from the bottom to the top. It was going up. It was positive.",.8),
+("f5","Then maybe a proton? No. A proton that bends this much would stop within about half a centimeter. This trail goes on ten times farther.",.7),
+("f6","It was an electron, with its charge flipped. The answer you throw away was real.",1.4),
+("g1","And when a positron meets an electron, both disappear. All of their mass becomes gamma rays, usually two of them, flying off in opposite directions.",.8),
+("g2","Hospitals use that every day. In a PET scan, you're given a sugar that sends out positrons. Hungry cells, like many tumors, soak it up. Each pair of gamma rays marks a line. Collect millions of lines, and you can see where they came from.",1.0),
+("h1","Today, CERN makes whole atoms of antihydrogen. They absorb the same colors of light as hydrogen, as precisely as anyone has checked. And when you drop them, they fall down.",.8),
+("i1","So, as far as we know, an anti-banana would look just like a banana. Only, don't touch it. Together, they would release as much energy as a five megaton bomb.",.8),
+("i2","Luckily, nobody can make one. All the antiprotons CERN makes in a year would light one bulb for a few seconds.",.9),
+("j1","We no longer need Dirac's hidden steps. But his two answers are still there. Put quantum physics and relativity together, and matter has to come with antimatter.",.9),
+("j2","An equation had two answers. One was the world we know. Dirac took the other one seriously. And it was sitting in the fruit bowl all along.",4.6),
+]

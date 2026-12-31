@@ -1,0 +1,4 @@
+pip: numpy scipy pillow moderngl kokoro-onnx soundfile sherpa-onnx pyoidn; apt: libegl1 libgl1-mesa-dri. Kokoro model files go in /tmp/kok.
+g++ -std=c++17 -O3 -march=native -ffast-math -shared -fPIC pt.cpp -o pt.so
+mkdir cache audio seg out; python3 vo.py; python3 phys.py; python3 evap.py; python3 gp.py both; python3 gp.py one; python3 audio.py; python3 srt.py; ./all.sh; ffmpeg concat of seg/*.mp4 with audio/mix.wav (+4.8 dB, limiter), then a 9.5 Mbps encode.
+sheet.sh makes contact sheets of stills.

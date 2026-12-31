@@ -1,0 +1,215 @@
+{
+"dur": 242.92812500000002,
+"lines": [
+{
+"i": 0,
+"scene": "hook",
+"text": "This is a piece of metal, sealed in a vacuum. Shine a strong red light on it, and nothing happens.",
+"t0": 0.7,
+"t1": 6.507
+},
+{
+"i": 1,
+"scene": "hook",
+"text": "Make the light brighter. Ten times brighter. Still nothing.",
+"t0": 7.007,
+"t1": 10.439
+},
+{
+"i": 2,
+"scene": "hook",
+"text": "Now switch to blue. Just a faint glow. And right away, electrons come flying out of the metal.",
+"t0": 11.339,
+"t1": 17.227
+},
+{
+"i": 3,
+"scene": "hook",
+"text": "How can a whisper of blue do what a flood of red cannot?",
+"t0": 18.527,
+"t1": 21.576
+},
+{
+"i": 4,
+"scene": "title",
+"text": "This is the photoelectric effect. And explaining it changed our whole idea of what light is.",
+"t0": 22.276,
+"t1": 28.169
+},
+{
+"i": 5,
+"scene": "sea",
+"text": "In the eighteen hundreds, experiment after experiment showed that light is a wave. And we all know how waves work.",
+"t0": 29.769,
+"t1": 36.719
+},
+{
+"i": 6,
+"scene": "sea",
+"text": "Small ripples can't move these balls. Big waves knock them right off. What matters is the size of the wave.",
+"t0": 37.319,
+"t1": 44.001
+},
+{
+"i": 7,
+"scene": "sea",
+"text": "For light, a bigger wave means brighter light. So bright light should win, whatever its color. But it doesn't.",
+"t0": 44.901,
+"t1": 51.186
+},
+{
+"i": 8,
+"scene": "ctl",
+"text": "So let's play with the two controls: brightness, and color. Start with blue, and turn up the brightness.",
+"t0": 52.086,
+"t1": 57.907
+},
+{
+"i": 9,
+"scene": "ctl",
+"text": "More electrons come out. But even the fastest ones are no faster than before.",
+"t0": 58.807,
+"t1": 63.453
+},
+{
+"i": 10,
+"scene": "ctl2",
+"text": "Now leave the brightness alone, and slide the color, from blue to violet. The electrons speed up.",
+"t0": 64.353,
+"t1": 70.181
+},
+{
+"i": 11,
+"scene": "ctl2",
+"text": "Slide back the other way. They get slower, and slower, and at a certain green, they stop. Past that point, brightness doesn't help.",
+"t0": 70.981,
+"t1": 78.599
+},
+{
+"i": 12,
+"scene": "ctl2",
+"text": "So color decides whether electrons come out, and how fast. Brightness only decides how many.",
+"t0": 79.499,
+"t1": 85.607
+},
+{
+"i": 13,
+"scene": "pack",
+"text": "In nineteen oh five, Albert Einstein suggested why. Maybe light doesn't wash in smoothly, like a wave. Maybe its energy arrives in tiny packets. Today, we call them photons.",
+"t0": 86.707,
+"t1": 98.967
+},
+{
+"i": 14,
+"scene": "pack2",
+"text": "The color sets how much energy is in each packet. A blue packet carries more than a red one.",
+"t0": 99.667,
+"t1": 105.133
+},
+{
+"i": 15,
+"scene": "pack2",
+"text": "And brighter light doesn't mean bigger packets. It just means more of them.",
+"t0": 105.633,
+"t1": 109.581
+},
+{
+"i": 16,
+"scene": "pit",
+"text": "Now, think of the metal as a pit, with its electrons stuck at the bottom. To escape, an electron has to get over the edge.",
+"t0": 110.681,
+"t1": 118.144
+},
+{
+"i": 17,
+"scene": "pit",
+"text": "A red packet hits an electron. Up it goes, but not high enough. It falls back in.",
+"t0": 118.744,
+"t1": 124.003
+},
+{
+"i": 18,
+"scene": "pit",
+"text": "A blue packet hits. This one clears the edge, with a little energy to spare. That spare energy is its speed.",
+"t0": 124.903,
+"t1": 131.556
+},
+{
+"i": 19,
+"scene": "pit",
+"text": "Most blue packets still miss their chance. But a red one never had a chance.",
+"t0": 132.256,
+"t1": 136.665
+},
+{
+"i": 20,
+"scene": "pit2",
+"text": "Couldn't an electron save up, and add two red hits together? In ordinary light, no. It loses the extra energy in far less than a trillionth of a second, long before the next packet arrives.",
+"t0": 137.465,
+"t1": 149.528
+},
+{
+"i": 21,
+"scene": "vend",
+"text": "It's like a vending machine that takes only one coin per drink. The drink costs two thirty-six. A red coin is worth one seventy-seven. Not enough, so it comes straight back.",
+"t0": 150.528,
+"t1": 161.566
+},
+{
+"i": 22,
+"scene": "vend",
+"text": "Pour in a thousand red coins, and you still go thirsty. But a single blue coin, worth two seventy-six, buys the drink, with forty cents change.",
+"t0": 162.166,
+"t1": 171.455
+},
+{
+"i": 23,
+"scene": "vend",
+"text": "The drink is the electron. The change is its speed. And those prices are the real energies, for sodium metal.",
+"t0": 172.155,
+"t1": 179.496
+},
+{
+"i": 24,
+"scene": "graph",
+"text": "Physicist Robert Millikan called the idea reckless, and spent years putting it to the test. But his measurements fell on a straight line, just as Einstein had predicted.",
+"t0": 180.496,
+"t1": 190.755
+},
+{
+"i": 25,
+"scene": "graph",
+"text": "And that is what Einstein's Nobel Prize singled out. Not relativity. This.",
+"t0": 191.255,
+"t1": 196.498
+},
+{
+"i": 26,
+"scene": "cam",
+"text": "You use a close cousin of this effect every day. In your phone's camera, packets of light knock electrons loose inside a chip. Count the electrons, and you have a picture.",
+"t0": 197.498,
+"t1": 208.051
+},
+{
+"i": 27,
+"scene": "sun",
+"text": "It explains sunburn, too. A glowing heater can warm you all evening, but it can't give you a sunburn. Its packets are too weak. One packet of ultraviolet is strong enough to damage your D N A.",
+"t0": 208.951,
+"t1": 221.519
+},
+{
+"i": 28,
+"scene": "end",
+"text": "So, when a friend asks how dim blue beats bright red, tell them this. Light comes in packets. Color is how big each packet is. Brightness is how many there are.",
+"t0": 222.619,
+"t1": 232.503
+},
+{
+"i": 29,
+"scene": "end",
+"text": "And to free an electron, you don't need a lot of light. You need one packet that's big enough.",
+"t0": 233.303,
+"t1": 238.428
+}
+]
+}
