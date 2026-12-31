@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-57 of 79 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+58 of 79 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -73,6 +73,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - [Asymptotic Freedom](../asymptotic-freedom/opus5.6-medium/utils/README.md)
 - [Parity Violation](../parity/opus5.6-medium/utils/README.md)
 - [Radioactive Half-Life](../half-life/opus5.6-medium/utils/README.md)
+- [Neutrino Oscillation](../neutrino-oscillation/opus5.6-medium/utils/README.md)
 - [The First Three Minutes](../first-three-minutes/opus5.6-medium/utils/README.md)
 - [Cosmic Inflation](../cosmic-inflation/opus5.6-medium/utils/README.md)
 - [The Big Bang's Afterglow](../cmb-afterglow/opus5.6-medium/utils/README.md)

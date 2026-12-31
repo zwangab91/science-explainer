@@ -1,7 +1,8 @@
+# turns the avatar's two-tone sports top into a plain work jacket. Reads out/tx.png (see build.sh)
 import numpy as np
 from PIL import Image
 from scipy.ndimage import gaussian_filter as g
-a=np.asarray(Image.open('/root/w/tx.png').convert('RGB')).astype(float)/255
+a=np.asarray(Image.open('out/tx.png').convert('RGB')).astype(float)/255
 H,W,_=a.shape;y,x=np.mgrid[0:H,0:W]/1.024
 r,gn,b=a[...,0],a[...,1],a[...,2];L=a.mean(2)
 blue=(b>r+.10)&(b>gn+.03)
@@ -22,5 +23,4 @@ jeans=((x<312)|(x>688))&(y<462)
 out[jeans]=(L[...,None]*np.array([1.05,.98,.86]))[jeans]
 sh=((x>200)&(x<330)|(x>670)&(x<800))&(y>845)|shoe
 out[sh]=out[sh]*np.array([.42,.30,.20])
-Image.fromarray((out.clip(0,1)*255).astype('uint8')).save('/root/w/app/a/leo_body_color.jpg',quality=95)
-Image.fromarray((out.clip(0,1)*255).astype('uint8')).resize((700,700)).save('/root/w/tx.jpg')
+Image.fromarray((out.clip(0,1)*255).astype('uint8')).save('app/a/leo_body_color.jpg',quality=95)

@@ -1,0 +1,299 @@
+1
+00:00:01,400 --> 00:00:05,336
+In the nineteen-sixties, a chemist named Ray Davis took a giant
+
+2
+00:00:05,336 --> 00:00:09,396
+tank of dry-cleaning fluid, and hid it nearly a mile underground.
+
+3
+00:00:09,746 --> 00:00:11,696
+He was trying to catch pieces of the Sun.
+
+4
+00:00:15,996 --> 00:00:18,505
+The fire inside the Sun makes neutrinos.
+
+5
+00:00:18,505 --> 00:00:21,139
+Ghostly little particles that fly straight
+
+6
+00:00:21,139 --> 00:00:23,522
+out, and pass through almost anything.
+
+7
+00:00:24,022 --> 00:00:26,592
+Very rarely, one of them hits an atom of
+
+8
+00:00:26,592 --> 00:00:29,483
+chlorine, and turns it into an atom of argon.
+
+9
+00:00:29,483 --> 00:00:33,788
+So Davis flushed out the tank, and counted the argon, atom by atom.
+
+10
+00:00:34,288 --> 00:00:37,389
+He expected about three new atoms every two days.
+
+11
+00:00:37,389 --> 00:00:38,212
+He found one.
+
+12
+00:00:38,911 --> 00:00:41,473
+Two thirds of the Sun's neutrinos were missing.
+
+13
+00:00:41,473 --> 00:00:43,707
+And they stayed missing for thirty years.
+
+14
+00:00:44,507 --> 00:00:45,598
+So who's to blame?
+
+15
+00:00:45,598 --> 00:00:47,294
+Maybe he was counting wrong.
+
+16
+00:00:47,294 --> 00:00:49,657
+But other detectors came up short, too.
+
+17
+00:00:50,157 --> 00:00:51,737
+Maybe we had the Sun wrong.
+
+18
+00:00:51,737 --> 00:00:53,960
+But the Sun rings like a bell, and its
+
+19
+00:00:53,960 --> 00:00:57,237
+ringing showed that our picture of the inside was right.
+
+20
+00:00:57,737 --> 00:00:59,744
+That left the strangest suspect.
+
+21
+00:00:59,744 --> 00:01:00,998
+The neutrino itself.
+
+22
+00:01:01,498 --> 00:01:05,522
+Neutrinos come in three kinds: electron, muon, and tau.
+
+23
+00:01:05,522 --> 00:01:08,229
+The Sun makes only the electron kind.
+
+24
+00:01:08,229 --> 00:01:12,033
+And Davis's tank could catch only the electron kind.
+
+25
+00:01:12,533 --> 00:01:14,248
+So what if nothing was missing?
+
+26
+00:01:14,248 --> 00:01:16,350
+What if, somewhere along the way, they
+
+27
+00:01:16,350 --> 00:01:18,728
+had changed into the kinds he couldn't see?
+
+28
+00:01:19,728 --> 00:01:23,593
+But how can a particle turn into a different one, all by itself?
+
+29
+00:01:23,593 --> 00:01:26,672
+Here are three pendulums, linked by a loose string.
+
+30
+00:01:26,672 --> 00:01:29,027
+Each one stands for a kind of neutrino.
+
+31
+00:01:29,527 --> 00:01:31,375
+Set just the blue one swinging.
+
+32
+00:01:31,375 --> 00:01:34,356
+Slowly, its swing drains away, into the other two.
+
+33
+00:01:34,356 --> 00:01:36,204
+And if you wait, it comes back.
+
+34
+00:01:37,804 --> 00:01:39,354
+The swing was never lost.
+
+35
+00:01:39,354 --> 00:01:40,222
+It only moved.
+
+36
+00:01:40,222 --> 00:01:43,756
+Neutrinos do the same thing, and it's called oscillation.
+
+37
+00:01:44,656 --> 00:01:47,212
+Every neutrino is a blend of three waves,
+
+38
+00:01:47,212 --> 00:01:49,955
+and each wave has a slightly different mass.
+
+39
+00:01:49,955 --> 00:01:52,574
+So as they travel, they slide out of step.
+
+40
+00:01:52,574 --> 00:01:57,000
+The blend keeps changing, and so does the kind of neutrino you'd catch.
+
+41
+00:01:57,900 --> 00:02:00,513
+In Japan, you can catch them in the act.
+
+42
+00:02:00,513 --> 00:02:04,172
+A machine on the east coast fires muon neutrinos through
+
+43
+00:02:04,172 --> 00:02:07,961
+solid rock, to a detector a hundred and eighty miles away.
+
+44
+00:02:08,361 --> 00:02:10,845
+The trip takes a thousandth of a second.
+
+45
+00:02:10,845 --> 00:02:13,267
+And when they arrive, at just the right
+
+46
+00:02:13,267 --> 00:02:16,682
+energy, almost none of them are muon neutrinos anymore.
+
+47
+00:02:17,082 --> 00:02:20,837
+Let them fly twice as far, and nearly all of them would change back.
+
+48
+00:02:21,837 --> 00:02:24,766
+But is that what happened to the Sun's neutrinos?
+
+49
+00:02:24,766 --> 00:02:27,216
+More than a mile under Canada, scientists
+
+50
+00:02:27,216 --> 00:02:29,846
+filled a giant, clear ball with heavy water.
+
+51
+00:02:29,846 --> 00:02:32,057
+This one could count all three kinds.
+
+52
+00:02:32,657 --> 00:02:35,411
+First, they counted just the electron kind.
+
+53
+00:02:35,411 --> 00:02:36,052
+One third.
+
+54
+00:02:36,052 --> 00:02:38,037
+Davis had been right all along.
+
+55
+00:02:38,837 --> 00:02:40,531
+Then they counted every kind.
+
+56
+00:02:40,531 --> 00:02:41,700
+And there they were.
+
+57
+00:02:41,700 --> 00:02:44,037
+As many as the Sun was supposed to make.
+
+58
+00:02:45,237 --> 00:02:47,098
+So where did the two thirds go?
+
+59
+00:02:47,098 --> 00:02:47,578
+Nowhere.
+
+60
+00:02:47,578 --> 00:02:48,359
+They changed.
+
+61
+00:02:48,359 --> 00:02:50,520
+And for these neutrinos, most of the
+
+62
+00:02:50,520 --> 00:02:53,281
+change happened before they even left the Sun.
+
+63
+00:02:53,681 --> 00:02:56,847
+On the way out through all that dense matter, each
+
+64
+00:02:56,847 --> 00:03:00,645
+one slowly became a new blend, only one third electron kind.
+
+65
+00:03:00,645 --> 00:03:03,241
+And it stayed that way, all the way here.
+
+66
+00:03:04,141 --> 00:03:05,325
+And there's a bonus.
+
+67
+00:03:05,325 --> 00:03:09,585
+Waves can only slip out of step like this if their masses are different.
+
+68
+00:03:09,585 --> 00:03:14,142
+So neutrinos, which the textbooks said weighed nothing, must weigh something.
+
+69
+00:03:14,542 --> 00:03:18,902
+Even the heaviest is at least a million times lighter than an electron.
+
+70
+00:03:18,902 --> 00:03:20,192
+And nobody knows why.
+
+71
+00:03:21,192 --> 00:03:23,345
+In two thousand and two, at the age
+
+72
+00:03:23,345 --> 00:03:26,606
+of eighty-eight, Ray Davis collected the Nobel Prize.
+
+73
+00:03:27,106 --> 00:03:29,302
+His neutrinos had never gone missing.
+
+74
+00:03:29,302 --> 00:03:31,201
+They all arrived, right on time.
+
+75
+00:03:31,201 --> 00:03:34,703
+Two out of three had just become something he couldn't see.

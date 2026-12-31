@@ -30,5 +30,3 @@ from scipy.ndimage import map_coordinates as mc
 yy,xx=np.mgrid[20:700:8,20:1000:8];I=R['in'];N=R['near'];gx=I['x0']+xx/1018*I['w'];gy=I['y0']+yy/723*I['h']
 for d in(-3,-1,0,1,3):
     p=mc(n.astype(float),[(gy-N['y0'])/(N['y1']-N['y0'])*(N['ny']-1),(gx-N['x0'])/(N['x1']-N['x0'])*(N['nx']-1)+d],order=1);q=np.clip(el[yy,xx],-60,3800);print(d,np.corrcoef(p.ravel(),q.ravel())[0,1])
-for s in('near','far'):
-    a=np.fromfile(f'app/tex/jp_{s}.bin','<i2').reshape(R[s]['ny'],R[s]['nx']);Image.fromarray(np.where(a>0,(90+a/16).clip(0,255),0).astype('u1')).resize((700,int(700*a.shape[0]/a.shape[1]))).save(f'{s}.png')

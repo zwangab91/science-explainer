@@ -47,4 +47,4 @@ if __name__=='__main__':
     n37=615e6/165.83*4*6.022e23*.2424;print('Cl-37 atoms %.2e; atoms/day per SNU %.3f; 2.56 SNU=%.2f, 7.6=%.2f, 8.46=%.2f'%(n37,n37*1e-36*86400,*[n37*1e-36*86400*z for z in(2.56,7.6,8.46)]))
     print('SNO CC/NC',1.76/5.09);print('beam depth km',295**2/8/6371,'time ms',295/299.792);print('mass ratio >',510999/.45,'sqrt d31',np.sqrt(d31))
     u=U(s13=1e-12,d=0);v=u[:,1].real;print('pendulum v2',v,'P min',1-4*v[0]**2*(1-v[0]**2));out['v2']=v.tolist()
-    json.dump(out,open('/root/w/phys/osc.json','w'))
+    json.dump(out,open('app/osc.json','w'))

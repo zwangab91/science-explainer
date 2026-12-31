@@ -76,7 +76,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [Asymptotic Freedom](physics/asymptotic-freedom/opus5.6-medium) | 4:26 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/asymptotic-freedom/opus5.6-medium/asymptotic-freedom.mp4) | [package](physics/asymptotic-freedom/opus5.6-medium/utils/README.md) |
 | [Parity Violation](physics/parity/opus5.6-medium) | 4:06 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/parity/opus5.6-medium/parity.mp4) | [package](physics/parity/opus5.6-medium/utils/README.md) |
 | [Radioactive Half-Life](physics/half-life/opus5.6-medium) | 3:55 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/half-life/opus5.6-medium/half-life.mp4) | [package](physics/half-life/opus5.6-medium/utils/README.md) |
-| [Neutrino Oscillation](physics/neutrino-oscillation/opus5.6-medium) | 3:38 | [corrected](physics/neutrino-oscillation/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/neutrino-oscillation/opus5.6-medium/neutrino-oscillation.mp4) | code only so far |
+| [Neutrino Oscillation](physics/neutrino-oscillation/opus5.6-medium) | 3:38 | [corrected](physics/neutrino-oscillation/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/neutrino-oscillation/opus5.6-medium/neutrino-oscillation.mp4) | [package](physics/neutrino-oscillation/opus5.6-medium/utils/README.md) |
 
 ### The universe and empty space
 
