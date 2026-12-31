@@ -16,7 +16,7 @@ import sys
 RB="--rebuild" in sys.argv
 films=[a for a in sys.argv[1:] if a[0]!="-"] or [x["name"] for x in json.load(g(f"https://api.github.com/repos/{R}/contents/physics")) if x["type"]=="dir" and x["name"]!="shared"]
 def f(n):
-    if "/" in n: o,T=n.replace("/","/opus5.6-medium/",1),"application/x-tar"; o="physics/"+o
+    if "/" in n: o,T="physics/"+n.replace("/","/opus5.6-medium/",1),"application/gzip" if n.endswith("gz") else "application/x-tar"
     else: o,T=f"physics/{n}/opus5.6-medium/{n}"+("-rebuild.tar.gz" if RB else ".mp4"),"application/gzip" if RB else "video/mp4"
     r=u.Request(f"https://storage.googleapis.com/upload/storage/v1/b/{B}/o?uploadType=resumable&name="+p.quote(o,safe=""),
       data=json.dumps({"contentType":T,"cacheControl":"public, max-age=3600"}).encode(),
