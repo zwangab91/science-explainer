@@ -1,0 +1,291 @@
+1
+00:00:01,200 --> 00:00:04,680
+Your phone knows where you are by listening to clocks in space.
+
+2
+00:00:04,680 --> 00:00:07,552
+And up there, time runs faster than it does for you.
+
+3
+00:00:08,252 --> 00:00:11,337
+So people say, switch off Einstein, and by tomorrow
+
+4
+00:00:11,337 --> 00:00:14,542
+your blue dot would be more than ten kilometers away.
+
+5
+00:00:15,442 --> 00:00:16,402
+It's a great line.
+
+6
+00:00:16,402 --> 00:00:18,056
+But it isn't what would happen.
+
+7
+00:00:18,056 --> 00:00:19,869
+The truth is stranger, and better.
+
+8
+00:00:24,069 --> 00:00:28,642
+About thirty satellites circle high above you, each carrying atomic clocks.
+
+9
+00:00:28,642 --> 00:00:31,873
+And what they do, all day long, is call out the time.
+
+10
+00:00:32,473 --> 00:00:34,313
+That call travels at the speed of
+
+11
+00:00:34,313 --> 00:00:37,324
+light, thirty centimeters every billionth of a second.
+
+12
+00:00:37,324 --> 00:00:40,837
+So the older the time you hear, the farther away the satellite.
+
+13
+00:00:41,537 --> 00:00:45,338
+One satellite puts you somewhere on a ring around the Earth.
+
+14
+00:00:45,338 --> 00:00:47,238
+Two rings cross in two places.
+
+15
+00:00:47,238 --> 00:00:49,582
+A third ring, and only one spot fits.
+
+16
+00:00:50,582 --> 00:00:52,231
+But look how fussy this is.
+
+17
+00:00:52,231 --> 00:00:54,919
+If a clock is wrong by just one millionth of
+
+18
+00:00:54,919 --> 00:00:58,400
+a second, that distance is wrong by three hundred meters.
+
+19
+00:00:59,300 --> 00:01:03,894
+And Einstein says those clocks can't keep time with yours, for two reasons.
+
+20
+00:01:03,894 --> 00:01:05,732
+First, moving clocks run slow.
+
+21
+00:01:05,732 --> 00:01:09,040
+The satellites do almost four kilometers a second, and
+
+22
+00:01:09,040 --> 00:01:12,164
+that costs them seven millionths of a second a day.
+
+23
+00:01:12,764 --> 00:01:15,772
+Second, clocks run faster where gravity is weaker.
+
+24
+00:01:15,772 --> 00:01:18,239
+High up there, they gain about forty-six.
+
+25
+00:01:18,739 --> 00:01:20,707
+Add it up, and they pull ahead of us
+
+26
+00:01:20,707 --> 00:01:24,151
+by nearly thirty-nine millionths of a second, every single day.
+
+27
+00:01:25,251 --> 00:01:28,486
+In nineteen seventy-seven, not everyone was convinced.
+
+28
+00:01:28,486 --> 00:01:32,199
+So when engineers launched a new atomic clock, they built in a
+
+29
+00:01:32,199 --> 00:01:36,632
+correction they could switch on later, if Einstein turned out to be right.
+
+30
+00:01:37,232 --> 00:01:40,277
+For about twenty days, they left it off, and watched.
+
+31
+00:01:40,277 --> 00:01:44,357
+Einstein predicted thirty-eight point six millionths of a second a day.
+
+32
+00:01:44,857 --> 00:01:47,272
+The clock in orbit gained thirty-eight point two.
+
+33
+00:01:48,172 --> 00:01:49,287
+They flipped the switch.
+
+34
+00:01:50,887 --> 00:01:55,404
+In thirty-nine millionths of a second, light covers more than eleven kilometers.
+
+35
+00:01:55,404 --> 00:01:57,719
+That's where the famous claim comes from.
+
+36
+00:01:57,719 --> 00:01:59,413
+So why wouldn't your dot move?
+
+37
+00:02:00,413 --> 00:02:04,148
+Because the worst clock in the whole system is the one in your hand.
+
+38
+00:02:04,148 --> 00:02:07,882
+The little crystal in a phone can drift that much in about a minute.
+
+39
+00:02:08,382 --> 00:02:10,256
+So your phone never trusts it.
+
+40
+00:02:10,256 --> 00:02:13,880
+It listens to a fourth satellite, and asks: what time must
+
+41
+00:02:13,880 --> 00:02:17,317
+it really be, for all these lines to meet in one place?
+
+42
+00:02:18,917 --> 00:02:22,431
+Now make every satellite's clock wrong by the same amount.
+
+43
+00:02:22,431 --> 00:02:24,491
+All the distances shrink together.
+
+44
+00:02:24,491 --> 00:02:28,974
+Your phone blames its own clock, slides it over, and the lines meet again.
+
+45
+00:02:29,474 --> 00:02:30,492
+In the same place.
+
+46
+00:02:30,492 --> 00:02:34,449
+After a whole day, your dot has moved by about the width of your hand.
+
+47
+00:02:35,649 --> 00:02:37,718
+But something did break: the time.
+
+48
+00:02:37,718 --> 00:02:41,551
+Power grids, banks, and phone networks set their clocks by GPS.
+
+49
+00:02:41,551 --> 00:02:45,263
+It promises the time to within thirty billionths of a second.
+
+50
+00:02:45,263 --> 00:02:48,305
+It would break that promise in just over a minute.
+
+51
+00:02:49,305 --> 00:02:52,450
+And one part of Einstein really does move your dot.
+
+52
+00:02:52,450 --> 00:02:54,547
+The orbits aren't perfect circles.
+
+53
+00:02:54,547 --> 00:02:58,247
+When a satellite dips closer to Earth, its clock slows down.
+
+54
+00:02:58,247 --> 00:03:00,776
+When it climbs away, its clock speeds up.
+
+55
+00:03:01,276 --> 00:03:03,841
+Each satellite does this on its own schedule.
+
+56
+00:03:03,841 --> 00:03:07,716
+So the error isn't shared, and your phone can't blame its own clock.
+
+57
+00:03:08,516 --> 00:03:11,235
+Ignore it, and your dot would wander around by
+
+58
+00:03:11,235 --> 00:03:14,073
+five or six meters, and sometimes more than ten.
+
+59
+00:03:15,273 --> 00:03:18,097
+So GPS receivers have a line of Einstein's
+
+60
+00:03:18,097 --> 00:03:21,727
+math built in, correcting every satellite, one by one.
+
+61
+00:03:22,527 --> 00:03:24,698
+And the part all the satellites share?
+
+62
+00:03:24,698 --> 00:03:26,241
+That's fixed before launch.
+
+63
+00:03:26,241 --> 00:03:29,155
+Each clock is set to tick very slightly slow on the
+
+64
+00:03:29,155 --> 00:03:32,354
+ground, so that once it's up there, it ticks just right.
+
+65
+00:03:33,354 --> 00:03:36,579
+And underneath it all is Einstein's simplest idea.
+
+66
+00:03:36,579 --> 00:03:40,771
+You can only turn time into distance because light always travels
+
+67
+00:03:40,771 --> 00:03:44,770
+at the same speed, no matter how fast the satellite is moving.
+
+68
+00:03:45,770 --> 00:03:48,039
+So, without Einstein, would you be lost?
+
+69
+00:03:48,039 --> 00:03:49,287
+Not by ten kilometers.
+
+70
+00:03:49,287 --> 00:03:51,670
+More like the wrong side of the street, on
+
+71
+00:03:51,670 --> 00:03:54,279
+a clock that slips a little further every day.
+
+72
+00:03:55,079 --> 00:03:57,391
+But every time that blue dot finds you, it's
+
+73
+00:03:57,391 --> 00:04:01,069
+because someone remembered that time itself runs differently up there.

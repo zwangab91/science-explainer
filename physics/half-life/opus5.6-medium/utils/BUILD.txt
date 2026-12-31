@@ -1,4 +1,0 @@
-pip: numpy scipy pillow moderngl kokoro-onnx soundfile sherpa-onnx bpy; apt: libegl1 libgl1-mesa-dri libxi6 libxxf86vm1 libxfixes3 libxrender1 libsm6 libxkbcommon0
-Paths assume /tmp/hl/w (this folder) and /tmp/hl/models (Kokoro and Whisper files from GitHub releases).
-Order: vo.py; bl/draw.py, bl/cave.py cam=w|c, bl/tree.py, bl/uran.py (Blender plates, saved to a/); times.py; audio.py; srt.py; rs.sh 4 $(seq 0 117); ffmpeg concat.
-earth-day.jpg and earth-water.png come from the npm package three-globe. sheet.sh makes contact sheets of stills.
