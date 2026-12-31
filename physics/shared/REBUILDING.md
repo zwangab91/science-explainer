@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-7 of 63 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+8 of 63 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -38,5 +38,6 @@ None yet. This test is under way.
 - [Quantum Spin](../stern-gerlach/opus5.6-medium/utils/README.md)
 - [Antimatter](../antimatter/opus5.6-medium/utils/README.md)
 - [Fission and Fusion](../fission-and-fusion/opus5.6-medium/utils/README.md)
+- [Parity Violation](../parity/opus5.6-medium/utils/README.md)
 - [What If You Were an Atom?](../atom-film/opus5.6-medium/utils/README.md)
 - [Maxwell's Demon](../maxwells-demon/opus5.6-medium/utils/README.md)

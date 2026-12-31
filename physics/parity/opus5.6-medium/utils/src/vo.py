@@ -31,7 +31,7 @@ FIX={"Tsung-Dao":"Dzung Dow","Chen-Ning":"Chen Ning","Chien-Shiung Wu":"Chen Shy
 PH={"dˈiːzˈʌŋ":"dzˈʊŋ","ʃˈaɪʌŋ":"ʃjˈʊŋ","pˈɔːli":"pˈaʊli"}
 from kokoro_onnx.tokenizer import Tokenizer
 T=Tokenizer()
-k=Kokoro("/tmp/kok/kokoro-v1.0.onnx","/tmp/kok/voices-v1.0.bin")
+k=Kokoro("../models/kokoro-v1.0.onnx","../models/voices-v1.0.bin")
 sr=24000;t=1.8;out=[np.zeros(int(t*sr))];cues=[]
 for id,tx,gap in L:
     s=tx
