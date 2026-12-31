@@ -1,0 +1,37 @@
+$ python3 inf.py
+age at last scattering 371765 yr; distance 13873 Mpc; reach 280.5 Mpc
+opposite spots 83.0 million ly apart; light reach 0.839 million ly; ratio 99
+reach 1.16 deg; patch 2.32 deg across; patches on the sky 9787
+290,000 yr separation 7.16e+07 ly, reach 6.48e+05 ly
+3,000 yr separation 5.9e+06 ly, reach 6.1e+03 ly
+2,500 yr separation 5.37e+06 ly, reach 5.08e+03 ly
+1 s: T 0.861 MeV, g 10.66, separation 17.8 ly, light reach 2.0 light-seconds
+
+T_R GeV | size of everything we see | least doublings | 90 doublings take
+1.0e+03 | 6.81e+10 m | 48.8 | 2.9e-11 s
+1.0e+09 | 6.81e+04 m | 68.7 | 2.9e-23 s
+1.0e+13 | 6.81 m | 82.0 | 2.9e-31 s
+1.0e+15 | 0.0681 m | 88.6 | 2.9e-35 s
+   start 5.5e-29 m = proton (1.68e-15 m) / 3.1e+13; light reach 1.4e-28 m; start/reach 0.39; after 90 doublings 4.9e+26 times the reach
+5.9e+15 | 0.0115 m | 91.2 | 8.4e-37 s
+2^31 2.1e+09, 2^42 4.4e+12, 2^73 9.4e+21, 2^90 1.24e+27
+r<0.036 gives inflation energy below 1.4e+16 GeV, so T_R below 5.8e+15 GeV
+Guth's 65 time constants = 94 doublings; 60 = 87
+tea at 60 C: rms 0.013 C; colour range 300 uK / T0 = 1/9085
+strength of ripples over a factor 1000 in size, n_s 0.9649: 13% change in height
+
+$ python3 sky.py
+film frame determinant 1.0
+zenith declination = latitude of the place: -29.8 deg
+galactic centre altitude in film 14.0 deg
+south celestial pole altitude in film 29.8 deg (must be 90 at the South Pole)
+galactic centre altitude at the South Pole 28.9 deg
+angle between Milky Way plane and horizon: film 59 deg, South Pole 63 deg
+
+$ python3 handed.py PATH/src/inputs/cmb PATH/wmapV_9yr.png
+correlation 0.84  MIRRORED  axes (0, 2, 1) signs (1, -1, -1)
+correlation 0.17  as seen on the sky  axes (1, 0, 2) signs (1, 1, -1)
+correlation 0.15  as seen on the sky  axes (2, 1, 0) signs (-1, -1, -1)
+correlation 0.15  as seen on the sky  axes (0, 1, 2) signs (1, 1, 1)
+control, east to the left (as read above): mean colour index within 5 deg of the plane 0.76, elsewhere 0.05
+control, east to the right: mean colour index within 5 deg of the plane 0.37, elsewhere 0.07

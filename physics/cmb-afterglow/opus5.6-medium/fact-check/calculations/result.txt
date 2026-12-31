@@ -3,3 +3,20 @@ CMB photons/cm2/s 3078196500000.0 hand 85 cm2 palm 261646702500000.0
 peak nm at 2970K 975.6808080808081 x1090 1.0634920808080808 600nm x1090 mm 0.6539999999999999
 mi 24.873234716183617
 
+
+$ python3 afterglow_map.py PATH/frames PATH/wmapV_9yr.png PATH/web0/tex/cmb
+ball seen from outside, "real data" (3:16)
+   correlation 0.56  right way round  axes (0, 2, 1) signs (-1, -1, -1)  (6241 points)
+   correlation 0.39  MIRRORED  axes (1, 0, 2) signs (-1, 1, -1)  (7122 points)
+   correlation 0.25  right way round  axes (1, 0, 2) signs (-1, 1, 1)  (8521 points)
+   film map file against the frame: x reversed in the lookup 0.89, not reversed 0.06
+ball seen from outside, "this picture: 19 hours old" (3:34)
+   correlation 0.90  right way round  axes (0, 2, 1) signs (-1, -1, -1)  (11090 points)
+   correlation 0.28  right way round  axes (0, 1, 2) signs (1, -1, -1)  (15667 points)
+   correlation 0.25  right way round  axes (2, 1, 0) signs (1, 1, -1)  (6999 points)
+   film map file against the frame: x reversed in the lookup 0.86, not reversed -0.05
+sky seen from the ground, "if your eyes could see it" (3:49)
+   correlation 0.63  MIRRORED  axes (0, 2, 1) signs (1, -1, -1)  (2909 points)
+   correlation 0.40  right way round  axes (0, 2, 1) signs (-1, 1, 1)  (1070 points)
+   correlation 0.31  MIRRORED  axes (1, 2, 0) signs (-1, -1, -1)  (1329 points)
+   film map file against the frame: x reversed in the lookup 0.04, not reversed 0.86

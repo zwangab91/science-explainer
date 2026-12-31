@@ -28,7 +28,7 @@ Computed from Planck 2018 values, partly with the standard cosmology code CAMB a
 
 ## Real data on screen
 - COBE dots: Fixsen et al. 1996, Table 4, all 43 points. They agree with the black-body curve to 0.1% of the peak. The shape of the curve is what theory predicts. The temperature, 2.725 K, is fitted to the data.
-- Sky map: ESA Planck satellite (SMICA map), from the public cube maps by Hanno Rein. Those faces overlap at the edges, so they were trimmed until all 12 seams matched.
+- Sky map: ESA Planck satellite (SMICA map), first public release, 2013 (R1.20), from the public cube maps by Hanno Rein. Those faces overlap at the edges, so they were trimmed until all 12 seams matched.
 - Galaxies: a gravity simulation with 4.1 million particles, started from the standard cosmological model. Large-scale growth agrees with theory to within 8%. The first galaxies switch on from about 200 million years, in the densest places. The earliest confirmed so far is at 280 million years (Naidu et al. 2025, arXiv:2505.11263). When each one lights up is illustrative, because the simulation follows gravity only. Before about 100 million years, the wisps in the gas are drawn, not simulated.
 
 ## Simplifications

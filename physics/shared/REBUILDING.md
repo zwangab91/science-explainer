@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-34 of 75 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+37 of 76 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -44,6 +44,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - [Falling Into a Black Hole](../black-hole-horizon/opus5.6-medium/utils/README.md)
 - [The Aharonov–Bohm Effect](../aharonov-bohm/opus5.6-medium/utils/README.md)
 - [Quantum Spin](../stern-gerlach/opus5.6-medium/utils/README.md)
+- [Bose–Einstein Condensate](../bose-einstein-condensate/opus5.6-medium/utils/README.md)
 - [Laser Cooling](../laser-cooling/opus5.6-medium/utils/README.md)
 - [Superconductivity](../superconductivity/opus5.6-medium/utils/README.md)
 - [Superfluid Helium](../superfluid-helium/opus5.6-medium/utils/README.md)
@@ -51,6 +52,8 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - [Fission and Fusion](../fission-and-fusion/opus5.6-medium/utils/README.md)
 - [Asymptotic Freedom](../asymptotic-freedom/opus5.6-medium/utils/README.md)
 - [Parity Violation](../parity/opus5.6-medium/utils/README.md)
+- [Cosmic Inflation](../cosmic-inflation/opus5.6-medium/utils/README.md)
+- [The Big Bang's Afterglow](../cmb-afterglow/opus5.6-medium/utils/README.md)
 - [Where Elements Come From](../where-elements-come-from/opus5.6-medium/utils/README.md)
 - [What Holds Up a Dead Star?](../dead-stars/opus5.6-medium/utils/README.md)
 - [The Expanding Universe](../expanding-universe/opus5.6-medium/utils/README.md)

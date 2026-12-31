@@ -1,0 +1,653 @@
+{
+"dur": 234.00875,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 1.6,
+"t1": 4.294,
+"text": "Picture a hall, with ten thousand cups of tea.",
+"ph": "p\u02c8\u026akt\u0283\u025a\u0279 \u0250 h\u02c8\u0254\u02d0l, w\u026a\u00f0 t\u02c8\u025bn \u03b8\u02c8a\u028az\u0259nd k\u02c8\u028cps \u028cv t\u02c8i\u02d0."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 4.594,
+"t1": 5.47,
+"text": "You test one.",
+"ph": "ju\u02d0 t\u02c8\u025bst w\u02cc\u028cn."
+},
+{
+"id": "a1",
+"i": 2,
+"t0": 5.77,
+"t1": 7.403,
+"text": "Then another, across the room.",
+"ph": "\u00f0\u02c8\u025bn \u0250n\u02c8\u028c\u00f0\u025a, \u0259k\u0279\u02cc\u0251\u02d0s \u00f0\u0259 \u0279\u02c8u\u02d0m."
+},
+{
+"id": "a1",
+"i": 3,
+"t0": 7.703,
+"t1": 9.221,
+"text": "Then one in the far corner.",
+"ph": "\u00f0\u02c8\u025bn w\u02c8\u028cn \u026an\u00f0\u0259 f\u02c8\u0251\u02d0\u0279 k\u02c8\u0254\u02d0\u0279n\u025a."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 9.571,
+"t1": 14.068,
+"text": "Every single cup is at the same temperature, to about a hundredth of a degree.",
+"ph": "\u02c8\u025bv\u0279i s\u02c8\u026a\u014b\u0261\u0259l k\u02c8\u028cp \u026az \u00e6t \u00f0\u0259 s\u02c8e\u026am t\u02c8\u025bmp\u0279\u026at\u0283\u025a, t\u028a \u0250b\u02cca\u028at \u0250 h\u02c8\u028cnd\u0279\u0259d\u03b8 \u0259v\u0259 d\u1d7b\u0261\u0279\u02c8i\u02d0."
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 14.518,
+"t1": 15.804,
+"text": "You wouldn't call that luck.",
+"ph": "ju\u02d0 w\u02c8\u028ad\u0259nt k\u02c8\u0254\u02d0l \u00f0\u00e6t l\u02c8\u028ck."
+},
+{
+"id": "a3",
+"i": 1,
+"t0": 16.104,
+"t1": 18.566,
+"text": "You'd say, they were all poured from the same pot.",
+"ph": "ju\u02d0d s\u02c8e\u026a, \u00f0e\u026a w\u025c\u02d0\u0279 \u02c8\u0254\u02d0l p\u02c8\u0254\u02d0\u0279d f\u0279\u028cm\u00f0\u0259 s\u02c8e\u026am p\u02c8\u0251\u02d0t."
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 19.466,
+"t1": 20.331,
+"text": "Now look up.",
+"ph": "n\u02c8a\u028a l\u02c8\u028ak \u02c8\u028cp."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 20.631,
+"t1": 23.008,
+"text": "Because the sky has exactly this problem.",
+"ph": "b\u026ak\u02c8\u028cz \u00f0\u0259 sk\u02c8a\u026a h\u0250z \u025b\u0261z\u02c8\u00e6ktli \u00f0\u026as p\u0279\u02c8\u0251\u02d0bl\u0259m."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 26.608,
+"t1": 29.102,
+"text": "Behind all the stars, there is a faint glow.",
+"ph": "b\u1d7bh\u02cca\u026and \u02c8\u0254\u02d0l \u00f0\u0259 st\u02c8\u0251\u02d0\u0279z, \u00f0\u025b\u0279 \u026az \u0250 f\u02c8e\u026ant \u0261l\u02c8o\u028a."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 29.402,
+"t1": 34.345,
+"text": "It's the oldest light there is, left over from when the whole universe was young, and hot.",
+"ph": "\u026ats \u00f0\u026a \u02c8o\u028ald\u026ast l\u02c8a\u026at \u00f0\u025b\u0279\u02c8\u026az, l\u02c8\u025bft \u02cco\u028av\u025a f\u0279\u028cm w\u025bn \u00f0\u0259 h\u02c8o\u028al j\u02c8u\u02d0n\u026av\u02cc\u025c\u02d0s w\u028cz j\u02c8\u028c\u014b, \u00e6nd h\u02c8\u0251\u02d0t."
+},
+{
+"id": "b3",
+"i": 0,
+"t0": 34.745,
+"t1": 35.826,
+"text": "Measure it over here:",
+"ph": "m\u02c8\u025b\u0292\u025a\u0279 \u026a\u027e \u02cco\u028av\u025a h\u02c8\u026a\u0279:"
+},
+{
+"id": "b3",
+"i": 1,
+"t0": 36.126,
+"t1": 38.933,
+"text": "two point seven degrees above absolute zero.",
+"ph": "t\u02c8u\u02d0 p\u02c8\u0254\u026ant s\u02c8\u025bv\u0259n d\u1d7b\u0261\u0279\u02c8i\u02d0z \u0259b\u02cc\u028cv \u02c8\u00e6bs\u0259l\u02ccu\u02d0t z\u02c8i\u0259\u0279o\u028a."
+},
+{
+"id": "b3",
+"i": 2,
+"t0": 39.233,
+"t1": 41.568,
+"text": "Turn all the way around, and measure again.",
+"ph": "t\u02c8\u025c\u02d0n \u02c8\u0254\u02d0l \u00f0\u0259 w\u02c8e\u026a \u025a\u0279\u02c8a\u028and, \u00e6nd m\u02c8\u025b\u0292\u025a\u0279 \u0250\u0261\u02c8\u025bn."
+},
+{
+"id": "b3",
+"i": 3,
+"t0": 41.868,
+"t1": 42.586,
+"text": "The same.",
+"ph": "\u00f0\u0259 s\u02c8e\u026am."
+},
+{
+"id": "b3",
+"i": 4,
+"t0": 42.886,
+"t1": 44.285,
+"text": "Everywhere you look, the same.",
+"ph": "\u02c8\u025bv\u0279\u026aw\u02cc\u025b\u0279 ju\u02d0 l\u02c8\u028ak, \u00f0\u0259 s\u02c8e\u026am."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 44.885,
+"t1": 45.631,
+"text": "So what?",
+"ph": "s\u02cco\u028a w\u02c8\u028ct?"
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 45.931,
+"t1": 48.759,
+"text": "Maybe it all just mixed, like milk into tea.",
+"ph": "m\u02c8e\u026abi\u02d0 \u026a\u027e \u02c8\u0254\u02d0l d\u0292\u02c8\u028cst m\u02c8\u026akst, l\u02c8a\u026ak m\u02c8\u026alk \u02cc\u026ant\u028a t\u02c8i\u02d0."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 49.159,
+"t1": 50.115,
+"text": "Here's the trouble.",
+"ph": "h\u02c8\u026a\u0279z \u00f0\u0259 t\u0279\u02c8\u028cb\u0259l."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 50.415,
+"t1": 51.729,
+"text": "Mixing takes time.",
+"ph": "m\u02c8\u026aks\u026a\u014b t\u02c8e\u026aks t\u02c8a\u026am."
+},
+{
+"id": "c2",
+"i": 2,
+"t0": 52.029,
+"t1": 56.519,
+"text": "Heat has to get from one side to the other, and nothing travels faster than light.",
+"ph": "h\u02c8i\u02d0t h\u0250z t\u0259 \u0261\u025bt f\u0279\u028cm w\u02c8\u028cn s\u02c8a\u026ad t\u0259 \u00f0\u026a \u02c8\u028c\u00f0\u025a, \u00e6nd n\u02c8\u028c\u03b8\u026a\u014b t\u0279\u02c8\u00e6v\u0259lz f\u02c8\u00e6st\u025a \u00f0\u0250n l\u02c8a\u026at."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 57.019,
+"t1": 61.348,
+"text": "When this light set out, the universe was three hundred and eighty thousand years old.",
+"ph": "w\u02cc\u025bn \u00f0\u026as l\u02c8a\u026at s\u02c8\u025bt \u02c8a\u028at, \u00f0\u0259 j\u02c8u\u02d0n\u026av\u02cc\u025c\u02d0s w\u028cz \u03b8\u0279\u02c8i\u02d0 h\u02c8\u028cnd\u0279\u026ad \u00e6nd \u02c8e\u026a\u027ei \u03b8\u02c8a\u028az\u0259nd j\u02c8\u026a\u0279z \u02c8o\u028ald."
+},
+{
+"id": "c3",
+"i": 1,
+"t0": 61.648,
+"t1": 63.488,
+"text": "That's all the time there had ever been.",
+"ph": "\u00f0\u00e6ts \u02c8\u0254\u02d0l \u00f0\u0259 t\u02c8a\u026am \u00f0\u025b\u0279 h\u00e6d \u02c8\u025bv\u025a b\u02cc\u026an."
+},
+{
+"id": "c3",
+"i": 2,
+"t0": 63.788,
+"t1": 66.529,
+"text": "So the light from this spot had only made it this far.",
+"ph": "s\u02cco\u028a \u00f0\u0259 l\u02c8a\u026at f\u0279\u028cm \u00f0\u026as sp\u02c8\u0251\u02d0t h\u00e6d \u02c8o\u028anli m\u02cce\u026ad \u026at \u00f0\u026as f\u02c8\u0251\u02d0\u0279."
+},
+{
+"id": "c4",
+"i": 0,
+"t0": 67.129,
+"t1": 70.084,
+"text": "And here is the spot on the opposite side of the sky.",
+"ph": "\u00e6nd h\u02c8\u026a\u0279 \u026az \u00f0\u0259 sp\u02c8\u0251\u02d0t \u0254n\u00f0\u026a \u02c8\u0251\u02d0p\u0259z\u02cc\u026at s\u02c8a\u026ad \u028cv\u00f0\u0259 sk\u02c8a\u026a."
+},
+{
+"id": "c4",
+"i": 1,
+"t0": 70.384,
+"t1": 72.303,
+"text": "Eighty-three million light-years away.",
+"ph": "\u02c8e\u026a\u027ei\u03b8\u0279\u02c8i\u02d0 m\u02c8\u026ali\u0259n l\u02c8a\u026atj\u02c8\u026a\u0279z \u0250w\u02c8e\u026a."
+},
+{
+"id": "c4",
+"i": 2,
+"t0": 72.603,
+"t1": 73.64,
+"text": "This is to scale.",
+"ph": "\u00f0\u026as \u026az t\u0259 sk\u02c8e\u026al."
+},
+{
+"id": "c5",
+"i": 0,
+"t0": 74.14,
+"t1": 76.158,
+"text": "So, it seems, they had never met.",
+"ph": "s\u02c8o\u028a, \u026at s\u02c8i\u02d0mz, \u00f0e\u026a h\u00e6d n\u02c8\u025bv\u025a m\u02c8\u025bt."
+},
+{
+"id": "c5",
+"i": 1,
+"t0": 76.458,
+"t1": 80.431,
+"text": "No heat, no light, no message of any kind had passed between them.",
+"ph": "n\u02c8o\u028a h\u02c8i\u02d0t, n\u02c8o\u028a l\u02c8a\u026at, n\u02c8o\u028a m\u02c8\u025bs\u026ad\u0292 \u028cv \u02cc\u025bni k\u02c8a\u026and h\u00e6d p\u02c8\u00e6st b\u1d7btw\u02c8i\u02d0n \u00f0\u02cc\u025bm."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 81.131,
+"t1": 82.146,
+"text": "How bad is it?",
+"ph": "h\u02cca\u028a b\u02c8\u00e6d \u026az \u026at?"
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 82.446,
+"t1": 83.546,
+"text": "Hold up your thumb.",
+"ph": "h\u02c8o\u028ald \u02cc\u028cp j\u028a\u0279 \u03b8\u02c8\u028cm."
+},
+{
+"id": "d1",
+"i": 2,
+"t0": 83.846,
+"t1": 89.121,
+"text": "By that math, only places that could hide together behind your thumb had ever been in touch.",
+"ph": "ba\u026a \u00f0\u00e6t m\u02c8\u00e6\u03b8, \u02c8o\u028anli pl\u02c8e\u026as\u1d7bz \u00f0\u00e6t k\u028ad h\u02c8a\u026ad t\u0259\u0261\u02cc\u025b\u00f0\u025a b\u1d7bh\u02cca\u026and j\u028a\u0279 \u03b8\u02c8\u028cm h\u00e6d \u02c8\u025bv\u025a b\u02cc\u026an \u026an t\u02c8\u028ct\u0283."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 89.621,
+"t1": 93.068,
+"text": "And it takes about ten thousand thumbs to cover the whole sky.",
+"ph": "\u00e6nd \u026at t\u02c8e\u026aks \u0250b\u02cca\u028at t\u02c8\u025bn \u03b8\u02c8a\u028az\u0259nd \u03b8\u02c8\u028cmz t\u0259 k\u02c8\u028cv\u025a \u00f0\u0259 h\u02c8o\u028al sk\u02c8a\u026a."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 93.468,
+"t1": 94.939,
+"text": "Ten thousand strangers.",
+"ph": "t\u02c8\u025bn \u03b8\u02c8a\u028az\u0259nd st\u0279\u02c8e\u026and\u0292\u025az."
+},
+{
+"id": "d3",
+"i": 1,
+"t0": 95.239,
+"t1": 96.286,
+"text": "One temperature.",
+"ph": "w\u02c8\u028cn t\u02c8\u025bmp\u0279\u026at\u0283\u025a."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 97.186,
+"t1": 97.985,
+"text": "But wait.",
+"ph": "b\u02cc\u028ct w\u02c8e\u026at."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 98.285,
+"t1": 101.2,
+"text": "Go further back, and wasn't everything closer together?",
+"ph": "\u0261\u02cco\u028a f\u02c8\u025c\u02d0\u00f0\u025a b\u02c8\u00e6k, \u00e6nd w\u02c8\u028cznt \u02c8\u025bv\u0279\u026a\u03b8\u02cc\u026a\u014b kl\u02c8o\u028as\u025a t\u0259\u0261\u02c8\u025b\u00f0\u025a?"
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 101.55,
+"t1": 102.237,
+"text": "It was.",
+"ph": "\u026at w\u02c8\u028cz."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 102.537,
+"t1": 103.994,
+"text": "But there was also less time.",
+"ph": "b\u02cc\u028ct \u00f0\u025b\u0279w\u02cc\u028cz \u02c8\u0254\u02d0lso\u028a l\u02c8\u025bs t\u02c8a\u026am."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 104.294,
+"t1": 109.151,
+"text": "One second after the beginning, those two spots were already eighteen light-years apart.",
+"ph": "w\u02c8\u028cn s\u02c8\u025bk\u0259nd \u02c8\u00e6ft\u025a \u00f0\u0259 b\u026a\u0261\u02c8\u026an\u026a\u014b, \u00f0o\u028az t\u02c8u\u02d0 sp\u02c8\u0251\u02d0ts w\u025c\u02d0\u0279 \u0254\u02d0l\u0279\u02cc\u025bdi \u02c8e\u026ati\u02d0n l\u02c8a\u026atj\u02c8\u026a\u0279z \u0250p\u02c8\u0251\u02d0\u0279t."
+},
+{
+"id": "e2",
+"i": 3,
+"t0": 109.451,
+"t1": 111.44,
+"text": "And light had traveled for one second.",
+"ph": "\u00e6nd l\u02c8a\u026at h\u00e6d t\u0279\u02c8\u00e6v\u0259ld f\u0254\u02d0\u0279 w\u02c8\u028cn s\u02c8\u025bk\u0259nd."
+},
+{
+"id": "e3",
+"i": 0,
+"t0": 111.94,
+"t1": 114.301,
+"text": "The further back you go, the worse it gets.",
+"ph": "\u00f0\u0259 f\u02c8\u025c\u02d0\u00f0\u025a b\u02c8\u00e6k ju\u02d0 \u0261\u02c8o\u028a, \u00f0\u0259 w\u02c8\u025c\u02d0s \u026at \u0261\u02c8\u025bts."
+},
+{
+"id": "e3",
+"i": 1,
+"t0": 114.601,
+"t1": 117.483,
+"text": "Every cup, it seems, was poured from a different pot.",
+"ph": "\u02c8\u025bv\u0279i k\u02c8\u028cp, \u026at s\u02c8i\u02d0mz, w\u028cz p\u02c8\u0254\u02d0\u0279d f\u0279\u028cm \u0250 d\u02c8\u026af\u0279\u0259nt p\u02c8\u0251\u02d0t."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 118.483,
+"t1": 122.273,
+"text": "Around nineteen eighty, Alan Guth, and a few others, found a way out.",
+"ph": "\u025a\u0279\u02c8a\u028and n\u02c8a\u026anti\u02d0n \u02c8e\u026a\u027ei, \u02c8\u00e6l\u0259n \u0261\u02c8\u028c\u03b8, \u00e6nd \u0250 fj\u02c8u\u02d0 \u02c8\u028c\u00f0\u025az, f\u02c8a\u028and \u0250 w\u02c8e\u026a \u02c8a\u028at."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 122.573,
+"t1": 126.708,
+"text": "What if, at the very beginning, space grew in a completely different way?",
+"ph": "w\u02cc\u028ct \u026af, \u00e6t \u00f0\u0259 v\u02c8\u025b\u0279i b\u026a\u0261\u02c8\u026an\u026a\u014b, sp\u02c8e\u026as \u0261\u0279\u02c8u\u02d0 \u026an \u0250 k\u0259mpl\u02c8i\u02d0tli d\u02c8\u026af\u0279\u0259nt w\u02c8e\u026a?"
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 127.208,
+"t1": 131.305,
+"text": "Start with one tiny patch, trillions of times smaller than a proton.",
+"ph": "st\u02c8\u0251\u02d0\u0279t w\u026a\u00f0 w\u02c8\u028cn t\u02c8a\u026ani p\u02c8\u00e6t\u0283, t\u0279\u02c8\u026ali\u0259nz \u028cv t\u02c8a\u026amz sm\u02c8\u0254\u02d0l\u025a \u00f0\u02cc\u00e6n\u0259 p\u0279\u02c8o\u028at\u0251\u02d0n."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 131.605,
+"t1": 133.533,
+"text": "So small, that light can cross it.",
+"ph": "s\u02cco\u028a sm\u02c8\u0254\u02d0l, \u00f0\u00e6t l\u02c8a\u026at k\u00e6n k\u0279\u02c8\u0254s \u026at."
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 133.833,
+"t1": 135.624,
+"text": "So it has the chance to even out.",
+"ph": "s\u02cco\u028a \u026at h\u0250z \u00f0\u0259 t\u0283\u02c8\u00e6ns t\u028a \u02c8i\u02d0v\u0259n \u02c8a\u028at."
+},
+{
+"id": "f2",
+"i": 3,
+"t0": 135.924,
+"t1": 136.744,
+"text": "One pot.",
+"ph": "w\u02c8\u028cn p\u02c8\u0251\u02d0t."
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 137.344,
+"t1": 139.205,
+"text": "Then, space doubles in size.",
+"ph": "\u00f0\u02c8\u025bn, sp\u02c8e\u026as d\u02c8\u028cb\u0259lz \u026an s\u02c8a\u026az."
+},
+{
+"id": "f3",
+"i": 1,
+"t0": 139.505,
+"t1": 140.553,
+"text": "And doubles again.",
+"ph": "\u00e6nd d\u02c8\u028cb\u0259lz \u0250\u0261\u02c8\u025bn."
+},
+{
+"id": "f3",
+"i": 2,
+"t0": 140.853,
+"t1": 141.557,
+"text": "And again.",
+"ph": "\u00e6nd \u0250\u0261\u02c8\u025bn."
+},
+{
+"id": "f3",
+"i": 3,
+"t0": 141.857,
+"t1": 146.857,
+"text": "About ninety times in a row, in far less than a trillionth of a trillionth of a second.",
+"ph": "\u0250b\u02cca\u028at n\u02c8a\u026anti t\u02c8a\u026amz \u02cc\u026an\u0250 \u0279\u02c8o\u028a, \u026an f\u02c8\u0251\u02d0\u0279 l\u02c8\u025bs \u00f0\u02cc\u00e6n\u0259 t\u0279\u02c8\u026ali\u0259n\u03b8 \u0259v\u0259 t\u0279\u02c8\u026ali\u0259n\u03b8 \u0259v\u0259 s\u02c8\u025bk\u0259nd."
+},
+{
+"id": "f4",
+"i": 0,
+"t0": 150.057,
+"t1": 151.633,
+"text": "Every bump is stretched flat.",
+"ph": "\u02c8\u025bv\u0279i b\u02c8\u028cmp \u026az st\u0279\u02c8\u025bt\u0283t fl\u02c8\u00e6t."
+},
+{
+"id": "f4",
+"i": 1,
+"t0": 151.933,
+"t1": 155.679,
+"text": "And two spots that were neighbors are now far out of each other's reach.",
+"ph": "\u00e6nd t\u02c8u\u02d0 sp\u02c8\u0251\u02d0ts \u00f0\u00e6t w\u025c\u02d0 n\u02c8e\u026ab\u025az \u0251\u02d0\u0279 n\u02c8a\u028a f\u02c8\u0251\u02d0\u0279 \u02cca\u028a\u027e\u0259v \u02c8i\u02d0t\u0283 \u02c8\u028c\u00f0\u025az \u0279\u02c8i\u02d0t\u0283."
+},
+{
+"id": "f5",
+"i": 0,
+"t0": 156.179,
+"t1": 157.504,
+"text": "Did they outrun light?",
+"ph": "d\u02c8\u026ad \u00f0e\u026a a\u028at\u0279\u02c8\u028cn l\u02c8a\u026at?"
+},
+{
+"id": "f5",
+"i": 1,
+"t0": 157.804,
+"t1": 158.325,
+"text": "No.",
+"ph": "n\u02c8o\u028a."
+},
+{
+"id": "f5",
+"i": 2,
+"t0": 158.625,
+"t1": 160.18,
+"text": "Nothing raced through space.",
+"ph": "n\u02c8\u028c\u03b8\u026a\u014b \u0279\u02c8e\u026asd \u03b8\u0279u\u02d0 sp\u02c8e\u026as."
+},
+{
+"id": "f5",
+"i": 3,
+"t0": 160.48,
+"t1": 162.214,
+"text": "Space itself grew between them.",
+"ph": "sp\u02c8e\u026as \u026ats\u02c8\u025blf \u0261\u0279\u02c8u\u02d0 b\u1d7btw\u02c8i\u02d0n \u00f0\u02cc\u025bm."
+},
+{
+"id": "f5",
+"i": 4,
+"t0": 162.514,
+"t1": 164.092,
+"text": "And that has no speed limit.",
+"ph": "\u00e6nd \u00f0\u00e6t h\u0250z n\u02c8o\u028a sp\u02c8i\u02d0d l\u02c8\u026am\u026at."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 164.792,
+"t1": 166.657,
+"text": "This is called cosmic inflation.",
+"ph": "\u00f0\u026as \u026az k\u02c8\u0254\u02d0ld k\u02c8\u0251\u02d0zm\u026ak \u026anfl\u02c8e\u026a\u0283\u0259n."
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 166.957,
+"t1": 171.533,
+"text": "When it ended, everything we can see today may have been about the size of an orange.",
+"ph": "w\u02cc\u025bn \u026a\u027e \u02c8\u025bnd\u1d7bd, \u02c8\u025bv\u0279\u026a\u03b8\u02cc\u026a\u014b wi\u02d0 k\u00e6n s\u02c8i\u02d0 t\u0259d\u02c8e\u026a m\u02cce\u026ah\u0250v b\u02cc\u026an \u0250b\u02cca\u028at \u00f0\u0259 s\u02c8a\u026az \u0259v\u0259n \u02c8\u0254\u0279\u026and\u0292."
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 172.033,
+"t1": 174.299,
+"text": "Then, ordinary expansion took over.",
+"ph": "\u00f0\u02c8\u025bn, \u02c8\u0254\u02d0\u0279d\u026an\u02cc\u025b\u0279i \u025bksp\u02c8\u00e6n\u0283\u0259n t\u02c8\u028ak \u02c8o\u028av\u025a."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 174.599,
+"t1": 179.473,
+"text": "And by the time that old light set out, those two spots looked like perfect strangers.",
+"ph": "\u00e6nd ba\u026a \u00f0\u0259 t\u02c8a\u026am \u00f0\u00e6t \u02c8o\u028ald l\u02c8a\u026at s\u02c8\u025bt \u02c8a\u028at, \u00f0o\u028az t\u02c8u\u02d0 sp\u02c8\u0251\u02d0ts l\u02c8\u028akt l\u02c8a\u026ak p\u02c8\u025c\u02d0f\u025bkt st\u0279\u02c8e\u026and\u0292\u025az."
+},
+{
+"id": "g3",
+"i": 0,
+"t0": 179.873,
+"t1": 180.781,
+"text": "But they weren't.",
+"ph": "b\u02cc\u028ct \u00f0e\u026a w\u02c8\u025c\u02d0nt."
+},
+{
+"id": "g3",
+"i": 1,
+"t0": 181.081,
+"t1": 182.736,
+"text": "They had met, before the stretch.",
+"ph": "\u00f0e\u026a h\u00e6d m\u02c8\u025bt, b\u1d7bf\u02cc\u0254\u02d0\u0279 \u00f0\u0259 st\u0279\u02c8\u025bt\u0283."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 183.536,
+"t1": 184.506,
+"text": "So, is it true?",
+"ph": "s\u02c8o\u028a, \u026az \u026at t\u0279\u02c8u\u02d0?"
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 184.806,
+"t1": 185.721,
+"text": "Here's a clue.",
+"ph": "h\u02c8\u026a\u0279z \u0250 kl\u02c8u\u02d0."
+},
+{
+"id": "h2",
+"i": 0,
+"t0": 186.121,
+"t1": 189.438,
+"text": "Even an empty patch of space has faint quantum ripples.",
+"ph": "\u02c8i\u02d0v\u0259n \u0250n \u02c8\u025bmpti p\u02c8\u00e6t\u0283 \u028cv sp\u02c8e\u026as h\u0250z f\u02c8e\u026ant kw\u02c8\u0254nt\u0259m \u0279\u02c8\u026ap\u0259lz."
+},
+{
+"id": "h2",
+"i": 1,
+"t0": 189.738,
+"t1": 193.752,
+"text": "Inflation would stretch those too, and leave them printed across the sky.",
+"ph": "\u026anfl\u02c8e\u026a\u0283\u0259n w\u028ad st\u0279\u02c8\u025bt\u0283 \u00f0o\u028az t\u02c8u\u02d0, \u00e6nd l\u02c8i\u02d0v \u00f0\u02cc\u025bm p\u0279\u02c8\u026ant\u1d7bd \u0259k\u0279\u02cc\u0251\u02d0s \u00f0\u0259 sk\u02c8a\u026a."
+},
+{
+"id": "h2",
+"i": 2,
+"t0": 194.052,
+"t1": 197.438,
+"text": "Tiny ripples, of nearly the same strength at every size.",
+"ph": "t\u02c8a\u026ani \u0279\u02c8\u026ap\u0259lz, \u028cv n\u02cc\u026a\u0279li \u00f0\u0259 s\u02c8e\u026am st\u0279\u02c8\u025b\u014b\u03b8 \u00e6\u027e \u02c8\u025bv\u0279i s\u02c8a\u026az."
+},
+{
+"id": "h3",
+"i": 0,
+"t0": 197.938,
+"t1": 201.802,
+"text": "So astronomers turned up the contrast, about ten thousand times.",
+"ph": "s\u02cco\u028a \u0250st\u0279\u02c8\u0251\u02d0n\u0259m\u025az t\u02c8\u025c\u02d0nd \u02cc\u028cp \u00f0\u0259 k\u02c8\u0251\u02d0nt\u0279\u00e6st, \u0250b\u02cca\u028at t\u02c8\u025bn \u03b8\u02c8a\u028az\u0259nd t\u02c8a\u026amz."
+},
+{
+"id": "h4",
+"i": 0,
+"t0": 202.302,
+"t1": 203.268,
+"text": "And there they were.",
+"ph": "\u00e6nd \u00f0\u02c8\u025b\u0279 \u00f0e\u026a w\u025c\u02d0."
+},
+{
+"id": "i1",
+"i": 0,
+"t0": 205.068,
+"t1": 206.34,
+"text": "That's strong evidence.",
+"ph": "\u00f0\u00e6ts st\u0279\u02c8\u0254\u014b \u02c8\u025bv\u026ad\u0259ns."
+},
+{
+"id": "i1",
+"i": 1,
+"t0": 206.64,
+"t1": 207.675,
+"text": "It isn't proof.",
+"ph": "\u026a\u027e \u02cc\u026az\u0259nt p\u0279\u02c8u\u02d0f."
+},
+{
+"id": "i1",
+"i": 2,
+"t0": 207.975,
+"t1": 211.188,
+"text": "Nobody knows what drove the stretching, or how it began.",
+"ph": "n\u02c8o\u028ab\u0251\u02d0di n\u02c8o\u028az w\u028ct d\u0279\u02c8o\u028av \u00f0\u0259 st\u0279\u02c8\u025bt\u0283\u026a\u014b, \u0254\u02d0\u0279 h\u02cca\u028a \u026at b\u026a\u0261\u02c8\u00e6n."
+},
+{
+"id": "i1",
+"i": 3,
+"t0": 211.488,
+"t1": 217.226,
+"text": "Inflation should also have shaken space itself, and telescopes are still searching for that signal.",
+"ph": "\u026anfl\u02c8e\u026a\u0283\u0259n \u0283\u02cc\u028ad \u02c8\u0254\u02d0lso\u028a h\u00e6v \u0283\u02c8e\u026ak\u0259n sp\u02c8e\u026as \u026ats\u02c8\u025blf, \u00e6nd t\u02c8\u025bl\u1d7bsk\u02cco\u028aps \u0251\u02d0\u0279 st\u02c8\u026al s\u02c8\u025c\u02d0t\u0283\u026a\u014b f\u0254\u02d0\u0279 \u00f0\u00e6t s\u02c8\u026a\u0261n\u0259l."
+},
+{
+"id": "i1",
+"i": 4,
+"t0": 217.526,
+"t1": 220.005,
+"text": "Some physicists think the answer is something else.",
+"ph": "s\u02cc\u028cm f\u02c8\u026az\u026as\u02cc\u026asts \u03b8\u02c8\u026a\u014bk \u00f0\u026a \u02c8\u00e6ns\u025a\u0279 \u026az s\u02c8\u028cm\u03b8\u026a\u014b \u02c8\u025bls."
+},
+{
+"id": "i2",
+"i": 0,
+"t0": 220.605,
+"t1": 222.411,
+"text": "But it's the leading idea we have.",
+"ph": "b\u02cc\u028ct \u026ats \u00f0\u0259 l\u02c8i\u02d0d\u026a\u014b a\u026ad\u02c8i\u0259 wi\u02d0 h\u02c8\u00e6v."
+},
+{
+"id": "j1",
+"i": 0,
+"t0": 223.211,
+"t1": 226.225,
+"text": "So, why does the sky look the same in every direction?",
+"ph": "s\u02c8o\u028a, w\u02cca\u026a d\u02c8\u028cz \u00f0\u0259 sk\u02c8a\u026a l\u02c8\u028ak \u00f0\u0259 s\u02c8e\u026am \u026an \u02c8\u025bv\u0279i d\u1d7b\u0279\u02c8\u025bk\u0283\u0259n?"
+},
+{
+"id": "j2",
+"i": 0,
+"t0": 226.725,
+"t1": 231.209,
+"text": "Because, if this idea is right, every direction was once the same place.",
+"ph": "b\u026ak\u02c8\u028cz, \u026af \u00f0\u026as a\u026ad\u02c8i\u0259 \u026az \u0279\u02c8a\u026at, \u02c8\u025bv\u0279i d\u1d7b\u0279\u02c8\u025bk\u0283\u0259n w\u028cz w\u02c8\u028cns \u00f0\u0259 s\u02c8e\u026am pl\u02c8e\u026as."
+}
+]
+}

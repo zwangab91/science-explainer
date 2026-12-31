@@ -66,3 +66,11 @@ Removed: internal message ids, private links and storage paths, and lines about 
 **Project owner** (written 16:32 UTC):
 
 > Fact-check the finished films at high effort. --> Yeah, but let's make sure we fact-check all the films on Opus 5.6 xHigh.
+
+## 3. Follow-up (20:40 UTC)
+
+**Coordinator:**
+
+> The fact-check found one small picture error: in the glowing sky over the antenna (about 3:46 to 3:51), the real sky map has left and right swapped. The fix is one minus sign. The test and the exact fix are in physics/cmb-afterglow/opus5.6-medium/fact-check/report.md. The map shown as a ball at 3:09 and 3:31 is correct. Please check it, correct that shot, and replace the finished file in place. This film is also due a rebuild package for the public repo, so please save one that matches the corrected cut: the spec is <project files>/github-repo/REBUILD-SPEC.md. If you think the finding is wrong, say why instead.
+
+*(The project owner's message from 16:32 UTC, above, was attached again.)*

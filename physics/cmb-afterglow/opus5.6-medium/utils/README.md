@@ -1,28 +1,26 @@
-# Utility scripts for "The Big Bang's Afterglow"
+# Rebuild "The Big Bang's Afterglow"
 
-The code used for the calculations, narration, pictures, sound and final edit. It is published as it was used, as a record: it expects the folders and tools of the cloud machine it ran on, so paths need changing before it runs elsewhere. `PROJECT_FILES` stands for the shared storage folder.
+Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-## Files left out
+1. Download [cmb-afterglow-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/cmb-afterglow/opus5.6-medium/cmb-afterglow-rebuild.tar.gz) (32 MB, SHA-256 `2b5b28ff37e0cb65112e116a2202f3eaac220999731ca082820d2c29b4278c0f`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+2. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 
-Fonts, 3D models, textures, caches and rendered images are not included, either because they belong to other people or because the scripts make them. See [CREDITS](../../../../CREDITS.md).
+[INPUTS.md](INPUTS.md) lists every outside file with its source and licence, including those that are fetched rather than shared. The exact tool versions are in [versions.txt](versions.txt). General notes are in [Rebuilding a film](../../../shared/REBUILDING.md).
+
+## Files that are only in the download
 
 | File | Kind | Size | SHA-256 (first 16) |
 |---|---|---|---|
-| `web0/tex/clouds.png` | picture | 5,039 kB | `b4e9830cfd1a64f7` |
-| `web0/tex/earth-blue-marble.jpg` | picture | 1,468 kB | `f3f91e71ce2784a7` |
-| `web0/tex/earth-night.jpg` | picture | 721 kB | `e115ac618b57205d` |
-| `web0/tex/earth-topology.png` | picture | 384 kB | `b3ccf967bf458bd1` |
-| `web0/tex/earth-water.png` | picture | 436 kB | `e2f134534f37af27` |
-| `web0/tex/moon.jpg` | picture | 244 kB | `c9ea355fda8491e3` |
-| `web0/tex/pig0.i` | other | 842 kB | `7cad71a99060da38` |
-| `web0/tex/pig0.v` | other | 1,263 kB | `c028d74d85145c18` |
-| `web0/tex/pig1.i` | other | 566 kB | `6fd00bc51cd5f3d0` |
-| `web0/tex/pig1.v` | other | 849 kB | `63c332a6df46e401` |
-| `web0/tex/wood.jpg` | picture | 419 kB | `11e8a226d0610aa5` |
-| `web0/tex/cmb/nx.png` | picture | 773 kB | `6286cb983a877a58` |
-| `web0/tex/cmb/ny.png` | picture | 773 kB | `8a88bb6e87ed0306` |
-| `web0/tex/cmb/nz.png` | picture | 773 kB | `0fe56c258f65dcd9` |
-| `web0/tex/cmb/px.png` | picture | 773 kB | `2e212fee9ac92586` |
-| `web0/tex/cmb/py.png` | picture | 772 kB | `a69ccc70c7e04a7c` |
-| `web0/tex/cmb/pz.png` | picture | 772 kB | `a13273a526810c44` |
-| `sim/nb.log` | log | 0 kB | `4644f7085eecb835` |
+| `inputs.sha256` | other | 1 kB | `407f6d963c8539ec` |
+| `src/web0/tex/pig0.i` | other | 842 kB | `7cad71a99060da38` |
+| `src/web0/tex/pig0.v` | other | 1,263 kB | `c028d74d85145c18` |
+| `src/web0/tex/pig1.i` | other | 566 kB | `6fd00bc51cd5f3d0` |
+| `src/web0/tex/pig1.v` | other | 849 kB | `63c332a6df46e401` |
+| `audio/final-mix.flac` | other | 22,395 kB | `769377ff30537c30` |
+| `audio/narration.flac` | other | 5,756 kB | `e84fc139da76189b` |
+| `fonts/Inter-Medium.otf` | other | 622 kB | `1e65171fccd6f445` |
+| `fonts/Inter-Regular.otf` | other | 605 kB | `be6d709dcb730dda` |
+| `fonts/Inter-SemiBold.otf` | other | 624 kB | `bd68706b7bf8b3c5` |
+| `fonts/InterDisplay-Medium.otf` | other | 618 kB | `cf438d4cd4979fda` |
+| `fonts/InterDisplay-Regular.otf` | other | 603 kB | `42263268dce7a121` |
+| `fonts/InterDisplay-SemiBold.otf` | other | 619 kB | `12aec2b9f93d2c7a` |

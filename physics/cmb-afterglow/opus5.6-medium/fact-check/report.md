@@ -53,3 +53,25 @@
 | Measured temperature | 2.7255 K, which is −270.4 °C |
 | Differences of a few parts in 100,000 | Right |
 | 80-year comparison, "19 hours old" | Right: 380,000 of 13.8 billion years is 19 hours of 80 years |
+
+## Added later on 31 December 2026: which Planck sky map this is
+
+**No correction needed in the film.** The caption at 3:12 reads "real data: ESA Planck satellite. Differences strongly enlarged; the Milky Way's narrow strip is filled in." It names no year or release, and all of it is right. The voice line "This is the real map" is right too.
+
+- The six map files are identical to those in the Cosmic Inflation film. Their maker made them from file R1.20 ([source](https://github.com/hannorein/planck_cmb_cubemaps)), which is Planck's first public release, 2013 ([ESA](https://wiki.cosmos.esa.int/planckpla/index.php/CMB_and_astrophysical_component_maps)), not the 2018 one.
+- The sources sheet calls it "ESA Planck satellite (SMICA map)" and gives no release. "Planck 2018 values" there refers to the calculated numbers, which is correct. Optional: add "first public release, 2013 (R1.20)" to the sky map line.
+- The map is the real sky: it matches an independent picture from the WMAP satellite (correlation 0.84).
+
+### Which way round the map is shown
+
+I laid the WMAP sky over frames of the current film, through the film's own camera, in all 48 possible orientations. The test allows for whether the sky is seen from inside or as a globe from outside.
+
+| Shot | Seen from | Result |
+|---|---|---|
+| 3:09 to 3:19, the ball captioned "real data" | outside | **Right way round** (correlation 0.56; the best mirrored fit is 0.39) |
+| 3:31 to 3:35, the ball, "this picture: 19 hours old" | outside | **Right way round** (0.90; no other fit is above 0.28). Same map and same lookup as the shot above |
+| About 3:46 to 3:51, glowing sky over the horn antenna, "if your eyes could see it (differences enlarged)" | inside | **Mirror-reversed**, left and right swapped (0.63) |
+
+**The 3:46 shot is a small picture fault, not a reason to re-render by itself.** The caption there does not say "real data", the picture is an imagined view, and no viewer would notice. It is worth fixing if the shot is ever rendered again.
+
+- **Fix:** in the sky shader in `s_horn.js` (function `skyMat`), change `textureCube(cb,vec3(v.x,v.y,v.z))` to `textureCube(cb,vec3(-v.x,v.y,v.z))`. The ball's shader in `s_data.js` already does this, so leave it alone.

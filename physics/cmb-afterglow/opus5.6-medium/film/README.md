@@ -9,5 +9,5 @@
 | Length | 4:02 |
 | Picture | 1920×1080, 30 frames per second |
 | Size | 420 MB |
-| SHA-256 | `6012572e1548f8e3dfcbf6adf2638cd7f02706628028b8347b9def21b3d25ade` |
+| SHA-256 | `a6d86f6bb5425434c71b91fe87c8947cac3c707733d5bde1791a416c6775c2aa` |
 | Captions | [captions.en.srt](captions.en.srt) |

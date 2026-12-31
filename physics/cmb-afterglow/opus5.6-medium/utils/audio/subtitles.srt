@@ -1,0 +1,343 @@
+1
+00:00:00,700 --> 00:00:02,099
+New Jersey, 1964.
+
+2
+00:00:02,099 --> 00:00:07,450
+Two radio astronomers have a giant metal ear, pointed at the sky.
+
+3
+00:00:07,950 --> 00:00:09,427
+And it will not stop hissing.
+
+4
+00:00:10,627 --> 00:00:12,343
+They swept it across the sky.
+
+5
+00:00:12,343 --> 00:00:13,762
+The hiss was everywhere.
+
+6
+00:00:13,762 --> 00:00:16,779
+They checked by day, by night, through the seasons.
+
+7
+00:00:16,779 --> 00:00:17,785
+It never changed.
+
+8
+00:00:18,385 --> 00:00:20,213
+They aimed it at New York City.
+
+9
+00:00:20,213 --> 00:00:21,334
+It wasn't New York.
+
+10
+00:00:22,134 --> 00:00:24,881
+Then they looked inside the horn, and found two
+
+11
+00:00:24,881 --> 00:00:27,687
+pigeons, and a lot of what pigeons leave behind.
+
+12
+00:00:28,387 --> 00:00:32,098
+So they mailed the pigeons away, and scrubbed the antenna clean.
+
+13
+00:00:32,098 --> 00:00:34,302
+Two days later, the pigeons flew back.
+
+14
+00:00:35,222 --> 00:00:36,724
+And the hiss had never left.
+
+15
+00:00:37,824 --> 00:00:42,473
+What Arno Penzias and Robert Wilson had found was the oldest light we can see.
+
+16
+00:00:43,073 --> 00:00:45,414
+Less than thirty miles away, a team at
+
+17
+00:00:45,414 --> 00:00:48,557
+Princeton was building a receiver to search for it.
+
+18
+00:00:48,557 --> 00:00:51,453
+When Penzias phoned them, Robert Dicke hung up,
+
+19
+00:00:51,453 --> 00:00:54,164
+and told his team: Boys, we've been scooped.
+
+20
+00:00:54,800 --> 00:00:58,238
+To find out where it came from, let's run the universe backward.
+
+21
+00:00:58,938 --> 00:01:02,734
+Today, space is expanding, and galaxies are drifting apart.
+
+22
+00:01:02,734 --> 00:01:05,758
+So in the past, everything was closer together.
+
+23
+00:01:06,258 --> 00:01:09,214
+Go back far enough, and there are no galaxies.
+
+24
+00:01:09,214 --> 00:01:09,793
+No stars.
+
+25
+00:01:09,793 --> 00:01:12,621
+Just thin gas, squeezed tighter and tighter.
+
+26
+00:01:12,621 --> 00:01:14,356
+And squeezing makes it hot.
+
+27
+00:01:15,256 --> 00:01:17,244
+At first, everything is black.
+
+28
+00:01:17,244 --> 00:01:18,371
+Then, a dull red.
+
+29
+00:01:18,371 --> 00:01:22,812
+Then all of space is glowing orange, like the wire in a light bulb.
+
+30
+00:01:23,712 --> 00:01:25,125
+And here, we hit a wall.
+
+31
+00:01:25,125 --> 00:01:27,362
+We can't see any further back, because
+
+32
+00:01:27,362 --> 00:01:29,894
+the universe has turned into a glowing fog.
+
+33
+00:01:30,794 --> 00:01:31,338
+Why fog?
+
+34
+00:01:31,338 --> 00:01:34,057
+Hydrogen is one proton and one electron.
+
+35
+00:01:34,057 --> 00:01:36,981
+But in this heat, they can't stay together.
+
+36
+00:01:36,981 --> 00:01:39,972
+And a free electron knocks light off course.
+
+37
+00:01:40,572 --> 00:01:42,348
+So light can't get anywhere.
+
+38
+00:01:42,348 --> 00:01:46,408
+It bounces from electron to electron, like headlights in a mist.
+
+39
+00:01:47,308 --> 00:01:48,988
+Now let time run forward.
+
+40
+00:01:48,988 --> 00:01:51,206
+Space expands, and the gas cools.
+
+41
+00:01:51,206 --> 00:01:54,768
+At about three hundred and eighty thousand years, the
+
+42
+00:01:54,768 --> 00:01:58,465
+electrons settle down with the protons, and form atoms.
+
+43
+00:01:59,165 --> 00:02:00,087
+The fog clears.
+
+44
+00:02:00,087 --> 00:02:01,624
+And the light flies free.
+
+45
+00:02:03,624 --> 00:02:04,136
+But wait.
+
+46
+00:02:04,136 --> 00:02:06,584
+That was almost fourteen billion years ago.
+
+47
+00:02:06,584 --> 00:02:08,520
+Shouldn't that light be long gone?
+
+48
+00:02:09,320 --> 00:02:12,560
+It would be, if the Big Bang had happened in one place.
+
+49
+00:02:12,560 --> 00:02:14,150
+But it happened everywhere.
+
+50
+00:02:14,150 --> 00:02:16,566
+All of space was filled with glowing fog,
+
+51
+00:02:16,566 --> 00:02:19,511
+and it cleared everywhere, at about the same time.
+
+52
+00:02:20,311 --> 00:02:23,121
+So put us here, in the middle of our own view.
+
+53
+00:02:23,121 --> 00:02:26,053
+Light from the fog nearby went past us long ago.
+
+54
+00:02:26,053 --> 00:02:28,252
+Light from farther away took longer.
+
+55
+00:02:28,752 --> 00:02:31,561
+And the light arriving today started so far away
+
+56
+00:02:31,561 --> 00:02:33,844
+that it has been on its way ever since.
+
+57
+00:02:33,844 --> 00:02:37,004
+Tomorrow, we'll get light from a little farther still.
+
+58
+00:02:37,604 --> 00:02:39,391
+That's why the hiss never stops.
+
+59
+00:02:39,391 --> 00:02:41,905
+And that's why it comes from every direction.
+
+60
+00:02:43,105 --> 00:02:45,066
+So why isn't the night sky orange?
+
+61
+00:02:45,066 --> 00:02:47,201
+Because as space stretched, the light
+
+62
+00:02:47,201 --> 00:02:49,854
+stretched with it, about eleven hundred times.
+
+63
+00:02:50,554 --> 00:02:54,006
+Orange light became infrared, and then microwaves.
+
+64
+00:02:54,006 --> 00:02:55,870
+Far too long for your eyes.
+
+65
+00:02:55,870 --> 00:02:58,010
+Just right for a radio antenna.
+
+66
+00:02:59,010 --> 00:03:00,551
+Is that really what it is?
+
+67
+00:03:00,551 --> 00:03:02,448
+A satellite called COBE checked.
+
+68
+00:03:02,448 --> 00:03:05,589
+The line is what a cooled-down glow should look like.
+
+69
+00:03:05,589 --> 00:03:07,367
+The dots are what it measured.
+
+70
+00:03:09,167 --> 00:03:13,252
+Later, the Planck satellite mapped the glow over the whole sky.
+
+71
+00:03:13,252 --> 00:03:14,614
+This is the real map.
+
+72
+00:03:14,614 --> 00:03:19,348
+The colors show tiny differences, just a few parts in a hundred thousand.
+
+73
+00:03:20,148 --> 00:03:22,198
+But those differences mattered.
+
+74
+00:03:22,198 --> 00:03:25,372
+Slightly denser spots pulled in more matter, and
+
+75
+00:03:25,372 --> 00:03:28,547
+over billions of years, they grew into galaxies.
+
+76
+00:03:28,547 --> 00:03:29,274
+Into stars.
+
+77
+00:03:29,274 --> 00:03:29,803
+Into us.
+
+78
+00:03:30,803 --> 00:03:33,412
+If the universe were eighty years old, this would
+
+79
+00:03:33,412 --> 00:03:35,436
+be a picture from the day it was born.
+
+80
+00:03:36,636 --> 00:03:39,008
+So go outside, and hold out your hand.
+
+81
+00:03:39,008 --> 00:03:42,879
+Every second, trillions of particles of that light land on it.
+
+82
+00:03:43,579 --> 00:03:45,840
+And if a friend asks, tell them this.
+
+83
+00:03:45,840 --> 00:03:49,200
+The young universe was so hot that all of space glowed.
+
+84
+00:03:49,200 --> 00:03:52,438
+That glow has been stretching and cooling ever since.
+
+85
+00:03:52,438 --> 00:03:55,249
+And it's still arriving, from every direction.
+
+86
+00:03:56,549 --> 00:03:57,926
+It was never the pigeons.
