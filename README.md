@@ -127,6 +127,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [Gradient and Curl](physics/gradient-and-curl/opus5.6-medium) | 3:47 | [corrected](physics/gradient-and-curl/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/gradient-and-curl/opus5.6-medium/gradient-and-curl.mp4) | [package](physics/gradient-and-curl/opus5.6-medium/utils/README.md) |
 | [Maxwell's Equations](physics/maxwells-equations/opus5.6-medium) | 4:12 | [corrected](physics/maxwells-equations/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/maxwells-equations/opus5.6-medium/maxwells-equations.mp4) | [package](physics/maxwells-equations/opus5.6-medium/utils/README.md) |
 | [The Fourier Transform](physics/fourier-transform/opus5.6-medium) | 4:14 | [corrected](physics/fourier-transform/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/fourier-transform/opus5.6-medium/fourier-transform.mp4) | [package](physics/fourier-transform/opus5.6-medium/utils/README.md) |
+| [False Positives](physics/false-positives/opus5.6-medium) | 3:50 | [corrected](physics/false-positives/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/false-positives/opus5.6-medium/false-positives.mp4) | [package](physics/false-positives/opus5.6-medium/utils/README.md) |
 | [What Is a Bit?](physics/what-is-a-bit/opus5.6-medium) | 3:35 | [corrected](physics/what-is-a-bit/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/what-is-a-bit/opus5.6-medium/what-is-a-bit.mp4) | [package](physics/what-is-a-bit/opus5.6-medium/utils/README.md) |
 | [Nash Equilibrium](physics/nash-equilibrium/opus5.6-medium) | 4:01 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/nash-equilibrium/opus5.6-medium/nash-equilibrium.mp4) | [package](physics/nash-equilibrium/opus5.6-medium/utils/README.md) |
 | [The Repeated Prisoner's Dilemma](physics/repeated-prisoners-dilemma/opus5.6-medium) | 3:59 | [corrected](physics/repeated-prisoners-dilemma/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/repeated-prisoners-dilemma/opus5.6-medium/repeated-prisoners-dilemma.mp4) | [package](physics/repeated-prisoners-dilemma/opus5.6-medium/utils/README.md) |
@@ -156,6 +157,6 @@ Also here:
 
 ## Numbers
 
-- 83 films are published here. 49 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $778 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 84 films are published here. 50 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $788 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026.

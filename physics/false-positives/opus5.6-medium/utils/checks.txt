@@ -1,0 +1,9 @@
+10,000 people: sick 10.0 found 9.9 healthy 9990.0 false alarms 99.9
+after one positive 0.0902 = 1 in 11.09; rounded picture 10/110 = 0.0909; times higher 90.2
+after a negative 1 in 98902
+after two positives 0.9075; 10/11 = 0.9091; sick again 9.80 healthy again 1.00
+prior 1 in 10: 0.9167; per 10,000: 990 sick found, 90 healthy flagged, 990/1080 = 0.9167
+1978 puzzle (perfect sensitivity, 5% false alarms): 0.0196
+mammograms: called back 116 per 1000, cancers 5.1 per 1000 -> 0.044 (paper PPV1 4.4%)
+odds steps 1.9956351945975497 1.9956351945975495 1.9956351945975497 log10(99) 1.99563519459755
+simulated 4 million: P(sick|+)=0.0912  P(sick|++)=0.9047  positives per 10,000 = 110.6

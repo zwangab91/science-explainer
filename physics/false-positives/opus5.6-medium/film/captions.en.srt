@@ -1,0 +1,343 @@
+1
+00:00:02,000 --> 00:00:04,816
+You take a routine test for a rare disease.
+
+2
+00:00:04,816 --> 00:00:05,733
+You feel fine.
+
+3
+00:00:05,733 --> 00:00:07,895
+You've almost forgotten about it.
+
+4
+00:00:07,895 --> 00:00:09,467
+And then, a second line.
+
+5
+00:00:09,467 --> 00:00:10,056
+Positive.
+
+6
+00:00:10,556 --> 00:00:12,683
+The test is ninety-nine percent accurate.
+
+7
+00:00:12,683 --> 00:00:15,173
+So what are the chances that you're really sick?
+
+8
+00:00:15,873 --> 00:00:18,026
+Most people say ninety-nine percent.
+
+9
+00:00:18,026 --> 00:00:19,401
+The answer can be nine.
+
+10
+00:00:24,601 --> 00:00:27,310
+If that sounds wrong, you're in good company.
+
+11
+00:00:27,310 --> 00:00:31,043
+In nineteen seventy-eight, researchers gave a puzzle like this
+
+12
+00:00:31,043 --> 00:00:34,716
+to sixty doctors and medical students at Harvard's hospitals.
+
+13
+00:00:34,716 --> 00:00:37,546
+The most common answer was ninety-five percent.
+
+14
+00:00:37,546 --> 00:00:39,051
+The right answer was two.
+
+15
+00:00:39,051 --> 00:00:40,978
+Only eleven of the sixty got it.
+
+16
+00:00:41,878 --> 00:00:46,407
+To see what's going on, stop thinking about percentages, and think about people.
+
+17
+00:00:46,407 --> 00:00:48,105
+Here are ten thousand of them.
+
+18
+00:00:49,305 --> 00:00:51,711
+Say one in a thousand has the disease.
+
+19
+00:00:51,711 --> 00:00:54,116
+That's ten people in this whole crowd.
+
+20
+00:00:54,116 --> 00:00:55,002
+Here they are.
+
+21
+00:00:55,002 --> 00:00:56,522
+But nobody can see that.
+
+22
+00:00:56,522 --> 00:00:57,408
+Not even them.
+
+23
+00:00:58,608 --> 00:00:59,802
+So we test everyone.
+
+24
+00:00:59,802 --> 00:01:04,220
+Ninety-nine percent accurate means it catches ninety-nine out of a hundred
+
+25
+00:01:04,220 --> 00:01:08,340
+sick people, and it clears ninety-nine out of a hundred healthy ones.
+
+26
+00:01:10,140 --> 00:01:12,915
+The lanterns that light up are the positive tests.
+
+27
+00:01:12,915 --> 00:01:14,414
+That's a lot more than ten.
+
+28
+00:01:15,814 --> 00:01:19,027
+Let's ask everyone with a lit lantern to step forward.
+
+29
+00:01:19,027 --> 00:01:20,515
+A hundred and ten people.
+
+30
+00:01:20,515 --> 00:01:22,954
+From the outside, they all look the same.
+
+31
+00:01:22,954 --> 00:01:24,323
+And one of them is you.
+
+32
+00:01:25,923 --> 00:01:26,837
+Now, the truth.
+
+33
+00:01:26,837 --> 00:01:28,603
+The ten sick people are here.
+
+34
+00:01:28,603 --> 00:01:29,821
+The test found them.
+
+35
+00:01:29,821 --> 00:01:32,258
+The other hundred are perfectly healthy.
+
+36
+00:01:32,258 --> 00:01:35,730
+So your chance of being sick is ten in a hundred and ten.
+
+37
+00:01:35,730 --> 00:01:36,887
+About nine percent.
+
+38
+00:01:38,487 --> 00:01:39,793
+The test didn't break.
+
+39
+00:01:39,793 --> 00:01:43,889
+It was wrong about one healthy person in a hundred, just as promised.
+
+40
+00:01:43,889 --> 00:01:46,026
+But nearly everyone here is healthy.
+
+41
+00:01:46,026 --> 00:01:48,044
+And one percent of a huge crowd is
+
+42
+00:01:48,044 --> 00:01:50,775
+more people than all of the sick put together.
+
+43
+00:01:52,075 --> 00:01:55,532
+The trap is that two different questions sound the same.
+
+44
+00:01:55,532 --> 00:01:57,632
+If I'm sick, will the test say so?
+
+45
+00:01:57,632 --> 00:01:58,866
+Ninety-nine percent.
+
+46
+00:01:58,866 --> 00:02:00,780
+If the test says so, am I sick?
+
+47
+00:02:00,780 --> 00:02:01,583
+Nine percent.
+
+48
+00:02:02,783 --> 00:02:04,150
+Think of a smoke alarm.
+
+49
+00:02:04,150 --> 00:02:06,945
+If it's working, a real fire should set it off.
+
+50
+00:02:06,945 --> 00:02:10,333
+But when it goes off, it's usually just somebody cooking.
+
+51
+00:02:10,333 --> 00:02:12,057
+Not because the alarm is bad.
+
+52
+00:02:12,057 --> 00:02:14,792
+Because cooking is common, and fires are rare.
+
+53
+00:02:16,092 --> 00:02:17,535
+So is the test useless?
+
+54
+00:02:17,535 --> 00:02:18,225
+Not at all.
+
+55
+00:02:18,225 --> 00:02:21,049
+Before it, you were one person in a thousand.
+
+56
+00:02:21,049 --> 00:02:22,617
+Now you're one in eleven.
+
+57
+00:02:22,617 --> 00:02:24,876
+Your risk just went up ninety times.
+
+58
+00:02:24,876 --> 00:02:27,135
+And if your lantern had stayed dark?
+
+59
+00:02:27,135 --> 00:02:28,766
+One in a hundred thousand.
+
+60
+00:02:29,866 --> 00:02:30,936
+That is Bayes' rule.
+
+61
+00:02:30,936 --> 00:02:33,237
+Start with how likely something was before.
+
+62
+00:02:33,237 --> 00:02:35,697
+Then let the new evidence move you from there.
+
+63
+00:02:35,697 --> 00:02:37,356
+Don't jump straight to the end.
+
+64
+00:02:38,856 --> 00:02:40,244
+And you can move again.
+
+65
+00:02:40,244 --> 00:02:42,357
+Give these hundred and ten people a
+
+66
+00:02:42,357 --> 00:02:45,315
+second, different kind of test, just as accurate.
+
+67
+00:02:45,315 --> 00:02:46,764
+The sick light up again.
+
+68
+00:02:46,764 --> 00:02:50,084
+But of the hundred healthy people, only about one does.
+
+69
+00:02:50,084 --> 00:02:52,499
+Now a positive means ninety-one percent.
+
+70
+00:02:53,999 --> 00:02:57,531
+But what if you went to the doctor because you had symptoms?
+
+71
+00:02:57,531 --> 00:03:00,298
+Then you were never a random face in the crowd.
+
+72
+00:03:00,298 --> 00:03:03,889
+Suppose one in ten people with your symptoms has the disease.
+
+73
+00:03:03,889 --> 00:03:05,655
+Now the crowd looks like this.
+
+74
+00:03:05,655 --> 00:03:07,539
+Same test, same positive result.
+
+75
+00:03:07,539 --> 00:03:10,895
+But this time, it's right ninety-two percent of the time.
+
+76
+00:03:12,395 --> 00:03:13,897
+This happens in real life.
+
+77
+00:03:13,897 --> 00:03:17,479
+In a study of American breast screening, out of every thousand
+
+78
+00:03:17,479 --> 00:03:20,888
+mammograms, about a hundred and sixteen led to a call back.
+
+79
+00:03:20,888 --> 00:03:23,430
+About five of those turned out to be cancer.
+
+80
+00:03:23,430 --> 00:03:25,799
+Those five are why it's worth going back.
+
+81
+00:03:25,799 --> 00:03:29,092
+The other hundred and eleven are why you shouldn't panic.
+
+82
+00:03:30,692 --> 00:03:33,888
+So the next time an alarm goes off, ask two questions.
+
+83
+00:03:33,888 --> 00:03:35,189
+How often is it right?
+
+84
+00:03:35,189 --> 00:03:37,734
+And how rare is the thing it's looking for?
+
+85
+00:03:38,634 --> 00:03:41,361
+Because when something is rare enough, even a very
+
+86
+00:03:41,361 --> 00:03:44,198
+good test will mostly find people who don't have it.
