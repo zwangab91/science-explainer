@@ -67,8 +67,10 @@ Each topic has a folder, and inside it one folder per way of making the film. `o
 | Film | Length | Independent fact-check | Watch |
 |---|---|---|---|
 | [The Standard Model](standard-model/opus5.6-medium) | 4:09 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/standard-model/opus5.6-medium/standard-model.mp4) |
+| [Feynman Diagrams](feynman-diagrams/opus5.6-medium) | 4:09 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/feynman-diagrams/opus5.6-medium/feynman-diagrams.mp4) |
 | [The Higgs Field](higgs-field/opus5.6-medium) | 3:37 | [corrected](higgs-field/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/higgs-field/opus5.6-medium/higgs-field.mp4) |
 | [Antimatter](antimatter/opus5.6-medium) | 4:36 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/antimatter/opus5.6-medium/antimatter.mp4) |
+| [Why Is There Something?](why-there-is-something/opus5.6-medium) | | correction in progress | not yet |
 | [Asymptotic Freedom](asymptotic-freedom/opus5.6-medium) | 4:26 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/asymptotic-freedom/opus5.6-medium/asymptotic-freedom.mp4) |
 | [Parity Violation](parity/opus5.6-medium) | 4:06 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/parity/opus5.6-medium/parity.mp4) |
 | [Radioactive Half-Life](half-life/opus5.6-medium) | 3:55 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/half-life/opus5.6-medium/half-life.mp4) |
@@ -103,6 +105,7 @@ Each topic has a folder, and inside it one folder per way of making the film. `o
 | [Magnets and Phase Transitions](magnets/opus5.6-medium) | 3:55 | [corrected](magnets/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/magnets/opus5.6-medium/magnets.mp4) |
 | [The Quantum Hall Effect](quantum-hall-effect/opus5.6-medium) | 4:06 | [corrected](quantum-hall-effect/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-hall-effect/opus5.6-medium/quantum-hall-effect.mp4) |
 | [Entropy and the Arrow of Time](entropy/opus5.6-medium) | 3:32 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/entropy/opus5.6-medium/entropy.mp4) |
+| [Maxwell's Demon](maxwells-demon/opus5.6-medium) | | correction in progress | not yet |
 | [Brownian Motion](brownian-motion/opus5.6-medium) | 3:59 | [corrected](brownian-motion/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/brownian-motion/opus5.6-medium/brownian-motion.mp4) |
 | [Least Action](least-action/opus5.6-medium) | 3:52 | [corrected](least-action/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/least-action/opus5.6-medium/least-action.mp4) |
 | [Symmetry and Generalized Symmetries](symmetry/opus5.6-medium) | 4:11 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/symmetry/opus5.6-medium/symmetry.mp4) |

@@ -1,0 +1,392 @@
+1
+00:00:02,400 --> 00:00:06,616
+A woman is waiting at a red light, in
+a camper van covered with squiggles.
+
+2
+00:00:06,966 --> 00:00:12,067
+Another driver leans out, and asks why on
+earth she has Feynman diagrams on her van.
+
+3
+00:00:12,367 --> 00:00:14,991
+Because, she says, my
+name is Gweneth Feynman.
+
+4
+00:00:16,140 --> 00:00:18,714
+Her husband, Richard, had invented them.
+
+5
+00:00:18,964 --> 00:00:20,369
+They look like doodles.
+
+6
+00:00:20,620 --> 00:00:24,822
+But they can predict a number in nature
+to about one part in a trillion.
+
+7
+00:00:25,173 --> 00:00:26,802
+So what do the squiggles mean?
+
+8
+00:00:31,253 --> 00:00:33,302
+Fire two electrons at each other.
+
+9
+00:00:33,552 --> 00:00:35,699
+They repel, so they swerve apart.
+
+10
+00:00:35,949 --> 00:00:40,785
+Fire two more, in exactly the same way, and
+they can leave in a different direction.
+
+11
+00:00:42,235 --> 00:00:44,554
+Nobody can say where one pair will go.
+
+12
+00:00:44,804 --> 00:00:47,583
+Physics can only give the
+chance of each direction.
+
+13
+00:00:47,834 --> 00:00:52,562
+And working out those chances used
+to take pages and pages of algebra.
+
+14
+00:00:53,713 --> 00:00:57,179
+So, in the late nineteen forties,
+Feynman drew it instead.
+
+15
+00:00:57,429 --> 00:00:59,399
+A straight line is an electron.
+
+16
+00:00:59,649 --> 00:01:02,524
+A squiggle is a photon,
+a particle of light.
+
+17
+00:01:02,774 --> 00:01:07,022
+And a dot is where they meet: the
+electron gives out light, or takes it in.
+
+18
+00:01:07,472 --> 00:01:09,231
+Now read it from left to right.
+
+19
+00:01:09,481 --> 00:01:10,990
+Two electrons come in.
+
+20
+00:01:11,240 --> 00:01:13,247
+A photon passes between them.
+
+21
+00:01:13,497 --> 00:01:15,044
+Two electrons go out.
+
+22
+00:01:16,094 --> 00:01:17,999
+It looks like a film of what happened.
+
+23
+00:01:18,249 --> 00:01:19,222
+But it isn't.
+
+24
+00:01:20,072 --> 00:01:21,120
+It's shorthand.
+
+25
+00:01:21,370 --> 00:01:23,763
+Every piece of ink stands
+for a piece of math.
+
+26
+00:01:24,013 --> 00:01:24,940
+The lines.
+
+27
+00:01:25,190 --> 00:01:26,098
+The dots.
+
+28
+00:01:26,348 --> 00:01:27,269
+The squiggle.
+
+29
+00:01:27,519 --> 00:01:30,872
+Swap each one for its formula,
+multiply them together,
+
+30
+00:01:30,872 --> 00:01:33,401
+and the drawing becomes a calculation.
+
+31
+00:01:34,851 --> 00:01:36,606
+So don't think of a photograph.
+
+32
+00:01:36,856 --> 00:01:38,275
+Think of a subway map.
+
+33
+00:01:38,525 --> 00:01:42,774
+Bend the lines, stretch them, and
+the answer stays exactly the same.
+
+34
+00:01:43,024 --> 00:01:45,416
+All that matters is what connects to what.
+
+35
+00:01:45,966 --> 00:01:47,588
+And that photon in the middle?
+
+36
+00:01:47,838 --> 00:01:49,797
+No detector can ever catch it.
+
+37
+00:01:50,047 --> 00:01:51,434
+It's a step in the sum.
+
+38
+00:01:52,084 --> 00:01:53,909
+This clears up an old puzzle, too.
+
+39
+00:01:54,159 --> 00:01:56,920
+If electrons push each other
+away by tossing light,
+
+40
+00:01:56,920 --> 00:01:59,142
+how could anything be pulled together?
+
+41
+00:01:59,392 --> 00:02:02,690
+Swap one electron for a
+positron, its opposite.
+
+42
+00:02:02,940 --> 00:02:04,299
+It's the same drawing.
+
+43
+00:02:04,549 --> 00:02:07,958
+But one sign in the math flips,
+and the push becomes a pull.
+
+44
+00:02:09,608 --> 00:02:12,659
+Now, there's more than one
+way to join these lines.
+
+45
+00:02:12,909 --> 00:02:15,423
+And in quantum physics, every way counts.
+
+46
+00:02:15,673 --> 00:02:16,950
+So you draw them all.
+
+47
+00:02:17,200 --> 00:02:19,059
+With two squiggles, there are nine.
+
+48
+00:02:20,709 --> 00:02:22,185
+With three, eighty-nine.
+
+49
+00:02:22,435 --> 00:02:23,741
+And it never stops.
+
+50
+00:02:25,091 --> 00:02:26,759
+So why isn't it hopeless?
+
+51
+00:02:27,009 --> 00:02:29,118
+Because every dot comes at a price.
+
+52
+00:02:29,368 --> 00:02:32,537
+One more squiggle means two
+more dots, and that makes its
+
+53
+00:02:32,537 --> 00:02:35,584
+share of the answer roughly
+a hundred times smaller.
+
+54
+00:02:35,834 --> 00:02:37,906
+The first drawing does most of the work.
+
+55
+00:02:38,156 --> 00:02:39,601
+The rest just sharpen it.
+
+56
+00:02:40,351 --> 00:02:41,301
+How sharp?
+
+57
+00:02:41,552 --> 00:02:43,412
+Take the simplest case of all.
+
+58
+00:02:43,662 --> 00:02:45,760
+One electron, and one magnet.
+
+59
+00:02:46,010 --> 00:02:48,738
+How strong a magnet is
+the electron itself?
+
+60
+00:02:48,988 --> 00:02:51,382
+The first drawing says: exactly one.
+
+61
+00:02:51,832 --> 00:02:53,187
+Now add one squiggle.
+
+62
+00:02:53,737 --> 00:02:54,767
+Two squiggles:
+
+63
+00:02:54,857 --> 00:02:56,099
+seven drawings.
+
+64
+00:02:56,649 --> 00:02:57,797
+Three squiggles:
+
+65
+00:02:57,887 --> 00:02:59,015
+seventy-two.
+
+66
+00:02:59,565 --> 00:03:00,681
+Four squiggles:
+
+67
+00:03:00,771 --> 00:03:02,416
+eight hundred and ninety-one.
+
+68
+00:03:02,966 --> 00:03:05,005
+Each batch pins down more digits.
+
+69
+00:03:05,455 --> 00:03:06,778
+And five squiggles?
+
+70
+00:03:07,328 --> 00:03:10,674
+Twelve thousand, six hundred
+and seventy-two drawings.
+
+71
+00:03:11,224 --> 00:03:15,181
+On small sheets of paper, they would
+nearly cover a basketball court.
+
+72
+00:03:18,631 --> 00:03:22,297
+Then compare the sum with a real
+electron, measured in a lab.
+
+73
+00:03:22,547 --> 00:03:24,886
+They agree to about one
+part in a trillion.
+
+74
+00:03:26,736 --> 00:03:27,808
+There is a limit.
+
+75
+00:03:28,058 --> 00:03:30,858
+The force that holds a
+proton together is so
+
+76
+00:03:30,858 --> 00:03:33,746
+strong that extra dots
+cost almost nothing.
+
+77
+00:03:33,996 --> 00:03:38,080
+The later drawings count as much as
+the first, and the trick breaks down.
+
+78
+00:03:38,930 --> 00:03:40,905
+But now, you can read that van.
+
+79
+00:03:41,155 --> 00:03:42,171
+Straight line:
+
+80
+00:03:42,261 --> 00:03:43,326
+an electron.
+
+81
+00:03:43,576 --> 00:03:44,361
+Squiggle:
+
+82
+00:03:44,451 --> 00:03:45,185
+light.
+
+83
+00:03:45,435 --> 00:03:46,169
+Dot:
+
+84
+00:03:46,259 --> 00:03:47,243
+where they meet.
+
+85
+00:03:47,993 --> 00:03:50,516
+Not a picture of what
+happened, but one item
+
+86
+00:03:50,516 --> 00:03:52,966
+on a long list of everything that could.
+
+87
+00:03:53,215 --> 00:03:55,389
+Add up the list, and you get the odds.
+
+88
+00:03:56,039 --> 00:03:58,377
+And the painter who decorated that van?
+
+89
+00:03:58,627 --> 00:04:01,733
+They changed the angles of
+the lines, to make them fit.
+
+90
+00:04:01,983 --> 00:04:03,018
+It didn't matter.
+
+91
+00:04:03,268 --> 00:04:04,969
+Everything was still connected.

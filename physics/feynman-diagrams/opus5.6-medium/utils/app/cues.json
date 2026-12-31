@@ -1,0 +1,693 @@
+{
+"dur": 249.81929166666666,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 2.4,
+"t1": 6.466,
+"text": "A woman is waiting at a red light, in a camper van covered with squiggles.",
+"ph": "\u0250 w\u02c8\u028am\u0259n \u026az w\u02c8e\u026a\u027e\u026a\u014b \u00e6\u027e\u025a \u0279\u02c8\u025bd l\u02c8a\u026at, \u026an \u0250 k\u02c8\u00e6mp\u025a v\u02c8\u00e6n k\u02c8\u028cv\u025ad w\u026a\u00f0 skw\u02c8\u026a\u0261\u0259lz."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 6.966,
+"t1": 11.917,
+"text": "Another driver leans out, and asks why on earth she has Feynman diagrams on her van.",
+"ph": "\u0250n\u02c8\u028c\u00f0\u025a d\u0279\u02c8a\u026av\u025a l\u02c8i\u02d0nz \u02c8a\u028at, \u00e6nd \u02c8\u00e6sks w\u02cca\u026a \u02cc\u0254n \u02c8\u025c\u02d0\u03b8 \u0283i\u02d0 h\u0250z f\u02c8e\u026anm\u0259n d\u02c8a\u026a\u0259\u0261\u0279\u02cc\u00e6mz \u02cc\u0254n h\u025c\u02d0 v\u02c8\u00e6n."
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 12.367,
+"t1": 14.841,
+"text": "Because, she says, my name is Gweneth Feynman.",
+"ph": "b\u026ak\u02c8\u028cz, \u0283i\u02d0 s\u02c8\u025bz, ma\u026a n\u02c8e\u026am \u026az \u0261w\u02c8\u025bn\u0259\u03b8 f\u02c8e\u026anm\u0259n."
+},
+{
+"id": "a4",
+"i": 0,
+"t0": 16.141,
+"t1": 18.564,
+"text": "Her husband, Richard, had invented them.",
+"ph": "h\u025c\u02d0 h\u02c8\u028csb\u0259nd, \u0279\u02c8\u026at\u0283\u025ad, h\u00e6d \u026anv\u02c8\u025bnt\u1d7bd \u00f0\u02cc\u025bm."
+},
+{
+"id": "a4",
+"i": 1,
+"t0": 18.964,
+"t1": 20.22,
+"text": "They look like doodles.",
+"ph": "\u00f0e\u026a l\u02c8\u028ak l\u02c8a\u026ak d\u02c8u\u02d0d\u0259lz."
+},
+{
+"id": "a4",
+"i": 2,
+"t0": 20.62,
+"t1": 24.673,
+"text": "But they can predict a number in nature to about one part in a trillion.",
+"ph": "b\u02cc\u028ct \u00f0e\u026a k\u00e6n p\u0279\u026ad\u02c8\u026akt \u0250 n\u02c8\u028cmb\u025a\u0279 \u026an n\u02c8e\u026at\u0283\u025a t\u028a \u0250b\u02cca\u028at w\u02c8\u028cn p\u02c8\u0251\u02d0\u0279t \u026an \u0250 t\u0279\u02c8\u026ali\u0259n."
+},
+{
+"id": "a5",
+"i": 0,
+"t0": 25.173,
+"t1": 26.653,
+"text": "So what do the squiggles mean?",
+"ph": "s\u02cco\u028a w\u028ct d\u02c8u\u02d0 \u00f0\u0259 skw\u02c8\u026a\u0261\u0259lz m\u02c8i\u02d0n?"
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 31.253,
+"t1": 33.152,
+"text": "Fire two electrons at each other.",
+"ph": "f\u02c8a\u026a\u025a t\u02c8u\u02d0 \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0nz \u00e6\u027e \u02c8i\u02d0t\u0283 \u02c8\u028c\u00f0\u025a."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 33.552,
+"t1": 35.549,
+"text": "They repel, so they swerve apart.",
+"ph": "\u00f0e\u026a \u0279\u1d7bp\u02c8\u025bl, s\u02cco\u028a \u00f0e\u026a sw\u02c8\u025c\u02d0v \u0250p\u02c8\u0251\u02d0\u0279t."
+},
+{
+"id": "b1",
+"i": 2,
+"t0": 35.949,
+"t1": 40.635,
+"text": "Fire two more, in exactly the same way, and they can leave in a different direction.",
+"ph": "f\u02c8a\u026a\u025a t\u02c8u\u02d0 m\u02c8\u0254\u02d0\u0279, \u026an \u025b\u0261z\u02c8\u00e6ktli \u00f0\u0259 s\u02c8e\u026am w\u02c8e\u026a, \u00e6nd \u00f0e\u026a k\u00e6n l\u02c8i\u02d0v \u026an \u0250 d\u02c8\u026af\u0279\u0259nt d\u1d7b\u0279\u02c8\u025bk\u0283\u0259n."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 42.235,
+"t1": 44.404,
+"text": "Nobody can say where one pair will go.",
+"ph": "n\u02c8o\u028ab\u0251\u02d0di k\u00e6n s\u02c8e\u026a w\u02cc\u025b\u0279 w\u02c8\u028cn p\u02c8\u025b\u0279 w\u026al \u0261\u02c8o\u028a."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 44.804,
+"t1": 47.434,
+"text": "Physics can only give the chance of each direction.",
+"ph": "f\u02c8\u026az\u026aks k\u00e6n \u02c8o\u028anli \u0261\u02c8\u026av \u00f0\u0259 t\u0283\u02c8\u00e6ns \u028cv \u02c8i\u02d0t\u0283 d\u1d7b\u0279\u02c8\u025bk\u0283\u0259n."
+},
+{
+"id": "b2",
+"i": 2,
+"t0": 47.834,
+"t1": 52.413,
+"text": "And working out those chances used to take pages and pages of algebra.",
+"ph": "\u00e6nd w\u02c8\u025c\u02d0k\u026a\u014b \u02c8a\u028at \u00f0o\u028az t\u0283\u02c8\u00e6ns\u1d7bz j\u02c8u\u02d0zd t\u0259 t\u02c8e\u026ak p\u02c8e\u026ad\u0292\u1d7bz \u00e6nd p\u02c8e\u026ad\u0292\u1d7bz \u028cv \u02c8\u00e6ld\u0292\u1d7bb\u0279\u0259."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 53.713,
+"t1": 57.029,
+"text": "So, in the late nineteen forties, Feynman drew it instead.",
+"ph": "s\u02c8o\u028a, \u026an\u00f0\u0259 l\u02c8e\u026at n\u02c8a\u026anti\u02d0n f\u02c8\u0254\u02d0\u0279\u027eiz, f\u02c8e\u026anm\u0259n d\u0279\u02c8u\u02d0 \u026a\u027e \u026anst\u02c8\u025bd."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 57.429,
+"t1": 59.249,
+"text": "A straight line is an electron.",
+"ph": "\u0250 st\u0279\u02c8e\u026at l\u02c8a\u026an \u026az \u0250n \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n."
+},
+{
+"id": "c1",
+"i": 2,
+"t0": 59.649,
+"t1": 62.374,
+"text": "A squiggle is a photon, a particle of light.",
+"ph": "\u0250 skw\u02c8\u026a\u0261\u0259l \u026az \u0250 f\u02c8o\u028at\u0251\u02d0n, \u0250 p\u02c8\u0251\u02d0\u0279\u027e\u026ak\u0259l \u028cv l\u02c8a\u026at."
+},
+{
+"id": "c1",
+"i": 3,
+"t0": 62.774,
+"t1": 66.872,
+"text": "And a dot is where they meet: the electron gives out light, or takes it in.",
+"ph": "\u00e6nd \u0250 d\u02c8\u0251\u02d0t \u026az w\u02cc\u025b\u0279 \u00f0e\u026a m\u02c8i\u02d0t: \u00f0\u026a \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n \u0261\u02c8\u026avz \u02c8a\u028at l\u02c8a\u026at, \u0254\u02d0\u0279 t\u02c8e\u026aks \u026a\u027e \u02c8\u026an."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 67.472,
+"t1": 69.081,
+"text": "Now read it from left to right.",
+"ph": "n\u02c8a\u028a \u0279\u02c8i\u02d0d \u026at f\u0279\u028cm l\u02c8\u025bft t\u0259 \u0279\u02c8a\u026at."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 69.481,
+"t1": 70.84,
+"text": "Two electrons come in.",
+"ph": "t\u02c8u\u02d0 \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0nz k\u02c8\u028cm \u02c8\u026an."
+},
+{
+"id": "c2",
+"i": 2,
+"t0": 71.24,
+"t1": 73.097,
+"text": "A photon passes between them.",
+"ph": "\u0250 f\u02c8o\u028at\u0251\u02d0n p\u02c8\u00e6s\u1d7bz b\u1d7btw\u02c8i\u02d0n \u00f0\u02cc\u025bm."
+},
+{
+"id": "c2",
+"i": 3,
+"t0": 73.497,
+"t1": 74.894,
+"text": "Two electrons go out.",
+"ph": "t\u02c8u\u02d0 \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0nz \u0261\u02cco\u028a \u02c8a\u028at."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 76.094,
+"t1": 77.849,
+"text": "It looks like a film of what happened.",
+"ph": "\u026at l\u02c8\u028aks l\u02c8a\u026ak \u0250 f\u02c8\u026alm \u028cv w\u028ct h\u02c8\u00e6p\u0259nd."
+},
+{
+"id": "c3",
+"i": 1,
+"t0": 78.249,
+"t1": 79.072,
+"text": "But it isn't.",
+"ph": "b\u02cc\u028ct \u026a\u027e \u02c8\u026az\u0259nt."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 80.072,
+"t1": 80.97,
+"text": "It's shorthand.",
+"ph": "\u026ats \u0283\u02c8\u0254\u02d0\u0279th\u00e6nd."
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 81.37,
+"t1": 83.613,
+"text": "Every piece of ink stands for a piece of math.",
+"ph": "\u02c8\u025bv\u0279i p\u02c8i\u02d0s \u028cv \u02c8\u026a\u014bk st\u02c8\u00e6ndz f\u025a\u0279\u0259 p\u02c8i\u02d0s \u028cv m\u02c8\u00e6\u03b8."
+},
+{
+"id": "d1",
+"i": 2,
+"t0": 84.013,
+"t1": 84.79,
+"text": "The lines.",
+"ph": "\u00f0\u0259 l\u02c8a\u026anz."
+},
+{
+"id": "d1",
+"i": 3,
+"t0": 85.19,
+"t1": 85.948,
+"text": "The dots.",
+"ph": "\u00f0\u0259 d\u02c8\u0251\u02d0ts."
+},
+{
+"id": "d1",
+"i": 4,
+"t0": 86.348,
+"t1": 87.119,
+"text": "The squiggle.",
+"ph": "\u00f0\u0259 skw\u02c8\u026a\u0261\u0259l."
+},
+{
+"id": "d1",
+"i": 5,
+"t0": 87.519,
+"t1": 93.251,
+"text": "Swap each one for its formula, multiply them together, and the drawing becomes a calculation.",
+"ph": "sw\u02c8\u0251\u02d0p \u02c8i\u02d0t\u0283 w\u02c8\u028cn f\u0254\u02d0\u0279 \u026ats f\u02c8\u0254\u02d0\u0279mj\u028al\u0259, m\u02cc\u028clt\u026apl\u02c8a\u026a \u00f0\u02cc\u025bm t\u0259\u0261\u02c8\u025b\u00f0\u025a, \u00e6nd \u00f0\u0259 d\u0279\u02c8\u0254\u02d0\u026a\u014b b\u026ak\u02cc\u028cmz \u0250 k\u02cc\u00e6lkj\u028al\u02c8e\u026a\u0283\u0259n."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 94.851,
+"t1": 96.456,
+"text": "So don't think of a photograph.",
+"ph": "s\u02cco\u028a d\u02c8o\u028ant \u03b8\u02c8\u026a\u014bk \u0259v\u0259 f\u02c8o\u028a\u027e\u0259\u0261\u0279\u02cc\u00e6f."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 96.856,
+"t1": 98.125,
+"text": "Think of a subway map.",
+"ph": "\u03b8\u02c8\u026a\u014bk \u0259v\u0259 s\u02c8\u028cbwe\u026a m\u02c8\u00e6p."
+},
+{
+"id": "d2",
+"i": 2,
+"t0": 98.525,
+"t1": 102.624,
+"text": "Bend the lines, stretch them, and the answer stays exactly the same.",
+"ph": "b\u02c8\u025bnd \u00f0\u0259 l\u02c8a\u026anz, st\u0279\u02c8\u025bt\u0283 \u00f0\u02cc\u025bm, \u00e6nd \u00f0\u026a \u02c8\u00e6ns\u025a st\u02c8e\u026az \u025b\u0261z\u02c8\u00e6ktli \u00f0\u0259 s\u02c8e\u026am."
+},
+{
+"id": "d2",
+"i": 3,
+"t0": 103.024,
+"t1": 105.266,
+"text": "All that matters is what connects to what.",
+"ph": "\u02c8\u0254\u02d0l \u00f0\u00e6t m\u02c8\u00e6\u027e\u025az \u026az w\u028ct k\u0259n\u02c8\u025bkts t\u0259 w\u02c8\u028ct."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 105.966,
+"t1": 107.438,
+"text": "And that photon in the middle?",
+"ph": "\u00e6nd \u00f0\u00e6t f\u02c8o\u028at\u0251\u02d0n \u026an\u00f0\u0259 m\u02c8\u026ad\u0259l?"
+},
+{
+"id": "d3",
+"i": 1,
+"t0": 107.838,
+"t1": 109.647,
+"text": "No detector can ever catch it.",
+"ph": "n\u02c8o\u028a d\u026at\u02c8\u025bkt\u025a k\u00e6n \u02c8\u025bv\u025a k\u02c8\u00e6t\u0283 \u026at."
+},
+{
+"id": "d3",
+"i": 2,
+"t0": 110.047,
+"t1": 111.284,
+"text": "It's a step in the sum.",
+"ph": "\u026ats \u0250 st\u02c8\u025bp \u026an\u00f0\u0259 s\u02c8\u028cm."
+},
+{
+"id": "d4",
+"i": 0,
+"t0": 112.084,
+"t1": 113.759,
+"text": "This clears up an old puzzle, too.",
+"ph": "\u00f0\u026as kl\u02c8\u026a\u0279z \u02cc\u028cp \u0250n \u02c8o\u028ald p\u02c8\u028cz\u0259l, t\u02c8u\u02d0."
+},
+{
+"id": "d4",
+"i": 1,
+"t0": 114.159,
+"t1": 118.992,
+"text": "If electrons push each other away by tossing light, how could anything be pulled together?",
+"ph": "\u026af \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0nz p\u02c8\u028a\u0283 \u02c8i\u02d0t\u0283 \u02c8\u028c\u00f0\u025a\u0279 \u0250w\u02c8e\u026a ba\u026a t\u02c8\u0254s\u026a\u014b l\u02c8a\u026at, h\u02cca\u028a k\u028ad \u02c8\u025bn\u026a\u03b8\u02cc\u026a\u014b bi\u02d0 p\u02c8\u028ald t\u0259\u0261\u02c8\u025b\u00f0\u025a?"
+},
+{
+"id": "d4",
+"i": 2,
+"t0": 119.392,
+"t1": 122.54,
+"text": "Swap one electron for a positron, its opposite.",
+"ph": "sw\u02c8\u0251\u02d0p w\u02c8\u028cn \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n f\u025a\u0279\u0259 p\u02c8\u0251\u02d0z\u026at\u0279\u02cc\u0251\u02d0n, \u026ats \u02c8\u0251\u02d0p\u0259z\u02cc\u026at."
+},
+{
+"id": "d4",
+"i": 3,
+"t0": 122.94,
+"t1": 124.149,
+"text": "It's the same drawing.",
+"ph": "\u026ats \u00f0\u0259 s\u02c8e\u026am d\u0279\u02c8\u0254\u02d0\u026a\u014b."
+},
+{
+"id": "d4",
+"i": 4,
+"t0": 124.549,
+"t1": 127.808,
+"text": "But one sign in the math flips, and the push becomes a pull.",
+"ph": "b\u02cc\u028ct w\u02c8\u028cn s\u02c8a\u026an \u026an\u00f0\u0259 m\u02c8\u00e6\u03b8 fl\u02c8\u026aps, \u00e6nd \u00f0\u0259 p\u02c8\u028a\u0283 b\u026ak\u02cc\u028cmz \u0250 p\u02c8\u028al."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 129.608,
+"t1": 132.509,
+"text": "Now, there's more than one way to join these lines.",
+"ph": "n\u02c8a\u028a, \u00f0\u025b\u0279z m\u02c8\u0254\u02d0\u0279 \u00f0\u0250n w\u02c8\u028cn w\u02c8e\u026a t\u0259 d\u0292\u02c8\u0254\u026an \u00f0i\u02d0z l\u02c8a\u026anz."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 132.909,
+"t1": 135.273,
+"text": "And in quantum physics, every way counts.",
+"ph": "\u00e6nd \u026an kw\u02c8\u0254nt\u0259m f\u02c8\u026az\u026aks, \u02c8\u025bv\u0279i w\u02c8e\u026a k\u02c8a\u028ants."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 135.673,
+"t1": 136.8,
+"text": "So you draw them all.",
+"ph": "s\u02cco\u028a ju\u02d0 d\u0279\u02c8\u0254\u02d0 \u00f0\u02cc\u025bm \u02c8\u0254\u02d0l."
+},
+{
+"id": "e1",
+"i": 3,
+"t0": 137.2,
+"t1": 138.909,
+"text": "With two squiggles, there are nine.",
+"ph": "w\u026a\u00f0 t\u02c8u\u02d0 skw\u02c8\u026a\u0261\u0259lz, \u00f0\u025b\u0279\u02cc\u0251\u02d0\u0279 n\u02c8a\u026an."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 140.709,
+"t1": 142.035,
+"text": "With three, eighty-nine.",
+"ph": "w\u026a\u00f0 \u03b8\u0279\u02c8i\u02d0, \u02c8e\u026atin\u02c8a\u026an."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 142.435,
+"t1": 143.591,
+"text": "And it never stops.",
+"ph": "\u00e6nd \u026at n\u02c8\u025bv\u025a st\u02c8\u0251\u02d0ps."
+},
+{
+"id": "e3",
+"i": 0,
+"t0": 145.091,
+"t1": 146.609,
+"text": "So why isn't it hopeless?",
+"ph": "s\u02cco\u028a w\u02cca\u026a \u02cc\u026az\u0259nt \u026at h\u02c8o\u028apl\u0259s?"
+},
+{
+"id": "e3",
+"i": 1,
+"t0": 147.009,
+"t1": 148.968,
+"text": "Because every dot comes at a price.",
+"ph": "b\u026ak\u02c8\u028cz \u02c8\u025bv\u0279i d\u02c8\u0251\u02d0t k\u02c8\u028cmz \u00e6\u027e\u0259 p\u0279\u02c8a\u026as."
+},
+{
+"id": "e3",
+"i": 2,
+"t0": 149.368,
+"t1": 155.434,
+"text": "One more squiggle means two more dots, and that makes its share of the answer roughly a hundred times smaller.",
+"ph": "w\u02c8\u028cn m\u02c8\u0254\u02d0\u0279 skw\u02c8\u026a\u0261\u0259l m\u02c8i\u02d0nz t\u02c8u\u02d0 m\u02c8\u0254\u02d0\u0279 d\u02c8\u0251\u02d0ts, \u00e6nd \u00f0\u00e6t m\u02cce\u026aks \u026ats \u0283\u02c8\u025b\u0279 \u028cv\u00f0\u026a \u02c8\u00e6ns\u025a \u0279\u02c8\u028cfli \u0250 h\u02c8\u028cnd\u0279\u026ad t\u02c8a\u026amz sm\u02c8\u0254\u02d0l\u025a."
+},
+{
+"id": "e3",
+"i": 3,
+"t0": 155.834,
+"t1": 157.756,
+"text": "The first drawing does most of the work.",
+"ph": "\u00f0\u0259 f\u02c8\u025c\u02d0st d\u0279\u02c8\u0254\u02d0\u026a\u014b d\u02c8\u028cz m\u02c8o\u028ast \u0259v \u00f0\u0259 w\u02c8\u025c\u02d0k."
+},
+{
+"id": "e3",
+"i": 4,
+"t0": 158.156,
+"t1": 159.451,
+"text": "The rest just sharpen it.",
+"ph": "\u00f0\u0259 \u0279\u02c8\u025bst d\u0292\u02c8\u028cst \u0283\u02c8\u0251\u02d0\u0279p\u0259n \u026at."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 160.351,
+"t1": 161.151,
+"text": "How sharp?",
+"ph": "h\u02cca\u028a \u0283\u02c8\u0251\u02d0\u0279p?"
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 161.552,
+"t1": 163.262,
+"text": "Take the simplest case of all.",
+"ph": "t\u02c8e\u026ak \u00f0\u0259 s\u02c8\u026amp\u0259l\u026ast k\u02c8e\u026as \u028cv \u02c8\u0254\u02d0l."
+},
+{
+"id": "f1",
+"i": 2,
+"t0": 163.662,
+"t1": 165.61,
+"text": "One electron, and one magnet.",
+"ph": "w\u02c8\u028cn \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n, \u00e6nd w\u02c8\u028cn m\u02c8\u00e6\u0261n\u026at."
+},
+{
+"id": "f1",
+"i": 3,
+"t0": 166.01,
+"t1": 168.588,
+"text": "How strong a magnet is the electron itself?",
+"ph": "h\u02cca\u028a st\u0279\u02c8\u0254\u014b \u0250 m\u02c8\u00e6\u0261n\u026at \u026az \u00f0\u026a \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n \u026ats\u02c8\u025blf?"
+},
+{
+"id": "f1",
+"i": 4,
+"t0": 168.988,
+"t1": 171.232,
+"text": "The first drawing says: exactly one.",
+"ph": "\u00f0\u0259 f\u02c8\u025c\u02d0st d\u0279\u02c8\u0254\u02d0\u026a\u014b s\u02c8\u025bz: \u025b\u0261z\u02c8\u00e6ktli w\u02cc\u028cn."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 171.832,
+"t1": 173.037,
+"text": "Now add one squiggle.",
+"ph": "n\u02c8a\u028a \u02c8\u00e6d w\u02c8\u028cn skw\u02c8\u026a\u0261\u0259l."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 173.737,
+"t1": 174.617,
+"text": "Two squiggles:",
+"ph": "t\u02c8u\u02d0 skw\u02c8\u026a\u0261\u0259lz:"
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 174.857,
+"t1": 175.949,
+"text": "seven drawings.",
+"ph": "s\u02c8\u025bv\u0259n d\u0279\u02c8\u0254\u02d0\u026a\u014bz."
+},
+{
+"id": "f2",
+"i": 3,
+"t0": 176.649,
+"t1": 177.647,
+"text": "Three squiggles:",
+"ph": "\u03b8\u0279\u02c8i\u02d0 skw\u02c8\u026a\u0261\u0259lz:"
+},
+{
+"id": "f2",
+"i": 4,
+"t0": 177.887,
+"t1": 178.865,
+"text": "seventy-two.",
+"ph": "s\u02c8\u025bv\u0259ntit\u02c8u\u02d0."
+},
+{
+"id": "f2",
+"i": 5,
+"t0": 179.565,
+"t1": 180.531,
+"text": "Four squiggles:",
+"ph": "f\u02c8\u0254\u02d0\u0279 skw\u02c8\u026a\u0261\u0259lz:"
+},
+{
+"id": "f2",
+"i": 6,
+"t0": 180.771,
+"t1": 182.266,
+"text": "eight hundred and ninety-one.",
+"ph": "\u02c8e\u026at h\u02c8\u028cnd\u0279\u026ad \u00e6nd n\u02c8a\u026antiw\u02cc\u028cn."
+},
+{
+"id": "f2",
+"i": 7,
+"t0": 182.966,
+"t1": 184.855,
+"text": "Each batch pins down more digits.",
+"ph": "\u02c8i\u02d0t\u0283 b\u02c8\u00e6t\u0283 p\u02c8\u026anz d\u02cca\u028an m\u02c8\u0254\u02d0\u0279 d\u02c8\u026ad\u0292\u026ats."
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 185.455,
+"t1": 186.628,
+"text": "And five squiggles?",
+"ph": "\u00e6nd f\u02c8a\u026av skw\u02c8\u026a\u0261\u0259lz?"
+},
+{
+"id": "f3",
+"i": 1,
+"t0": 187.328,
+"t1": 190.524,
+"text": "Twelve thousand, six hundred and seventy-two drawings.",
+"ph": "tw\u02c8\u025blv \u03b8\u02c8a\u028az\u0259nd, s\u02c8\u026aks h\u02c8\u028cnd\u0279\u026ad \u00e6nd s\u02c8\u025bv\u0259ntit\u02c8u\u02d0 d\u0279\u02c8\u0254\u02d0\u026a\u014bz."
+},
+{
+"id": "f3",
+"i": 2,
+"t0": 191.224,
+"t1": 195.031,
+"text": "On small sheets of paper, they would nearly cover a basketball court.",
+"ph": "\u02cc\u0254n sm\u02c8\u0254\u02d0l \u0283\u02c8i\u02d0ts \u028cv p\u02c8e\u026ap\u025a, \u00f0e\u026a w\u028ad n\u02cc\u026a\u0279li k\u02c8\u028cv\u025a\u0279 \u0250 b\u02c8\u00e6sk\u026atb\u02cc\u0254\u02d0l k\u02c8\u0254\u02d0\u0279t."
+},
+{
+"id": "f4",
+"i": 0,
+"t0": 198.631,
+"t1": 202.147,
+"text": "Then compare the sum with a real electron, measured in a lab.",
+"ph": "\u00f0\u02c8\u025bn k\u0259mp\u02c8\u025b\u0279 \u00f0\u0259 s\u02c8\u028cm w\u026a\u00f0 \u0250 \u0279\u02c8i\u02d0\u0259l \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n, m\u02c8\u025b\u0292\u025ad \u026an \u0250 l\u02c8\u00e6b."
+},
+{
+"id": "f4",
+"i": 1,
+"t0": 202.547,
+"t1": 204.736,
+"text": "They agree to about one part in a trillion.",
+"ph": "\u00f0e\u026a \u0250\u0261\u0279\u02c8i\u02d0 t\u028a \u0250b\u02cca\u028at w\u02c8\u028cn p\u02c8\u0251\u02d0\u0279t \u026an \u0250 t\u0279\u02c8\u026ali\u0259n."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 206.736,
+"t1": 207.658,
+"text": "There is a limit.",
+"ph": "\u00f0\u025b\u0279 \u026az \u0250 l\u02c8\u026am\u026at."
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 208.058,
+"t1": 213.596,
+"text": "The force that holds a proton together is so strong that extra dots cost almost nothing.",
+"ph": "\u00f0\u0259 f\u02c8\u0254\u02d0\u0279s \u00f0\u00e6t h\u02c8o\u028aldz \u0250 p\u0279\u02c8o\u028at\u0251\u02d0n t\u0259\u0261\u02cc\u025b\u00f0\u025a\u0279 \u026az s\u02cco\u028a st\u0279\u02c8\u0254\u014b \u00f0\u00e6t \u02c8\u025bkst\u0279\u0259 d\u02c8\u0251\u02d0ts k\u02c8\u0254st \u02c8\u0254\u02d0lmo\u028ast n\u02c8\u028c\u03b8\u026a\u014b."
+},
+{
+"id": "g1",
+"i": 2,
+"t0": 213.996,
+"t1": 217.93,
+"text": "The later drawings count as much as the first, and the trick breaks down.",
+"ph": "\u00f0\u0259 l\u02c8e\u026a\u027e\u025a d\u0279\u02c8\u0254\u02d0\u026a\u014bz k\u02c8a\u028ant \u00e6z m\u02c8\u028ct\u0283 \u00e6z \u00f0\u0259 f\u02c8\u025c\u02d0st, \u00e6nd \u00f0\u0259 t\u0279\u02c8\u026ak b\u0279\u02c8e\u026aks d\u02c8a\u028an."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 218.93,
+"t1": 220.755,
+"text": "But now, you can read that van.",
+"ph": "b\u02cc\u028ct n\u02c8a\u028a, ju\u02d0 k\u00e6n \u0279\u02c8i\u02d0d \u00f0\u00e6t v\u02c8\u00e6n."
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 221.155,
+"t1": 222.021,
+"text": "Straight line:",
+"ph": "st\u0279\u02c8e\u026at l\u02c8a\u026an:"
+},
+{
+"id": "h1",
+"i": 2,
+"t0": 222.261,
+"t1": 223.176,
+"text": "an electron.",
+"ph": "\u0250n \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n."
+},
+{
+"id": "h1",
+"i": 3,
+"t0": 223.576,
+"t1": 224.211,
+"text": "Squiggle:",
+"ph": "skw\u02c8\u026a\u0261\u0259l:"
+},
+{
+"id": "h1",
+"i": 4,
+"t0": 224.451,
+"t1": 225.035,
+"text": "light.",
+"ph": "l\u02c8a\u026at."
+},
+{
+"id": "h1",
+"i": 5,
+"t0": 225.435,
+"t1": 226.019,
+"text": "Dot:",
+"ph": "d\u02c8\u0251\u02d0t:"
+},
+{
+"id": "h1",
+"i": 6,
+"t0": 226.259,
+"t1": 227.093,
+"text": "where they meet.",
+"ph": "w\u02cc\u025b\u0279 \u00f0e\u026a m\u02c8i\u02d0t."
+},
+{
+"id": "h2",
+"i": 0,
+"t0": 227.993,
+"t1": 232.816,
+"text": "Not a picture of what happened, but one item on a long list of everything that could.",
+"ph": "n\u02cc\u0251\u02d0\u027e\u0259 p\u02c8\u026akt\u0283\u025a\u0279 \u028cv w\u028ct h\u02c8\u00e6p\u0259nd, b\u02cc\u028ct w\u02c8\u028cn \u02c8a\u026a\u027e\u0259m \u02cc\u0254n \u0250 l\u02c8\u0254\u014b l\u02c8\u026ast \u028cv \u02c8\u025bv\u0279\u026a\u03b8\u02cc\u026a\u014b \u00f0\u00e6t k\u02c8\u028ad."
+},
+{
+"id": "h2",
+"i": 1,
+"t0": 233.215,
+"t1": 235.239,
+"text": "Add up the list, and you get the odds.",
+"ph": "\u02c8\u00e6d \u02cc\u028cp \u00f0\u0259 l\u02c8\u026ast, \u00e6nd ju\u02d0 \u0261\u025bt \u00f0\u026a \u02c8\u0251\u02d0dz."
+},
+{
+"id": "h3",
+"i": 0,
+"t0": 236.039,
+"t1": 238.227,
+"text": "And the painter who decorated that van?",
+"ph": "\u00e6nd \u00f0\u0259 p\u02c8e\u026ant\u025a h\u02ccu\u02d0 d\u02c8\u025bk\u025a\u0279\u02cce\u026a\u027e\u1d7bd \u00f0\u00e6t v\u02c8\u00e6n?"
+},
+{
+"id": "h3",
+"i": 1,
+"t0": 238.627,
+"t1": 241.583,
+"text": "They changed the angles of the lines, to make them fit.",
+"ph": "\u00f0e\u026a t\u0283\u02c8e\u026and\u0292d \u00f0\u026a \u02c8\u00e6\u014b\u0261\u0259lz \u028cv\u00f0\u0259 l\u02c8a\u026anz, t\u0259 m\u02cce\u026ak \u00f0\u02cc\u025bm f\u02c8\u026at."
+},
+{
+"id": "h3",
+"i": 2,
+"t0": 241.983,
+"t1": 242.868,
+"text": "It didn't matter.",
+"ph": "\u026at d\u02c8\u026adnt m\u02c8\u00e6\u027e\u025a."
+},
+{
+"id": "h3",
+"i": 3,
+"t0": 243.268,
+"t1": 244.819,
+"text": "Everything was still connected.",
+"ph": "\u02c8\u025bv\u0279\u026a\u03b8\u02cc\u026a\u014b w\u028cz st\u02c8\u026al k\u0259n\u02c8\u025bkt\u1d7bd."
+}
+]
+}

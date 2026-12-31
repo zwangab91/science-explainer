@@ -64,8 +64,10 @@ This repository holds everything behind each film: the research, the exact promp
 | Film | Length | Independent fact-check | Watch |
 |---|---|---|---|
 | [The Standard Model](physics/standard-model/opus5.6-medium) | 4:09 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/standard-model/opus5.6-medium/standard-model.mp4) |
+| [Feynman Diagrams](physics/feynman-diagrams/opus5.6-medium) | 4:09 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/feynman-diagrams/opus5.6-medium/feynman-diagrams.mp4) |
 | [The Higgs Field](physics/higgs-field/opus5.6-medium) | 3:37 | [corrected](physics/higgs-field/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/higgs-field/opus5.6-medium/higgs-field.mp4) |
 | [Antimatter](physics/antimatter/opus5.6-medium) | 4:36 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/antimatter/opus5.6-medium/antimatter.mp4) |
+| [Why Is There Something?](physics/why-there-is-something/opus5.6-medium) | | correction in progress | not yet |
 | [Asymptotic Freedom](physics/asymptotic-freedom/opus5.6-medium) | 4:26 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/asymptotic-freedom/opus5.6-medium/asymptotic-freedom.mp4) |
 | [Parity Violation](physics/parity/opus5.6-medium) | 4:06 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/parity/opus5.6-medium/parity.mp4) |
 | [Radioactive Half-Life](physics/half-life/opus5.6-medium) | 3:55 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/half-life/opus5.6-medium/half-life.mp4) |
@@ -100,6 +102,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [Magnets and Phase Transitions](physics/magnets/opus5.6-medium) | 3:55 | [corrected](physics/magnets/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/magnets/opus5.6-medium/magnets.mp4) |
 | [The Quantum Hall Effect](physics/quantum-hall-effect/opus5.6-medium) | 4:06 | [corrected](physics/quantum-hall-effect/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-hall-effect/opus5.6-medium/quantum-hall-effect.mp4) |
 | [Entropy and the Arrow of Time](physics/entropy/opus5.6-medium) | 3:32 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/entropy/opus5.6-medium/entropy.mp4) |
+| [Maxwell's Demon](physics/maxwells-demon/opus5.6-medium) | | correction in progress | not yet |
 | [Brownian Motion](physics/brownian-motion/opus5.6-medium) | 3:59 | [corrected](physics/brownian-motion/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/brownian-motion/opus5.6-medium/brownian-motion.mp4) |
 | [Least Action](physics/least-action/opus5.6-medium) | 3:52 | [corrected](physics/least-action/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/least-action/opus5.6-medium/least-action.mp4) |
 | [Symmetry and Generalized Symmetries](physics/symmetry/opus5.6-medium) | 4:11 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/symmetry/opus5.6-medium/symmetry.mp4) |
@@ -129,6 +132,6 @@ Also here:
 
 ## Numbers
 
-- 58 films are published here. 30 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $507 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 59 films are published here. 30 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $515 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026.
