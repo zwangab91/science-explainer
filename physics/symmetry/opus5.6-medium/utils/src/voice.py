@@ -1,7 +1,7 @@
 import sys,json,numpy as np,soundfile as sf
 sys.path.insert(0,'src'); from script import S
 from kokoro_onnx import Kokoro
-k=Kokoro('dl/kokoro-v1.0.onnx','dl/voices-v1.0.bin')
+k=Kokoro('models/kokoro-v1.0.onnx','models/voices-v1.0.bin')
 t=.0; lead=3.2; t=lead; cues={}; chunks=[]
 for id,tx,p in S:
     s,r=k.create(tx,voice='af_heart',speed=.98,lang='en-us')

@@ -2,7 +2,7 @@ import sys,json,numpy as np,soundfile as sf
 sys.path.insert(0,'src')
 from script import S
 from kokoro_onnx import Kokoro
-k=Kokoro('dl/kokoro-v1.0.onnx','dl/voices-v1.0.bin');C=json.load(open('src/cues.json'))
+k=Kokoro('models/kokoro-v1.0.onnx','models/voices-v1.0.bin');C=json.load(open('src/cues.json'))
 T={i:x for i,x,_ in S}
 T['c1']=T['c1'].replace('1918','nineteen eighteen');T['f1']=T['f1'].replace('2014','twenty fourteen');T['h4']=T['h4'].replace('1846','eighteen forty-six')
 T['i1']='You can even bring the symmetry out of hiding. Chill certain materials until they superconduct. Inside, that free ripple is gone. And the magnetic lines get squeezed into separate threads, each carrying exactly the same amount.'

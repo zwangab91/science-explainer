@@ -2,7 +2,7 @@ import sys,json,numpy as np,soundfile as sf
 sys.path.insert(0,'src')
 from script import S
 from kokoro_onnx import Kokoro
-k=Kokoro('dl/kokoro-v1.0.onnx','dl/voices-v1.0.bin');C=json.load(open('src/cues.json'))
+k=Kokoro('models/kokoro-v1.0.onnx','models/voices-v1.0.bin');C=json.load(open('src/cues.json'))
 T={i:x for i,x,_ in S}
 T['c1']=T['c1'].replace('1918','nineteen eighteen');T['f1']=T['f1'].replace('2014','twenty fourteen');T['h4']=T['h4'].replace('1846','eighteen forty-six')
 v,r=sf.read('audio/vo.wav');v=np.r_[v,np.zeros(max(0,int(252*r)-len(v)))]

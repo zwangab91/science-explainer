@@ -53,6 +53,7 @@ Each topic has a folder, and inside it one folder per way of making the film. `o
 | [The Pauli Exclusion Principle](pauli-exclusion/opus5.6-medium) | 4:37 | [corrected](pauli-exclusion/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/pauli-exclusion/opus5.6-medium/pauli-exclusion.mp4) | code only so far |
 | [Bose–Einstein Condensate](bose-einstein-condensate/opus5.6-medium) | 4:48 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/bose-einstein-condensate/opus5.6-medium/bose-einstein-condensate.mp4) | code only so far |
 | [Laser Cooling](laser-cooling/opus5.6-medium) | 4:47 | [corrected](laser-cooling/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/laser-cooling/opus5.6-medium/laser-cooling.mp4) | [package](laser-cooling/opus5.6-medium/utils/README.md) |
+| [Superconductivity](superconductivity/opus5.6-medium) | 4:47 | [corrected](superconductivity/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/superconductivity/opus5.6-medium/superconductivity.mp4) | [package](superconductivity/opus5.6-medium/utils/README.md) |
 
 ### Atoms and light
 
@@ -109,14 +110,14 @@ Each topic has a folder, and inside it one folder per way of making the film. `o
 
 | Film | Length | Independent fact-check | Watch | Rebuild |
 |---|---|---|---|---|
-| [Magnets and Phase Transitions](magnets/opus5.6-medium) | 3:55 | [corrected](magnets/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/magnets/opus5.6-medium/magnets.mp4) | code only so far |
+| [Magnets and Phase Transitions](magnets/opus5.6-medium) | 3:55 | [corrected](magnets/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/magnets/opus5.6-medium/magnets.mp4) | [package](magnets/opus5.6-medium/utils/README.md) |
 | [The Quantum Hall Effect](quantum-hall-effect/opus5.6-medium) | 4:06 | [corrected](quantum-hall-effect/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-hall-effect/opus5.6-medium/quantum-hall-effect.mp4) | code only so far |
 | [The Transistor](transistor/opus5.6-medium) | 3:52 | [corrected](transistor/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/transistor/opus5.6-medium/transistor.mp4) | code only so far |
 | [Entropy and the Arrow of Time](entropy/opus5.6-medium) | 3:32 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/entropy/opus5.6-medium/entropy.mp4) | code only so far |
 | [Maxwell's Demon](maxwells-demon/opus5.6-medium) | 4:18 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/maxwells-demon/opus5.6-medium/maxwells-demon.mp4) | [package](maxwells-demon/opus5.6-medium/utils/README.md) |
 | [Brownian Motion](brownian-motion/opus5.6-medium) | 3:59 | [corrected](brownian-motion/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/brownian-motion/opus5.6-medium/brownian-motion.mp4) | code only so far |
 | [Least Action](least-action/opus5.6-medium) | 3:52 | [corrected](least-action/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/least-action/opus5.6-medium/least-action.mp4) | code only so far |
-| [Symmetry and Generalized Symmetries](symmetry/opus5.6-medium) | 4:11 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/symmetry/opus5.6-medium/symmetry.mp4) | code only so far |
+| [Symmetry and Generalized Symmetries](symmetry/opus5.6-medium) | 4:11 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/symmetry/opus5.6-medium/symmetry.mp4) | [package](symmetry/opus5.6-medium/utils/README.md) |
 | [Gradient and Curl](gradient-and-curl/opus5.6-medium) | 3:47 | [corrected](gradient-and-curl/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/gradient-and-curl/opus5.6-medium/gradient-and-curl.mp4) | code only so far |
 | [Maxwell's Equations](maxwells-equations/opus5.6-medium) | 4:12 | [corrected](maxwells-equations/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/maxwells-equations/opus5.6-medium/maxwells-equations.mp4) | [package](maxwells-equations/opus5.6-medium/utils/README.md) |
 | [Nash Equilibrium](nash-equilibrium/opus5.6-medium) | 4:01 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/nash-equilibrium/opus5.6-medium/nash-equilibrium.mp4) | code only so far |

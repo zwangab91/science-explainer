@@ -1,0 +1,432 @@
+1
+00:00:01,600 --> 00:00:03,202
+This metal ball is floating.
+
+2
+00:00:03,502 --> 00:00:04,827
+Nothing is touching it.
+
+3
+00:00:05,127 --> 00:00:08,174
+It started floating in
+August, nineteen ninety-five.
+
+4
+00:00:08,474 --> 00:00:10,745
+Ten thousand days later, it was still up.
+
+5
+00:00:11,445 --> 00:00:13,807
+What holds it up is an electric current,
+
+6
+00:00:13,807 --> 00:00:16,464
+running round and round
+in two coils of wire.
+
+7
+00:00:16,764 --> 00:00:18,405
+And here is the strange part.
+
+8
+00:00:18,705 --> 00:00:20,226
+The current was started once.
+
+9
+00:00:20,526 --> 00:00:22,307
+Then the power supply was cut off.
+
+10
+00:00:23,007 --> 00:00:25,976
+So how can a current flow
+for years, with no battery?
+
+11
+00:00:30,576 --> 00:00:32,267
+In ordinary wire, it can't.
+
+12
+00:00:32,567 --> 00:00:36,489
+Start a current in this copper ring,
+take away whatever is pushing it,
+
+13
+00:00:36,489 --> 00:00:39,179
+and it's gone in about a
+thousandth of a second.
+
+14
+00:00:39,979 --> 00:00:42,312
+Look inside the metal,
+and you can see why.
+
+15
+00:00:42,612 --> 00:00:46,129
+A current is a crowd of electrons,
+drifting between atoms.
+
+16
+00:00:46,429 --> 00:00:47,642
+But the atoms jiggle.
+
+17
+00:00:47,942 --> 00:00:50,075
+And here and there, the metal has a flaw.
+
+18
+00:00:50,375 --> 00:00:52,775
+So electrons keep getting
+knocked off course.
+
+19
+00:00:53,075 --> 00:00:55,519
+Every knock turns a little
+of the current into heat.
+
+20
+00:00:56,119 --> 00:00:57,959
+That is electrical resistance.
+
+21
+00:00:58,259 --> 00:01:00,199
+And it's why a current needs a battery:
+
+22
+00:01:00,499 --> 00:01:02,085
+something has to keep pushing.
+
+23
+00:01:03,085 --> 00:01:04,603
+Now, make the metal cold.
+
+24
+00:01:04,903 --> 00:01:07,678
+The jiggling fades, so
+resistance should fade too.
+
+25
+00:01:07,978 --> 00:01:10,865
+In nineteen eleven, in
+the Dutch city of Leiden,
+
+26
+00:01:10,865 --> 00:01:14,954
+Heike Kamerlingh Onnes and his team
+tested this with frozen mercury.
+
+27
+00:01:15,554 --> 00:01:17,563
+The resistance went down, and down.
+
+28
+00:01:17,863 --> 00:01:21,828
+Then, about four degrees above
+absolute zero, it fell off a cliff.
+
+29
+00:01:23,428 --> 00:01:24,224
+Not small.
+
+30
+00:01:24,524 --> 00:01:26,655
+Zero, as far as anyone could measure.
+
+31
+00:01:27,455 --> 00:01:32,268
+Fifty years later, two physicists watched
+a current like this for thirty-seven days,
+
+32
+00:01:32,268 --> 00:01:34,159
+looking for the slightest fading.
+
+33
+00:01:34,459 --> 00:01:35,684
+At the rate they found,
+
+34
+00:01:35,684 --> 00:01:38,933
+it would take more than a hundred
+thousand years to die away.
+
+35
+00:01:40,133 --> 00:01:41,628
+But the flaws are still in there.
+
+36
+00:01:41,928 --> 00:01:44,422
+So why does nothing slow
+the electrons down?
+
+37
+00:01:45,522 --> 00:01:47,889
+It starts with something
+that sounds impossible.
+
+38
+00:01:48,189 --> 00:01:49,963
+Electrons push each other apart.
+
+39
+00:01:50,263 --> 00:01:53,832
+But inside cold metal, they can
+also pull each other together.
+
+40
+00:01:54,532 --> 00:01:56,196
+Watch one electron go by.
+
+41
+00:01:56,496 --> 00:02:00,662
+The atoms it passes are positively
+charged, so they lean in toward it.
+
+42
+00:02:00,962 --> 00:02:02,668
+But atoms are heavy, and slow.
+
+43
+00:02:02,968 --> 00:02:06,184
+By the time they have leaned
+in, the electron is long gone.
+
+44
+00:02:06,484 --> 00:02:10,211
+What it leaves behind is a
+trail of extra positive charge.
+
+45
+00:02:10,511 --> 00:02:12,941
+And that trail attracts another electron.
+
+46
+00:02:13,841 --> 00:02:14,911
+The pull is faint.
+
+47
+00:02:15,211 --> 00:02:18,501
+But in the cold, it's enough
+to link electrons into pairs.
+
+48
+00:02:19,201 --> 00:02:21,257
+And how do we know the
+atoms are part of it?
+
+49
+00:02:21,557 --> 00:02:23,882
+Make the same metal out of heavier atoms,
+
+50
+00:02:23,882 --> 00:02:26,718
+and it has to get slightly
+colder before it works.
+
+51
+00:02:27,718 --> 00:02:30,030
+Now, don't picture couples holding hands.
+
+52
+00:02:30,330 --> 00:02:33,163
+The two partners can be
+thousands of atoms apart.
+
+53
+00:02:33,463 --> 00:02:36,906
+And in the space between them, there
+are about a million other pairs.
+
+54
+00:02:37,806 --> 00:02:40,786
+With that much overlap, no
+pair can move on its own.
+
+55
+00:02:41,086 --> 00:02:42,452
+They all fall into step.
+
+56
+00:02:42,752 --> 00:02:46,812
+Together, they make one single wave,
+shared by the whole piece of metal.
+
+57
+00:02:48,212 --> 00:02:49,326
+So now, bump it.
+
+58
+00:02:49,626 --> 00:02:54,297
+In ordinary metal, a bump slows down
+one electron, and the others don't care.
+
+59
+00:02:54,597 --> 00:02:58,194
+But here, to slow down, an
+electron has to break up its pair,
+
+60
+00:02:58,194 --> 00:03:00,494
+and fall out of step with all the rest.
+
+61
+00:03:00,794 --> 00:03:01,997
+That costs energy.
+
+62
+00:03:02,297 --> 00:03:04,777
+And in this cold, a bump
+doesn't have enough.
+
+63
+00:03:05,677 --> 00:03:06,933
+The flaws are still there.
+
+64
+00:03:07,233 --> 00:03:10,175
+They just can't stop anyone,
+without stopping everyone.
+
+65
+00:03:11,375 --> 00:03:13,285
+And in a ring, there's one more lock.
+
+66
+00:03:13,585 --> 00:03:17,826
+The wave has to join up with itself, so
+it must fit a whole number of times.
+
+67
+00:03:18,126 --> 00:03:19,540
+Six waves, or five.
+
+68
+00:03:19,840 --> 00:03:21,207
+Never five and a half.
+
+69
+00:03:21,507 --> 00:03:23,727
+So the current can't leak away bit by bit.
+
+70
+00:03:24,027 --> 00:03:26,157
+The whole wave would
+have to change at once.
+
+71
+00:03:26,457 --> 00:03:29,755
+And in a cold, thick wire, that
+practically never happens.
+
+72
+00:03:30,955 --> 00:03:32,346
+So the current keeps going.
+
+73
+00:03:32,646 --> 00:03:34,358
+Not because something is pushing it.
+
+74
+00:03:34,658 --> 00:03:36,403
+Because nothing can slow it down.
+
+75
+00:03:37,103 --> 00:03:38,913
+And no, it's not free energy.
+
+76
+00:03:39,213 --> 00:03:41,466
+Take energy out, and the current drops.
+
+77
+00:03:41,766 --> 00:03:43,466
+And the metal has to stay cold.
+
+78
+00:03:43,766 --> 00:03:45,575
+The refrigerator does need power.
+
+79
+00:03:46,675 --> 00:03:48,309
+There's one more thing it can do.
+
+80
+00:03:48,609 --> 00:03:52,575
+Bring a magnet toward a superconductor,
+and currents spring up in its skin.
+
+81
+00:03:52,875 --> 00:03:54,871
+They push the magnetic field back out.
+
+82
+00:03:55,171 --> 00:03:57,829
+With no resistance, those
+currents don't fade.
+
+83
+00:03:58,129 --> 00:03:59,364
+So the magnet floats.
+
+84
+00:04:01,564 --> 00:04:03,033
+Now let the metal warm up.
+
+85
+00:04:03,333 --> 00:04:07,413
+At about seven degrees above absolute
+zero, the pairs break apart.
+
+86
+00:04:07,713 --> 00:04:08,747
+The currents die.
+
+87
+00:04:09,047 --> 00:04:10,237
+And the magnet falls.
+
+88
+00:04:12,037 --> 00:04:15,249
+Today, most hospital M R
+I scanners run on this.
+
+89
+00:04:15,549 --> 00:04:18,730
+The current in the magnet is
+started once, and left to flow.
+
+90
+00:04:19,330 --> 00:04:20,524
+The catch is the cold.
+
+91
+00:04:20,824 --> 00:04:24,113
+The warmest superconductor
+yet, at everyday pressure,
+
+92
+00:04:24,113 --> 00:04:28,396
+still needs to be below minus one
+hundred and twenty degrees Celsius.
+
+93
+00:04:28,696 --> 00:04:31,865
+And for that kind, nobody is
+sure what binds the pairs.
+
+94
+00:04:32,965 --> 00:04:36,074
+So, how can a current flow
+for years, with no battery?
+
+95
+00:04:36,374 --> 00:04:37,866
+Cold electrons pair up.
+
+96
+00:04:38,166 --> 00:04:39,476
+The pairs move as one.
+
+97
+00:04:39,776 --> 00:04:42,534
+And you can't slow down one,
+without slowing them all.

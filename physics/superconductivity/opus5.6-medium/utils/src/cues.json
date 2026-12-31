@@ -1,0 +1,717 @@
+{
+"dur": 287.53429166666666,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 1.6,
+"t1": 3.202,
+"text": "This metal ball is floating.",
+"ph": "\u00f0\u026as m\u02c8\u025b\u027e\u0259l b\u02c8\u0254\u02d0l \u026az fl\u02c8o\u028a\u027e\u026a\u014b."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 3.502,
+"t1": 4.827,
+"text": "Nothing is touching it.",
+"ph": "n\u02c8\u028c\u03b8\u026a\u014b \u026az t\u02c8\u028ct\u0283\u026a\u014b \u026at."
+},
+{
+"id": "a1",
+"i": 2,
+"t0": 5.127,
+"t1": 8.174,
+"text": "It started floating in August, nineteen ninety-five.",
+"ph": "\u026at st\u02c8\u0251\u02d0\u0279\u027e\u1d7bd fl\u02c8o\u028a\u027e\u026a\u014b \u026an \u02c8\u0254\u02d0\u0261\u0259st, n\u02c8a\u026anti\u02d0n n\u02c8a\u026antif\u02c8a\u026av."
+},
+{
+"id": "a1",
+"i": 3,
+"t0": 8.474,
+"t1": 10.745,
+"text": "Ten thousand days later, it was still up.",
+"ph": "t\u02c8\u025bn \u03b8\u02c8a\u028az\u0259nd d\u02c8e\u026az l\u02c8e\u026a\u027e\u025a, \u026at w\u028cz st\u02c8\u026al \u02c8\u028cp."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 11.445,
+"t1": 16.464,
+"text": "What holds it up is an electric current, running round and round in two coils of wire.",
+"ph": "w\u02cc\u028ct h\u02c8o\u028aldz \u026a\u027e \u02cc\u028cp \u026az \u0250n \u1d7bl\u02c8\u025bkt\u0279\u026ak k\u02c8\u025c\u02d0\u0279\u0259nt, \u0279\u02c8\u028cn\u026a\u014b \u0279\u02c8a\u028and \u00e6nd \u0279\u02c8a\u028and \u026an t\u02c8u\u02d0 k\u02c8\u0254\u026alz \u028cv w\u02c8a\u026a\u025a."
+},
+{
+"id": "a2",
+"i": 1,
+"t0": 16.764,
+"t1": 18.405,
+"text": "And here is the strange part.",
+"ph": "\u00e6nd h\u02c8\u026a\u0279 \u026az \u00f0\u0259 st\u0279\u02c8e\u026and\u0292 p\u02c8\u0251\u02d0\u0279t."
+},
+{
+"id": "a2",
+"i": 2,
+"t0": 18.705,
+"t1": 20.226,
+"text": "The current was started once.",
+"ph": "\u00f0\u0259 k\u02c8\u025c\u02d0\u0279\u0259nt w\u028cz st\u02c8\u0251\u02d0\u0279\u027e\u1d7bd w\u02c8\u028cns."
+},
+{
+"id": "a2",
+"i": 3,
+"t0": 20.526,
+"t1": 22.307,
+"text": "Then the power supply was cut off.",
+"ph": "\u00f0\u02c8\u025bn \u00f0\u0259 p\u02c8a\u028a\u025a s\u0259pl\u02c8a\u026a w\u028cz k\u02c8\u028ct \u02c8\u0254f."
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 23.007,
+"t1": 25.976,
+"text": "So how can a current flow for years, with no battery?",
+"ph": "s\u02cco\u028a h\u02cca\u028a k\u00e6n \u0250 k\u02c8\u025c\u02d0\u0279\u0259nt fl\u02c8o\u028a f\u0254\u02d0\u0279 j\u02c8\u026a\u0279z, w\u026a\u00f0 n\u02c8o\u028a b\u02c8\u00e6\u027e\u025a\u0279i?"
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 30.576,
+"t1": 32.267,
+"text": "In ordinary wire, it can't.",
+"ph": "\u026an \u02c8\u0254\u02d0\u0279d\u026an\u02cc\u025b\u0279i w\u02c8a\u026a\u025a, \u026at k\u02c8\u00e6nt."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 32.567,
+"t1": 39.179,
+"text": "Start a current in this copper ring, take away whatever is pushing it, and it's gone in about a thousandth of a second.",
+"ph": "st\u02c8\u0251\u02d0\u0279t \u0250 k\u02c8\u025c\u02d0\u0279\u0259nt \u026an \u00f0\u026as k\u02c8\u0251\u02d0p\u025a \u0279\u02c8\u026a\u014b, t\u02c8e\u026ak \u0250w\u02c8e\u026a w\u028ct\u02c8\u025bv\u025a\u0279 \u026az p\u02c8\u028a\u0283\u026a\u014b \u026at, \u00e6nd \u026ats \u0261\u0254n \u026an \u0250b\u02cca\u028at \u0250 \u03b8\u02c8a\u028az\u0259nd\u03b8 \u0259v\u0259 s\u02c8\u025bk\u0259nd."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 39.979,
+"t1": 42.312,
+"text": "Look inside the metal, and you can see why.",
+"ph": "l\u02c8\u028ak \u026ans\u02c8a\u026ad \u00f0\u0259 m\u02c8\u025b\u027e\u0259l, \u00e6nd ju\u02d0 k\u00e6n s\u02c8i\u02d0 w\u02c8a\u026a."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 42.612,
+"t1": 46.129,
+"text": "A current is a crowd of electrons, drifting between atoms.",
+"ph": "\u0250 k\u02c8\u025c\u02d0\u0279\u0259nt \u026az \u0250 k\u0279\u02c8a\u028ad \u028cv \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0nz, d\u0279\u02c8\u026aft\u026a\u014b b\u1d7btw\u02cci\u02d0n \u02c8\u00e6\u027e\u0259mz."
+},
+{
+"id": "b2",
+"i": 2,
+"t0": 46.429,
+"t1": 47.642,
+"text": "But the atoms jiggle.",
+"ph": "b\u02cc\u028ct \u00f0\u026a \u02c8\u00e6\u027e\u0259mz d\u0292\u02c8\u026a\u0261\u0259l."
+},
+{
+"id": "b2",
+"i": 3,
+"t0": 47.942,
+"t1": 50.075,
+"text": "And here and there, the metal has a flaw.",
+"ph": "\u00e6nd h\u02c8\u026a\u0279 \u0250nd \u00f0\u02c8\u025b\u0279, \u00f0\u0259 m\u02c8\u025b\u027e\u0259l h\u0250z \u0250 fl\u02c8\u0254\u02d0."
+},
+{
+"id": "b2",
+"i": 4,
+"t0": 50.375,
+"t1": 52.775,
+"text": "So electrons keep getting knocked off course.",
+"ph": "s\u02cco\u028a \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0nz k\u02c8i\u02d0p \u0261\u02cc\u025b\u027e\u026a\u014b n\u02c8\u0251\u02d0kt \u02c8\u0254f k\u02c8\u0254\u02d0\u0279s."
+},
+{
+"id": "b2",
+"i": 5,
+"t0": 53.075,
+"t1": 55.519,
+"text": "Every knock turns a little of the current into heat.",
+"ph": "\u02c8\u025bv\u0279i n\u02c8\u0251\u02d0k t\u02c8\u025c\u02d0nz \u0250 l\u02c8\u026a\u027e\u0259l \u028cv\u00f0\u0259 k\u02c8\u025c\u02d0\u0279\u0259nt \u02cc\u026ant\u028a h\u02c8i\u02d0t."
+},
+{
+"id": "b3",
+"i": 0,
+"t0": 56.119,
+"t1": 57.959,
+"text": "That is electrical resistance.",
+"ph": "\u00f0\u00e6t \u026az \u1d7bl\u02c8\u025bkt\u0279\u026ak\u0259l \u0279\u1d7bs\u02c8\u026ast\u0259ns."
+},
+{
+"id": "b3",
+"i": 1,
+"t0": 58.259,
+"t1": 60.199,
+"text": "And it's why a current needs a battery:",
+"ph": "\u00e6nd \u026ats w\u02cca\u026a \u0250 k\u02c8\u025c\u02d0\u0279\u0259nt n\u02c8i\u02d0dz \u0250 b\u02c8\u00e6\u027e\u025a\u0279i:"
+},
+{
+"id": "b3",
+"i": 2,
+"t0": 60.499,
+"t1": 62.085,
+"text": "something has to keep pushing.",
+"ph": "s\u02c8\u028cm\u03b8\u026a\u014b h\u0250z t\u0259 k\u02c8i\u02d0p p\u02c8\u028a\u0283\u026a\u014b."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 63.085,
+"t1": 64.603,
+"text": "Now, make the metal cold.",
+"ph": "n\u02c8a\u028a, m\u02cce\u026ak \u00f0\u0259 m\u02c8\u025b\u027e\u0259l k\u02c8o\u028ald."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 64.903,
+"t1": 67.678,
+"text": "The jiggling fades, so resistance should fade too.",
+"ph": "\u00f0\u0259 d\u0292\u02c8\u026a\u0261l\u026a\u014b f\u02c8e\u026adz, s\u02cco\u028a \u0279\u1d7bs\u02c8\u026ast\u0259ns \u0283\u02cc\u028ad f\u02c8e\u026ad t\u02c8u\u02d0."
+},
+{
+"id": "c1",
+"i": 2,
+"t0": 67.978,
+"t1": 74.954,
+"text": "In nineteen eleven, in the Dutch city of Leiden, Heike Kamerlingh Onnes and his team tested this with frozen mercury.",
+"ph": "\u026an n\u02c8a\u026anti\u02d0n \u1d7bl\u02c8\u025bv\u0259n, \u026an\u00f0\u0259 d\u02c8\u028ct\u0283 s\u02c8\u026a\u027ei \u028cv l\u02c8e\u026ad\u0259n, h\u02c8a\u026ak\u0259 k\u02c8\u0251\u02d0m\u025al\u026a\u014b \u02c8\u0251\u02d0nz \u00e6nd h\u026az t\u02c8i\u02d0m t\u02c8\u025bst\u1d7bd \u00f0\u026as w\u026a\u00f0 f\u0279\u02c8o\u028az\u0259n m\u02c8\u025c\u02d0kj\u028a\u0279i."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 75.554,
+"t1": 77.563,
+"text": "The resistance went down, and down.",
+"ph": "\u00f0\u0259 \u0279\u1d7bs\u02c8\u026ast\u0259ns w\u025bnt d\u02c8a\u028an, \u00e6nd d\u02c8a\u028an."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 77.863,
+"t1": 81.828,
+"text": "Then, about four degrees above absolute zero, it fell off a cliff.",
+"ph": "\u00f0\u02c8\u025bn, \u0250b\u02cca\u028at f\u02c8\u0254\u02d0\u0279 d\u1d7b\u0261\u0279\u02c8i\u02d0z \u0259b\u02cc\u028cv \u02c8\u00e6bs\u0259l\u02ccu\u02d0t z\u02c8i\u0259\u0279o\u028a, \u026at f\u02c8\u025bl \u02c8\u0254f \u0250 kl\u02c8\u026af."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 83.428,
+"t1": 84.224,
+"text": "Not small.",
+"ph": "n\u02cc\u0251\u02d0t sm\u02c8\u0254\u02d0l."
+},
+{
+"id": "c3",
+"i": 1,
+"t0": 84.524,
+"t1": 86.655,
+"text": "Zero, as far as anyone could measure.",
+"ph": "z\u02c8i\u0259\u0279o\u028a, \u00e6z f\u02c8\u0251\u02d0\u0279 \u00e6z \u02c8\u025bn\u026aw\u02cc\u028cn k\u028ad m\u02c8\u025b\u0292\u025a."
+},
+{
+"id": "c4",
+"i": 0,
+"t0": 87.455,
+"t1": 94.159,
+"text": "Fifty years later, two physicists watched a current like this for thirty-seven days, looking for the slightest fading.",
+"ph": "f\u02c8\u026afti j\u02c8\u026a\u0279z l\u02c8e\u026a\u027e\u025a, t\u02c8u\u02d0 f\u02c8\u026az\u026as\u02cc\u026asts w\u02c8\u0251\u02d0t\u0283t \u0250 k\u02c8\u025c\u02d0\u0279\u0259nt l\u02c8a\u026ak \u00f0\u026as f\u0254\u02d0\u0279 \u03b8\u02c8\u025c\u02d0\u027eis\u02c8\u025bv\u0259n d\u02c8e\u026az, l\u02c8\u028ak\u026a\u014b f\u025a\u00f0\u0259 sl\u02c8a\u026a\u027e\u026ast f\u02c8e\u026ad\u026a\u014b."
+},
+{
+"id": "c4",
+"i": 1,
+"t0": 94.459,
+"t1": 98.933,
+"text": "At the rate they found, it would take more than a hundred thousand years to die away.",
+"ph": "\u00e6t \u00f0\u0259 \u0279\u02c8e\u026at \u00f0e\u026a f\u02c8a\u028and, \u026at w\u028ad t\u02c8e\u026ak m\u02c8\u0254\u02d0\u0279 \u00f0\u02cc\u00e6n\u0259 h\u02c8\u028cnd\u0279\u026ad \u03b8\u02c8a\u028az\u0259nd j\u02c8\u026a\u0279z t\u0259 d\u02c8a\u026a \u0250w\u02c8e\u026a."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 100.133,
+"t1": 101.628,
+"text": "But the flaws are still in there.",
+"ph": "b\u02cc\u028ct \u00f0\u0259 fl\u02c8\u0254\u02d0z \u0251\u02d0\u0279 st\u02c8\u026al \u026an \u00f0\u02c8\u025b\u0279."
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 101.928,
+"t1": 104.422,
+"text": "So why does nothing slow the electrons down?",
+"ph": "s\u02cco\u028a w\u02cca\u026a d\u02c8\u028cz n\u02c8\u028c\u03b8\u026a\u014b sl\u02c8o\u028a \u00f0\u026a \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0nz d\u02c8a\u028an?"
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 105.522,
+"t1": 107.889,
+"text": "It starts with something that sounds impossible.",
+"ph": "\u026at st\u02c8\u0251\u02d0\u0279ts w\u026a\u00f0 s\u02c8\u028cm\u03b8\u026a\u014b \u00f0\u00e6t s\u02c8a\u028andz \u026amp\u02c8\u0251\u02d0s\u1d7bb\u0259l."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 108.189,
+"t1": 109.963,
+"text": "Electrons push each other apart.",
+"ph": "\u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0nz p\u02c8\u028a\u0283 \u02c8i\u02d0t\u0283 \u02c8\u028c\u00f0\u025a\u0279 \u0250p\u02c8\u0251\u02d0\u0279t."
+},
+{
+"id": "d2",
+"i": 2,
+"t0": 110.263,
+"t1": 113.832,
+"text": "But inside cold metal, they can also pull each other together.",
+"ph": "b\u02cc\u028ct \u026ans\u02c8a\u026ad k\u02c8o\u028ald m\u02c8\u025b\u027e\u0259l, \u00f0e\u026a k\u00e6n \u02c8\u0254\u02d0lso\u028a p\u02c8\u028al \u02c8i\u02d0t\u0283 \u02c8\u028c\u00f0\u025a t\u0259\u0261\u02c8\u025b\u00f0\u025a."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 114.532,
+"t1": 116.196,
+"text": "Watch one electron go by.",
+"ph": "w\u02c8\u0251\u02d0t\u0283 w\u02c8\u028cn \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n \u0261\u02cco\u028a b\u02c8a\u026a."
+},
+{
+"id": "d3",
+"i": 1,
+"t0": 116.496,
+"t1": 120.662,
+"text": "The atoms it passes are positively charged, so they lean in toward it.",
+"ph": "\u00f0\u026a \u02c8\u00e6\u027e\u0259mz \u026at p\u02c8\u00e6s\u1d7bz \u0251\u02d0\u0279 p\u02c8\u0251\u02d0z\u1d7bt\u02cc\u026avli t\u0283\u02c8\u0251\u02d0\u0279d\u0292d, s\u02cco\u028a \u00f0e\u026a l\u02c8i\u02d0n \u026an t\u0259w\u02c8\u0254\u02d0\u0279d \u026at."
+},
+{
+"id": "d3",
+"i": 2,
+"t0": 120.962,
+"t1": 122.668,
+"text": "But atoms are heavy, and slow.",
+"ph": "b\u02cc\u028ct \u02c8\u00e6\u027e\u0259mz \u0251\u02d0\u0279 h\u02c8\u025bvi, \u00e6nd sl\u02c8o\u028a."
+},
+{
+"id": "d3",
+"i": 3,
+"t0": 122.968,
+"t1": 126.184,
+"text": "By the time they have leaned in, the electron is long gone.",
+"ph": "ba\u026a \u00f0\u0259 t\u02c8a\u026am \u00f0e\u026a h\u00e6v l\u02c8i\u02d0nd \u02c8\u026an, \u00f0\u026a \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n \u026az l\u02c8\u0254\u014b \u0261\u02c8\u0254n."
+},
+{
+"id": "d3",
+"i": 4,
+"t0": 126.484,
+"t1": 130.211,
+"text": "What it leaves behind is a trail of extra positive charge.",
+"ph": "w\u02cc\u028ct \u026at l\u02c8i\u02d0vz b\u1d7bh\u02cca\u026and \u026az \u0250 t\u0279\u02c8e\u026al \u028cv \u02c8\u025bkst\u0279\u0259 p\u02c8\u0251\u02d0z\u1d7bt\u02cc\u026av t\u0283\u02c8\u0251\u02d0\u0279d\u0292."
+},
+{
+"id": "d3",
+"i": 5,
+"t0": 130.511,
+"t1": 132.941,
+"text": "And that trail attracts another electron.",
+"ph": "\u00e6nd \u00f0\u00e6t t\u0279\u02c8e\u026al \u0250t\u0279\u02c8\u00e6kts \u0250n\u02c8\u028c\u00f0\u025a\u0279 \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n."
+},
+{
+"id": "d4",
+"i": 0,
+"t0": 133.841,
+"t1": 134.911,
+"text": "The pull is faint.",
+"ph": "\u00f0\u0259 p\u02c8\u028al \u026az f\u02c8e\u026ant."
+},
+{
+"id": "d4",
+"i": 1,
+"t0": 135.211,
+"t1": 138.501,
+"text": "But in the cold, it's enough to link electrons into pairs.",
+"ph": "b\u02cc\u028ct \u026an\u00f0\u0259 k\u02c8o\u028ald, \u026ats \u026an\u02c8\u028cf t\u0259 l\u02c8\u026a\u014bk \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0nz \u02cc\u026ant\u028a p\u02c8\u025b\u0279z."
+},
+{
+"id": "d5",
+"i": 0,
+"t0": 139.201,
+"t1": 141.257,
+"text": "And how do we know the atoms are part of it?",
+"ph": "\u00e6nd h\u02cca\u028a d\u02c8u\u02d0 wi\u02d0 n\u02c8o\u028a \u00f0\u026a \u02c8\u00e6\u027e\u0259mz \u0251\u02d0\u0279 p\u02c8\u0251\u02d0\u0279t \u028cv \u026at?"
+},
+{
+"id": "d5",
+"i": 1,
+"t0": 141.557,
+"t1": 146.718,
+"text": "Make the same metal out of heavier atoms, and it has to get slightly colder before it works.",
+"ph": "m\u02cce\u026ak \u00f0\u0259 s\u02c8e\u026am m\u02c8\u025b\u027e\u0259l \u02cca\u028a\u027e\u0259v h\u02c8\u025bvi\u025a\u0279 \u02c8\u00e6\u027e\u0259mz, \u00e6nd \u026at h\u0250z t\u0259 \u0261\u025bt sl\u02c8a\u026atli k\u02c8o\u028ald\u025a b\u1d7bf\u02cc\u0254\u02d0\u0279 \u026at w\u02c8\u025c\u02d0ks."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 147.718,
+"t1": 150.03,
+"text": "Now, don't picture couples holding hands.",
+"ph": "n\u02c8a\u028a, d\u02c8o\u028ant p\u02c8\u026akt\u0283\u025a k\u02c8\u028cp\u0259lz h\u02c8o\u028ald\u026a\u014b h\u02c8\u00e6ndz."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 150.33,
+"t1": 153.163,
+"text": "The two partners can be thousands of atoms apart.",
+"ph": "\u00f0\u0259 t\u02c8u\u02d0 p\u02c8\u0251\u02d0\u0279tn\u025az k\u00e6n bi\u02d0 \u03b8\u02c8a\u028az\u0259ndz \u028cv \u02c8\u00e6\u027e\u0259mz \u0250p\u02c8\u0251\u02d0\u0279t."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 153.463,
+"t1": 156.906,
+"text": "And in the space between them, there are about a million other pairs.",
+"ph": "\u00e6nd \u026an\u00f0\u0259 sp\u02c8e\u026as b\u1d7btw\u02c8i\u02d0n \u00f0\u02cc\u025bm, \u00f0\u025b\u0279\u02cc\u0251\u02d0\u0279 \u0250b\u02cca\u028at \u0250 m\u02c8\u026ali\u0259n \u02c8\u028c\u00f0\u025a p\u02c8\u025b\u0279z."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 157.806,
+"t1": 160.786,
+"text": "With that much overlap, no pair can move on its own.",
+"ph": "w\u026a\u00f0 \u00f0\u00e6t m\u02c8\u028ct\u0283 \u02cco\u028av\u025al\u02c8\u00e6p, n\u02c8o\u028a p\u02c8\u025b\u0279 k\u00e6n m\u02c8u\u02d0v \u02cc\u0254n \u026ats \u02c8o\u028an."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 161.086,
+"t1": 162.452,
+"text": "They all fall into step.",
+"ph": "\u00f0e\u026a \u02c8\u0254\u02d0l f\u02c8\u0254\u02d0l \u02cc\u026ant\u028a st\u02c8\u025bp."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 162.752,
+"t1": 166.812,
+"text": "Together, they make one single wave, shared by the whole piece of metal.",
+"ph": "t\u0259\u0261\u02c8\u025b\u00f0\u025a, \u00f0e\u026a m\u02cce\u026ak w\u02c8\u028cn s\u02c8\u026a\u014b\u0261\u0259l w\u02c8e\u026av, \u0283\u02c8\u025b\u0279d ba\u026a \u00f0\u0259 h\u02c8o\u028al p\u02c8i\u02d0s \u028cv m\u02c8\u025b\u027e\u0259l."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 168.212,
+"t1": 169.326,
+"text": "So now, bump it.",
+"ph": "s\u02cco\u028a n\u02c8a\u028a, b\u02c8\u028cmp \u026at."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 169.626,
+"t1": 174.297,
+"text": "In ordinary metal, a bump slows down one electron, and the others don't care.",
+"ph": "\u026an \u02c8\u0254\u02d0\u0279d\u026an\u02cc\u025b\u0279i m\u02c8\u025b\u027e\u0259l, \u0250 b\u02c8\u028cmp sl\u02c8o\u028az d\u02cca\u028an w\u02c8\u028cn \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n, \u00e6nd \u00f0\u026a \u02c8\u028c\u00f0\u025az d\u02c8o\u028ant k\u02c8\u025b\u0279."
+},
+{
+"id": "f1",
+"i": 2,
+"t0": 174.597,
+"t1": 180.494,
+"text": "But here, to slow down, an electron has to break up its pair, and fall out of step with all the rest.",
+"ph": "b\u02cc\u028ct h\u02c8\u026a\u0279, t\u0259 sl\u02c8o\u028a d\u02c8a\u028an, \u0250n \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0n h\u0250z t\u0259 b\u0279\u02c8e\u026ak \u02cc\u028cp \u026ats p\u02c8\u025b\u0279, \u00e6nd f\u02c8\u0254\u02d0l \u02cca\u028a\u027e\u0259v st\u02c8\u025bp w\u026a\u00f0 \u02c8\u0254\u02d0l \u00f0\u0259 \u0279\u02c8\u025bst."
+},
+{
+"id": "f1",
+"i": 3,
+"t0": 180.794,
+"t1": 181.997,
+"text": "That costs energy.",
+"ph": "\u00f0\u00e6t k\u02c8\u0254sts \u02c8\u025bn\u025ad\u0292i."
+},
+{
+"id": "f1",
+"i": 4,
+"t0": 182.297,
+"t1": 184.777,
+"text": "And in this cold, a bump doesn't have enough.",
+"ph": "\u00e6nd \u026an \u00f0\u026as k\u02c8o\u028ald, \u0250 b\u02c8\u028cmp d\u02c8\u028cz\u0259nt h\u00e6v \u026an\u02c8\u028cf."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 185.677,
+"t1": 186.933,
+"text": "The flaws are still there.",
+"ph": "\u00f0\u0259 fl\u02c8\u0254\u02d0z \u0251\u02d0\u0279 st\u02c8\u026al \u00f0\u02c8\u025b\u0279."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 187.233,
+"t1": 190.175,
+"text": "They just can't stop anyone, without stopping everyone.",
+"ph": "\u00f0e\u026a d\u0292\u02c8\u028cst k\u02c8\u00e6nt st\u02c8\u0251\u02d0p \u02c8\u025bn\u026aw\u02cc\u028cn, w\u026a\u00f0\u02cca\u028at st\u02c8\u0251\u02d0p\u026a\u014b \u02c8\u025bv\u0279\u026aw\u02cc\u028cn."
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 191.375,
+"t1": 193.285,
+"text": "And in a ring, there's one more lock.",
+"ph": "\u00e6nd \u026an \u0250 \u0279\u02c8\u026a\u014b, \u00f0\u025b\u0279z w\u02c8\u028cn m\u02c8\u0254\u02d0\u0279 l\u02c8\u0251\u02d0k."
+},
+{
+"id": "f3",
+"i": 1,
+"t0": 193.585,
+"t1": 197.826,
+"text": "The wave has to join up with itself, so it must fit a whole number of times.",
+"ph": "\u00f0\u0259 w\u02c8e\u026av h\u0250z t\u0259 d\u0292\u02c8\u0254\u026an \u02cc\u028cp w\u026a\u00f0 \u026ats\u02c8\u025blf, s\u02cco\u028a \u026at m\u02c8\u028cst f\u02c8\u026at \u0250 h\u02c8o\u028al n\u02c8\u028cmb\u025a\u0279 \u028cv t\u02c8a\u026amz."
+},
+{
+"id": "f3",
+"i": 2,
+"t0": 198.126,
+"t1": 199.54,
+"text": "Six waves, or five.",
+"ph": "s\u02c8\u026aks w\u02c8e\u026avz, \u0254\u02d0\u0279 f\u02c8a\u026av."
+},
+{
+"id": "f3",
+"i": 3,
+"t0": 199.84,
+"t1": 201.207,
+"text": "Never five and a half.",
+"ph": "n\u02c8\u025bv\u025a f\u02c8a\u026av \u00e6nd \u0250 h\u02c8\u00e6f."
+},
+{
+"id": "f3",
+"i": 4,
+"t0": 201.507,
+"t1": 203.727,
+"text": "So the current can't leak away bit by bit.",
+"ph": "s\u02cco\u028a \u00f0\u0259 k\u02c8\u025c\u02d0\u0279\u0259nt k\u02c8\u00e6nt l\u02c8i\u02d0k \u0250w\u02c8e\u026a b\u02c8\u026at ba\u026a b\u02c8\u026at."
+},
+{
+"id": "f3",
+"i": 5,
+"t0": 204.027,
+"t1": 206.157,
+"text": "The whole wave would have to change at once.",
+"ph": "\u00f0\u0259 h\u02c8o\u028al w\u02c8e\u026av w\u028adh\u02cc\u00e6vt\u0259 t\u0283\u02c8e\u026and\u0292 \u0250tw\u02c8\u028cns."
+},
+{
+"id": "f3",
+"i": 6,
+"t0": 206.457,
+"t1": 209.755,
+"text": "And in a cold, thick wire, that practically never happens.",
+"ph": "\u00e6nd \u026an \u0250 k\u02c8o\u028ald, \u03b8\u02c8\u026ak w\u02c8a\u026a\u025a, \u00f0\u00e6t p\u0279\u02c8\u00e6kt\u026akli n\u02c8\u025bv\u025a h\u02c8\u00e6p\u0259nz."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 210.955,
+"t1": 212.346,
+"text": "So the current keeps going.",
+"ph": "s\u02cco\u028a \u00f0\u0259 k\u02c8\u025c\u02d0\u0279\u0259nt k\u02c8i\u02d0ps \u0261\u02c8o\u028a\u026a\u014b."
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 212.646,
+"t1": 214.358,
+"text": "Not because something is pushing it.",
+"ph": "n\u02cc\u0251\u02d0t b\u026ak\u02c8\u028cz s\u02c8\u028cm\u03b8\u026a\u014b \u026az p\u02c8\u028a\u0283\u026a\u014b \u026at."
+},
+{
+"id": "g1",
+"i": 2,
+"t0": 214.658,
+"t1": 216.403,
+"text": "Because nothing can slow it down.",
+"ph": "b\u026ak\u02c8\u028cz n\u02c8\u028c\u03b8\u026a\u014b k\u00e6n sl\u02c8o\u028a \u026at d\u02c8a\u028an."
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 217.103,
+"t1": 218.913,
+"text": "And no, it's not free energy.",
+"ph": "\u00e6nd n\u02c8o\u028a, \u026ats n\u02cc\u0251\u02d0t f\u0279\u02c8i\u02d0 \u02c8\u025bn\u025ad\u0292i."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 219.213,
+"t1": 221.466,
+"text": "Take energy out, and the current drops.",
+"ph": "t\u02c8e\u026ak \u02c8\u025bn\u025ad\u0292i \u02c8a\u028at, \u00e6nd \u00f0\u0259 k\u02c8\u025c\u02d0\u0279\u0259nt d\u0279\u02c8\u0251\u02d0ps."
+},
+{
+"id": "g2",
+"i": 2,
+"t0": 221.766,
+"t1": 223.466,
+"text": "And the metal has to stay cold.",
+"ph": "\u00e6nd \u00f0\u0259 m\u02c8\u025b\u027e\u0259l h\u0250z t\u0259 st\u02c8e\u026a k\u02c8o\u028ald."
+},
+{
+"id": "g2",
+"i": 3,
+"t0": 223.766,
+"t1": 225.575,
+"text": "The refrigerator does need power.",
+"ph": "\u00f0\u0259 \u0279\u1d7bf\u0279\u02c8\u026ad\u0292\u025a\u0279\u02cce\u026a\u027e\u025a d\u02c8\u028cz n\u02c8i\u02d0d p\u02c8a\u028a\u025a."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 226.675,
+"t1": 228.309,
+"text": "There's one more thing it can do.",
+"ph": "\u00f0\u025b\u0279z w\u02c8\u028cn m\u02c8\u0254\u02d0\u0279 \u03b8\u02c8\u026a\u014b \u026at k\u00e6n d\u02c8u\u02d0."
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 228.609,
+"t1": 232.575,
+"text": "Bring a magnet toward a superconductor, and currents spring up in its skin.",
+"ph": "b\u0279\u02c8\u026a\u014b \u0250 m\u02c8\u00e6\u0261n\u026at t\u0259w\u02c8\u0254\u02d0\u0279d \u0250 s\u02ccu\u02d0p\u025ak\u0259nd\u02c8\u028ckt\u025a, \u00e6nd k\u02c8\u025c\u02d0\u0279\u0259nts sp\u0279\u02c8\u026a\u014b \u02cc\u028cp \u026an \u026ats sk\u02c8\u026an."
+},
+{
+"id": "h1",
+"i": 2,
+"t0": 232.875,
+"t1": 234.871,
+"text": "They push the magnetic field back out.",
+"ph": "\u00f0e\u026a p\u02c8\u028a\u0283 \u00f0\u0259 m\u00e6\u0261n\u02c8\u025b\u027e\u026ak f\u02c8i\u02d0ld b\u02c8\u00e6k \u02c8a\u028at."
+},
+{
+"id": "h1",
+"i": 3,
+"t0": 235.171,
+"t1": 237.829,
+"text": "With no resistance, those currents don't fade.",
+"ph": "w\u026a\u00f0 n\u02c8o\u028a \u0279\u1d7bs\u02c8\u026ast\u0259ns, \u00f0o\u028az k\u02c8\u025c\u02d0\u0279\u0259nts d\u02c8o\u028ant f\u02c8e\u026ad."
+},
+{
+"id": "h1",
+"i": 4,
+"t0": 238.129,
+"t1": 239.364,
+"text": "So the magnet floats.",
+"ph": "s\u02cco\u028a \u00f0\u0259 m\u02c8\u00e6\u0261n\u026at fl\u02c8o\u028ats."
+},
+{
+"id": "h2",
+"i": 0,
+"t0": 241.564,
+"t1": 243.033,
+"text": "Now let the metal warm up.",
+"ph": "n\u02c8a\u028a l\u02c8\u025bt \u00f0\u0259 m\u02c8\u025b\u027e\u0259l w\u02c8\u0254\u02d0\u0279m \u02c8\u028cp."
+},
+{
+"id": "h2",
+"i": 1,
+"t0": 243.333,
+"t1": 247.413,
+"text": "At about seven degrees above absolute zero, the pairs break apart.",
+"ph": "\u00e6\u027e \u0250b\u02cca\u028at s\u02c8\u025bv\u0259n d\u1d7b\u0261\u0279\u02c8i\u02d0z \u0259b\u02cc\u028cv \u02c8\u00e6bs\u0259l\u02ccu\u02d0t z\u02c8i\u0259\u0279o\u028a, \u00f0\u0259 p\u02c8\u025b\u0279z b\u0279\u02c8e\u026ak \u0250p\u02c8\u0251\u02d0\u0279t."
+},
+{
+"id": "h2",
+"i": 2,
+"t0": 247.713,
+"t1": 248.747,
+"text": "The currents die.",
+"ph": "\u00f0\u0259 k\u02c8\u025c\u02d0\u0279\u0259nts d\u02c8a\u026a."
+},
+{
+"id": "h2",
+"i": 3,
+"t0": 249.047,
+"t1": 250.237,
+"text": "And the magnet falls.",
+"ph": "\u00e6nd \u00f0\u0259 m\u02c8\u00e6\u0261n\u026at f\u02c8\u0254\u02d0lz."
+},
+{
+"id": "i1",
+"i": 0,
+"t0": 252.037,
+"t1": 255.249,
+"text": "Today, most hospital M R I scanners run on this.",
+"ph": "t\u0259d\u02c8e\u026a, m\u02c8o\u028ast h\u02c8\u0251\u02d0sp\u026a\u027e\u0259l \u02c8\u025bm \u02c8\u0251\u02d0\u0279 a\u026a sk\u02c8\u00e6n\u025az \u0279\u02c8\u028cn \u02cc\u0254n \u00f0\u02c8\u026as."
+},
+{
+"id": "i1",
+"i": 1,
+"t0": 255.549,
+"t1": 258.73,
+"text": "The current in the magnet is started once, and left to flow.",
+"ph": "\u00f0\u0259 k\u02c8\u025c\u02d0\u0279\u0259nt \u026an\u00f0\u0259 m\u02c8\u00e6\u0261n\u026at \u026az st\u02c8\u0251\u02d0\u0279\u027e\u1d7bd w\u02c8\u028cns, \u00e6nd l\u02c8\u025bft t\u0259 fl\u02c8o\u028a."
+},
+{
+"id": "i2",
+"i": 0,
+"t0": 259.33,
+"t1": 260.524,
+"text": "The catch is the cold.",
+"ph": "\u00f0\u0259 k\u02c8\u00e6t\u0283 \u026az \u00f0\u0259 k\u02c8o\u028ald."
+},
+{
+"id": "i2",
+"i": 1,
+"t0": 260.824,
+"t1": 268.396,
+"text": "The warmest superconductor yet, at everyday pressure, still needs to be below minus one hundred and twenty degrees Celsius.",
+"ph": "\u00f0\u0259 w\u02c8\u0254\u02d0\u0279m\u026ast s\u02ccu\u02d0p\u025ak\u0259nd\u02c8\u028ckt\u025a j\u02c8\u025bt, \u00e6\u027e \u02c8\u025bv\u0279\u026ad\u02cce\u026a p\u0279\u02c8\u025b\u0283\u025a, st\u02c8\u026al n\u02c8i\u02d0dz t\u0259bi b\u1d7bl\u02cco\u028a m\u02c8a\u026an\u0259s w\u02c8\u028cn h\u02c8\u028cnd\u0279\u026ad \u00e6nd tw\u02c8\u025bnti d\u1d7b\u0261\u0279\u02c8i\u02d0z s\u02c8\u025bls\u026a\u0259s."
+},
+{
+"id": "i2",
+"i": 2,
+"t0": 268.696,
+"t1": 271.865,
+"text": "And for that kind, nobody is sure what binds the pairs.",
+"ph": "\u00e6nd f\u0254\u02d0\u0279 \u00f0\u00e6t k\u02c8a\u026and, n\u02c8o\u028ab\u0251\u02d0di \u026az \u0283\u02c8\u028a\u0279 w\u028ct b\u02c8a\u026andz \u00f0\u0259 p\u02c8\u025b\u0279z."
+},
+{
+"id": "j1",
+"i": 0,
+"t0": 272.965,
+"t1": 276.074,
+"text": "So, how can a current flow for years, with no battery?",
+"ph": "s\u02c8o\u028a, h\u02cca\u028a k\u00e6n \u0250 k\u02c8\u025c\u02d0\u0279\u0259nt fl\u02c8o\u028a f\u0254\u02d0\u0279 j\u02c8\u026a\u0279z, w\u026a\u00f0 n\u02c8o\u028a b\u02c8\u00e6\u027e\u025a\u0279i?"
+},
+{
+"id": "j1",
+"i": 1,
+"t0": 276.374,
+"t1": 277.866,
+"text": "Cold electrons pair up.",
+"ph": "k\u02c8o\u028ald \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0nz p\u02c8\u025b\u0279 \u02c8\u028cp."
+},
+{
+"id": "j1",
+"i": 2,
+"t0": 278.166,
+"t1": 279.476,
+"text": "The pairs move as one.",
+"ph": "\u00f0\u0259 p\u02c8\u025b\u0279z m\u02c8u\u02d0v \u00e6z w\u02cc\u028cn."
+},
+{
+"id": "j1",
+"i": 3,
+"t0": 279.776,
+"t1": 282.534,
+"text": "And you can't slow down one, without slowing them all.",
+"ph": "\u00e6nd ju\u02d0 k\u02c8\u00e6nt sl\u02c8o\u028a d\u02c8a\u028an w\u02cc\u028cn, w\u026a\u00f0\u02cca\u028at sl\u02c8o\u028a\u026a\u014b \u00f0\u02cc\u025bm \u02c8\u0254\u02d0l."
+}
+]
+}

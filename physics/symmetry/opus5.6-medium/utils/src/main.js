@@ -1,7 +1,7 @@
 import {THREE,ss,win,clamp,lerp,Glob} from './lib.js';import{build}from'./scenes.js';
 const q=new URLSearchParams(location.search),W=+q.get('w')||1920,H=W*9/16,k=W/1920;
 const C=await(await fetch('/src/cues.json')).json(),mag=await(await fetch('/assets/mag.json')).json(),sup=await(await fetch('/assets/sup.json')).json(),needM=await(await fetch('/assets/needles.json')).json(),need=new Float32Array(await(await fetch('/assets/needles.bin')).arrayBuffer());
-for(const[f,s,w,st]of[['spectral-latin-200-normal','Spectral','200','normal'],['spectral-latin-300-normal','Spectral','300','normal'],['spectral-latin-200-italic','Spectral','200','italic'],['spectral-latin-300-italic','Spectral','300','italic'],['inter-latin-400-normal','InterX','400','normal']]){const ff=new FontFace(s,`url(/assets/${f}.woff2)`,{weight:w,style:st});await ff.load();document.fonts.add(ff)}
+for(const[f,s,w,st]of[['spectral-latin-200-normal','Spectral','200','normal'],['spectral-latin-300-normal','Spectral','300','normal'],['spectral-latin-200-italic','Spectral','200','italic'],['spectral-latin-300-italic','Spectral','300','italic'],['inter-latin-400-normal','InterX','400','normal']]){const ff=new FontFace(s,`url(/fonts/${f}.woff2)`,{weight:w,style:st});await ff.load();document.fonts.add(ff)}
 const flake=await new THREE.TextureLoader().loadAsync('/assets/flake_big.png');flake.colorSpace=THREE.NoColorSpace;
 const cv=document.createElement('canvas');const R=new THREE.WebGLRenderer({canvas:cv,antialias:false,preserveDrawingBuffer:true});R.setPixelRatio(1);R.setSize(W,H,false);R.outputColorSpace=THREE.LinearSRGBColorSpace;R.autoClear=false;Glob.uRes.value.set(W,H);
 const{at,X,S}=build(C,{flake,mag,sup,need,needM});window.at=at;window.C=C;

@@ -1,3 +1,0 @@
-# usage: sheet.sh name cols t...
-n=$1;c=$2;shift 2;rm -rf out/s;mkdir -p out/s;node src/render.mjs stills out/s 960 "$@" 2>&1|grep -E "ERR|WebGL|>"|grep -v -E "404|non-indexed"|head -20
-ffmpeg -v error -y -pattern_type glob -i 'out/s/*.jpg' -vf "scale=800:-1,tile=${c}x$(( ($#+c-1)/c )):padding=4" -frames:v 1 -update 1 out/$n.jpg

@@ -15,4 +15,4 @@ for i,c in C.items():
         if len(p)>44:
             j=min([m.start() for m in re.finditer(' ',p)],key=lambda x:abs(x-len(p)/2));w=p[:j]+'\n'+p[j+1:]
         o.append(f'{n}\n{f(t)} --> {f(t+d)}\n{w}\n');n+=1;t+=d
-open('out/symmetry.srt','w').write('\n'.join(o))
+open('symmetry.srt','w').write('\n'.join(o))

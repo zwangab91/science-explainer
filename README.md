@@ -50,6 +50,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [The Pauli Exclusion Principle](physics/pauli-exclusion/opus5.6-medium) | 4:37 | [corrected](physics/pauli-exclusion/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/pauli-exclusion/opus5.6-medium/pauli-exclusion.mp4) | code only so far |
 | [Bose–Einstein Condensate](physics/bose-einstein-condensate/opus5.6-medium) | 4:48 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/bose-einstein-condensate/opus5.6-medium/bose-einstein-condensate.mp4) | code only so far |
 | [Laser Cooling](physics/laser-cooling/opus5.6-medium) | 4:47 | [corrected](physics/laser-cooling/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/laser-cooling/opus5.6-medium/laser-cooling.mp4) | [package](physics/laser-cooling/opus5.6-medium/utils/README.md) |
+| [Superconductivity](physics/superconductivity/opus5.6-medium) | 4:47 | [corrected](physics/superconductivity/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/superconductivity/opus5.6-medium/superconductivity.mp4) | [package](physics/superconductivity/opus5.6-medium/utils/README.md) |
 
 ### Atoms and light
 
@@ -106,14 +107,14 @@ This repository holds everything behind each film: the research, the exact promp
 
 | Film | Length | Independent fact-check | Watch | Rebuild |
 |---|---|---|---|---|
-| [Magnets and Phase Transitions](physics/magnets/opus5.6-medium) | 3:55 | [corrected](physics/magnets/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/magnets/opus5.6-medium/magnets.mp4) | code only so far |
+| [Magnets and Phase Transitions](physics/magnets/opus5.6-medium) | 3:55 | [corrected](physics/magnets/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/magnets/opus5.6-medium/magnets.mp4) | [package](physics/magnets/opus5.6-medium/utils/README.md) |
 | [The Quantum Hall Effect](physics/quantum-hall-effect/opus5.6-medium) | 4:06 | [corrected](physics/quantum-hall-effect/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-hall-effect/opus5.6-medium/quantum-hall-effect.mp4) | code only so far |
 | [The Transistor](physics/transistor/opus5.6-medium) | 3:52 | [corrected](physics/transistor/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/transistor/opus5.6-medium/transistor.mp4) | code only so far |
 | [Entropy and the Arrow of Time](physics/entropy/opus5.6-medium) | 3:32 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/entropy/opus5.6-medium/entropy.mp4) | code only so far |
 | [Maxwell's Demon](physics/maxwells-demon/opus5.6-medium) | 4:18 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/maxwells-demon/opus5.6-medium/maxwells-demon.mp4) | [package](physics/maxwells-demon/opus5.6-medium/utils/README.md) |
 | [Brownian Motion](physics/brownian-motion/opus5.6-medium) | 3:59 | [corrected](physics/brownian-motion/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/brownian-motion/opus5.6-medium/brownian-motion.mp4) | code only so far |
 | [Least Action](physics/least-action/opus5.6-medium) | 3:52 | [corrected](physics/least-action/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/least-action/opus5.6-medium/least-action.mp4) | code only so far |
-| [Symmetry and Generalized Symmetries](physics/symmetry/opus5.6-medium) | 4:11 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/symmetry/opus5.6-medium/symmetry.mp4) | code only so far |
+| [Symmetry and Generalized Symmetries](physics/symmetry/opus5.6-medium) | 4:11 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/symmetry/opus5.6-medium/symmetry.mp4) | [package](physics/symmetry/opus5.6-medium/utils/README.md) |
 | [Gradient and Curl](physics/gradient-and-curl/opus5.6-medium) | 3:47 | [corrected](physics/gradient-and-curl/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/gradient-and-curl/opus5.6-medium/gradient-and-curl.mp4) | code only so far |
 | [Maxwell's Equations](physics/maxwells-equations/opus5.6-medium) | 4:12 | [corrected](physics/maxwells-equations/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/maxwells-equations/opus5.6-medium/maxwells-equations.mp4) | [package](physics/maxwells-equations/opus5.6-medium/utils/README.md) |
 | [Nash Equilibrium](physics/nash-equilibrium/opus5.6-medium) | 4:01 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/nash-equilibrium/opus5.6-medium/nash-equilibrium.mp4) | code only so far |
@@ -142,6 +143,6 @@ Also here:
 
 ## Numbers
 
-- 70 films are published here. 36 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $623 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 71 films are published here. 37 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $634 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026.

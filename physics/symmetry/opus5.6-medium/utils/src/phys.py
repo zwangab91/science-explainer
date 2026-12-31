@@ -49,4 +49,4 @@ if __name__=='__main__':
         i=int((tw-t0)*fps);j=int((at('g2',.72)-t0)*fps);m1=abs(np.exp(1j*rec[j]).mean());m2=abs(np.exp(1j*rec[i-1]).mean());mu=np.angle(np.exp(1j*rec[i-1]).mean());sp=np.ptp((rec[i-1]-mu+np.pi)%(2*np.pi)-np.pi);m1>.85 and print(seed,'order',m1,m2,'spread',sp)
         if sp<.4 and(best is None or m1>best[0]):best=(m1,rec,i,seed)
     m1,rec,i,seed=best;rec=np.array(rec);rec+=1.9-np.angle(np.exp(1j*rec[i-1]).mean());print('use',seed)
-    np.savez('assets/n%d.'%S0+'npz',rec=rec[::5]);rec.astype('<f4').tofile('assets/n%d.'%S0+'bin');json.dump(dict(t0=t0,F=F,nx=nx,ny=ny),open('assets/n%d.'%S0+'json','w'))
+    rec.astype('<f4').tofile('assets/needles.bin');json.dump(dict(t0=t0,F=F,nx=nx,ny=ny),open('assets/needles.json','w'))
