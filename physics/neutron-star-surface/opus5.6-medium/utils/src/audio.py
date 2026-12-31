@@ -1,3 +1,4 @@
+import os;R0=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
 import numpy as np,soundfile as sf
 from tl import *
 from scipy import signal as sg
@@ -99,4 +100,4 @@ print('voice',20*np.log10(rms(vo[on])),'bed under voice',20*np.log10(rms(bd[on])
 mix=(bd+vo[:,None]+vr*.045)*1.6;a=np.abs(mix).max(1);w=int(.004*SR);from scipy.ndimage import maximum_filter1d,uniform_filter1d
 g=np.minimum(1,.80/uniform_filter1d(maximum_filter1d(a,2*w+1),w).clip(1e-6));mix=np.clip(mix*g[:,None],-.84,.84)
 fo=np.ones(N);n=int(2.5*SR);z=int(END*SR);fo[z-n:z]=np.linspace(1,0,n)**1.5;fo[z:]=0;mix*=fo[:,None]
-sf.write('/home/user/ns/out/mix.wav',mix[:z],SR,subtype='PCM_24')
+sf.write(R0+'work/mix.wav',mix[:z],SR,subtype='PCM_24')

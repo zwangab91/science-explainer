@@ -1,11 +1,12 @@
+import os;R0=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
 import numpy as np,ctypes as C,math
-R0='/home/user/ns/';lib=C.CDLL(R0+'src/libns.so');LP=C.CDLL(R0+'src/libpost.so');d=C.c_double
+lib=C.CDLL(R0+'src/libns.so');LP=C.CDLL(R0+'src/libpost.so');d=C.c_double
 class P(C.Structure):
     _fields_=[(k,C.c_int) for k in('W','H','mode','proj')]+[(k,d) for k in('R','rs','cx','cy','cz','yaw','pitch','roll','fov','spin','dspin')]+[('nblur',C.c_int)]+[(k,d) for k in('sky','star','ground','tint','grid','figx','figz','figh')]+[('fig',C.c_int),('pose',C.c_int),('coin',d*4)]+[(k,d) for k in('rot','sptheta','spot','poles','fexp','reflect','dim','dash')]
-MW=np.load(R0+'assets/mw.npy',mmap_mode='r');ST=np.ascontiguousarray(np.load(R0+'assets/stars.npy'),np.float64);BB=np.ascontiguousarray(np.load(R0+'assets/bb.npy'),np.float32)
+MW=np.load(R0+'work/assets/mw.npy',mmap_mode='r');ST=np.ascontiguousarray(np.load(R0+'work/assets/stars.npy'),np.float64);BB=np.ascontiguousarray(np.load(R0+'work/assets/bb.npy'),np.float32)
 fp=lambda a:a.ctypes.data_as(C.POINTER(C.c_float));dp=lambda a:a.ctypes.data_as(C.POINTER(d))
 lib.init(fp(MW),MW.shape[1],MW.shape[0],dp(ST),len(ST),fp(BB))
-MW2=np.load(R0+'assets/mw2.npy',mmap_mode='r')
+MW2=np.load(R0+'work/assets/mw2.npy',mmap_mode='r')
 def raw2(**k):
     """raw() with the smoothed dark sky"""
     lib.init(fp(MW2),MW2.shape[1],MW2.shape[0],dp(ST),len(ST),fp(BB))

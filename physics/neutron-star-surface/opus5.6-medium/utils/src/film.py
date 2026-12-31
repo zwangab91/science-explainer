@@ -3,7 +3,7 @@ from eng import *
 from tl import *
 from physics import psi_out
 Q=float(os.environ.get('Q','1'));W,H=int(1920*Q),int(1080*Q);r=math.radians
-F_={k:skia.Typeface.MakeFromFile(R0+f'assets/{f}.ttf') for k,f in dict(f4='fraunces-latin-400-normal',f3='fraunces-latin-300-normal',f6='fraunces-latin-600-normal',i4='inter-latin-400-normal',i5='inter-latin-500-normal',i6='inter-latin-600-normal').items()}
+F_={k:skia.Typeface.MakeFromFile(R0+f'fonts/{f}.ttf') for k,f in dict(f4='fraunces-latin-400-normal',f3='fraunces-latin-300-normal',f6='fraunces-latin-600-normal',i4='inter-latin-400-normal',i5='inter-latin-500-normal',i6='inter-latin-600-normal').items()}
 WHITE=(240,244,250);DIM=(165,178,198);AMB=(255,184,84);BLUE=(140,192,255);RED=(255,120,60);VIO=(200,120,255);GREEN=(120,210,160)
 def ss(a,b,x):
     x=min(max((x-a)/(b-a),0),1);return x*x*(3-2*x)
@@ -157,7 +157,7 @@ def person(c,x,y,s,a=1,look=-1):
     c.c.drawCircle(0,-102,18,w);c.c.drawOval(skia.Rect.MakeXYWH(look*7-10,-112,20,20),c.p((205,140,45),a));c.c.restore()
 def _earth(n=640):
     from PIL import Image
-    T=np.asarray(Image.open(R0+'assets/earth-blue-marble.jpg').convert('RGB')).astype(np.float32);y,x=np.mgrid[0:n,0:n];x=(x+.5)/n*2-1;y=1-(y+.5)/n*2;q=x*x+y*y;z=np.sqrt(np.clip(1-q,0,1))
+    T=np.asarray(Image.open(R0+'inputs/earth-blue-marble.jpg').convert('RGB')).astype(np.float32);y,x=np.mgrid[0:n,0:n];x=(x+.5)/n*2-1;y=1-(y+.5)/n*2;q=x*x+y*y;z=np.sqrt(np.clip(1-q,0,1))
     ti=r(22);Y=y*math.cos(ti)+z*math.sin(ti);Z=-y*math.sin(ti)+z*math.cos(ti);la=np.arcsin(np.clip(Y,-1,1));lo=np.arctan2(x,Z)+r(12)
     h,w=T.shape[:2];o=T[np.clip(((.5-la/np.pi)*h).astype(int),0,h-1),(((lo/(2*np.pi)+.5)*w).astype(int))%w];o=o*(.35+.85*z[...,None]*np.clip(.75+.35*y-.25*x,0,1.3)[...,None])+np.array([30,60,110])*((1-z)**3)[...,None]
     A=np.clip((1-np.sqrt(q))*n/2,0,1);return np.dstack([np.clip(o,0,255)*1,A*255]).astype(np.uint8).copy()

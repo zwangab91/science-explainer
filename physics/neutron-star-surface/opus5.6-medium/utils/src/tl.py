@@ -1,6 +1,7 @@
+import os;R0=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
 import soundfile as sf
 from script import L
-VO='/home/user/ns/vo/';FPS=24
+VO=R0+'work/vo/';FPS=24
 dur={i:sf.info(VO+i+'.wav').duration for i,_,_ in L};text={i:t for i,t,_ in L};gap={i:p for i,_,p in L};S={}
 t=3.9
 E_={'a4':.6,'b2':.9,'c1':.5,'c5':.6,'d1':.2,'d5':.8,'e3':.7,'e5':.6,'f1':.6,'f2':.8,'g2':.8,'h2':.6,'h6':1.4}

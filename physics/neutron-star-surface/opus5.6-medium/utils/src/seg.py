@@ -1,6 +1,7 @@
+import os;R0=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
 import sys,os,subprocess
 from multiprocessing import Pool
-SEG=48;OUT='/home/user/ns/out/seg/'
+SEG=48;OUT=R0+'work/seg/'
 def do(s):
     from film import frame,END,FPS,W,H
     N=int(round(END*FPS));fn=f'{OUT}{s:04d}.mp4'

@@ -1,3 +1,4 @@
+import os;R0=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
 import re
 from tl import *
 f=lambda t:f'{int(t//3600):02d}:{int(t//60)%60:02d}:{int(t)%60:02d},{int(t*1000)%1000:03d}'
@@ -10,4 +11,4 @@ for k,s in sorted(S.items(),key=lambda x:x[1]):
     T=sum(map(len,c));t=s
     for x in c:
         d=dur[k]*len(x)/T;o.append(f'{n}\n{f(t)} --> {f(t+d)}\n{x}\n');n+=1;t+=d
-open('/home/user/ns/deliver/Standing on a Neutron Star.srt','w').write('\n'.join(o))
+open(R0+'standing-on-a-neutron-star.srt','w').write('\n'.join(o).replace('T N T','TNT'))
