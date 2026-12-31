@@ -21,5 +21,8 @@ weak reach hbar/MWc 2.46e-03 fm; Z 2.16e-03; proton diameter/that 685
 electron 0.27 MeV range 67 mg/cm2 = 0.25 mm in rock 2.65; .42 MeV 0.48 mm
 SK solar per day 22.034680134680134 ; through tank/s 1.1e+18
 cosmos: 4.7e-24
-electron max depth mm: mean 0.142 max 0.215 path pts [112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112]
-events 50938 median scatter angle 11.6 deg, median offset 24.1 deg
+lead half thickness at 0.27 MeV: 4.83 ly (electrons only 344)
+lead half thickness at 0.60 MeV: 0.98 ly (electrons only 111)
+lead half thickness at 1.00 MeV: 0.36 ly (electrons only 58)
+lead half thickness at 2.00 MeV: 0.09 ly (electrons only 26)
+lead half thickness at 3.00 MeV: 0.04 ly (electrons only 16)

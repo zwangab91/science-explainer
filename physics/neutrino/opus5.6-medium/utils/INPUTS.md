@@ -1,0 +1,30 @@
+# Inputs
+
+Everything else (the Sun, Earth's layers, rock, atoms, lead wall, sleeper, detector, music, effects) is made by the code in `src/`.
+
+| File | Where used | Address | SHA-256 | Licence | Included |
+|---|---|---|---|---|---|
+| src/app/tex/earth-blue-marble.jpg | Earth by day, seen from space | https://registry.npmjs.org/three-globe/-/three-globe-2.45.7.tgz, example/img | `228deba2e4b600146bdcb6cfa359b8ead6aacc2b1c13550a29cd82824cfa1c01` | MIT package; picture believed to be NASA Blue Marble, public domain | yes |
+| src/app/tex/earth-night.jpg | Earth by night | https://registry.npmjs.org/three-globe/-/three-globe-2.45.7.tgz, example/img | `355ab23dd1323315b393d7b91dd2d7ee223a1cbaaba2b48dc72ba90d371ced24` | MIT package; picture believed to be NASA city lights, public domain | yes |
+| src/app/tex/earth-water.png | shine of the oceans | https://registry.npmjs.org/three-globe/-/three-globe-2.45.7.tgz, example/img | `3a8132db56aac4e64e7fcbf2928ee970c075ac6a96b38798d0bb8be82836a4d3` | MIT package | yes |
+| src/app/tex/clouds.png | clouds over the Earth | https://registry.npmjs.org/three-globe/-/three-globe-2.45.7.tgz, example/clouds | `35c46d8b29651a99e482401f33ed752bf4625837435fb3a89bb0032f72b88a3a` | MIT package; origin of the picture itself not stated there | yes |
+| src/app/tex/wood.jpg | wood surface in the bedroom | https://raw.githubusercontent.com/mrdoob/three.js/r188/examples/textures/hardwood2_diffuse.jpg | `3986fe3bd7d3c24b18e7da17ae72bbef9385dbc355c931c52a04dbfe1412c802` | MIT repository; origin of the picture itself not stated there | yes |
+| src/app/tex/hand.glb | the hand held up to the Sun | https://registry.npmjs.org/@webxr-input-profiles/assets/-/assets-1.0.20.tgz, dist/profiles/generic-hand/right.glb | `291790c14f7f88a7f9bd35330c47392ed8e8d395ae6728f4bb7089f1bc1f2b96` | MIT | yes |
+| src/data/dem2k.bin | real heights of Mount Washington, 24 km square | 121 tiles (zoom 13) of https://s3.amazonaws.com/elevation-tiles-prod/terrarium/, joined by `src/dem.py` | `6b21ce8b497ab342730796b7c0d824ab9f95ff37c4df8ec0ddd86c5543175beb` | Terrain Tiles on AWS (Mapzen); data for this area is from the US Geological Survey, public domain; attribution asked for | yes |
+| src/app/tex/terrain.jpg | painted and lit landscape | made by `src/bake.py` | `410e2cb3bdd05c3a9bc2e2e954d015210446682146617de80d17e6bed0395a0e` | made for this film | yes |
+| src/app/tex/h513.bin | landscape heights for the 3D mesh | made by `src/bake.py` | `d804fb58e689a0fcb94077cf8b7f16343d17050a4282397b1c4fd476abf7a730` | made for this film | yes |
+| src/app/tex/el.json | 14 simulated electron tracks | made by `src/phys/mc.py` | `80cdb80ca704dbde5e20f30a452ffceb09e116af199f62c956cfc3b1897fc99e` | made for this film | yes |
+| src/app/tex/sun.bin | 24,000 simulated detections, the picture of the Sun | made by `src/phys/mc.py` | `1596e94c07d87b7e1fbcf93f0676d63c9ee83410084ae26de3e6119d6276aa09` | made for this film | yes |
+| fonts/fraunces-latin-400-normal.woff2 | titles and labels | https://registry.npmjs.org/@fontsource/fraunces/-/fraunces-6.0.3.tgz, folder files | `1a95c6de23c78235c5b8fb9c7dc5dfe48e3da47d852b5164cdb739755cb85630` | SIL OFL 1.1 | yes |
+| fonts/fraunces-latin-600-normal.woff2 | titles and labels | https://registry.npmjs.org/@fontsource/fraunces/-/fraunces-6.0.3.tgz, folder files | `7d87ec174b20afa4233551d6451f52e50b6e52dcfa7d05d2dbd825e135c197eb` | SIL OFL 1.1 | yes |
+| fonts/inter-latin-400-normal.woff2 | small labels | https://registry.npmjs.org/@fontsource/inter/-/inter-6.0.2.tgz, folder files | `96065785398c97f83cf8069603d8cf8ff16e07d84e0cc25858a8f4187c3969a1` | SIL OFL 1.1 | yes |
+| fonts/inter-latin-500-normal.woff2 | small labels | https://registry.npmjs.org/@fontsource/inter/-/inter-6.0.2.tgz, folder files | `7cf76116ec98713cdf6e3b7e3c712abe1d294b05133da7002dc88a75a8f01865` | SIL OFL 1.1 | yes |
+| audio/narration.flac | narration, as recorded | made by `src/voice.py` | `4a6dca35904fd7cff4f0f057f3981c22ff1b0573ce2419e9fdf56c5350660195` | made for this film | yes |
+| audio/final-mix.flac | voice, music and effects before the final gain and limiter | made by `src/audio.py` | `8ba94c5cf364a3949dc584a8f948d84f5b1dab55daa00569a0f788a57e94926a` | made for this film | yes |
+| audio/final-mix.m4a | the sound of the published film | copied out of the published mp4 | `cf8076ffe4a7c5517cf33b27504faecf57bec9fce240e6aa2befcda26dd16ad8` | made for this film | yes |
+| kokoro-v1.0.onnx | narration voice (af_heart) | https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx | `7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5` | Apache 2.0 | no, `setup.sh` fetches it |
+| voices-v1.0.bin | narration voice (af_heart) | https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin | `bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d` | Apache 2.0 | no, `setup.sh` fetches it |
+| chrome-headless-shell-linux64.zip | draws every frame | https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.112/linux64/chrome-headless-shell-linux64.zip | `698e182d4e1144476a76e1453057a7cd8b4a5532270ff8813942df620b02a802` | Google Chrome terms | no, `setup.sh` fetches it |
+| three 0.188.0 | 3D drawing | https://registry.npmjs.org/three/-/three-0.188.0.tgz | npm integrity `sha512-GaivmqgAanchd5Jcw3qV2BY6HwWjkJsYDIuG7MHFNAiVFqrJJjgUtZR+wfCNNIfoWb7pFGcI5nywzfeyvCamYg==` | MIT | no, `npm ci` fetches it |
+| three-subdivide 1.1.5 | smooths the hand | https://registry.npmjs.org/three-subdivide/-/three-subdivide-1.1.5.tgz | npm integrity `sha512-eEWMevrsHIMnC1xbsZSQZIB8QBr8XeXZhTSAdYrLm3ZC/yTdR4ocOZ2Qi+gEyPJFOt3iirQ+SQR0jCamk7e6FQ==` | MIT | no, `npm ci` fetches it |
+| playwright-core 1.66.1 | drives the browser | https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.1.tgz | npm integrity `sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg==` | Apache-2.0 | no, `npm ci` fetches it |

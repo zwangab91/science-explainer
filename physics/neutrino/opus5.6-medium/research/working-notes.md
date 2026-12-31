@@ -1,0 +1,10 @@
+# Working notes for "What If You Were a Neutrino?"
+
+What the film-maker noted for later films: the story, reusable code, and traps in the physics and the pictures.
+
+- The rebuild package includes the fonts; its setup script fetches the Kokoro voice model.
+- Story: thumb held to the Sun, born in the Sun, dive into the ground (sudden silence), electron vs neutrino, weak force range, through the Earth, lead wall, sleeping person, Super-Kamiokande, the Sun pictured through the Earth.
+- Reusable three.js: Super-Kamiokande tank at real size and tube spacing with a raft and a computed light ring; sleeping person under a blanket in a moonlit room; cut-open Sun; Earth cut open with real layer sizes; dive from space onto real Mount Washington terrain; hand held up to the Sun; electron tracks in rock. phys/physics.py computes neutrino hit rates and matches Borexino.
+- Physics traps: "one hit in a lifetime" is far too low once gentle bumps count (about 4 a week in a 70 kg body: 1 on electrons, 3 on whole nuclei). About 3 in 60 billion get nudged crossing the Earth. Lead wall is 4.5 to 5 light-years, not the usual 1, because typical solar (pp) neutrinos have low energy (0.27 MeV); at 1 MeV it is about a third of a light-year. Nucleus bumps make the wall thinner, not thicker. Super-K sees only the most energetic solar neutrinos (22 a day). Its Sun image is tens of degrees wide. Type-changing (oscillation) was left out on purpose; it has its own topic.
+- Fact-check (2026-12-31) found: the Sun's energy takes about 30 million years to get out, not 100,000 (0:42 to 0:51), and Super-K water has held gadolinium since 2020, so not "pure". Both corrected (170,000 years is the path of light alone; energy is stored as heat in the gas). To fix one line, re-voice it inside its old time slot instead of rerunning tts.py, which shifts all timing.
+- Render: about 20 min at 1080p30 with 4 workers. When redoing part of a shot with `only=`, include the next shot too, or the shot's length and camera move change. ffmpeg -shortest with a subtitle track cuts the film at the last caption.

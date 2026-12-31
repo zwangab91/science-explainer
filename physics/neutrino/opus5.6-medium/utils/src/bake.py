@@ -2,7 +2,7 @@
 import numpy as np,json
 from PIL import Image
 from scipy.ndimage import gaussian_filter,zoom
-S=2048;H=np.fromfile('/root/w/data/dem2k.bin','<f4').reshape(S,S).astype(float);d=24000/(S-1)
+S=2048;H=np.fromfile('data/dem2k.bin','<f4').reshape(S,S).astype(float);d=24000/(S-1)
 gy,gx=np.gradient(H,d);nz=1/np.sqrt(1+gx**2+gy**2);N=np.stack([-gx*nz,-gy*nz,nz]) # x east, y south
 az=np.radians(215);el=np.radians(38);L=np.array([np.sin(az)*np.cos(el),-np.cos(az)*np.cos(el),np.sin(el)]) # sun WSW
 dif=np.clip((N*L[:,None,None]).sum(0),0,1)
@@ -30,12 +30,12 @@ C=mix(C,snow,sst(1350,1800,H+n2*70+n3*60)*(1-sst(.13,.30,slope+n1*.012))*.9)
 sun=np.array([1.0,.92,.80])*2.6;sky=np.array([.42,.55,.80])*.6
 img=np.clip(C,0,1)*(dif*sh)[...,None]*sun+np.clip(C,0,1)*(ao*(.55+.45*nz))[...,None]*sky
 img=1-np.exp(-img*1.15);img=np.clip(img,0,1)**(1/2.2)
-Image.fromarray((img*255).astype('u1')).save('/root/w/data/terrain.jpg',quality=93)
-M=513;h=zoom(gaussian_filter(H,1.2),M/S,order=1);h.astype('<f4').tofile('/root/w/data/h513.bin')
+Image.fromarray((img*255).astype('u1')).save('app/tex/terrain.jpg',quality=93)
+M=513;h=zoom(gaussian_filter(H,1.2),M/S,order=1);h.astype('<f4').tofile('app/tex/h513.bin')
 # ridge profiles seen from the south, one max-profile per depth band
 P=[]
 c=S//2
 for a,b in[(c-500,c-330),(c-330,c-150),(c-60,c+40),(c+150,c+330),(c+480,c+700)]:
     p=gaussian_filter(H[a:b].max(0),1.);P.append([round(float(v),1) for v in p[::4]])
-print([max(p) for p in P]);json.dump(P,open('/root/w/data/ridges.json','w'))
-Image.fromarray((img[::2,::2]*255).astype('u1')).save('/root/w/out/bake.jpg')
+print([max(p) for p in P]);json.dump(P,open('data/ridges.json','w'))
+
