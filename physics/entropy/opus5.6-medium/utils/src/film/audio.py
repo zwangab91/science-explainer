@@ -1,8 +1,5 @@
 import json,re,numpy as np,soundfile as sf
-src=open('PROJECT_FILES/general-relativity/source/audio.py').read()
-# reuse the synth voices (pad, pluck, whoosh, thud, boom, ping, filters) from the general relativity film
-i=src.index("# sections");h=src[:i].replace("web/timeline.json","timeline.json");exec(h)
-j=src.index("def nz(d)");k=src.index("# outdoor ambience");exec(src[j:k])
+from synth import *
 T={l['scene']:(l['t0'],l['t1']) for l in L}
 Am=[[45,57,60,64,71],[41,57,60,65,69],[48,55,60,64,67],[43,55,59,62,67]]
 Dk=[[38,53,57,62,65],[45,52,57,60,64],[41,53,57,60,64],[40,52,56,59,64]]

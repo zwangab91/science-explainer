@@ -5,6 +5,7 @@ E={'magnets':[(f'magnets-blender-frames-{i}.tar',f'magnets/rebuild/blender-frame
    'dark-matter':[('dark-matter-simulation-data.tar.gz','dark-matter/simulation-data.tar.gz','simulation-data.tar.gz','optional: recorded simulation results, to skip step 2')],
    'renormalization':[(f'renormalization-render-data.tar.gz.0{i}',f'renormalization/render-data.tar.gz.0{i}',f'render-data.tar.gz.0{i}','recorded simulation results, unpacked by unpack.sh') for i in range(6)],
    'cosmic-inflation':[('cosmic-inflation-hall-pictures.tar','cosmic-inflation/hall-pictures.tar','hall-pictures.tar','optional: finished Blender pictures of the tea hall, saves about 50 minutes')],
+   'entropy':[('entropy-egg-simulation.bin.xz','entropy/rebuild/egg-simulation.bin.xz','egg-simulation.bin.xz','optional: recorded egg simulation, only for remaking the pictures on a different processor')],
    'molecule':[(f'molecule-motion.tar.part{i}',f'molecule/rebuild/motion.tar.part{i}',f'motion.tar.part{i}','needed: recorded motion of the molecules') for i in(1,2)]}
 h='/tmp/w/rbextra.json';D=json.load(open(h)) if os.path.exists(h) else {}; U=json.load(open('/tmp/up/u.json'))
 for f in sys.argv[1:] or E:

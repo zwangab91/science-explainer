@@ -1,3 +1,0 @@
-cd /root/w/film; n=$(ls fr | wc -l); echo frames $n
-ffmpeg -y -loglevel error -framerate 24 -i fr/%06d.jpg -i out/mix.wav -i out/film.srt -map 0:v -map 1:a -map 2:s -vf "format=yuv420p" -c:v libx264 -preset medium -crf 16 -profile:v high -colorspace bt709 -color_primaries bt709 -color_trc bt709 -af "volume=5dB,alimiter=limit=0.72:level=0:attack=3:release=80,aresample=48000" -c:a aac -b:a 256k -c:s mov_text -metadata title="Entropy and the Arrow of Time" -metadata:s:s:0 language=eng -movflags +faststart out/film.mp4
-ffprobe -v error -show_entries stream=codec_name,width,height,duration,nb_frames -of csv out/film.mp4; ls -la out/film.mp4
