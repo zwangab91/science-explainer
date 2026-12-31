@@ -12,7 +12,7 @@ On Ubuntu 24.04, x86_64, with node 22 installed:
 
     ./setup.sh             # pinned tools and downloads, each checked by SHA-256
     ./build.sh             # makes "Blackbody Radiation.mp4" and "Blackbody Radiation.srt"
-    ./test.sh film.mp4     # optional, after STEP=data and STEP=plates: draws nine frames and compares them with a finished film
+    ./test.sh film.mp4     # optional, after STEP=data and STEP=plates: draws ten frames and compares them with a finished film
 
 - `REMAKE=1 ./build.sh` also records the narration again and rebuilds the sound. Without it, the recorded mix in `audio/` is used.
 - `BLENDER=1 ./setup.sh`, then `PLATES=1 ./build.sh`, also renders the Blender pictures again. This needs Python 3.13. Without it, the original pictures in `plates-packed/` are used.
@@ -37,6 +37,8 @@ Times are for 4 cores of an Intel Xeon at 2.1 GHz.
 One narration line (the temperature of Betelgeuse) was corrected after the film was first finished. `script-first.json` holds the first wording, which sets the timing
 of the whole film, and `script.json` the final wording. `tts.py` puts the corrected line in the same place, so `build.sh` gives the final cut directly.
 
+The sky map at 3:27 was also corrected later: it had been shown mirror-reversed. The code here draws it the right way round, as in the published film.
+
 `glitch.py` is the check that looks for single odd frames (run it in `src/` after the render step). It is not needed for the film.
 
 ## Random numbers
@@ -48,26 +50,28 @@ Python's `random.seed` in `tea.py` (8) and `kiln.py` (3), and Blender's default 
 
 In a new, empty folder with another path that contains a space, on the same machine that made the film.
 
-Nine frames against the published mp4 (which is compressed, so 1.0 is not expected):
+Ten frames against the published mp4 (which is compressed, so 1.0 is not expected):
 
 | Frame | Time | SSIM | PSNR |
 |---|---|---|---|
 | 240 | 8.000 s | 0.983 | 47.5 dB |
 | 750 | 25.000 s | 0.985 | 47.9 dB |
 | 1500 | 50.000 s | 0.997 | 54.5 dB |
-| 2160 | 72.000 s | 0.992 | 50.7 dB |
+| 2160 | 72.000 s | 0.992 | 50.6 dB |
 | 3000 | 100.000 s | 0.967 | 38.2 dB |
-| 4020 | 134.000 s | 0.980 | 46.6 dB |
-| 4650 | 155.000 s | 0.973 | 44.8 dB |
+| 4020 | 134.000 s | 0.979 | 46.4 dB |
+| 4650 | 155.000 s | 0.978 | 45.6 dB |
 | 6100 | 203.333 s | 0.986 | 48.3 dB |
-| 6450 | 215.000 s | 0.971 | 44.3 dB |
+| 6330 | 211.000 s | 0.976 | 42.3 dB |
+| 6450 | 215.000 s | 0.970 | 44.1 dB |
 
 The lower figures come from the film grain, which the compression smooths. Closer checks against the original working files:
 
 - 78 frames spread over the whole film (the 18 drawn by `test.sh` and 60 more, one every 4 seconds from two starting points) are byte for byte the original pictures.
+- After the sky map was corrected, frames from a fresh unpacking of this package were compared again, 11 of them in that shot: all are byte for byte the pictures of the published film.
 - `STEP=data`: all files are byte for byte the original.
 - `REMAKE=1`: the whole narration, the timings, the marble landings, the mix, the final sound and the captions are all byte for byte the original.
-- `STEP=encode`, given the original frames: the sound stream is identical to the published film (same MD5). The picture stream is not, see below (average SSIM between the two files 0.988, lowest frame 0.966).
+- `STEP=encode`, given the original frames (tested on the cut before the sky map was corrected; the commands are the same): the sound stream is identical to the published film (same MD5). The picture stream is not, see below (average SSIM between the two files 0.988, lowest frame 0.966).
 - `conv.py`, given the original Blender pictures, writes the original `web/p` files byte for byte.
 - `build.sh` was run in a second fresh folder for the first 3 seconds of film, every step up to a finished mp4: all 90 frames are byte for byte the original.
 - Three of the 22 Blender pictures were rendered again at full quality. One is identical, and the other two differ by at most 0.000004.
