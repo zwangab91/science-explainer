@@ -83,7 +83,7 @@ _tc={}
 TP=ctx.program(vertex_shader='#version 330\nin vec2 p;in vec2 t;out vec2 u;void main(){u=t;gl_Position=vec4(p.x/960.-1.,1.-p.y/540.,0,1);}',fragment_shader='#version 330\nin vec2 u;out vec4 o;uniform sampler2D s;uniform vec4 c;void main(){float a=texture(s,u).r;float g=texture(s,u).g;o=vec4(c.rgb*a*c.a,max(a,g*.55)*c.a);}')
 tb=ctx.buffer(reserve=96,dynamic=True);ta=ctx.vertex_array(TP,[(tb,'2f 2f','p','t')])
 QT=[]
-def font(f,sz): return ImageFont.truetype(f'fonts/{F[f]}.ttf',sz)
+def font(f,sz): return ImageFont.truetype(f'../fonts/{F[f]}.ttf',sz)
 def mktext(s,sz,f,tr):
     from PIL import ImageFilter
     ft=font(f,sz);sp=lambda c:'g' if 0x370<=ord(c)<0x400 else 'x' if c=='ħ' else 'd' if c=='≥' else ''
@@ -118,6 +118,6 @@ def kf(t,*k): # smooth keyframes (t,v)...
         if t<ts[i+1]: return vs[i]+(vs[i+1]-vs[i])*ss(ts[i],ts[i+1],t)
     return vs[-1]
 CY=np.array([.16,.72,1.]);AM=np.array([1.,.50,.10]);GR=np.array([.05,1.,.22]);tCY=(.50,.86,1.);tAM=(1.,.74,.38);tW=(.93,.95,.98);tG=(.62,.67,.74)
-_C=json.load(open('cues.json'));DUR=_C['dur'];C={}
+import os;_C=json.load(open(os.environ.get('CUES','cues.json')));DUR=_C['dur'];C={}
 for c in _C['cues']: C[(c['id'],c['i'])]=(c['t0'],c['t1'])
 def q(id,i=0,e=0): return C[(id,i)][e]

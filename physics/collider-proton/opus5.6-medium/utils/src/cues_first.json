@@ -1,0 +1,589 @@
+{
+"dur": 249.79525,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 2.6,
+"t1": 3.728,
+"text": "You are a proton.",
+"ph": "ju\u02d0 \u0251\u02d0\u0279 \u0250 p\u0279\u02c8o\u028at\u0251\u02d0n."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 4.068,
+"t1": 8.764,
+"text": "And straight ahead, another proton is coming at you, at almost the speed of light.",
+"ph": "\u00e6nd st\u0279\u02c8e\u026at \u0250h\u02c8\u025bd, \u0250n\u02c8\u028c\u00f0\u025a p\u0279\u02c8o\u028at\u0251\u02d0n \u026az k\u02c8\u028cm\u026a\u014b \u00e6t ju\u02d0, \u00e6\u027e \u02c8\u0254\u02d0lmo\u028ast \u00f0\u0259 sp\u02c8i\u02d0d \u028cv l\u02c8a\u026at."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 9.464,
+"t1": 10.541,
+"text": "What does it look like?",
+"ph": "w\u02cc\u028ct d\u02c8\u028cz \u026at l\u02c8\u028ak l\u02c8a\u026ak?"
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 11.341,
+"t1": 15.753,
+"text": "Physics books often draw it as a pancake, squashed flat by its own speed.",
+"ph": "f\u02c8\u026az\u026aks b\u02c8\u028aks \u02c8\u0254f\u0259n d\u0279\u02c8\u0254\u02d0 \u026a\u027e \u00e6z \u0250 p\u02c8\u00e6\u014bke\u026ak, skw\u02c8\u0251\u02d0\u0283t fl\u02c8\u00e6t ba\u026a \u026ats \u02c8o\u028an sp\u02c8i\u02d0d."
+},
+{
+"id": "a4",
+"i": 0,
+"t0": 16.653,
+"t1": 17.718,
+"text": "The books are right.",
+"ph": "\u00f0\u0259 b\u02c8\u028aks \u0251\u02d0\u0279 \u0279\u02c8a\u026at."
+},
+{
+"id": "a4",
+"i": 1,
+"t0": 18.058,
+"t1": 20.102,
+"text": "And yet, you would never see a pancake.",
+"ph": "\u00e6nd j\u02c8\u025bt, ju\u02d0 w\u028ad n\u02c8\u025bv\u025a s\u02c8i\u02d0 \u0250 p\u02c8\u00e6\u014bke\u026ak."
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 25.702,
+"t1": 26.871,
+"text": "This is where you live.",
+"ph": "\u00f0\u026as \u026az w\u02cc\u025b\u0279 ju\u02d0 l\u02c8\u026av."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 27.211,
+"t1": 28.783,
+"text": "The Large Hadron Collider:",
+"ph": "\u00f0\u0259 l\u02c8\u0251\u02d0\u0279d\u0292 h\u02c8\u00e6d\u0279\u0259n k\u0259l\u02c8a\u026ad\u025a:"
+},
+{
+"id": "b1",
+"i": 2,
+"t0": 29.123,
+"t1": 34.303,
+"text": "a ring, twenty-seven kilometers around, buried under the border of France and Switzerland.",
+"ph": "\u0250 \u0279\u02c8\u026a\u014b, tw\u02c8\u025bntis\u02c8\u025bv\u0259n k\u026al\u02c8\u0251\u02d0m\u026a\u027e\u025az \u025a\u0279\u02c8a\u028and, b\u02c8\u025b\u0279id \u02cc\u028cnd\u025a \u00f0\u0259 b\u02c8\u0254\u02d0\u0279d\u025a\u0279 \u028cv f\u0279\u02c8\u00e6ns \u00e6nd sw\u02c8\u026ats\u025al\u0259nd."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 35.103,
+"t1": 38.06,
+"text": "At full power, you are very nearly as fast as light.",
+"ph": "\u00e6t f\u02c8\u028al p\u02c8a\u028a\u025a, ju\u02d0 \u0251\u02d0\u0279 v\u02c8\u025b\u0279i n\u02cc\u026a\u0279li \u00e6z f\u02c8\u00e6st \u00e6z l\u02c8a\u026at."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 38.4,
+"t1": 40.45,
+"text": "Race a flash of light for one second.",
+"ph": "\u0279\u02c8e\u026as \u0250 fl\u02c8\u00e6\u0283 \u028cv l\u02c8a\u026at f\u0254\u02d0\u0279 w\u02c8\u028cn s\u02c8\u025bk\u0259nd."
+},
+{
+"id": "b2",
+"i": 2,
+"t0": 40.79,
+"t1": 42.5,
+"text": "It gets most of the way to the Moon.",
+"ph": "\u026at \u0261\u02c8\u025bts m\u02c8o\u028ast \u0259v \u00f0\u0259 w\u02c8e\u026a t\u0259 \u00f0\u0259 m\u02c8u\u02d0n."
+},
+{
+"id": "b3",
+"i": 0,
+"t0": 43.2,
+"t1": 44.9,
+"text": "And you are three meters behind.",
+"ph": "\u00e6nd ju\u02d0 \u0251\u02d0\u0279 \u03b8\u0279\u02c8i\u02d0 m\u02c8i\u02d0\u027e\u025az b\u1d7bh\u02c8a\u026and."
+},
+{
+"id": "b4",
+"i": 0,
+"t0": 46.4,
+"t1": 49.384,
+"text": "At that speed, distance and time are not what they were.",
+"ph": "\u00e6t \u00f0\u00e6t sp\u02c8i\u02d0d, d\u02c8\u026ast\u0259ns \u00e6nd t\u02c8a\u026am \u0251\u02d0\u0279 n\u02cc\u0251\u02d0t w\u02c8\u028ct \u00f0e\u026a w\u025c\u02d0."
+},
+{
+"id": "b4",
+"i": 1,
+"t0": 49.724,
+"t1": 52.788,
+"text": "The lab says each lap is twenty-seven kilometers.",
+"ph": "\u00f0\u0259 l\u02c8\u00e6b s\u02c8\u025bz \u02c8i\u02d0t\u0283 l\u02c8\u00e6p \u026az tw\u02c8\u025bntis\u02c8\u025bv\u0259n k\u026al\u02c8\u0251\u02d0m\u026a\u027e\u025az."
+},
+{
+"id": "b4",
+"i": 2,
+"t0": 53.128,
+"t1": 55.995,
+"text": "By your own clock, you cover less than four meters.",
+"ph": "ba\u026a j\u028a\u0279 \u02c8o\u028an kl\u02c8\u0251\u02d0k, ju\u02d0 k\u02c8\u028cv\u025a l\u02c8\u025bs \u00f0\u0250n f\u02c8\u0254\u02d0\u0279 m\u02c8i\u02d0\u027e\u025az."
+},
+{
+"id": "b4",
+"i": 3,
+"t0": 56.335,
+"t1": 57.741,
+"text": "Once around a hula hoop.",
+"ph": "w\u02c8\u028cns \u025a\u0279\u02c8a\u028and \u0250 h\u02c8u\u02d0l\u0259 h\u02c8u\u02d0p."
+},
+{
+"id": "b5",
+"i": 0,
+"t0": 58.641,
+"t1": 60.419,
+"text": "And a ten hour shift in the machine?",
+"ph": "\u00e6nd \u0250 t\u02c8\u025bn \u02c8a\u028a\u025a \u0283\u02c8\u026aft \u026an\u00f0\u0259 m\u0259\u0283\u02c8i\u02d0n?"
+},
+{
+"id": "b5",
+"i": 1,
+"t0": 60.759,
+"t1": 62.691,
+"text": "For you, it lasts five seconds.",
+"ph": "f\u0254\u02d0\u0279 ju\u02d0, \u026at l\u02c8\u00e6sts f\u02c8a\u026av s\u02c8\u025bk\u0259ndz."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 63.991,
+"t1": 65.011,
+"text": "Now, look ahead.",
+"ph": "n\u02c8a\u028a, l\u02c8\u028ak \u0250h\u02c8\u025bd."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 65.351,
+"t1": 68.248,
+"text": "You are inside a steel pipe, near absolute zero.",
+"ph": "ju\u02d0 \u0251\u02d0\u0279 \u026ans\u02c8a\u026ad \u0250 st\u02c8i\u02d0l p\u02c8a\u026ap, n\u02cc\u026a\u0279 \u02c8\u00e6bs\u0259l\u02ccu\u02d0t z\u02c8i\u0259\u0279o\u028a."
+},
+{
+"id": "c1",
+"i": 2,
+"t0": 68.588,
+"t1": 70.776,
+"text": "To human eyes, it would be pitch black.",
+"ph": "t\u0259 hj\u02c8u\u02d0m\u0259n \u02c8a\u026az, \u026at w\u028ad bi\u02d0 p\u02c8\u026at\u0283 bl\u02c8\u00e6k."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 71.476,
+"t1": 73.236,
+"text": "But speed does two things to light.",
+"ph": "b\u02cc\u028ct sp\u02c8i\u02d0d d\u02c8\u028cz t\u02c8u\u02d0 \u03b8\u02c8\u026a\u014bz t\u0259 l\u02c8a\u026at."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 73.576,
+"t1": 76.907,
+"text": "It crowds the whole view toward the point you are heading for.",
+"ph": "\u026at k\u0279\u02c8a\u028adz \u00f0\u0259 h\u02c8o\u028al vj\u02c8u\u02d0 t\u0259w\u02c8\u0254\u02d0\u0279d \u00f0\u0259 p\u02c8\u0254\u026ant ju\u02d0 \u0251\u02d0\u0279 h\u02c8\u025bd\u026a\u014b f\u0254\u02d0\u0279."
+},
+{
+"id": "c2",
+"i": 2,
+"t0": 77.247,
+"t1": 79.625,
+"text": "And it turns faint heat into brilliant light.",
+"ph": "\u00e6nd \u026at t\u02c8\u025c\u02d0nz f\u02c8e\u026ant h\u02c8i\u02d0t \u02cc\u026ant\u028a b\u0279\u02c8\u026ali\u0259nt l\u02c8a\u026at."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 80.725,
+"t1": 87.318,
+"text": "So the entire tunnel, ahead of you, beside you, almost everything behind you, shrinks into one blazing point.",
+"ph": "s\u02cco\u028a \u00f0\u026a \u025bnt\u02c8a\u026a\u025a t\u02c8\u028cn\u0259l, \u0250h\u02c8\u025bd \u028cv ju\u02d0, b\u1d7bs\u02c8a\u026ad ju\u02d0, \u02c8\u0254\u02d0lmo\u028ast \u02c8\u025bv\u0279\u026a\u03b8\u02cc\u026a\u014b b\u1d7bh\u02c8a\u026and ju\u02d0, \u0283\u0279\u02c8\u026a\u014bks \u02cc\u026ant\u028a w\u02c8\u028cn bl\u02c8e\u026az\u026a\u014b p\u02c8\u0254\u026ant."
+},
+{
+"id": "c4",
+"i": 0,
+"t0": 88.118,
+"t1": 92.681,
+"text": "Around most of the ring, the walls are within twenty degrees of absolute zero.",
+"ph": "\u025a\u0279\u02c8a\u028and m\u02c8o\u028ast \u0259v \u00f0\u0259 \u0279\u02c8\u026a\u014b, \u00f0\u0259 w\u02c8\u0254\u02d0lz \u0251\u02d0\u0279 w\u026a\u00f0\u02cc\u026an tw\u02c8\u025bnti d\u1d7b\u0261\u0279\u02c8i\u02d0z \u028cv \u02c8\u00e6bs\u0259l\u02ccu\u02d0t z\u02c8i\u0259\u0279o\u028a."
+},
+{
+"id": "c4",
+"i": 1,
+"t0": 93.021,
+"t1": 97.716,
+"text": "Yet to you, they would glow like something fifty times hotter than the surface of the Sun.",
+"ph": "j\u02c8\u025bt t\u0259 ju\u02d0, \u00f0e\u026a w\u028ad \u0261l\u02c8o\u028a l\u02c8a\u026ak s\u02c8\u028cm\u03b8\u026a\u014b f\u02c8\u026afti t\u02c8a\u026amz h\u02c8\u0251\u02d0\u027e\u025a \u00f0\u0250n \u00f0\u0259 s\u02c8\u025c\u02d0f\u026as \u028cv\u00f0\u0259 s\u02c8\u028cn."
+},
+{
+"id": "c5",
+"i": 0,
+"t0": 98.316,
+"t1": 100.616,
+"text": "And everywhere else, there is only darkness.",
+"ph": "\u00e6nd \u02c8\u025bv\u0279\u026aw\u02cc\u025b\u0279 \u02c8\u025bls, \u00f0\u025b\u0279 \u026az \u02c8o\u028anli d\u02c8\u0251\u02d0\u0279kn\u0259s."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 102.216,
+"t1": 104.334,
+"text": "Out of that point comes the other proton.",
+"ph": "\u02cca\u028a\u027e\u0259v \u00f0\u00e6t p\u02c8\u0254\u026ant k\u02c8\u028cmz \u00f0\u026a \u02c8\u028c\u00f0\u025a p\u0279\u02c8o\u028at\u0251\u02d0n."
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 104.674,
+"t1": 105.968,
+"text": "So, is it a pancake?",
+"ph": "s\u02c8o\u028a, \u026az \u026a\u027e \u0250 p\u02c8\u00e6\u014bke\u026ak?"
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 106.668,
+"t1": 107.903,
+"text": "If you measure it, yes.",
+"ph": "\u026af ju\u02d0 m\u02c8\u025b\u0292\u025a\u0279 \u026at, j\u02c8\u025bs."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 108.243,
+"t1": 112.422,
+"text": "Measuring means marking where its front and its back are, at the same instant.",
+"ph": "m\u02c8\u025b\u0292\u025a\u0279\u026a\u014b m\u02c8i\u02d0nz m\u02c8\u0251\u02d0\u0279k\u026a\u014b w\u02cc\u025b\u0279 \u026ats f\u0279\u02c8\u028cnt \u00e6nd \u026ats b\u02c8\u00e6k \u0251\u02d0\u0279, \u00e6t \u00f0\u0259 s\u02c8e\u026am \u02c8\u026anst\u0259nt."
+},
+{
+"id": "d2",
+"i": 2,
+"t0": 112.762,
+"t1": 116.538,
+"text": "Do that, and it is a hundred million times thinner than it is wide.",
+"ph": "d\u02c8u\u02d0 \u00f0\u02c8\u00e6t, \u00e6nd \u026a\u027e \u026az \u0250 h\u02c8\u028cnd\u0279\u026ad m\u02c8\u026ali\u0259n t\u02c8a\u026amz \u03b8\u02c8\u026an\u025a \u00f0\u0250n \u026a\u027e \u026az w\u02c8a\u026ad."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 117.238,
+"t1": 121.451,
+"text": "Blow it up to the width of the Earth, and it would be only twelve centimeters thick.",
+"ph": "bl\u02c8o\u028a \u026a\u027e \u02cc\u028cp t\u0259 \u00f0\u0259 w\u02c8\u026at\u03b8 \u028cv\u00f0\u026a \u02c8\u025c\u02d0\u03b8, \u00e6nd \u026at w\u028ad bi\u02d0 \u02c8o\u028anli tw\u02c8\u025blv s\u02c8\u025bnt\u026am\u02cci\u02d0\u027e\u025az \u03b8\u02c8\u026ak."
+},
+{
+"id": "d4",
+"i": 0,
+"t0": 122.651,
+"t1": 124.131,
+"text": "But seeing is not measuring.",
+"ph": "b\u02cc\u028ct s\u02c8i\u02d0\u026a\u014b \u026az n\u02cc\u0251\u02d0t m\u02c8\u025b\u0292\u025a\u0279\u026a\u014b."
+},
+{
+"id": "d4",
+"i": 1,
+"t0": 124.471,
+"t1": 126.376,
+"text": "You see light that arrives together.",
+"ph": "ju\u02d0 s\u02c8i\u02d0 l\u02c8a\u026at \u00f0\u00e6t \u025a\u0279\u02c8a\u026avz t\u0259\u0261\u02c8\u025b\u00f0\u025a."
+},
+{
+"id": "d4",
+"i": 2,
+"t0": 126.716,
+"t1": 133.195,
+"text": "And light from the far side has farther to go, so it had to leave earlier, when the proton was still farther back.",
+"ph": "\u00e6nd l\u02c8a\u026at f\u0279\u028cm\u00f0\u0259 f\u02c8\u0251\u02d0\u0279 s\u02c8a\u026ad h\u0250z f\u02c8\u0251\u02d0\u0279\u00f0\u025a t\u0259 \u0261\u02c8o\u028a, s\u02cco\u028a \u026at h\u00e6dt\u0259 l\u02c8i\u02d0v \u02c8\u025c\u02d0l\u026a\u025a, w\u02cc\u025bn \u00f0\u0259 p\u0279\u02c8o\u028at\u0251\u02d0n w\u028cz st\u02c8\u026al f\u02c8\u0251\u02d0\u0279\u00f0\u025a b\u02c8\u00e6k."
+},
+{
+"id": "d5",
+"i": 0,
+"t0": 133.895,
+"t1": 135.667,
+"text": "That delay stretches the picture.",
+"ph": "\u00f0\u00e6t d\u1d7bl\u02c8e\u026a st\u0279\u02c8\u025bt\u0283\u1d7bz \u00f0\u0259 p\u02c8\u026akt\u0283\u025a."
+},
+{
+"id": "d5",
+"i": 1,
+"t0": 136.007,
+"t1": 139.194,
+"text": "And it stretches it by exactly enough to undo the squash.",
+"ph": "\u00e6nd \u026at st\u0279\u02c8\u025bt\u0283\u1d7bz \u026at ba\u026a \u025b\u0261z\u02c8\u00e6ktli \u026an\u02c8\u028cf t\u028a \u028cnd\u02c8u\u02d0 \u00f0\u0259 skw\u02c8\u0251\u02d0\u0283."
+},
+{
+"id": "d6",
+"i": 0,
+"t0": 140.094,
+"t1": 142.515,
+"text": "So a ball, at any speed, still looks round.",
+"ph": "s\u02cco\u028a \u0250 b\u02c8\u0254\u02d0l, \u00e6\u027e \u02cc\u025bni sp\u02c8i\u02d0d, st\u02c8\u026al l\u02c8\u028aks \u0279\u02c8a\u028and."
+},
+{
+"id": "d6",
+"i": 1,
+"t0": 142.855,
+"t1": 144.232,
+"text": "It only seems to turn.",
+"ph": "\u026a\u027e \u02c8o\u028anli s\u02c8i\u02d0mz t\u0259 t\u02c8\u025c\u02d0n."
+},
+{
+"id": "d6",
+"i": 2,
+"t0": 144.572,
+"t1": 148.815,
+"text": "Roger Penrose and James Terrell worked this out in nineteen fifty-nine.",
+"ph": "\u0279\u02c8\u0251\u02d0d\u0292\u025a p\u02c8\u025bn\u0279o\u028az \u00e6nd d\u0292\u02c8e\u026amz t\u02c8\u025b\u0279\u0259l w\u02c8\u025c\u02d0kt \u00f0\u026as \u02c8a\u028at \u026an n\u02c8a\u026anti\u02d0n f\u02c8\u026aftin\u02c8a\u026an."
+},
+{
+"id": "d6",
+"i": 3,
+"t0": 149.155,
+"t1": 155.5,
+"text": "In twenty twenty-five, a team in Vienna recreated it with laser pulses, and a very fast camera.",
+"ph": "\u026an tw\u02c8\u025bnti tw\u02c8\u025bntif\u02c8a\u026av, \u0250 t\u02c8i\u02d0m \u026an v\u026a\u02c8\u025bn\u025a \u0279\u02cci\u02d0k\u0279i\u02d0\u02c8e\u026a\u027e\u1d7bd \u026at w\u026a\u00f0 l\u02c8e\u026az\u025a p\u02c8\u028cls\u1d7bz, \u00e6nd \u0250 v\u02c8\u025b\u0279i f\u02c8\u00e6st k\u02c8\u00e6m\u0279\u0259."
+},
+{
+"id": "d7",
+"i": 0,
+"t0": 156.4,
+"t1": 157.496,
+"text": "So what would you see?",
+"ph": "s\u02cco\u028a w\u028ct w\u028ad ju\u02d0 s\u02c8i\u02d0?"
+},
+{
+"id": "d7",
+"i": 1,
+"t0": 157.836,
+"t1": 159.247,
+"text": "A tiny, round dot.",
+"ph": "\u0250 t\u02c8a\u026ani, \u0279\u02c8a\u028and d\u02c8\u0251\u02d0t."
+},
+{
+"id": "d7",
+"i": 2,
+"t0": 159.587,
+"t1": 163.425,
+"text": "Then, almost at the same moment as its light, the proton itself.",
+"ph": "\u00f0\u02c8\u025bn, \u02c8\u0254\u02d0lmo\u028ast \u00e6t \u00f0\u0259 s\u02c8e\u026am m\u02c8o\u028am\u0259nt \u00e6z \u026ats l\u02c8a\u026at, \u00f0\u0259 p\u0279\u02c8o\u028at\u0251\u02d0n \u026ats\u02c8\u025blf."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 164.625,
+"t1": 166.15,
+"text": "And it is not a solid ball.",
+"ph": "\u00e6nd \u026a\u027e \u026az n\u02cc\u0251\u02d0\u027e\u0259 s\u02c8\u0251\u02d0l\u026ad b\u02c8\u0254\u02d0l."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 166.49,
+"t1": 172.078,
+"text": "Inside are three main quarks, in a storm of gluons, the particles that hold quarks together.",
+"ph": "\u026ans\u02c8a\u026ad \u0251\u02d0\u0279 \u03b8\u0279\u02c8i\u02d0 m\u02c8e\u026an kw\u02c8\u0251\u02d0\u0279ks, \u026an \u0250 st\u02c8\u0254\u02d0\u0279m \u028cv \u0261lj\u02c8u\u02d0\u0251\u02d0nz, \u00f0\u0259 p\u02c8\u0251\u02d0\u0279\u027e\u026ak\u0259lz \u00f0\u00e6t h\u02c8o\u028ald kw\u02c8\u0251\u02d0\u0279ks t\u0259\u0261\u02c8\u025b\u00f0\u025a."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 172.418,
+"t1": 174.718,
+"text": "The main quarks are squeezed into the pancake.",
+"ph": "\u00f0\u0259 m\u02c8e\u026an kw\u02c8\u0251\u02d0\u0279ks \u0251\u02d0\u0279 skw\u02c8i\u02d0zd \u02cc\u026ant\u028a \u00f0\u0259 p\u02c8\u00e6\u014bke\u026ak."
+},
+{
+"id": "e1",
+"i": 3,
+"t0": 175.058,
+"t1": 176.717,
+"text": "The slowest gluons are not.",
+"ph": "\u00f0\u0259 sl\u02c8o\u028a\u026ast \u0261lj\u02c8u\u02d0\u0251\u02d0nz \u0251\u02d0\u0279 n\u02c8\u0251\u02d0t."
+},
+{
+"id": "e1",
+"i": 4,
+"t0": 177.057,
+"t1": 178.875,
+"text": "They stay a soft haze around it.",
+"ph": "\u00f0e\u026a st\u02c8e\u026a \u0250 s\u02c8\u0254ft h\u02c8e\u026az \u025a\u0279\u02c8a\u028and \u026at."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 179.675,
+"t1": 182.754,
+"text": "To you, its time runs a hundred million times slow.",
+"ph": "t\u0259 ju\u02d0, \u026ats t\u02c8a\u026am \u0279\u02c8\u028cnz \u0250 h\u02c8\u028cnd\u0279\u026ad m\u02c8\u026ali\u0259n t\u02c8a\u026amz sl\u02c8o\u028a."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 183.094,
+"t1": 184.498,
+"text": "So the storm is frozen.",
+"ph": "s\u02cco\u028a \u00f0\u0259 st\u02c8\u0254\u02d0\u0279m \u026az f\u0279\u02c8o\u028az\u0259n."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 184.838,
+"t1": 186.362,
+"text": "You meet a single snapshot.",
+"ph": "ju\u02d0 m\u02c8i\u02d0t \u0250 s\u02c8\u026a\u014b\u0261\u0259l sn\u02c8\u00e6p\u0283\u0251\u02d0t."
+},
+{
+"id": "e3",
+"i": 0,
+"t0": 187.362,
+"t1": 189.167,
+"text": "Usually, you don't meet it at all.",
+"ph": "j\u02c8u\u02d0\u0292u\u02d0\u0259li, ju\u02d0 d\u02c8o\u028ant m\u02c8i\u02d0t \u026a\u027e \u00e6\u027e \u02c8\u0254\u02d0l."
+},
+{
+"id": "e3",
+"i": 1,
+"t0": 189.507,
+"t1": 192.903,
+"text": "You travel in a bunch of more than a hundred billion protons.",
+"ph": "ju\u02d0 t\u0279\u02c8\u00e6v\u0259l \u026an \u0250 b\u02c8\u028cnt\u0283 \u028cv m\u02c8\u0254\u02d0\u0279 \u00f0\u02cc\u00e6n\u0259 h\u02c8\u028cnd\u0279\u026ad b\u02c8\u026ali\u0259n p\u0279\u02c8o\u028at\u0251\u02d0nz."
+},
+{
+"id": "e3",
+"i": 2,
+"t0": 193.243,
+"t1": 195.355,
+"text": "Another hundred billion come the other way.",
+"ph": "\u0250n\u02c8\u028c\u00f0\u025a h\u02c8\u028cnd\u0279\u026ad b\u02c8\u026ali\u0259n k\u02c8\u028cm \u00f0\u026a \u02c8\u028c\u00f0\u025a w\u02c8e\u026a."
+},
+{
+"id": "e3",
+"i": 3,
+"t0": 195.695,
+"t1": 198.507,
+"text": "And each time, only about sixty pairs collide.",
+"ph": "\u00e6nd \u02c8i\u02d0t\u0283 t\u02c8a\u026am, \u02c8o\u028anli \u0250b\u02cca\u028at s\u02c8\u026aksti p\u02c8\u025b\u0279z k\u0259l\u02c8a\u026ad."
+},
+{
+"id": "e4",
+"i": 0,
+"t0": 199.207,
+"t1": 201.582,
+"text": "You fly through that crowd billions of times.",
+"ph": "ju\u02d0 fl\u02c8a\u026a \u03b8\u0279u\u02d0 \u00f0\u00e6t k\u0279\u02c8a\u028ad b\u02c8\u026ali\u0259nz \u028cv t\u02c8a\u026amz."
+},
+{
+"id": "e4",
+"i": 1,
+"t0": 201.922,
+"t1": 202.885,
+"text": "And then, once...",
+"ph": "\u00e6nd \u00f0\u02c8\u025bn, w\u02c8\u028cns..."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 205.485,
+"t1": 207.858,
+"text": "One gluon from you meets one gluon from it.",
+"ph": "w\u02c8\u028cn \u0261lj\u02c8u\u02d0\u0251\u02d0n f\u0279\u028cm ju\u02d0 m\u02c8i\u02d0ts w\u02c8\u028cn \u0261lj\u02c8u\u02d0\u0251\u02d0n f\u0279\u028cm \u026at."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 209.458,
+"t1": 212.2,
+"text": "And the energy of all that motion turns into matter.",
+"ph": "\u00e6nd \u00f0\u026a \u02c8\u025bn\u025ad\u0292i \u028cv \u02c8\u0254\u02d0l \u00f0\u00e6t m\u02c8o\u028a\u0283\u0259n t\u02c8\u025c\u02d0nz \u02cc\u026ant\u028a m\u02c8\u00e6\u027e\u025a."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 212.54,
+"t1": 216.128,
+"text": "Dozens of new particles, that did not exist a moment ago.",
+"ph": "d\u02c8\u028cz\u0259nz \u028cv n\u02c8u\u02d0 p\u02c8\u0251\u02d0\u0279\u027e\u026ak\u0259lz, \u00f0\u00e6t d\u026adn\u02cc\u0251\u02d0t \u025b\u0261z\u02c8\u026ast \u0250 m\u02c8o\u028am\u0259nt \u0250\u0261\u02c8o\u028a."
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 217.028,
+"t1": 220.806,
+"text": "About once in a billion collisions, one of them is a Higgs boson.",
+"ph": "\u0250b\u02cca\u028at w\u02c8\u028cns \u026an \u0250 b\u02c8\u026ali\u0259n k\u0259l\u02c8\u026a\u0292\u0259nz, w\u02c8\u028cn \u028cv \u00f0\u02cc\u025bm \u026az \u0250 h\u02c8\u026a\u0261z b\u02c8\u0251\u02d0s\u0259n."
+},
+{
+"id": "f4",
+"i": 0,
+"t0": 221.706,
+"t1": 222.41,
+"text": "And you?",
+"ph": "\u00e6nd ju\u02d0?"
+},
+{
+"id": "f4",
+"i": 1,
+"t0": 222.75,
+"t1": 223.568,
+"text": "You are gone.",
+"ph": "ju\u02d0 \u0251\u02d0\u0279 \u0261\u02c8\u0254n."
+},
+{
+"id": "f4",
+"i": 2,
+"t0": 223.908,
+"t1": 226.589,
+"text": "Your quarks fly off, inside other particles.",
+"ph": "j\u028a\u0279 kw\u02c8\u0251\u02d0\u0279ks fl\u02c8a\u026a \u02c8\u0254f, \u026ans\u02c8a\u026ad \u02c8\u028c\u00f0\u025a p\u02c8\u0251\u02d0\u0279\u027e\u026ak\u0259lz."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 227.989,
+"t1": 231.763,
+"text": "So, if a friend asks what it is like to be a proton in a collider:",
+"ph": "s\u02c8o\u028a, \u026af \u0250 f\u0279\u02c8\u025bnd \u02c8\u00e6sks w\u028ct \u026a\u027e \u026az l\u02c8a\u026ak t\u0259bi \u0250 p\u0279\u02c8o\u028at\u0251\u02d0n \u026an \u0250 k\u0259l\u02c8a\u026ad\u025a:"
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 232.263,
+"t1": 234.99,
+"text": "Your world is a hoop, and your day is five seconds.",
+"ph": "j\u028a\u0279 w\u02c8\u025c\u02d0ld \u026az \u0250 h\u02c8u\u02d0p, \u00e6nd j\u028a\u0279 d\u02c8e\u026a \u026az f\u02c8a\u026av s\u02c8\u025bk\u0259ndz."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 235.33,
+"t1": 237.542,
+"text": "All you can see is one bright point ahead.",
+"ph": "\u02c8\u0254\u02d0l ju\u02d0 k\u00e6n s\u02c8i\u02d0 \u026az w\u02c8\u028cn b\u0279\u02c8a\u026at p\u02c8\u0254\u026ant \u0250h\u02c8\u025bd."
+},
+{
+"id": "g3",
+"i": 0,
+"t0": 238.142,
+"t1": 240.738,
+"text": "What comes out of it measures flat, but looks round.",
+"ph": "w\u02cc\u028ct k\u02c8\u028cmz \u02cca\u028a\u027e\u0259v \u026at m\u02c8\u025b\u0292\u025az fl\u02c8\u00e6t, b\u02cc\u028ct l\u02c8\u028aks \u0279\u02c8a\u028and."
+},
+{
+"id": "g3",
+"i": 1,
+"t0": 241.078,
+"t1": 243.295,
+"text": "And when you meet, motion becomes matter.",
+"ph": "\u00e6nd w\u025bn ju\u02d0 m\u02c8i\u02d0t, m\u02c8o\u028a\u0283\u0259n b\u026ak\u02cc\u028cmz m\u02c8\u00e6\u027e\u025a."
+}
+]
+}

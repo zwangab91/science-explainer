@@ -22,6 +22,7 @@ Data, images and tools by other people that were used to make the films. Each fi
 | Milky Way in Hawking Radiation; Earth in The Michelson–Morley Experiment | Solar System Scope, CC BY 4.0 |
 | Earth and Moon surfaces | NASA Blue Marble and NASA-derived maps, through the `three` and `three-globe` packages |
 | People | [Microsoft Rocketbox avatars](https://github.com/microsoft/Microsoft-Rocketbox), MIT licence |
+| Astronaut suit, lunar lander and Apollo 15 landing site in The Hammer and the Feather | [NASA 3D Resources](https://github.com/nasa/NASA-3D-Resources) |
 | Hand model | `@webxr-input-profiles/assets` |
 
 ## Tools

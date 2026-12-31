@@ -1,0 +1,3 @@
+landing 1971-07-30 22:16:00 UT: Sun overhead at longitude +80.5, height 11.8 deg, compass 96; Moon 95 deg from the Sun (180 = full)
+drop 1971-08-02 12:56:35 UT: Sun overhead at longitude +48.6, height 39.5 deg, compass 114; Moon 125 deg from the Sun (180 = full)
+film: Sun height 35.4 deg

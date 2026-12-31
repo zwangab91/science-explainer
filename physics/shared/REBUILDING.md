@@ -2,13 +2,22 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-37 of 76 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+39 of 77 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
-1. Open the film's `utils/` folder and download the package named there (20 to 100 MB each). Check its SHA-256.
+1. Open the film's `utils/` folder and download the package named there (mostly 20 to 100 MB). Check its SHA-256.
 2. Use a Linux machine (Ubuntu 24.04, x86-64, 4 or more processor cores, 16 GB of memory). No graphics card is needed.
 3. Follow `BUILD.md`. In most packages that means `bash setup.sh`, then `bash build.sh`. A film takes from 15 minutes to a few hours.
+
+Some films are drawn in a browser and need Node.js 22, but Ubuntu 24.04's own package is version 18. If `node -v` doesn't say v22, run this first:
+
+```
+curl -fLO https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz
+echo "041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463  node-v22.24.0-linux-x64.tar.gz" | sha256sum -c
+tar xzf node-v22.24.0-linux-x64.tar.gz
+export PATH="$PWD/node-v22.24.0-linux-x64/bin:$PATH"
+```
 
 ## What "exactly" means
 
@@ -65,9 +74,11 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - [What If You Were an Atom?](../atom-film/opus5.6-medium/utils/README.md)
 - [What If You Were an Electron?](../electron-film/opus5.6-medium/utils/README.md)
 - [What If You Were a Molecule?](../molecule/opus5.6-medium/utils/README.md)
+- [What If You Were a Proton in a Collider?](../collider-proton/opus5.6-medium/utils/README.md)
 - [Magnets and Phase Transitions](../magnets/opus5.6-medium/utils/README.md)
 - [Renormalization](../renormalization/opus5.6-medium/utils/README.md)
 - [Maxwell's Demon](../maxwells-demon/opus5.6-medium/utils/README.md)
+- [The Hammer and the Feather](../hammer-and-feather/opus5.6-medium/utils/README.md)
 - [Symmetry and Generalized Symmetries](../symmetry/opus5.6-medium/utils/README.md)
 - [Gradient and Curl](../gradient-and-curl/opus5.6-medium/utils/README.md)
 - [Maxwell's Equations](../maxwells-equations/opus5.6-medium/utils/README.md)

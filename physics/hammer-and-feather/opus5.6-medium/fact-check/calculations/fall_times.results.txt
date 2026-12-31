@@ -1,0 +1,12 @@
+no air, 1.15 m: 0.484 s;  1.2 m: 0.495 s;  Moon 1.13/1.18/1.2 m: 1.18, 1.21, 1.22 s
+feather, drag coefficient 1.0: steady 1.24 m/s; 1.15 m in full air 1.01 s, a tenth 0.54, a hundredth 0.490
+feather, drag coefficient 1.3: steady 1.09 m/s; 1.15 m in full air 1.13 s, a tenth 0.56, a hundredth 0.492
+feather, drag coefficient 1.6: steady 0.98 m/s; 1.15 m in full air 1.24 s, a tenth 0.58, a hundredth 0.494
+hammer, drag coefficient 0.8: top speed 41 m/s; 1.15 m 0.4848 s (0.5 ms later than in no air); air push at 9.1 m/s = 5.0% of weight
+hammer, drag coefficient 1.1: top speed 35 m/s; 1.15 m 0.4850 s (0.8 ms later than in no air); air push at 9.1 m/s = 6.8% of weight
+hammer, drag coefficient 1.4: top speed 31 m/s; 1.15 m 0.4852 s (1.0 ms later than in no air); air push at 9.1 m/s = 8.7% of weight
+Moon moves 2.03e-23 m = 1.21e-08 of a proton width (1.13 m fall)
+Moon moves 2.16e-23 m = 1.28e-08 of a proton width (1.20 m fall)
+mass ratio 1109 with 1.19 g, 44 with the 30 g printed in the report; gravity ratio 0.165
+drop at 1971-08-02 12:56:35 UT
+paper ball 7 cm: 0.52 s for 1.2 m; flat sheet at least 1.22 s if it stayed level

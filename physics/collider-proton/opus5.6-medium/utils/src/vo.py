@@ -38,7 +38,7 @@ L=[
 L=[(a,b.replace("it would be about as thick as a brick is long... no: twelve centimeters.","it would be only twelve centimeters thick.") if a=="d3" else b,c) for a,b,c in L]
 PH={'pɛnɹˈoʊz':'pˈɛnɹoʊz'}
 if __name__=='__main__':
-    T=Tokenizer();k=Kokoro("../tts/kokoro-v1.0.onnx","../tts/voices-v1.0.bin")
+    T=Tokenizer();k=Kokoro("../models/kokoro-v1.0.onnx","../models/voices-v1.0.bin")
     sr=24000;t=2.6;out=[np.zeros(int(t*sr))];cues=[]
     for id,tx,gap in L:
         S=re.split(r'(?<=[.?!:]) ',tx)

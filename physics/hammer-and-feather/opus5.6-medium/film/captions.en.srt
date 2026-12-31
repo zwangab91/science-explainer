@@ -1,0 +1,300 @@
+1
+00:00:01,600 --> 00:00:05,229
+In nineteen seventy-one, an astronaut stood on the Moon, with a
+
+2
+00:00:05,229 --> 00:00:07,937
+hammer in one hand, and a feather in the other.
+
+3
+00:00:08,437 --> 00:00:10,115
+He held them out, and let go.
+
+4
+00:00:11,115 --> 00:00:12,402
+Which one lands first?
+
+5
+00:00:16,802 --> 00:00:18,529
+On Earth, it's not even close.
+
+6
+00:00:18,869 --> 00:00:21,402
+Drop them together, and the hammer hits the floor
+
+7
+00:00:21,402 --> 00:00:23,624
+while the feather is still on its way down.
+
+8
+00:00:24,424 --> 00:00:29,193
+So for most of history, the usual answer, going back to Aristotle, was simple.
+
+9
+00:00:29,533 --> 00:00:31,034
+Heavy things fall faster.
+
+10
+00:00:31,934 --> 00:00:32,854
+But try this.
+
+11
+00:00:33,194 --> 00:00:35,902
+Take two sheets of paper, exactly the same.
+
+12
+00:00:36,242 --> 00:00:37,612
+Crumple one into a ball.
+
+13
+00:00:37,952 --> 00:00:39,281
+It still weighs the same.
+
+14
+00:00:39,621 --> 00:00:40,620
+Now drop them.
+
+15
+00:00:43,220 --> 00:00:44,659
+The ball wins, easily.
+
+16
+00:00:44,999 --> 00:00:46,207
+So it can't be the weight.
+
+17
+00:00:46,547 --> 00:00:47,907
+The weight never changed.
+
+18
+00:00:48,247 --> 00:00:50,709
+What changed is how much air gets in the way.
+
+19
+00:00:51,609 --> 00:00:54,578
+About four hundred years ago, Galileo found a way
+
+20
+00:00:54,578 --> 00:00:56,880
+to see past the air, just by thinking.
+
+21
+00:00:57,220 --> 00:00:59,256
+Take a heavy stone, and a light one.
+
+22
+00:00:59,596 --> 00:01:02,313
+And suppose the heavy one really does fall faster.
+
+23
+00:01:02,913 --> 00:01:04,121
+Now tie them together.
+
+24
+00:01:04,461 --> 00:01:06,964
+The slow little stone should hold the big one back.
+
+25
+00:01:07,304 --> 00:01:09,824
+So the pair falls slower than the big stone alone.
+
+26
+00:01:10,424 --> 00:01:13,420
+But the pair is also heavier than the big stone alone.
+
+27
+00:01:13,760 --> 00:01:15,167
+So it should fall faster.
+
+28
+00:01:15,767 --> 00:01:17,002
+Slower, and faster.
+
+29
+00:01:17,342 --> 00:01:18,414
+It can't do both.
+
+30
+00:01:18,754 --> 00:01:21,753
+The simplest way out: without air, the two stones
+
+31
+00:01:21,753 --> 00:01:24,263
+were falling at the same speed all along.
+
+32
+00:01:25,263 --> 00:01:26,062
+But wait.
+
+33
+00:01:26,402 --> 00:01:28,940
+Gravity really does pull harder on heavy things.
+
+34
+00:01:29,280 --> 00:01:30,556
+So why don't they win?
+
+35
+00:01:31,156 --> 00:01:32,632
+Picture one falling brick.
+
+36
+00:01:32,972 --> 00:01:34,966
+Now ten of them, side by side.
+
+37
+00:01:35,306 --> 00:01:37,042
+Of course they all fall together.
+
+38
+00:01:37,382 --> 00:01:40,358
+Glue them into one big block, and nothing changes.
+
+39
+00:01:40,958 --> 00:01:42,942
+The block is pulled ten times harder.
+
+40
+00:01:43,282 --> 00:01:46,499
+But there's also ten times as much of it to get moving.
+
+41
+00:01:46,839 --> 00:01:48,069
+The two cancel out.
+
+42
+00:01:49,069 --> 00:01:51,118
+So what holds the feather back is the air.
+
+43
+00:01:51,458 --> 00:01:55,000
+The faster something falls, the harder the air pushes against it.
+
+44
+00:01:55,500 --> 00:01:57,158
+The feather weighs almost nothing.
+
+45
+00:01:57,498 --> 00:02:00,785
+So the push soon matches its weight, and it stops speeding up.
+
+46
+00:02:01,125 --> 00:02:02,465
+The hammer weighs far more.
+
+47
+00:02:02,805 --> 00:02:05,334
+In a short fall, it barely notices the air.
+
+48
+00:02:06,034 --> 00:02:09,415
+That's why, in everyday life, heavy things often do win.
+
+49
+00:02:09,755 --> 00:02:11,263
+So let's take the air away.
+
+50
+00:02:12,063 --> 00:02:14,314
+Here's the same drop, with all of the air.
+
+51
+00:02:14,654 --> 00:02:15,760
+With a tenth of it.
+
+52
+00:02:16,100 --> 00:02:17,065
+With a hundredth.
+
+53
+00:02:17,405 --> 00:02:18,210
+And with none.
+
+54
+00:02:23,810 --> 00:02:25,663
+The less air, the closer the race.
+
+55
+00:02:26,003 --> 00:02:29,374
+Which brings us back to the Moon, where there's no air to push back.
+
+56
+00:02:29,974 --> 00:02:32,204
+August second, nineteen seventy-one.
+
+57
+00:02:32,544 --> 00:02:33,918
+Commander David Scott.
+
+58
+00:02:34,258 --> 00:02:37,427
+The hammer weighs about a thousand times more than the feather.
+
+59
+00:02:40,827 --> 00:02:41,885
+They land together.
+
+60
+00:02:42,785 --> 00:02:45,815
+Metal and feather, side by side, all the way down.
+
+61
+00:02:46,155 --> 00:02:49,774
+It looks slow, because the Moon's pull is only a sixth of ours.
+
+62
+00:02:50,114 --> 00:02:51,522
+But it's the same for both.
+
+63
+00:02:52,422 --> 00:02:56,138
+If you want to be picky, the hammer also pulls the Moon up to meet it.
+
+64
+00:02:56,478 --> 00:02:58,957
+But in that whole fall, the Moon moves about
+
+65
+00:02:58,957 --> 00:03:01,492
+a hundred-millionth of the width of a proton.
+
+66
+00:03:02,392 --> 00:03:04,284
+So, do heavy things fall faster?
+
+67
+00:03:04,624 --> 00:03:06,245
+Only when air gets in the way.
+
+68
+00:03:06,585 --> 00:03:08,877
+Gravity pulls harder on heavy things, but
+
+69
+00:03:08,877 --> 00:03:11,001
+heavy things are harder to get moving.
+
+70
+00:03:11,341 --> 00:03:13,799
+Take away the air, and a hammer, a feather,
+
+71
+00:03:13,799 --> 00:03:15,856
+and you would all fall side by side.
+
+72
+00:03:16,756 --> 00:03:20,353
+Why the two always cancel so perfectly is a deeper puzzle.
+
+73
+00:03:20,693 --> 00:03:24,319
+It's the one that led Einstein to a whole new idea of gravity.
+
+74
+00:03:25,219 --> 00:03:26,021
+And the feather?
+
+75
+00:03:26,361 --> 00:03:29,890
+As far as anyone knows, it's still up there, lying in the dust.
+

@@ -7,7 +7,7 @@ def noise3(n=64,b=1.7):
     k=np.fft.fftfreq(n)*n;K=np.sqrt(k[:,None,None]**2+k[None,:,None]**2+k[None,None,:]**2);A=np.where((K>1)&(K<22),np.maximum(K,1)**(-b),0)
     v=np.fft.ifftn(np.fft.fftn(rng.standard_normal((n,)*3))*A).real;return (v/v.std()).astype('f4')
 NZ=ctx.texture3d((64,64,64),2,np.stack([noise3(),noise3()],-1).astype('f2').tobytes(),dtype='f2');NZ.filter=(moderngl.LINEAR,)*2
-earth=Image.open('../npm/package/example/img/earth-blue-marble.jpg').convert('RGB').resize((2048,1024));ET=ctx.texture(earth.size,3,earth.tobytes());ET.filter=(moderngl.LINEAR,)*2
+earth=Image.open('../textures/earth-blue-marble.jpg').convert('RGB').resize((2048,1024));ET=ctx.texture(earth.size,3,earth.tobytes());ET.filter=(moderngl.LINEAR,)*2
 CAMG='uniform vec3 cp;uniform mat3 cr;uniform float cf;vec3 rd(){vec2 q=(uv-.5)*vec2(1920,1080);return normalize(cr[0]*q.x+cr[1]*q.y+cr[2]*cf);}\n'
 def cu(c): return dict(cp=c.pos,cr=c.R.T,cf=float(c.f))
 blit=Pass('uniform sampler2D s;uniform float g;void main(){o=vec4(texture(s,uv).rgb*g,0);}')

@@ -1,0 +1,19 @@
+# Inputs
+
+Everything else in the film (protons, pipe, tracks, people, music, sound effects) is made by the code in `src/`.
+
+| File | Where used | Address | SHA-256 | Licence | Included |
+|---|---|---|---|---|---|
+| inter-latin-400-normal.ttf | labels | https://registry.npmjs.org/@fontsource/inter/-/inter-6.0.2.tgz, folder files, `inter-latin-400-normal.woff2` unpacked to TrueType with fontTools (the same apart from a date in the header) | `253f4598e87e373847a3b37e31adef161f52d0ab82e06de658e87f0de860baa3` | SIL OFL 1.1 | yes, `fonts/` |
+| inter-latin-500-normal.ttf | labels | https://registry.npmjs.org/@fontsource/inter/-/inter-6.0.2.tgz, folder files, `inter-latin-500-normal.woff2` unpacked to TrueType with fontTools (the same apart from a date in the header) | `4f72af58344495955d46ec41fe08e46974ff57e9722d9f680d8e5dd3a17ec862` | SIL OFL 1.1 | yes, `fonts/` |
+| inter-latin-600-normal.ttf | labels | https://registry.npmjs.org/@fontsource/inter/-/inter-6.0.2.tgz, folder files, `inter-latin-600-normal.woff2` unpacked to TrueType with fontTools (the same apart from a date in the header) | `8fbce8860d2bdf7744544449621c51ada483c7f47c472569a1238c7eaad97c26` | SIL OFL 1.1 | yes, `fonts/` |
+| cormorant-garamond-latin-500-normal.ttf | title and large lettering | https://registry.npmjs.org/@fontsource/cormorant-garamond/-/cormorant-garamond-6.0.2.tgz, folder files, `cormorant-garamond-latin-500-normal.woff2` unpacked the same way | `7305bfb75f8a742657cf7c3e826e0dfc2dbc685a8fac8f254a843bb9ae107f2e` | SIL OFL 1.1 | yes, `fonts/` |
+| cormorant-garamond-latin-600-normal.ttf | title and large lettering | https://registry.npmjs.org/@fontsource/cormorant-garamond/-/cormorant-garamond-6.0.2.tgz, folder files, `cormorant-garamond-latin-600-normal.woff2` unpacked the same way | `1c076e57de46a878705a1df878ab4212215e0d996ce4a127d293de439a9b78fa` | SIL OFL 1.1 | yes, `fonts/` |
+| earth-blue-marble.jpg | Earth as a flattened disc | npm package three-globe 2.45.7, https://registry.npmjs.org/three-globe/-/three-globe-2.45.7.tgz, folder example/img | `228deba2e4b600146bdcb6cfa359b8ead6aacc2b1c13550a29cd82824cfa1c01` | MIT package; picture believed to be NASA Blue Marble, public domain | yes, `textures/` |
+| terr.npz | terrain around Geneva, made by `src/terr.py` | from the tiles in the next row | `e9f92b4f217f149beebdb9ad80f77898c26d60ba094696df7687c0f1aba76360` | see next row | yes, `data/` |
+| 182 height-map tiles | source of terr.npz | AWS Terrain Tiles, https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/{x}/{y}.png, x 2111 to 2124, y 1446 to 1458 | one per tile in `data/terrain-tiles.sha256` | open data from several agencies; credits: https://github.com/tilezen/joerd/blob/master/docs/attribution.md | no, `TILES=1 bash setup.sh` fetches them |
+| ev.npz | tracks of the simulated collisions, made by `src/ev.py` with Pythia 8.319 | this folder | `6f31ce170ba519c51ec66b8a4f4f75ef7930cdd8d16012acaaa84577ffe96c48` | made for this film (Pythia itself: GPL 2 or later) | yes, `data/` |
+| kokoro-v1.0.onnx | narration voice (af_heart) | https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx | `7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5` | Apache 2.0 (Kokoro-82M weights) | no, `setup.sh` fetches it |
+| voices-v1.0.bin | narration voice (af_heart) | https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin | `bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d` | Apache 2.0 | no, `setup.sh` fetches it |
+| narration.flac | voice track, made by `src/vo.py` | this folder | `a332b1998640d64fce258708de366dc64b95a91f350f2d8b6e1ecfaddf197a92` | made for this film | yes, `audio/` |
+| final-mix.flac | finished sound, made by `src/audio.py` and the ffmpeg limiter | this folder | `bb01c91e75651da031eb00bc6ed9ef03d4994238d9e93aecc53e2650184daf83` | made for this film | yes, `audio/` |

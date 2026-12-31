@@ -1,6 +1,6 @@
 import sherpa_onnx,soundfile as sf,json,glob,sys
 from scipy.signal import resample_poly
-d='../tts/sherpa-onnx-whisper-base.en/base.en-'
+d='../models/sherpa-onnx-whisper-base.en/base.en-'
 r=sherpa_onnx.OfflineRecognizer.from_whisper(encoder=d+'encoder.int8.onnx',decoder=d+'decoder.int8.onnx',tokens=d+'tokens.txt',num_threads=4)
 w,s=sf.read(sys.argv[1]);w=w.mean(1) if w.ndim>1 else w
 C=json.load(open('cues.json'))['cues'];g={}

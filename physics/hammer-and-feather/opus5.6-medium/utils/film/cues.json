@@ -1,0 +1,481 @@
+{
+"dur": 213.8905,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 1.6,
+"t1": 7.937,
+"text": "In nineteen seventy-one, an astronaut stood on the Moon, with a hammer in one hand, and a feather in the other."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 8.437,
+"t1": 10.115,
+"text": "He held them out, and let go."
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 11.115,
+"t1": 12.402,
+"text": "Which one lands first?"
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 16.802,
+"t1": 18.529,
+"text": "On Earth, it's not even close."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 18.869,
+"t1": 23.624,
+"text": "Drop them together, and the hammer hits the floor while the feather is still on its way down."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 24.424,
+"t1": 29.193,
+"text": "So for most of history, the usual answer, going back to Aristotle, was simple."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 29.533,
+"t1": 31.034,
+"text": "Heavy things fall faster."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 31.934,
+"t1": 32.854,
+"text": "But try this."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 33.194,
+"t1": 35.902,
+"text": "Take two sheets of paper, exactly the same."
+},
+{
+"id": "c1",
+"i": 2,
+"t0": 36.242,
+"t1": 37.612,
+"text": "Crumple one into a ball."
+},
+{
+"id": "c1",
+"i": 3,
+"t0": 37.952,
+"t1": 39.281,
+"text": "It still weighs the same."
+},
+{
+"id": "c1",
+"i": 4,
+"t0": 39.621,
+"t1": 40.62,
+"text": "Now drop them."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 43.22,
+"t1": 44.659,
+"text": "The ball wins, easily."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 44.999,
+"t1": 46.207,
+"text": "So it can't be the weight."
+},
+{
+"id": "c2",
+"i": 2,
+"t0": 46.547,
+"t1": 47.907,
+"text": "The weight never changed."
+},
+{
+"id": "c2",
+"i": 3,
+"t0": 48.247,
+"t1": 50.709,
+"text": "What changed is how much air gets in the way."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 51.609,
+"t1": 56.88,
+"text": "About four hundred years ago, Galileo found a way to see past the air, just by thinking."
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 57.22,
+"t1": 59.256,
+"text": "Take a heavy stone, and a light one."
+},
+{
+"id": "d1",
+"i": 2,
+"t0": 59.596,
+"t1": 62.313,
+"text": "And suppose the heavy one really does fall faster."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 62.913,
+"t1": 64.121,
+"text": "Now tie them together."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 64.461,
+"t1": 66.964,
+"text": "The slow little stone should hold the big one back."
+},
+{
+"id": "d2",
+"i": 2,
+"t0": 67.304,
+"t1": 69.824,
+"text": "So the pair falls slower than the big stone alone."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 70.424,
+"t1": 73.42,
+"text": "But the pair is also heavier than the big stone alone."
+},
+{
+"id": "d3",
+"i": 1,
+"t0": 73.76,
+"t1": 75.167,
+"text": "So it should fall faster."
+},
+{
+"id": "d4",
+"i": 0,
+"t0": 75.767,
+"t1": 77.002,
+"text": "Slower, and faster."
+},
+{
+"id": "d4",
+"i": 1,
+"t0": 77.342,
+"t1": 78.414,
+"text": "It can't do both."
+},
+{
+"id": "d4",
+"i": 2,
+"t0": 78.754,
+"t1": 84.263,
+"text": "The simplest way out: without air, the two stones were falling at the same speed all along."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 85.263,
+"t1": 86.062,
+"text": "But wait."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 86.402,
+"t1": 88.94,
+"text": "Gravity really does pull harder on heavy things."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 89.28,
+"t1": 90.556,
+"text": "So why don't they win?"
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 91.156,
+"t1": 92.632,
+"text": "Picture one falling brick."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 92.972,
+"t1": 94.966,
+"text": "Now ten of them, side by side."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 95.306,
+"t1": 97.042,
+"text": "Of course they all fall together."
+},
+{
+"id": "e2",
+"i": 3,
+"t0": 97.382,
+"t1": 100.358,
+"text": "Glue them into one big block, and nothing changes."
+},
+{
+"id": "e3",
+"i": 0,
+"t0": 100.958,
+"t1": 102.942,
+"text": "The block is pulled ten times harder."
+},
+{
+"id": "e3",
+"i": 1,
+"t0": 103.282,
+"t1": 106.499,
+"text": "But there's also ten times as much of it to get moving."
+},
+{
+"id": "e3",
+"i": 2,
+"t0": 106.839,
+"t1": 108.069,
+"text": "The two cancel out."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 109.069,
+"t1": 111.118,
+"text": "So what holds the feather back is the air."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 111.458,
+"t1": 115.0,
+"text": "The faster something falls, the harder the air pushes against it."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 115.5,
+"t1": 117.158,
+"text": "The feather weighs almost nothing."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 117.498,
+"t1": 120.785,
+"text": "So the push soon matches its weight, and it stops speeding up."
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 121.125,
+"t1": 122.465,
+"text": "The hammer weighs far more."
+},
+{
+"id": "f2",
+"i": 3,
+"t0": 122.805,
+"t1": 125.334,
+"text": "In a short fall, it barely notices the air."
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 126.034,
+"t1": 129.415,
+"text": "That's why, in everyday life, heavy things often do win."
+},
+{
+"id": "f3",
+"i": 1,
+"t0": 129.755,
+"t1": 131.263,
+"text": "So let's take the air away."
+},
+{
+"id": "f4",
+"i": 0,
+"t0": 132.063,
+"t1": 134.314,
+"text": "Here's the same drop, with all of the air."
+},
+{
+"id": "f4",
+"i": 1,
+"t0": 134.654,
+"t1": 135.76,
+"text": "With a tenth of it."
+},
+{
+"id": "f4",
+"i": 2,
+"t0": 136.1,
+"t1": 137.065,
+"text": "With a hundredth."
+},
+{
+"id": "f4",
+"i": 3,
+"t0": 137.405,
+"t1": 138.21,
+"text": "And with none."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 143.81,
+"t1": 145.663,
+"text": "The less air, the closer the race."
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 146.003,
+"t1": 149.374,
+"text": "Which brings us back to the Moon, where there's no air to push back."
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 149.974,
+"t1": 152.204,
+"text": "August second, nineteen seventy-one."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 152.544,
+"t1": 153.918,
+"text": "Commander David Scott."
+},
+{
+"id": "g2",
+"i": 2,
+"t0": 154.258,
+"t1": 157.427,
+"text": "The hammer weighs about a thousand times more than the feather."
+},
+{
+"id": "g3",
+"i": 0,
+"t0": 160.827,
+"t1": 161.885,
+"text": "They land together."
+},
+{
+"id": "g4",
+"i": 0,
+"t0": 162.785,
+"t1": 165.815,
+"text": "Metal and feather, side by side, all the way down."
+},
+{
+"id": "g4",
+"i": 1,
+"t0": 166.155,
+"t1": 169.774,
+"text": "It looks slow, because the Moon's pull is only a sixth of ours."
+},
+{
+"id": "g4",
+"i": 2,
+"t0": 170.114,
+"t1": 171.522,
+"text": "But it's the same for both."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 172.422,
+"t1": 176.138,
+"text": "If you want to be picky, the hammer also pulls the Moon up to meet it."
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 176.478,
+"t1": 181.492,
+"text": "But in that whole fall, the Moon moves about a hundred-millionth of the width of a proton."
+},
+{
+"id": "i1",
+"i": 0,
+"t0": 182.392,
+"t1": 184.284,
+"text": "So, do heavy things fall faster?"
+},
+{
+"id": "i1",
+"i": 1,
+"t0": 184.624,
+"t1": 186.245,
+"text": "Only when air gets in the way."
+},
+{
+"id": "i1",
+"i": 2,
+"t0": 186.585,
+"t1": 191.001,
+"text": "Gravity pulls harder on heavy things, but heavy things are harder to get moving."
+},
+{
+"id": "i1",
+"i": 3,
+"t0": 191.341,
+"t1": 195.856,
+"text": "Take away the air, and a hammer, a feather, and you would all fall side by side."
+},
+{
+"id": "i2",
+"i": 0,
+"t0": 196.756,
+"t1": 200.353,
+"text": "Why the two always cancel so perfectly is a deeper puzzle."
+},
+{
+"id": "i2",
+"i": 1,
+"t0": 200.693,
+"t1": 204.319,
+"text": "It's the one that led Einstein to a whole new idea of gravity."
+},
+{
+"id": "i3",
+"i": 0,
+"t0": 205.219,
+"t1": 206.021,
+"text": "And the feather?"
+},
+{
+"id": "i3",
+"i": 1,
+"t0": 206.361,
+"t1": 209.89,
+"text": "As far as anyone knows, it's still up there, lying in the dust."
+}
+]
+}

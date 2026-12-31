@@ -1,4 +1,6 @@
 # independent checks of what the shaders draw (brute-force light travel, no shared code)
+import sys,os
+os.chdir(os.path.dirname(os.path.abspath(__file__))+"/../src");sys.path.insert(0,".")
 import numpy as np
 from sc import *
 from scipy.optimize import brentq

@@ -7,7 +7,7 @@ G=[('Relativity',['light-speed','twin-paradox','muon-time-dilation','simultaneit
 ('Particles and forces',['standard-model','feynman-diagrams','higgs-field','antimatter','why-there-is-something','fission-and-fusion','asymptotic-freedom','parity','half-life','neutrino-oscillation']),
 ('The universe and empty space',['first-three-minutes','cosmic-inflation','cmb-afterglow','where-elements-come-from','dead-stars','expanding-universe','olbers-paradox','dark-energy','dark-matter','quantum-fluctuations','casimir-effect']),
 ('What would I see?',['atom-film','electron-film','molecule','neutrino','collider-proton','neutron-star-surface','falling-into-the-sun','shrinking']),
-('Matter, symmetry and mathematics',['magnets','renormalization','quantum-hall-effect','transistor','entropy','maxwells-demon','brownian-motion','least-action','symmetry','gradient-and-curl','maxwells-equations','nash-equilibrium'])]
+('Matter, symmetry and mathematics',['magnets','renormalization','quantum-hall-effect','transistor','entropy','maxwells-demon','brownian-motion','least-action','hammer-and-feather','symmetry','gradient-and-curl','maxwells-equations','nash-equilibrium'])]
 assert sorted(sum([b for a,b in G],[]))==sorted(M)
 RBH=json.load(open('/tmp/w/rbhost.json')); TST=json.load(open('/tmp/w/tested.json')) if os.path.exists('/tmp/w/tested.json') else {}
 def table(pre):
@@ -94,6 +94,7 @@ Data, images and tools by other people that were used to make the films. Each fi
 | Milky Way in Hawking Radiation; Earth in The Michelson–Morley Experiment | Solar System Scope, CC BY 4.0 |
 | Earth and Moon surfaces | NASA Blue Marble and NASA-derived maps, through the `three` and `three-globe` packages |
 | People | [Microsoft Rocketbox avatars](https://github.com/microsoft/Microsoft-Rocketbox), MIT licence |
+| Astronaut suit, lunar lander and Apollo 15 landing site in The Hammer and the Feather | [NASA 3D Resources](https://github.com/nasa/NASA-3D-Resources) |
 | Hand model | `@webxr-input-profiles/assets` |
 
 ## Tools
@@ -149,9 +150,18 @@ The films are made by programs. The programs work out the physics, draw every fr
 
 ## How to do it
 
-1. Open the film's `utils/` folder and download the package named there (20 to 100 MB each). Check its SHA-256.
+1. Open the film's `utils/` folder and download the package named there (mostly 20 to 100 MB). Check its SHA-256.
 2. Use a Linux machine (Ubuntu 24.04, x86-64, 4 or more processor cores, 16 GB of memory). No graphics card is needed.
 3. Follow `BUILD.md`. In most packages that means `bash setup.sh`, then `bash build.sh`. A film takes from 15 minutes to a few hours.
+
+Some films are drawn in a browser and need Node.js 22, but Ubuntu 24.04's own package is version 18. If `node -v` doesn't say v22, run this first:
+
+```
+curl -fLO https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz
+echo "041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463  node-v22.24.0-linux-x64.tar.gz" | sha256sum -c
+tar xzf node-v22.24.0-linux-x64.tar.gz
+export PATH="$PWD/node-v22.24.0-linux-x64/bin:$PATH"
+```
 
 ## What "exactly" means
 
