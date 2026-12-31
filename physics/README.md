@@ -70,7 +70,7 @@ Each topic has a folder, and inside it one folder per way of making the film. `o
 | [Feynman Diagrams](feynman-diagrams/opus5.6-medium) | 4:09 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/feynman-diagrams/opus5.6-medium/feynman-diagrams.mp4) |
 | [The Higgs Field](higgs-field/opus5.6-medium) | 3:37 | [corrected](higgs-field/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/higgs-field/opus5.6-medium/higgs-field.mp4) |
 | [Antimatter](antimatter/opus5.6-medium) | 4:36 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/antimatter/opus5.6-medium/antimatter.mp4) |
-| [Why Is There Something?](why-there-is-something/opus5.6-medium) | | correction in progress | not yet |
+| [Why Is There Something?](why-there-is-something/opus5.6-medium) | 4:01 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/why-there-is-something/opus5.6-medium/why-there-is-something.mp4) |
 | [Asymptotic Freedom](asymptotic-freedom/opus5.6-medium) | 4:26 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/asymptotic-freedom/opus5.6-medium/asymptotic-freedom.mp4) |
 | [Parity Violation](parity/opus5.6-medium) | 4:06 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/parity/opus5.6-medium/parity.mp4) |
 | [Radioactive Half-Life](half-life/opus5.6-medium) | 3:55 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/half-life/opus5.6-medium/half-life.mp4) |

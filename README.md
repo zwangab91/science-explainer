@@ -67,7 +67,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [Feynman Diagrams](physics/feynman-diagrams/opus5.6-medium) | 4:09 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/feynman-diagrams/opus5.6-medium/feynman-diagrams.mp4) |
 | [The Higgs Field](physics/higgs-field/opus5.6-medium) | 3:37 | [corrected](physics/higgs-field/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/higgs-field/opus5.6-medium/higgs-field.mp4) |
 | [Antimatter](physics/antimatter/opus5.6-medium) | 4:36 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/antimatter/opus5.6-medium/antimatter.mp4) |
-| [Why Is There Something?](physics/why-there-is-something/opus5.6-medium) | | correction in progress | not yet |
+| [Why Is There Something?](physics/why-there-is-something/opus5.6-medium) | 4:01 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/why-there-is-something/opus5.6-medium/why-there-is-something.mp4) |
 | [Asymptotic Freedom](physics/asymptotic-freedom/opus5.6-medium) | 4:26 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/asymptotic-freedom/opus5.6-medium/asymptotic-freedom.mp4) |
 | [Parity Violation](physics/parity/opus5.6-medium) | 4:06 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/parity/opus5.6-medium/parity.mp4) |
 | [Radioactive Half-Life](physics/half-life/opus5.6-medium) | 3:55 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/half-life/opus5.6-medium/half-life.mp4) |
@@ -132,6 +132,6 @@ Also here:
 
 ## Numbers
 
-- 59 films are published here. 30 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $515 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 60 films are published here. 30 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $524 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026.

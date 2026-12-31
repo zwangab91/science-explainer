@@ -1,0 +1,516 @@
+{
+"dur": 241.6595,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 1.6,
+"t1": 3.177,
+"text": "Here are two boxes of sand."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 3.517,
+"t1": 5.392,
+"text": "There are a billion grains in each one."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 5.892,
+"t1": 6.901,
+"text": "Now, one rule."
+},
+{
+"id": "a2",
+"i": 1,
+"t0": 7.241,
+"t1": 12.204,
+"text": "Whenever a gold grain meets a blue grain, both of them vanish, in a flash of light."
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 16.804,
+"t1": 19.206,
+"text": "When it's over, both boxes are empty."
+},
+{
+"id": "a4",
+"i": 0,
+"t0": 19.706,
+"t1": 20.422,
+"text": "Almost."
+},
+{
+"id": "a4",
+"i": 1,
+"t0": 20.762,
+"t1": 22.351,
+"text": "Four gold grains are left."
+},
+{
+"id": "a5",
+"i": 0,
+"t0": 23.251,
+"t1": 25.481,
+"text": "And that, more or less, is where you came from."
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 29.881,
+"t1": 31.084,
+"text": "The gold is matter."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 31.424,
+"t1": 34.482,
+"text": "It's what stars, and oceans, and people are made of."
+},
+{
+"id": "b1",
+"i": 2,
+"t0": 34.822,
+"t1": 36.103,
+"text": "The blue is antimatter."
+},
+{
+"id": "b1",
+"i": 3,
+"t0": 36.443,
+"t1": 40.654,
+"text": "Every particle of matter has an antimatter twin, with the opposite charge."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 41.354,
+"t1": 42.954,
+"text": "Energy can turn into matter."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 43.294,
+"t1": 46.722,
+"text": "But in every experiment we have ever done, it comes as a pair."
+},
+{
+"id": "b2",
+"i": 2,
+"t0": 47.062,
+"t1": 47.895,
+"text": "One of each."
+},
+{
+"id": "b2",
+"i": 3,
+"t0": 48.235,
+"t1": 52.346,
+"text": "And when the twins meet, they destroy each other, and the energy comes back out."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 53.346,
+"t1": 55.752,
+"text": "So picture the first moments of the Big Bang."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 56.092,
+"t1": 59.451,
+"text": "Everywhere, all the time, pairs appear, and pairs vanish."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 60.151,
+"t1": 61.789,
+"text": "Then the universe cools down."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 62.129,
+"t1": 64.825,
+"text": "There is no longer enough energy to make new pairs."
+},
+{
+"id": "c2",
+"i": 2,
+"t0": 65.165,
+"t1": 68.497,
+"text": "The ones that are left find each other, and wipe each other out."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 69.797,
+"t1": 72.555,
+"text": "If it had been a perfect tie, the story would end here."
+},
+{
+"id": "c3",
+"i": 1,
+"t0": 72.895,
+"t1": 73.827,
+"text": "No stars."
+},
+{
+"id": "c3",
+"i": 2,
+"t0": 74.167,
+"t1": 75.122,
+"text": "No planets."
+},
+{
+"id": "c3",
+"i": 3,
+"t0": 75.462,
+"t1": 76.143,
+"text": "No you."
+},
+{
+"id": "c4",
+"i": 0,
+"t0": 77.043,
+"t1": 78.571,
+"text": "But it was not a perfect tie."
+},
+{
+"id": "c4",
+"i": 1,
+"t0": 78.911,
+"t1": 84.106,
+"text": "For every billion pieces of antimatter, there were about a billion and four pieces of matter."
+},
+{
+"id": "c5",
+"i": 0,
+"t0": 84.906,
+"t1": 86.0,
+"text": "Four in a billion."
+},
+{
+"id": "c5",
+"i": 1,
+"t0": 86.34,
+"t1": 89.735,
+"text": "Everything you have ever seen is made of those extra four."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 91.135,
+"t1": 92.569,
+"text": "How could anyone know that?"
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 92.909,
+"t1": 94.387,
+"text": "Because the light is still here."
+},
+{
+"id": "d1",
+"i": 2,
+"t0": 94.727,
+"t1": 97.039,
+"text": "It fills all of space, and we can count it."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 97.639,
+"t1": 100.279,
+"text": "Take a box of space, about as tall as you are."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 100.62,
+"t1": 103.965,
+"text": "On average, it holds one single proton or neutron."
+},
+{
+"id": "d2",
+"i": 2,
+"t0": 104.305,
+"t1": 106.95,
+"text": "And more than a billion particles of ancient light."
+},
+{
+"id": "d2",
+"i": 3,
+"t0": 107.29,
+"t1": 111.071,
+"text": "Run those numbers back to the beginning, and you get four in a billion."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 112.271,
+"t1": 113.07,
+"text": "But wait."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 113.41,
+"t1": 115.357,
+"text": "Maybe the antimatter is not gone."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 115.697,
+"t1": 119.209,
+"text": "Maybe it's just somewhere else, in whole galaxies of antimatter."
+},
+{
+"id": "e1",
+"i": 3,
+"t0": 119.549,
+"t1": 121.818,
+"text": "From here, they would look exactly the same."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 122.418,
+"t1": 126.179,
+"text": "The trouble is, the space between galaxies is not quite empty."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 126.519,
+"t1": 127.95,
+"text": "It's filled with thin gas."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 128.29,
+"t1": 132.115,
+"text": "So wherever the two kinds met, the border would glow with gamma rays."
+},
+{
+"id": "e3",
+"i": 0,
+"t0": 132.715,
+"t1": 134.558,
+"text": "Telescopes have looked for that glow."
+},
+{
+"id": "e3",
+"i": 1,
+"t0": 134.898,
+"t1": 135.777,
+"text": "It isn't there."
+},
+{
+"id": "e3",
+"i": 2,
+"t0": 136.117,
+"t1": 139.034,
+"text": "As far as we can tell, it is matter all the way out."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 140.134,
+"t1": 141.594,
+"text": "So something broke the tie."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 141.934,
+"t1": 146.816,
+"text": "In nineteen sixty-seven, the physicist Andrei Sakharov saw what that must mean."
+},
+{
+"id": "f1",
+"i": 2,
+"t0": 147.156,
+"t1": 151.389,
+"text": "The laws of nature cannot treat matter and antimatter exactly alike."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 152.089,
+"t1": 152.96,
+"text": "And they don't."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 153.3,
+"t1": 157.38,
+"text": "The first crack had shown up three years earlier, in a particle called the kaon."
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 157.72,
+"t1": 163.325,
+"text": "And in twenty twenty-five, scientists at CERN found another, in a heavy cousin of the proton."
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 163.925,
+"t1": 170.83,
+"text": "They took that particle, and its antimatter twin, and counted how often each one fell apart in one particular way."
+},
+{
+"id": "f3",
+"i": 1,
+"t0": 171.17,
+"t1": 172.592,
+"text": "It should be fifty-fifty."
+},
+{
+"id": "f3",
+"i": 2,
+"t0": 172.932,
+"t1": 175.469,
+"text": "It came out closer to fifty-one, forty-nine."
+},
+{
+"id": "f4",
+"i": 0,
+"t0": 176.369,
+"t1": 178.24,
+"text": "So nature does play favorites."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 179.04,
+"t1": 179.935,
+"text": "But not enough."
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 180.275,
+"t1": 187.458,
+"text": "Put everything we know into the equations, and you would have to search billions of boxes to find even one grain left over."
+},
+{
+"id": "g1",
+"i": 2,
+"t0": 187.798,
+"t1": 190.01,
+"text": "Our universe left four in every box."
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 191.01,
+"t1": 192.521,
+"text": "So something is still missing."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 192.861,
+"t1": 197.756,
+"text": "One suspect is the neutrino, a ghostly particle that barely touches anything."
+},
+{
+"id": "g3",
+"i": 0,
+"t0": 198.356,
+"t1": 203.441,
+"text": "The idea is that at the very beginning, neutrinos had enormously heavy cousins."
+},
+{
+"id": "g3",
+"i": 1,
+"t0": 203.781,
+"t1": 208.195,
+"text": "And when those fell apart, they tipped the balance, ever so slightly, toward matter."
+},
+{
+"id": "g4",
+"i": 0,
+"t0": 208.795,
+"t1": 209.604,
+"text": "Is it true?"
+},
+{
+"id": "g4",
+"i": 1,
+"t0": 209.944,
+"t1": 210.762,
+"text": "We don't know."
+},
+{
+"id": "g4",
+"i": 2,
+"t0": 211.102,
+"t1": 218.075,
+"text": "But experiments in Japan and America are checking whether neutrinos and their antimatter twins behave differently."
+},
+{
+"id": "g4",
+"i": 3,
+"t0": 218.415,
+"t1": 219.875,
+"text": "There is a hint that they do."
+},
+{
+"id": "g4",
+"i": 4,
+"t0": 220.215,
+"t1": 221.476,
+"text": "It is not proof yet."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 222.776,
+"t1": 224.266,
+"text": "So, why is there something?"
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 224.606,
+"t1": 227.338,
+"text": "Why there is a universe at all, nobody can say."
+},
+{
+"id": "h1",
+"i": 2,
+"t0": 227.678,
+"t1": 229.462,
+"text": "But we do know why it isn't empty."
+},
+{
+"id": "h2",
+"i": 0,
+"t0": 230.062,
+"t1": 233.041,
+"text": "Matter and antimatter fought to an almost perfect tie."
+},
+{
+"id": "h2",
+"i": 1,
+"t0": 233.381,
+"t1": 234.66,
+"text": "And we are the almost."
+}
+]
+}
