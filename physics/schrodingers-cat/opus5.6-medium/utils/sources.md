@@ -1,6 +1,6 @@
 # Schrödinger's Cat: sources, derivations and simplifications
 
-Numbers come from `source/phys/verify.py`; its output is in `source/phys/results.txt`.
+Numbers come from `checks/verify.py`; its output is in `checks/results.txt`.
 
 | In the film | Basis |
 |---|---|

@@ -1,6 +1,6 @@
 import json,numpy as np,soundfile as sf
 from kokoro_onnx import Kokoro
-k=Kokoro('tts/kokoro-v1.0.onnx','tts/voices-v1.0.bin')
+k=Kokoro('../models/kokoro-v1.0.onnx','../models/voices-v1.0.bin')
 L=json.load(open('script.json'));t=0.7;out=[];tl=[];SR=24000
 A=np.zeros(SR*400,np.float32)
 for i,(s,x,gap) in enumerate(L):

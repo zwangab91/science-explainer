@@ -1,0 +1,255 @@
+1
+00:00:00,700 --> 00:00:02,211
+There is a cat in this box.
+
+2
+00:00:02,911 --> 00:00:07,793
+And our best theory of nature seems to say that this cat is alive and dead.
+
+3
+00:00:07,793 --> 00:00:08,119
+Both.
+
+4
+00:00:08,119 --> 00:00:09,486
+Until somebody looks.
+
+5
+00:00:14,086 --> 00:00:17,366
+The physicist who dreamed this up thought it was ridiculous.
+
+6
+00:00:17,366 --> 00:00:18,732
+That was his whole point.
+
+7
+00:00:19,432 --> 00:00:23,923
+In nineteen thirty-five, Erwin Schrödinger imagined a steel box.
+
+8
+00:00:23,923 --> 00:00:27,853
+In it: a cat, and a tiny speck of something radioactive.
+
+9
+00:00:28,353 --> 00:00:31,386
+If a single atom in that speck decays, a detector
+
+10
+00:00:31,386 --> 00:00:34,667
+clicks, a hammer falls, and a flask of poison breaks.
+
+11
+00:00:35,467 --> 00:00:36,409
+Wait one hour.
+
+12
+00:00:36,409 --> 00:00:38,091
+The odds are fifty-fifty.
+
+13
+00:00:38,991 --> 00:00:40,539
+Now for the strange part.
+
+14
+00:00:40,539 --> 00:00:43,574
+Quantum theory does not say the atom has decayed.
+
+15
+00:00:43,574 --> 00:00:45,742
+And it does not say that it hasn't.
+
+16
+00:00:46,242 --> 00:00:48,787
+Left alone, the atom is a blend of both.
+
+17
+00:00:48,787 --> 00:00:51,142
+Physicists call that a superposition.
+
+18
+00:00:52,042 --> 00:00:55,349
+And nothing in the theory says where the blending stops.
+
+19
+00:00:55,349 --> 00:00:57,830
+If the atom is both, the detector is both.
+
+20
+00:00:57,830 --> 00:00:59,129
+So the hammer is both.
+
+21
+00:00:59,529 --> 00:01:00,712
+So the cat is both.
+
+22
+00:01:02,212 --> 00:01:03,791
+Now, you might say: come on.
+
+23
+00:01:03,791 --> 00:01:05,031
+It's one or the other.
+
+24
+00:01:05,031 --> 00:01:07,851
+We just don't know which, like a coin under a cup.
+
+25
+00:01:08,551 --> 00:01:10,780
+With small things, we can test that.
+
+26
+00:01:10,780 --> 00:01:14,434
+Send molecules, one at a time, at a wall with two openings.
+
+27
+00:01:15,135 --> 00:01:17,660
+If each one simply went through one opening or
+
+28
+00:01:17,660 --> 00:01:20,405
+the other, they would pile up in one smooth smear.
+
+29
+00:01:21,305 --> 00:01:22,946
+But that's not what happens.
+
+30
+00:01:22,946 --> 00:01:24,177
+They land in stripes.
+
+31
+00:01:24,177 --> 00:01:27,224
+And stripes only appear when both paths play a part.
+
+32
+00:01:28,224 --> 00:01:31,018
+So a superposition is not just us not knowing.
+
+33
+00:01:31,018 --> 00:01:33,812
+It leaves a mark that not knowing never could.
+
+34
+00:01:34,912 --> 00:01:37,508
+Then why has nobody ever seen a cat like that?
+
+35
+00:01:37,508 --> 00:01:40,160
+Watch what happens when we let in a little gas.
+
+36
+00:01:40,960 --> 00:01:42,819
+A gas molecule bounces off.
+
+37
+00:01:42,819 --> 00:01:46,399
+Now it carries away a trace of which path was taken.
+
+38
+00:01:46,399 --> 00:01:47,914
+Nobody has to read it.
+
+39
+00:01:47,914 --> 00:01:49,291
+The trace is enough.
+
+40
+00:01:50,191 --> 00:01:51,532
+And the stripes fade.
+
+41
+00:01:51,532 --> 00:01:56,193
+Physicists in Vienna did this with real molecules, in two thousand three.
+
+42
+00:01:56,793 --> 00:01:58,231
+It's called decoherence.
+
+43
+00:01:58,231 --> 00:02:00,987
+The blend leaks out into the surroundings, and
+
+44
+00:02:00,987 --> 00:02:03,384
+there's no practical way to get it back.
+
+45
+00:02:04,484 --> 00:02:05,847
+Now, back to the cat.
+
+46
+00:02:05,847 --> 00:02:09,026
+Every billionth of a second, hundreds of millions
+
+47
+00:02:09,026 --> 00:02:11,816
+of billions of air molecules bounce off it.
+
+48
+00:02:11,816 --> 00:02:13,827
+Every one carries away a trace.
+
+49
+00:02:14,627 --> 00:02:18,785
+Take away the air, and the glow of its own body heat would still give it away.
+
+50
+00:02:19,585 --> 00:02:22,036
+So the cat was never waiting for you to look.
+
+51
+00:02:22,036 --> 00:02:24,214
+Its surroundings were looking all along.
+
+52
+00:02:25,414 --> 00:02:27,030
+That solves half the puzzle.
+
+53
+00:02:27,030 --> 00:02:30,148
+It tells us why you will never catch a cat being both.
+
+54
+00:02:30,748 --> 00:02:33,927
+It does not tell us why you find this one, and not that one.
+
+55
+00:02:34,827 --> 00:02:37,415
+Maybe one possibility simply vanishes.
+
+56
+00:02:37,415 --> 00:02:41,024
+Maybe both carry on, in separate branches of reality.
+
+57
+00:02:41,024 --> 00:02:44,157
+After ninety years, physicists still disagree.
+
+58
+00:02:45,057 --> 00:02:49,004
+And so far, nobody has found a size where the blending stops.
+
+59
+00:02:49,004 --> 00:02:52,240
+In twenty twenty-six, a team in Vienna reported it
+
+60
+00:02:52,240 --> 00:02:55,799
+in clumps of metal with more than seven thousand atoms.
+
+61
+00:02:56,799 --> 00:02:59,529
+So if a friend asks about the cat, tell them this.
+
+62
+00:02:59,929 --> 00:03:01,712
+Small things can be both, as long
+
+63
+00:03:01,712 --> 00:03:04,251
+as nothing around them can tell the difference.
+
+64
+00:03:04,851 --> 00:03:07,032
+And around a cat, everything can tell.
