@@ -1,7 +1,7 @@
 import json,numpy as np,soundfile as sf
 from kokoro_onnx import Kokoro
 from script import S
-k=Kokoro('tts/kokoro-v1.0.onnx','tts/voices-v1.0.bin');SR=24000;t=1.4;A=np.zeros(SR*400,np.float32);tl=[]
+k=Kokoro('../models/kokoro-v1.0.onnx','../models/voices-v1.0.bin');SR=24000;t=1.4;A=np.zeros(SR*400,np.float32);tl=[]
 OLD=json.load(open('out/tl_old.json'))
 for i,(s,x,gap) in enumerate(S):
     t=OLD['lines'][i]['t0'] # keep every line's start time, so only changed shots need rendering

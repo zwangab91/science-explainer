@@ -1,6 +1,6 @@
-import sys;sys.path.insert(0,'bl');from lib import *;from mathutils import noise;import time
+import sys,os;ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));sys.path.insert(0,ROOT+'/bl');from lib import *;from mathutils import noise;import time
 from PIL import Image,ImageDraw,ImageFont
-name=sys.argv[1];W=int(sys.argv[2]);spp=int(sys.argv[3]);s=reset(W,W*9//16,spp);OUT='/root/w/pl/' if W>1500 else '/root/w/st/pl_';R=random.Random(5)
+name=sys.argv[1];W=int(sys.argv[2]);spp=int(sys.argv[3]);s=reset(W,W*9//16,spp);OUT=ROOT+('/pl/' if W>1500 else '/st/pl_');R=random.Random(5)
 T0=time.time()
 def N(M):return M.node_tree,M.node_tree.nodes['Principled BSDF']
 def bumpy(M,scale,st,dist=.02,detail=6):
@@ -31,7 +31,7 @@ if name=='sand':
     shot('b');depth(40)
 if name=='title':
     # grains seen from above; those inside the letters glow
-    G=grains(18,2);M=quartz();im=Image.new('L',(1600,900));g=ImageDraw.Draw(im);F='/root/w/app/fr.ttf'
+    G=grains(18,2);M=quartz();im=Image.new('L',(1600,900));g=ImageDraw.Draw(im);F=ROOT+'/../fonts/Fraunces-SemiBold.ttf'
     fs={'The':ImageFont.truetype(F,165),'Transistor':ImageFont.truetype(F,196)}
     for t,y in(("The",265),("Transistor",455)):g.text((800,y),t,255,font=fs[t],anchor='mm')
     A=np.asarray(im);E=[]
@@ -87,11 +87,11 @@ if name in('phone','end'):
     sky(5,.12,-30);sun(11,-62,6.5,(1,.55,.27),3)
     C=cam(0,0,50);loc=(8,-215,150) if not end else (0,-150,205);aim(C,loc,(0,8,0));C.data.dof.aperture_fstop=.012*50/8;C.data.dof.focus_distance=(Vector(loc)-Vector((0,-5,6))).length
     from bpy_extras.object_utils import world_to_camera_view as wc
-    import json;bpy.context.view_layer.update();json.dump([list(wc(s,C,Rm@Vector((x,y,4.15))+pc))[:2] for x,y in((-71.75,-33.75),(71.75,-33.75),(71.75,33.75),(-71.75,33.75))],open('/root/w/pl/'+name+'.json','w'))
+    import json;bpy.context.view_layer.update();json.dump([list(wc(s,C,Rm@Vector((x,y,4.15))+pc))[:2] for x,y in((-71.75,-33.75),(71.75,-33.75),(71.75,33.75),(-71.75,33.75))],open(ROOT+'/pl/'+name+'.json','w'))
     shot('b');lightsoff();N(scr)[1].inputs['Emission Strength'].default_value=1.5;shot('g')
     if W>1500:depth(1500)
 if name in('chipm','chipw'):
-    im=bpy.data.images.load('/root/w/bl/die.png');ih=bpy.data.images.load('/root/w/bl/dieh.png');ih.colorspace_settings.name='Non-Color'
+    im=bpy.data.images.load(ROOT+'/bl/die.png');ih=bpy.data.images.load(ROOT+'/bl/dieh.png');ih.colorspace_settings.name='Non-Color'
     M=mat('die',(1,1,1),.34,.9);t,b=N(M);a=t.nodes.new('ShaderNodeTexImage');a.image=im;h=t.nodes.new('ShaderNodeTexImage');h.image=ih;bu=t.nodes.new('ShaderNodeBump');bu.inputs['Strength'].default_value=.35;bu.inputs['Distance'].default_value=.01;t.links.new(h.outputs[0],bu.inputs['Height']);t.links.new(bu.outputs[0],b.inputs['Normal'])
     # thin-film colour shift with viewing angle
     lw=t.nodes.new('ShaderNodeLayerWeight');lw.inputs[0].default_value=.55;hs=t.nodes.new('ShaderNodeHueSaturation');hs.inputs['Saturation'].default_value=.95;mr=t.nodes.new('ShaderNodeMapRange');mr.inputs[3].default_value=.46;mr.inputs[4].default_value=.60;t.links.new(lw.outputs['Facing'],mr.inputs[0]);t.links.new(mr.outputs[0],hs.inputs['Hue']);t.links.new(a.outputs[0],hs.inputs['Color']);t.links.new(hs.outputs[0],b.inputs['Base Color'])
@@ -109,6 +109,6 @@ if name in('chipm','chipw'):
     if name=='chipm':aim(C,(0,-2.7,1.55),(0,.12,.14));C.data.dof.aperture_fstop=.4
     else:aim(C,(0,-17,16.5),(0,-.3,0));C.data.dof.aperture_fstop=.9
     from bpy_extras.object_utils import world_to_camera_view as wc
-    import json;bpy.context.view_layer.update();json.dump(dict(g=list(wc(s,C,Vector((0,0,.2))))[:2],q=[list(wc(s,C,Vector((x,y,0))))[:2] for x,y in((-5.1,-5.1),(5.1,-5.1),(5.1,5.1),(-5.1,5.1))],m=[list(wc(s,C,Vector((x,y,0))))[:2] for x,y in((-1,-1),(1,-1),(1,1),(-1,1))]),open('/root/w/pl/'+name+'.json','w'))
+    import json;bpy.context.view_layer.update();json.dump(dict(g=list(wc(s,C,Vector((0,0,.2))))[:2],q=[list(wc(s,C,Vector((x,y,0))))[:2] for x,y in((-5.1,-5.1),(5.1,-5.1),(5.1,5.1),(-5.1,5.1))],m=[list(wc(s,C,Vector((x,y,0))))[:2] for x,y in((-1,-1),(1,-1),(1,1),(-1,1))]),open(ROOT+'/pl/'+name+'.json','w'))
     shot('b');depth(60)
 print('DONE',time.time()-T0)

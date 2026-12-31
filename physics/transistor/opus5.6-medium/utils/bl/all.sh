@@ -1,1 +1,0 @@
-cd /root/w; for n in "phone 2304 40" "end 2304 40" "sand 2304 36" "chipm 2304 60" "chipw 2304 50" "title 2304 24"; do TH=3 nice -n 5 python3 bl/plates.py $n 2>&1 | grep -E "DONE|rror:|line|^b|^g"; echo "$n ok"; done

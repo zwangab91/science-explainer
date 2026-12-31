@@ -23,7 +23,7 @@ const api={R,W,H,FX,g,pm,fsq(m,target){fq.material=m;R.setRenderTarget(target);R
  text(s,x,y,o={}){const a=o.a??1;if(a<=.003)return;g.save();g.globalAlpha=a;g.font=`${o.w||500} ${o.s||44}px ${o.f||'In'}`;g.textAlign=o.al||'center';g.textBaseline='middle';g.letterSpacing=(o.ls||0)+'px';g.shadowColor='rgba(0,0,0,.85)';g.shadowBlur=(o.sh??18)*W/1920;g.fillStyle=o.c||'#fff';g.fillText(s,x,y);g.restore()},
  note(s,a=1){api.text(s,1920/2,1020,{s:26,w:400,c:'rgba(255,255,255,.62)',a})},
  proj(cam,x,y,z){const v=new T.Vector3(x,y,z).project(cam);return[(v.x*.5+.5)*1920,(.5-v.y*.5)*1080,v.z]}};
-const tl=await(await fetch('/timeline.json')).json();
+const tl=await(await fetch('/timeline-pictures.json')).json();
 await Promise.all(['600 40px Fr','400 40px Fr','500 40px In','400 40px In'].map(f=>document.fonts.load(f)));
 const {build}=await import('./film.js');
 const only=(q.get('only')||'').split(',').filter(Boolean);

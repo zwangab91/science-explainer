@@ -1,6 +1,6 @@
 # Electrons as thermal particles (underdamped Langevin, 300 K) on the calculated surface energy landscape. One file per shot.
 import numpy as np,json,sys
-L=json.load(open('app/timeline.json'))['lines'];T=lambda i:L[i]['t0'];E_=lambda i:L[i]['t1'];F=24
+L=json.load(open('app/timeline-pictures.json'))['lines'];T=lambda i:L[i]['t0'];E_=lambda i:L[i]['t1'];F=24
 tab=[np.load(f'out/tab{i}.npz') for i in range(6)];VD_=np.array([0,.05,.15,.3,.45,.65]);VG_=np.array([0,.1,.2,.3,.4,.45,.5,.55,.6,.65,.7,.8]);x1=tab[0]['x']
 A1=np.array([t['E']-t['E'][:,:1] for t in tab]);I1=np.array([t['I'] for t in tab])
 an=[np.load(f'out/and{i}.npz') for i in range(7)];K=an[0]['K'];A2=np.array([a['E']-a['E'][:,:1] for a in an]);x2=an[0]['x'];I2=np.array([a['I'] for a in an])

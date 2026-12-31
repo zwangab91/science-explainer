@@ -1,0 +1,222 @@
+{
+"dur": 232.73,
+"lines": [
+{
+"i": 0,
+"scene": "sand",
+"text": "This is sand. Mostly silicon and oxygen. It has never had a thought in its life.",
+"t0": 1.4,
+"t1": 6.693
+},
+{
+"i": 1,
+"scene": "phone",
+"text": "And yet, right now, something made from sand is choosing the color of every dot on your screen.",
+"t0": 7.493,
+"t1": 12.817
+},
+{
+"i": 2,
+"scene": "title",
+"text": "So how does sand make a decision?",
+"t0": 13.717,
+"t1": 15.447
+},
+{
+"i": 3,
+"scene": "xtal",
+"text": "Smelt the silicon out of quartz. Clean it until only about one atom in a billion is anything else. And grow a perfect crystal.",
+"t0": 20.047,
+"t1": 27.854
+},
+{
+"i": 4,
+"scene": "xtal",
+"text": "Every atom holds on to four neighbors, and it takes the electrons to do the holding. Almost none are free to move. So almost no electricity can flow.",
+"t0": 28.391,
+"t1": 37.751
+},
+{
+"i": 5,
+"scene": "phos",
+"text": "Now slip in one atom of phosphorus. It brings one electron too many. That extra one has no bond to hold, so it wanders off through the crystal.",
+"t0": 38.651,
+"t1": 48.289
+},
+{
+"i": 6,
+"scene": "bor",
+"text": "Or slip in boron, which brings one too few. That leaves a gap. And gaps swallow wandering electrons.",
+"t0": 48.989,
+"t1": 55.549
+},
+{
+"i": 7,
+"scene": "slab",
+"text": "So now we can draw with electrons. Here's a patch with plenty. Here's another. And between them, a strip with almost none.",
+"t0": 56.549,
+"t1": 64.017
+},
+{
+"i": 8,
+"scene": "hill",
+"text": "This is how that looks to an electron. A lake on each side, and a hill in the middle. It's the real shape, calculated from the physics. Height means energy.",
+"t0": 64.917,
+"t1": 74.44
+},
+{
+"i": 9,
+"scene": "hill",
+"text": "The electrons jitter with heat, but hardly any make it over the top. This is off.",
+"t0": 75.04,
+"t1": 79.721
+},
+{
+"i": 10,
+"scene": "gate",
+"text": "Now for the clever part. Over the strip, lay a very thin sheet of glass. That's made of silicon and oxygen too. And on the glass, a plate of metal. We call it the gate.",
+"t0": 80.921,
+"t1": 91.428
+},
+{
+"i": 11,
+"scene": "pull",
+"text": "Give the plate a positive charge. The electrons feel its pull, right through the glass. And the hill sinks.",
+"t0": 92.228,
+"t1": 98.527
+},
+{
+"i": 12,
+"scene": "pour",
+"text": "They pour across. This is on.",
+"t0": 101.927,
+"t1": 103.708
+},
+{
+"i": 13,
+"scene": "back",
+"text": "Take the charge away, and the hill comes back.",
+"t0": 105.908,
+"t1": 108.427
+},
+{
+"i": 14,
+"scene": "back",
+"text": "No lever. No moving parts. Nothing went through the glass. Yet the flow changed by millions of times over.",
+"t0": 110.027,
+"t1": 116.63
+},
+{
+"i": 15,
+"scene": "name",
+"text": "That's a transistor. A hill that rises and sinks on command.",
+"t0": 117.33,
+"t1": 120.846
+},
+{
+"i": 16,
+"scene": "and",
+"text": "But one switch isn't much of a decision. So put two hills in a row.",
+"t0": 122.046,
+"t1": 125.98
+},
+{
+"i": 17,
+"scene": "and",
+"text": "Say an elevator should move only if the door is shut, and someone has pressed the button.",
+"t0": 126.68,
+"t1": 131.404
+},
+{
+"i": 18,
+"scene": "and",
+"text": "Door shut. The first hill sinks. Not enough.",
+"t0": 131.904,
+"t1": 134.532
+},
+{
+"i": 19,
+"scene": "and",
+"text": "Button pressed. Now they get through. That's AND.",
+"t0": 135.732,
+"t1": 138.351
+},
+{
+"i": 20,
+"scene": "or",
+"text": "Put the two hills side by side, and either one will do. That's OR.",
+"t0": 141.551,
+"t1": 145.29
+},
+{
+"i": 21,
+"scene": "not",
+"text": "And here's the part that changes everything. The stream from one transistor can feed the gate of the next.",
+"t0": 147.89,
+"t1": 154.153
+},
+{
+"i": 22,
+"scene": "not",
+"text": "When electrons pile onto that plate, its hill rises. So a yes here becomes a no there. That's NOT.",
+"t0": 154.753,
+"t1": 160.917
+},
+{
+"i": 23,
+"scene": "not",
+"text": "And, or, not. Every calculation a computer does can be built out of those three.",
+"t0": 162.517,
+"t1": 167.596
+},
+{
+"i": 24,
+"scene": "chip",
+"text": "Now make them tiny. This is a grain of sand, half a millimeter wide, resting on a phone chip. Under that one grain, there's room for more than thirty million transistors.",
+"t0": 168.596,
+"t1": 179.345
+},
+{
+"i": 25,
+"scene": "chip",
+"text": "The whole chip holds about nineteen billion. And they can switch billions of times a second.",
+"t0": 180.145,
+"t1": 185.231
+},
+{
+"i": 26,
+"scene": "fin",
+"text": "In this chip, the silicon stands up like a fin, and the gate wraps around it for a firmer grip. But the idea is the same. A hill, and a gate.",
+"t0": 186.131,
+"t1": 194.976
+},
+{
+"i": 27,
+"scene": "hist",
+"text": "The first transistor of this kind was built at Bell Labs, in nineteen fifty-nine. It was slow, and the company didn't pursue it.",
+"t0": 196.281,
+"t1": 204.003
+},
+{
+"i": 28,
+"scene": "hist",
+"text": "By twenty eighteen, we'd made about thirteen sextillion. By rough estimates, that's more than all the grains of sand on all the beaches on Earth.",
+"t0": 204.703,
+"t1": 213.392
+},
+{
+"i": 29,
+"scene": "end",
+"text": "So how does sand make a decision? A charge arrives. A hill sinks. And electrons pour through, or they don't. Yes, or no.",
+"t0": 214.592,
+"t1": 222.472
+},
+{
+"i": 30,
+"scene": "end",
+"text": "Do that billions of times a second, and sand can tell you a story about sand.",
+"t0": 223.472,
+"t1": 227.728
+}
+]
+}
