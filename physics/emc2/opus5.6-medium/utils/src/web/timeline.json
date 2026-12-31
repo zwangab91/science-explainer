@@ -1,0 +1,208 @@
+{
+"dur": 216.542,
+"lines": [
+{
+"i": 0,
+"s": "tea1",
+"text": "Here are two cups of tea. Same cups, same water, sealed tight. One is cold. One is hot.",
+"t0": 1.2,
+"t1": 6.816
+},
+{
+"i": 1,
+"s": "tea1",
+"text": "Put them on a perfect balance, and the hot one weighs more.",
+"t0": 7.516,
+"t1": 10.648
+},
+{
+"i": 2,
+"s": "tea1",
+"text": "Nothing was added. Not one extra molecule. So what got heavier?",
+"t0": 11.948,
+"t1": 15.98
+},
+{
+"i": 3,
+"s": "title",
+"text": "The answer is the most famous equation in the world. And you can work out where it comes from, with nothing but a box and some light.",
+"t0": 19.58,
+"t1": 26.972
+},
+{
+"i": 4,
+"s": "box",
+"text": "Picture an empty box, with mirrors at both ends. Trap a flash of light inside.",
+"t0": 27.672,
+"t1": 32.46
+},
+{
+"i": 5,
+"s": "box",
+"text": "Light has no mass. It just bounces, tapping one mirror, then the other. The taps are equal, so they cancel.",
+"t0": 33.06,
+"t1": 39.675
+},
+{
+"i": 6,
+"s": "box",
+"text": "Now push the box, so it keeps speeding up.",
+"t0": 41.175,
+"t1": 43.522
+},
+{
+"i": 7,
+"s": "box",
+"text": "While the light flies toward the back, the back mirror speeds up to meet it. So it hits harder.",
+"t0": 44.922,
+"t1": 49.886
+},
+{
+"i": 8,
+"s": "box",
+"text": "While the light flies toward the front, the front mirror speeds away. So it hits softer.",
+"t0": 51.285,
+"t1": 56.11
+},
+{
+"i": 9,
+"s": "box",
+"text": "The taps don't cancel any more. What's left over pushes back against you.",
+"t0": 57.31,
+"t1": 61.378
+},
+{
+"i": 10,
+"s": "box",
+"text": "The box has become harder to get moving. And that's what mass is: how hard a thing is to get moving.",
+"t0": 62.278,
+"t1": 67.88
+},
+{
+"i": 11,
+"s": "eq",
+"text": "How much mass has it gained? Work it out, and you get the energy of the light, divided by the speed of light squared.",
+"t0": 68.68,
+"t1": 75.312
+},
+{
+"i": 12,
+"s": "eq",
+"text": "Turn that around, and there it is. E equals m c squared.",
+"t0": 75.912,
+"t1": 79.422
+},
+{
+"i": 13,
+"s": "mol",
+"text": "And it isn't special to light. Trap any kind of energy inside a thing, and the thing gets heavier. In hot tea, it's the energy of molecules, jostling harder.",
+"t0": 80.322,
+"t1": 89.873
+},
+{
+"i": 14,
+"s": "cells",
+"text": "So how much heavier is the tea? The speed of light is enormous, and you divide by it twice. The heat in this cup weighs less than a billionth of a gram. About as much as nine red blood cells.",
+"t0": 90.673,
+"t1": 102.495
+},
+{
+"i": 15,
+"s": "cells",
+"text": "No wonder nobody noticed.",
+"t0": 103.095,
+"t1": 104.667
+},
+{
+"i": 16,
+"s": "clip",
+"text": "But go the other way, and you multiply. A paper clip weighs about a gram. That's as much energy as two thousand American homes use in electricity in a year.",
+"t0": 105.867,
+"t1": 116.208
+},
+{
+"i": 17,
+"s": "clip2",
+"text": "So why can't you power your house with paper clips? Because that energy is locked deep inside the atoms. Even fire sets free less than a billionth of it.",
+"t0": 116.908,
+"t1": 125.864
+},
+{
+"i": 18,
+"s": "sun",
+"text": "The Sun does far better. In its core, hydrogen fuses into helium. And the helium weighs a little less than the hydrogen that made it.",
+"t0": 126.764,
+"t1": 134.937
+},
+{
+"i": 19,
+"s": "sun2",
+"text": "The missing mass leaves as sunlight. Every second, the Sun shines away four million tons of itself.",
+"t0": 135.537,
+"t1": 141.566
+},
+{
+"i": 20,
+"s": "sun2",
+"text": "It's so big that in four and a half billion years, that has cost it less than a thousandth of its mass.",
+"t0": 142.166,
+"t1": 147.895
+},
+{
+"i": 21,
+"s": "check",
+"text": "Has anyone checked? Yes. In 2005, physicists compared atoms that had swallowed a neutron with the pieces that went in. The atoms came out slightly too light. And a flash of gamma rays had carried off the difference.",
+"t0": 148.795,
+"t1": 162.844
+},
+{
+"i": 22,
+"s": "check",
+"text": "The missing mass and the escaping energy matched, to better than one part in a million.",
+"t0": 163.344,
+"t1": 168.073
+},
+{
+"i": 23,
+"s": "you",
+"text": "Now, the strangest part. Step on a scale. Almost all of your weight is protons and neutrons. And those are made of quarks.",
+"t0": 169.073,
+"t1": 176.904
+},
+{
+"i": 24,
+"s": "proton",
+"text": "But the quarks' own masses add up to only about one percent. The rest is energy. Quarks racing around, and the fields that hold them in.",
+"t0": 177.604,
+"t1": 186.359
+},
+{
+"i": 25,
+"s": "proton",
+"text": "So you are like that box of light. Most of what you weigh is energy that can't get out.",
+"t0": 187.159,
+"t1": 191.918
+},
+{
+"i": 26,
+"s": "tea2",
+"text": "That's what the equation says. Mass isn't something separate that turns into energy. Mass is the energy a thing holds, while it's sitting still.",
+"t0": 192.918,
+"t1": 201.316
+},
+{
+"i": 27,
+"s": "tea2",
+"text": "So let the hot cup cool. The warmth drifts away, and the extra weight goes with it.",
+"t0": 202.116,
+"t1": 206.956
+},
+{
+"i": 28,
+"s": "tea2",
+"text": "Hot tea is heavier than cold tea. Because energy weighs something.",
+"t0": 208.156,
+"t1": 212.042
+}
+]
+}

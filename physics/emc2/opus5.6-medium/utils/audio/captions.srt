@@ -1,0 +1,299 @@
+1
+00:00:01,200 --> 00:00:02,871
+Here are two cups of tea.
+
+2
+00:00:02,871 --> 00:00:05,278
+Same cups, same water, sealed tight.
+
+3
+00:00:05,278 --> 00:00:06,081
+One is cold.
+
+4
+00:00:06,081 --> 00:00:06,816
+One is hot.
+
+5
+00:00:07,516 --> 00:00:10,648
+Put them on a perfect balance, and the hot one weighs more.
+
+6
+00:00:11,948 --> 00:00:13,138
+Nothing was added.
+
+7
+00:00:13,138 --> 00:00:14,658
+Not one extra molecule.
+
+8
+00:00:14,658 --> 00:00:15,980
+So what got heavier?
+
+9
+00:00:19,580 --> 00:00:22,492
+The answer is the most famous equation in the world.
+
+10
+00:00:22,492 --> 00:00:26,972
+And you can work out where it comes from, with nothing but a box and some light.
+
+11
+00:00:27,672 --> 00:00:30,657
+Picture an empty box, with mirrors at both ends.
+
+12
+00:00:30,657 --> 00:00:32,460
+Trap a flash of light inside.
+
+13
+00:00:33,060 --> 00:00:34,194
+Light has no mass.
+
+14
+00:00:34,194 --> 00:00:37,470
+It just bounces, tapping one mirror, then the other.
+
+15
+00:00:37,470 --> 00:00:39,675
+The taps are equal, so they cancel.
+
+16
+00:00:41,175 --> 00:00:43,522
+Now push the box, so it keeps speeding up.
+
+17
+00:00:44,922 --> 00:00:48,935
+While the light flies toward the back, the back mirror speeds up to meet it.
+
+18
+00:00:48,935 --> 00:00:49,886
+So it hits harder.
+
+19
+00:00:51,285 --> 00:00:55,112
+While the light flies toward the front, the front mirror speeds away.
+
+20
+00:00:55,112 --> 00:00:56,110
+So it hits softer.
+
+21
+00:00:57,310 --> 00:00:59,062
+The taps don't cancel any more.
+
+22
+00:00:59,062 --> 00:01:01,378
+What's left over pushes back against you.
+
+23
+00:01:02,278 --> 00:01:04,541
+The box has become harder to get moving.
+
+24
+00:01:04,541 --> 00:01:07,880
+And that's what mass is: how hard a thing is to get moving.
+
+25
+00:01:08,680 --> 00:01:10,295
+How much mass has it gained?
+
+26
+00:01:10,295 --> 00:01:12,486
+Work it out, and you get the energy of
+
+27
+00:01:12,486 --> 00:01:15,312
+the light, divided by the speed of light squared.
+
+28
+00:01:15,912 --> 00:01:18,082
+Turn that around, and there it is.
+
+29
+00:01:18,082 --> 00:01:19,422
+E equals m c squared.
+
+30
+00:01:20,322 --> 00:01:22,171
+And it isn't special to light.
+
+31
+00:01:22,171 --> 00:01:26,299
+Trap any kind of energy inside a thing, and the thing gets heavier.
+
+32
+00:01:26,299 --> 00:01:29,873
+In hot tea, it's the energy of molecules, jostling harder.
+
+33
+00:01:30,673 --> 00:01:32,622
+So how much heavier is the tea?
+
+34
+00:01:32,622 --> 00:01:36,332
+The speed of light is enormous, and you divide by it twice.
+
+35
+00:01:36,332 --> 00:01:40,105
+The heat in this cup weighs less than a billionth of a gram.
+
+36
+00:01:40,105 --> 00:01:42,495
+About as much as nine red blood cells.
+
+37
+00:01:43,095 --> 00:01:44,667
+No wonder nobody noticed.
+
+38
+00:01:45,867 --> 00:01:48,503
+But go the other way, and you multiply.
+
+39
+00:01:48,503 --> 00:01:50,733
+A paper clip weighs about a gram.
+
+40
+00:01:50,733 --> 00:01:53,234
+That's as much energy as two thousand
+
+41
+00:01:53,234 --> 00:01:56,208
+American homes use in electricity in a year.
+
+42
+00:01:56,908 --> 00:01:59,933
+So why can't you power your house with paper clips?
+
+43
+00:01:59,933 --> 00:02:03,017
+Because that energy is locked deep inside the atoms.
+
+44
+00:02:03,017 --> 00:02:05,864
+Even fire sets free less than a billionth of it.
+
+45
+00:02:06,764 --> 00:02:08,261
+The Sun does far better.
+
+46
+00:02:08,261 --> 00:02:10,757
+In its core, hydrogen fuses into helium.
+
+47
+00:02:10,757 --> 00:02:14,937
+And the helium weighs a little less than the hydrogen that made it.
+
+48
+00:02:15,537 --> 00:02:17,752
+The missing mass leaves as sunlight.
+
+49
+00:02:17,752 --> 00:02:21,566
+Every second, the Sun shines away four million tons of itself.
+
+50
+00:02:22,166 --> 00:02:24,974
+It's so big that in four and a half billion years,
+
+51
+00:02:24,974 --> 00:02:27,895
+that has cost it less than a thousandth of its mass.
+
+52
+00:02:28,795 --> 00:02:30,066
+Has anyone checked?
+
+53
+00:02:30,066 --> 00:02:30,334
+Yes.
+
+54
+00:02:30,334 --> 00:02:33,879
+In 2005, physicists compared atoms that had swallowed
+
+55
+00:02:33,879 --> 00:02:36,488
+a neutron with the pieces that went in.
+
+56
+00:02:36,488 --> 00:02:39,031
+The atoms came out slightly too light.
+
+57
+00:02:39,031 --> 00:02:42,844
+And a flash of gamma rays had carried off the difference.
+
+58
+00:02:43,344 --> 00:02:46,038
+The missing mass and the escaping energy matched,
+
+59
+00:02:46,038 --> 00:02:48,073
+to better than one part in a million.
+
+60
+00:02:49,073 --> 00:02:50,652
+Now, the strangest part.
+
+61
+00:02:50,652 --> 00:02:51,705
+Step on a scale.
+
+62
+00:02:51,705 --> 00:02:54,996
+Almost all of your weight is protons and neutrons.
+
+63
+00:02:54,996 --> 00:02:56,904
+And those are made of quarks.
+
+64
+00:02:57,604 --> 00:03:01,524
+But the quarks' own masses add up to only about one percent.
+
+65
+00:03:01,524 --> 00:03:02,766
+The rest is energy.
+
+66
+00:03:02,766 --> 00:03:06,359
+Quarks racing around, and the fields that hold them in.
+
+67
+00:03:07,159 --> 00:03:09,040
+So you are like that box of light.
+
+68
+00:03:09,040 --> 00:03:11,918
+Most of what you weigh is energy that can't get out.
+
+69
+00:03:12,918 --> 00:03:14,692
+That's what the equation says.
+
+70
+00:03:14,692 --> 00:03:17,827
+Mass isn't something separate that turns into energy.
+
+71
+00:03:17,827 --> 00:03:21,316
+Mass is the energy a thing holds, while it's sitting still.
+
+72
+00:03:22,116 --> 00:03:23,533
+So let the hot cup cool.
+
+73
+00:03:23,533 --> 00:03:26,956
+The warmth drifts away, and the extra weight goes with it.
+
+74
+00:03:28,156 --> 00:03:30,129
+Hot tea is heavier than cold tea.
+
+75
+00:03:30,129 --> 00:03:32,042
+Because energy weighs something.

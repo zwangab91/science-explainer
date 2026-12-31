@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-43 of 77 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+46 of 77 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -47,8 +47,10 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - [Moving at the Speed of Light](../light-speed/opus5.6-medium/utils/README.md)
 - [The Twin Paradox](../twin-paradox/opus5.6-medium/utils/README.md)
 - [The Michelson–Morley Experiment](../michelson-morley/opus5.6-medium/utils/README.md)
+- [E = mc²](../emc2/opus5.6-medium/utils/README.md)
 - [General Relativity](../general-relativity/opus5.6-medium/utils/README.md)
 - [Weighing the Earth](../weighing-the-earth/opus5.6-medium/utils/README.md)
+- [The 1919 Eclipse](../eclipse-1919/opus5.6-medium/utils/README.md)
 - [Gravitational Waves](../gravitational-waves/opus5.6-medium/utils/README.md)
 - [Falling Into a Black Hole](../black-hole-horizon/opus5.6-medium/utils/README.md)
 - [The Double Slit](../double-slit/opus5.6-medium/utils/README.md)
@@ -60,6 +62,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - [Superconductivity](../superconductivity/opus5.6-medium/utils/README.md)
 - [Superfluid Helium](../superfluid-helium/opus5.6-medium/utils/README.md)
 - [Blackbody Radiation](../blackbody-radiation/opus5.6-medium/utils/README.md)
+- [Atomic Spectra](../atomic-spectra/opus5.6-medium/utils/README.md)
 - [Antimatter](../antimatter/opus5.6-medium/utils/README.md)
 - [Fission and Fusion](../fission-and-fusion/opus5.6-medium/utils/README.md)
 - [Asymptotic Freedom](../asymptotic-freedom/opus5.6-medium/utils/README.md)
