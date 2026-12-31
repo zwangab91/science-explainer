@@ -8,7 +8,7 @@ def say(q):
     global k
     p='tc/'+hashlib.md5((V+q).encode()).hexdigest()+'.npy'
     if not os.path.exists(p):
-        k=k or Kokoro('m/kokoro-v1.0.onnx','m/voices-v1.0.bin')
+        k=k or Kokoro('../models/kokoro-v1.0.onnx','../models/voices-v1.0.bin')
         x,_=k.create(q,voice=V,speed=0.96,lang='en-us');np.save(p,trim(x))
     return np.load(p)
 t=0;full=[];L=[]
