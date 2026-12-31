@@ -1,0 +1,55 @@
+== 1. Swing (2.4 m ropes, 25 kg, 8 N for 0.8 s, 5% lost per swing) ==
+period: small 3.11 s, at 1 m 3.14 s, at 1.6 m 3.20 s
+reach after push 1, 2, 3, 4, 10, 20, 60, 120: [0.11, 0.2, 0.28, 0.36, 0.72, 1.1, 1.57, 1.62] m
+  push every 1.90 s: largest reach in 4 minutes 0.11 m
+  push every 2.20 s: largest reach in 4 minutes 0.13 m
+  push every 2.50 s: largest reach in 4 minutes 0.18 m
+  push every 2.80 s: largest reach in 4 minutes 0.33 m
+  push every 3.11 s: largest reach in 4 minutes 1.39 m
+  push every 3.40 s: largest reach in 4 minutes 0.36 m
+  push every 4.00 s: largest reach in 4 minutes 0.14 m
+  push every 6.22 s (every second swing): 0.93 m  (a slower rhythm that also works)
+pushes carried when the climb ends: 1/(1-0.95) = 20
+
+== 2. Row of pendulums (1.02 to 0.46 Hz, Q 40, bar 5 mm each way) ==
+lengths 24 to 117 cm; simple resonance formula gives Q x 5 mm = 20 cm
+  first rhythm 0.734 Hz: biggest is ball 11 (meant: 11) 19.2 cm, next 7.0 cm, median 1.4 cm
+  second rhythm 0.894 Hz: biggest is ball 5 (meant: 5) 17.3 cm, next 9.5 cm, median 1.1 cm
+
+== 3. Wine glass (Glasgow measurements: about 630 Hz, Q 3500 to 4200, rims broke from about 2 mm) ==
+added per push pi a/Q = 0.0018 mm; pushes carried Q/pi = 1114; build-up time 2Q/w = 1.77 s, 95% after 5.3 s
+1% low: 69.7 times smaller
+  brandy glass 0.1 J at 2 mm each way: moving mass 3.2 g, push needed for 2 mm 29 mN = weight of 2.9 g
+  wine glass 0.001 J at 0.125 mm each way: moving mass 8.2 g, push needed for 2 mm 73 mN = weight of 7.5 g
+  wine glass 0.001 J at 0.25 mm each way: moving mass 2.0 g, push needed for 2 mm 18 mN = weight of 1.9 g
+  same brandy glass with its own Q of 1800: push for 2 mm 56 mN = weight of 5.7 g
+  same brandy glass with its own Q of 2500: push for 2 mm 40 mN = weight of 4.1 g
+  from the sound: 125 dB = 50 Pa peak, ka = 0.40, squeezing part 4.1 Pa, push 14 mN = weight of 1.4 g
+  pitch falls 1 Hz (3 hundredths of a semitone): a note held exactly still reaches 43% of the full swing, so it must follow the glass down
+  pitch falls 2 Hz (6 hundredths of a semitone): a note held exactly still reaches 35% of the full swing, so it must follow the glass down
+  one A4 sheet of 80 g/m2 weighs 5.0 g
+
+== 4. London Millennium Bridge ==
+  7.0 cm each way at 1.0 Hz: 0.28 g   (measured on the day: 1.86 to 2.45 m/s2 = 0.19 to 0.25 g)
+  7.5 cm each way at 1.0 Hz: 0.30 g   (measured on the day: 1.86 to 2.45 m/s2 = 0.19 to 0.25 g)
+  5.0 cm each way at 0.8 Hz: 0.13 g   (measured on the day: 1.86 to 2.45 m/s2 = 0.19 to 0.25 g)
+  7.0 cm each way at 0.5 Hz: 0.07 g   (measured on the day: 1.86 to 2.45 m/s2 = 0.19 to 0.25 g)
+  still deck, mean push per step (N): [-23, 23, -23, 23] (they cancel)
+  deck +-4.5 cm at 0.5 Hz, two steps a second, start 0.0: pushes (N) [-53, 5, 7, 40], work rate / v^2 = +187 N s/m
+  deck +-4.5 cm at 0.5 Hz, two steps a second, start 1.6: pushes (N) [-40, 53, -5, -7], work rate / v^2 = +189 N s/m
+  mean over 60 walkers of different pace (0.8 to 1.05 Hz) and phase, small sway; plus = feeds the sway:
+    deck at 0.48 Hz: +210 N s/m each (spread 24); if people sensed speed relative to the deck instead: -129
+    deck at 0.8 Hz: +170 N s/m each (spread 14); if people sensed speed relative to the deck instead: +59
+    deck at 1.03 Hz: +99 N s/m each (spread 60); if people sensed speed relative to the deck instead: +175
+    engineers' measured average: about +300 N s/m (quoted in Eckhardt et al. 2007)
+  net damping changes sign at the critical number: below it any sway dies, above it any sway grows
+    130 people: sway halves in 168 s
+    155 people: sway halves in 1009 s
+    165 people: sway doubles in 1009 s
+    186 people: sway doubles in 194 s
+    210 people: sway doubles in 101 s
+  dampers: 0.5% to 20% damping = 40 times quicker forgetting; 0.25 g to 0.006 g = 42 times less shaking
+
+== 5. Tacoma Narrows ==
+  natural vortex rhythm 0.111 U/h = 0.83 Hz, against a twist of 0.19 Hz: 4.4 times faster, so no simple match
+  twist feeds itself above about 4 f B = 9 m/s; the wind was 18 m/s

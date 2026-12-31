@@ -1,0 +1,24 @@
+period, small swings 3.107785138309571
+regular pushes: after 1,2,5,10,20,40,75: [np.float64(0.112), np.float64(0.203), np.float64(0.43), np.float64(0.724), np.float64(1.118), np.float64(1.482), np.float64(1.635)]
+one push every 0.6 periods: largest reach 0.112 m
+one push every 0.72 periods: largest reach 0.139 m
+one push every 0.8 periods: largest reach 0.177 m
+one push every 0.9 periods: largest reach 0.328 m
+one push every 1.1 periods: largest reach 0.34 m
+one push every 1.3 periods: largest reach 0.13 m
+one push every 2.0 periods: largest reach 0.94 m
+Q 3000 static um 0.6666666666666667 per push um 2.0943951023931957 N=Q/pi 954.9296585513721 tau 1.5157613627799555 99% t 6.972502268787794 1% off 0.016581422142666346 60.30845794745545 semitone 367.6207500000004
+Q 3500 static um 0.5714285714285714 per push um 1.7951958020513106 N=Q/pi 1114.0846016432674 tau 1.768388256576615 99% t 8.134585980252428 1% off 0.014213176364681827 70.35724980412468 semitone 428.89087500000045
+Q 4000 static um 0.5 per push um 1.5707963267948966 N=Q/pi 1273.2395447351628 tau 2.021015150373274 99% t 9.29666969171706 1% off 0.01243682966468508 80.40634365521171 semitone 490.1610000000005
+0.1 J at 2 mm each way, Q 1800 : peak push 0.0556 N = weight of 5.7 g
+0.1 J at 2 mm each way, Q 2500 : peak push 0.04 N = weight of 4.1 g
+0.1 J at 2 mm each way, Q 3500 : peak push 0.0286 N = weight of 2.9 g
+105 5.029733718731743 Pa peak
+120 28.284271247461902 Pa peak
+125 50.29733718731743 Pa peak
+0 per step force [(1, 23), (-1, -23), (1, 23), (-1, -23)] F.v mean 0.0
+0.07 per step force [(1, 49), (-1, -69), (1, -3), (-1, 24)] F.v mean 4.352015743928269
+bridge 0.48 Hz absolute velocity rule: [259, 228, 206, 183]
+bridge 0.48 Hz relative velocity rule: [-100, -122, -134, -143]
+bridge 1.03 Hz absolute velocity rule: [45, 77, 95, 108]
+bridge 1.03 Hz relative velocity rule: [266, 221, 178, 130]

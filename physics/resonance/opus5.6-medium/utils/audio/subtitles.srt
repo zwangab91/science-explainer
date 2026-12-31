@@ -1,0 +1,372 @@
+1
+00:00:01,600 --> 00:00:04,087
+This glass is about to
+be broken by a sound.
+
+2
+00:00:04,387 --> 00:00:05,319
+Not a blast.
+
+3
+00:00:05,619 --> 00:00:06,965
+Just one steady note.
+
+4
+00:00:07,265 --> 00:00:09,626
+Each wave of that note pushes on the glass
+
+5
+00:00:09,626 --> 00:00:12,324
+about as hard as the weight
+of a sheet of paper.
+
+6
+00:00:14,524 --> 00:00:16,501
+So how can such a small push do that?
+
+7
+00:00:20,101 --> 00:00:21,450
+Start with something bigger.
+
+8
+00:00:21,750 --> 00:00:26,333
+Give a child on a swing one gentle push,
+and she moves about ten centimetres.
+
+9
+00:00:26,633 --> 00:00:28,237
+That is all a small push can do.
+
+10
+00:00:28,937 --> 00:00:30,238
+But then she comes back.
+
+11
+00:00:30,538 --> 00:00:34,937
+Push again, just as she starts forward,
+and the second push adds to the first.
+
+12
+00:00:35,237 --> 00:00:36,099
+Then a third.
+
+13
+00:00:36,399 --> 00:00:37,259
+Then a fourth.
+
+14
+00:00:38,159 --> 00:00:40,276
+No push is any stronger than the first.
+
+15
+00:00:40,576 --> 00:00:43,796
+But after twenty of them, she
+swings a whole metre each way.
+
+16
+00:00:44,696 --> 00:00:45,775
+The trick is timing.
+
+17
+00:00:46,075 --> 00:00:50,142
+A swing has a rhythm of its own, set
+mostly by the length of its ropes.
+
+18
+00:00:50,442 --> 00:00:53,068
+This one takes about three
+seconds, there and back.
+
+19
+00:00:53,568 --> 00:00:56,788
+Push out of rhythm with her,
+and some pushes help her along,
+
+20
+00:00:56,788 --> 00:00:59,794
+while others meet her on the
+way back and undo the work.
+
+21
+00:01:00,094 --> 00:01:01,326
+She never gets far.
+
+22
+00:01:02,276 --> 00:01:05,029
+So with perfect timing,
+would she go higher forever?
+
+23
+00:01:05,329 --> 00:01:05,850
+No.
+
+24
+00:01:06,150 --> 00:01:08,116
+Every swing loses a little to the air.
+
+25
+00:01:08,416 --> 00:01:09,680
+Here, five percent.
+
+26
+00:01:10,080 --> 00:01:12,044
+Picture every push she still carries.
+
+27
+00:01:12,344 --> 00:01:13,499
+The newest is whole.
+
+28
+00:01:13,799 --> 00:01:15,371
+The older ones have been fading.
+
+29
+00:01:15,671 --> 00:01:19,577
+Once a new push only replaces what
+has faded, she stops climbing.
+
+30
+00:01:20,077 --> 00:01:22,748
+So the size of the swing
+depends on two things:
+
+31
+00:01:23,048 --> 00:01:26,911
+pushes that arrive on time, and
+how slowly the swing forgets them.
+
+32
+00:01:27,911 --> 00:01:30,985
+Now hang up a whole row of
+swings, from short to long,
+
+33
+00:01:30,985 --> 00:01:33,149
+and shake the bar that holds them all.
+
+34
+00:01:33,449 --> 00:01:35,480
+The bar moves only five millimetres.
+
+35
+00:01:36,280 --> 00:01:37,408
+One of them answers.
+
+36
+00:01:39,008 --> 00:01:40,958
+Every ball feels the same shaking.
+
+37
+00:01:41,258 --> 00:01:43,538
+But only one has a rhythm that matches it.
+
+38
+00:01:43,838 --> 00:01:44,917
+That is resonance.
+
+39
+00:01:45,617 --> 00:01:48,792
+Change the rhythm of the shaking,
+and a different one wakes up.
+
+40
+00:01:49,992 --> 00:01:52,340
+A radio picks out one station in this way.
+
+41
+00:01:52,640 --> 00:01:56,065
+And your inner ear sorts sound
+into notes in much the same way.
+
+42
+00:01:56,965 --> 00:01:58,791
+So what is swinging in a wine glass?
+
+43
+00:01:59,091 --> 00:01:59,729
+The rim.
+
+44
+00:02:00,029 --> 00:02:03,368
+Tap it, and the circle squeezes
+into an oval, one way,
+
+45
+00:02:03,368 --> 00:02:06,397
+then the other, about six
+hundred times a second.
+
+46
+00:02:06,697 --> 00:02:07,937
+That is the note you hear.
+
+47
+00:02:08,537 --> 00:02:12,383
+Play that same note back, and every
+wave is a push, right on time.
+
+48
+00:02:12,683 --> 00:02:15,872
+Each one adds only about two
+thousandths of a millimetre.
+
+49
+00:02:16,372 --> 00:02:18,289
+But good glass forgets very slowly.
+
+50
+00:02:18,589 --> 00:02:21,090
+It can carry about a
+thousand pushes at once.
+
+51
+00:02:21,390 --> 00:02:24,745
+In a few seconds, the rim is
+swinging two millimetres each way.
+
+52
+00:02:25,045 --> 00:02:27,791
+A tiny flaw opens, and
+the glass gives way.
+
+53
+00:02:29,791 --> 00:02:31,993
+Play the note just one percent too low,
+
+54
+00:02:31,993 --> 00:02:34,534
+and the swing is about
+seventy times smaller.
+
+55
+00:02:34,834 --> 00:02:35,880
+Nothing breaks.
+
+56
+00:02:36,880 --> 00:02:40,011
+In June two thousand, London
+opened a new footbridge.
+
+57
+00:02:40,311 --> 00:02:45,080
+Crowds streamed across, and the whole
+bridge began to sway from side to side,
+
+58
+00:02:45,080 --> 00:02:46,752
+by up to seven centimetres.
+
+59
+00:02:47,352 --> 00:02:51,231
+Soldiers break step on bridges, so
+that their marching can't do this.
+
+60
+00:02:51,531 --> 00:02:53,162
+But these people weren't marching.
+
+61
+00:02:53,462 --> 00:02:54,820
+So who was keeping time?
+
+62
+00:02:55,320 --> 00:02:56,258
+The bridge was.
+
+63
+00:02:56,558 --> 00:02:58,926
+Every step pushes the
+floor a little sideways:
+
+64
+00:02:59,226 --> 00:03:00,639
+left foot, right foot.
+
+65
+00:03:00,939 --> 00:03:03,440
+On a still bridge,
+those pushes cancel out.
+
+66
+00:03:03,740 --> 00:03:06,658
+But when the floor slides,
+it carries your foot along,
+
+67
+00:03:06,658 --> 00:03:08,333
+and the pushes no longer match.
+
+68
+00:03:08,633 --> 00:03:12,607
+On average, each walker shoves the
+bridge the way it is already moving.
+
+69
+00:03:13,207 --> 00:03:14,921
+One person hardly matters.
+
+70
+00:03:15,221 --> 00:03:17,634
+In tests, the bridge
+stayed calm until there
+
+71
+00:03:17,634 --> 00:03:20,046
+were about a hundred
+and sixty people on it.
+
+72
+00:03:20,346 --> 00:03:22,766
+Add a few more, and the
+shoves beat the friction.
+
+73
+00:03:23,066 --> 00:03:24,676
+The sway grows by itself.
+
+74
+00:03:25,376 --> 00:03:27,951
+Engineers don't call
+this simple resonance,
+
+75
+00:03:27,951 --> 00:03:30,287
+because the swing times its own pushes.
+
+76
+00:03:30,587 --> 00:03:35,075
+In nineteen forty, wind did something
+similar to the Tacoma Narrows Bridge.
+
+77
+00:03:35,375 --> 00:03:38,953
+As the deck twisted, it steered
+the very wind that was twisting it.
+
+78
+00:03:39,753 --> 00:03:42,238
+London's cure was to
+make the bridge forget.
+
+79
+00:03:42,538 --> 00:03:46,167
+Engineers added dampers, like
+the shock absorbers on a car.
+
+80
+00:03:46,467 --> 00:03:49,828
+Then two thousand people walked
+across, and it barely moved.
+
+81
+00:03:50,928 --> 00:03:53,447
+So a small push never makes a large swing.
+
+82
+00:03:53,747 --> 00:03:57,315
+Hundreds of small pushes do,
+when each one arrives on time,
+
+83
+00:03:57,315 --> 00:03:59,129
+and little is lost in between.

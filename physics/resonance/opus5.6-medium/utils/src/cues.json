@@ -1,0 +1,589 @@
+{
+"dur": 242.32904166666665,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 1.6,
+"t1": 4.087,
+"text": "This glass is about to be broken by a sound.",
+"ph": "\u00f0\u026as \u0261l\u02c8\u00e6s \u026az \u0250b\u02cca\u028at t\u0259bi b\u0279\u02c8o\u028ak\u0259n ba\u026a \u0250 s\u02c8a\u028and."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 4.387,
+"t1": 5.319,
+"text": "Not a blast.",
+"ph": "n\u02cc\u0251\u02d0\u027e\u0259 bl\u02c8\u00e6st."
+},
+{
+"id": "a1",
+"i": 2,
+"t0": 5.619,
+"t1": 6.965,
+"text": "Just one steady note.",
+"ph": "d\u0292\u02c8\u028cst w\u02c8\u028cn st\u02c8\u025bdi n\u02c8o\u028at."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 7.265,
+"t1": 12.324,
+"text": "Each wave of that note pushes on the glass about as hard as the weight of a sheet of paper.",
+"ph": "\u02c8i\u02d0t\u0283 w\u02c8e\u026av \u028cv \u00f0\u00e6t n\u02c8o\u028at p\u02c8\u028a\u0283\u1d7bz \u0254n\u00f0\u0259 \u0261l\u02c8\u00e6s \u0250b\u02cca\u028at \u00e6z h\u02c8\u0251\u02d0\u0279d \u00e6z \u00f0\u0259 w\u02c8e\u026at \u0259v\u0259 \u0283\u02c8i\u02d0t \u028cv p\u02c8e\u026ap\u025a."
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 14.524,
+"t1": 16.501,
+"text": "So how can such a small push do that?",
+"ph": "s\u02cco\u028a h\u02cca\u028a k\u00e6n s\u02c8\u028ct\u0283 \u0250 sm\u02c8\u0254\u02d0l p\u02c8\u028a\u0283 d\u02c8u\u02d0 \u00f0\u02c8\u00e6t?"
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 20.101,
+"t1": 21.45,
+"text": "Start with something bigger.",
+"ph": "st\u02c8\u0251\u02d0\u0279t w\u026a\u00f0 s\u02c8\u028cm\u03b8\u026a\u014b b\u02c8\u026a\u0261\u025a."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 21.75,
+"t1": 26.333,
+"text": "Give a child on a swing one gentle push, and she moves about ten centimetres.",
+"ph": "\u0261\u02c8\u026av \u0250 t\u0283\u02c8a\u026ald \u02cc\u0254n \u0250 sw\u02c8\u026a\u014b w\u02c8\u028cn d\u0292\u02c8\u025bnt\u0259l p\u02c8\u028a\u0283, \u00e6nd \u0283i\u02d0 m\u02c8u\u02d0vz \u0250b\u02cca\u028at t\u02c8\u025bn s\u02c8\u025bnt\u026am\u02cci\u02d0\u027e\u025az."
+},
+{
+"id": "b1",
+"i": 2,
+"t0": 26.633,
+"t1": 28.237,
+"text": "That is all a small push can do.",
+"ph": "\u00f0\u00e6t \u026az \u02c8\u0254\u02d0l \u0250 sm\u02c8\u0254\u02d0l p\u02c8\u028a\u0283 k\u00e6n d\u02c8u\u02d0."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 28.937,
+"t1": 30.238,
+"text": "But then she comes back.",
+"ph": "b\u02cc\u028ct \u00f0\u02c8\u025bn \u0283i\u02d0 k\u02c8\u028cmz b\u02c8\u00e6k."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 30.538,
+"t1": 34.937,
+"text": "Push again, just as she starts forward, and the second push adds to the first.",
+"ph": "p\u02c8\u028a\u0283 \u0250\u0261\u02c8\u025bn, d\u0292\u02c8\u028cst \u00e6z \u0283i\u02d0 st\u02c8\u0251\u02d0\u0279ts f\u02c8\u0254\u02d0\u0279w\u025ad, \u00e6nd \u00f0\u0259 s\u02c8\u025bk\u0259nd p\u02c8\u028a\u0283 \u02c8\u00e6dz t\u0259 \u00f0\u0259 f\u02c8\u025c\u02d0st."
+},
+{
+"id": "b2",
+"i": 2,
+"t0": 35.237,
+"t1": 36.099,
+"text": "Then a third.",
+"ph": "\u00f0\u02c8\u025bn \u0250 \u03b8\u02c8\u025c\u02d0d."
+},
+{
+"id": "b2",
+"i": 3,
+"t0": 36.399,
+"t1": 37.259,
+"text": "Then a fourth.",
+"ph": "\u00f0\u02c8\u025bn \u0250 f\u02c8\u0254\u02d0\u0279\u03b8."
+},
+{
+"id": "b3",
+"i": 0,
+"t0": 38.159,
+"t1": 40.276,
+"text": "No push is any stronger than the first.",
+"ph": "n\u02c8o\u028a p\u02c8\u028a\u0283 \u026az \u02cc\u025bni st\u0279\u02c8\u0254\u014b\u0261\u025a \u00f0\u0250n \u00f0\u0259 f\u02c8\u025c\u02d0st."
+},
+{
+"id": "b3",
+"i": 1,
+"t0": 40.576,
+"t1": 43.796,
+"text": "But after twenty of them, she swings a whole metre each way.",
+"ph": "b\u02cc\u028ct \u02c8\u00e6ft\u025a tw\u02c8\u025bnti \u028cv \u00f0\u02cc\u025bm, \u0283i\u02d0 sw\u02c8\u026a\u014bz \u0250 h\u02c8o\u028al m\u02c8i\u02d0\u027e\u025a\u0279 \u02c8i\u02d0t\u0283 w\u02c8e\u026a."
+},
+{
+"id": "b4",
+"i": 0,
+"t0": 44.696,
+"t1": 45.775,
+"text": "The trick is timing.",
+"ph": "\u00f0\u0259 t\u0279\u02c8\u026ak \u026az t\u02c8a\u026am\u026a\u014b."
+},
+{
+"id": "b4",
+"i": 1,
+"t0": 46.075,
+"t1": 50.142,
+"text": "A swing has a rhythm of its own, set mostly by the length of its ropes.",
+"ph": "\u0250 sw\u02c8\u026a\u014b h\u0250z \u0250 \u0279\u02c8\u026a\u00f0\u0259m \u028cv \u026ats \u02c8o\u028an, s\u02c8\u025bt m\u02c8o\u028astli ba\u026a \u00f0\u0259 l\u02c8\u025b\u014b\u03b8 \u028cv \u026ats \u0279\u02c8o\u028aps."
+},
+{
+"id": "b4",
+"i": 2,
+"t0": 50.442,
+"t1": 53.068,
+"text": "This one takes about three seconds, there and back.",
+"ph": "\u00f0\u02c8\u026asw\u02cc\u028cn t\u02c8e\u026aks \u0250b\u02cca\u028at \u03b8\u0279\u02c8i\u02d0 s\u02c8\u025bk\u0259ndz, \u00f0\u025b\u0279 \u00e6nd b\u02c8\u00e6k."
+},
+{
+"id": "b5",
+"i": 0,
+"t0": 53.568,
+"t1": 59.794,
+"text": "Push out of rhythm with her, and some pushes help her along, while others meet her on the way back and undo the work.",
+"ph": "p\u02c8\u028a\u0283 \u02cca\u028a\u027e\u0259v \u0279\u02c8\u026a\u00f0\u0259m w\u026a\u00f0 h\u025c\u02d0, \u00e6nd s\u02cc\u028cm p\u02c8\u028a\u0283\u1d7bz h\u02c8\u025blp h\u025c\u02d0\u0279 \u0250l\u02c8\u0254\u014b, w\u02cca\u026al \u02c8\u028c\u00f0\u025az m\u02c8i\u02d0t h\u025c\u02d0\u0279 \u0254n\u00f0\u0259 w\u02c8e\u026a b\u02c8\u00e6k \u00e6nd \u028cnd\u02c8u\u02d0 \u00f0\u0259 w\u02c8\u025c\u02d0k."
+},
+{
+"id": "b5",
+"i": 1,
+"t0": 60.094,
+"t1": 61.326,
+"text": "She never gets far.",
+"ph": "\u0283i\u02d0 n\u02c8\u025bv\u025a \u0261\u02c8\u025bts f\u02c8\u0251\u02d0\u0279."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 62.276,
+"t1": 65.029,
+"text": "So with perfect timing, would she go higher forever?",
+"ph": "s\u02cco\u028a w\u026a\u00f0 p\u02c8\u025c\u02d0f\u025bkt t\u02c8a\u026am\u026a\u014b, w\u028ad \u0283i\u02d0 \u0261\u02cco\u028a h\u02c8a\u026a\u025a f\u025a\u0279\u02c8\u025bv\u025a?"
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 65.329,
+"t1": 65.85,
+"text": "No.",
+"ph": "n\u02c8o\u028a."
+},
+{
+"id": "c1",
+"i": 2,
+"t0": 66.15,
+"t1": 68.116,
+"text": "Every swing loses a little to the air.",
+"ph": "\u02c8\u025bv\u0279i sw\u02c8\u026a\u014b l\u02c8u\u02d0z\u1d7bz \u0250 l\u02c8\u026a\u027e\u0259l t\u0259 \u00f0\u026a \u02c8\u025b\u0279."
+},
+{
+"id": "c1",
+"i": 3,
+"t0": 68.416,
+"t1": 69.68,
+"text": "Here, five percent.",
+"ph": "h\u02c8\u026a\u0279, f\u02c8a\u026av p\u025as\u02c8\u025bnt."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 70.08,
+"t1": 72.044,
+"text": "Picture every push she still carries.",
+"ph": "p\u02c8\u026akt\u0283\u025a\u0279 \u02c8\u025bv\u0279i p\u02c8\u028a\u0283 \u0283i\u02d0 st\u02c8\u026al k\u02c8\u00e6\u0279iz."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 72.344,
+"t1": 73.499,
+"text": "The newest is whole.",
+"ph": "\u00f0\u0259 n\u02c8u\u02d0\u026ast \u026az h\u02c8o\u028al."
+},
+{
+"id": "c2",
+"i": 2,
+"t0": 73.799,
+"t1": 75.371,
+"text": "The older ones have been fading.",
+"ph": "\u00f0\u026a \u02c8o\u028ald\u025a w\u02c8\u028cnz h\u0250vb\u026an f\u02c8e\u026ad\u026a\u014b."
+},
+{
+"id": "c2",
+"i": 3,
+"t0": 75.671,
+"t1": 79.577,
+"text": "Once a new push only replaces what has faded, she stops climbing.",
+"ph": "w\u02c8\u028cns \u0250 n\u02c8u\u02d0 p\u02c8\u028a\u0283 \u02c8o\u028anli \u0279\u1d7bpl\u02c8e\u026as\u1d7bz w\u028ct h\u0250z f\u02c8e\u026ad\u1d7bd, \u0283i\u02d0 st\u02c8\u0251\u02d0ps kl\u02c8a\u026am\u026a\u014b."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 80.077,
+"t1": 82.748,
+"text": "So the size of the swing depends on two things:",
+"ph": "s\u02cco\u028a \u00f0\u0259 s\u02c8a\u026az \u028cv\u00f0\u0259 sw\u02c8\u026a\u014b d\u1d7bp\u02c8\u025bndz \u02cc\u0254n t\u02c8u\u02d0 \u03b8\u02c8\u026a\u014bz:"
+},
+{
+"id": "c3",
+"i": 1,
+"t0": 83.048,
+"t1": 86.911,
+"text": "pushes that arrive on time, and how slowly the swing forgets them.",
+"ph": "p\u02c8\u028a\u0283\u1d7bz \u00f0\u00e6t \u025a\u0279\u02c8a\u026av \u02cc\u0254n t\u02c8a\u026am, \u00e6nd h\u02cca\u028a sl\u02c8o\u028ali \u00f0\u0259 sw\u02c8\u026a\u014b f\u025a\u0261\u02c8\u025bts \u00f0\u02cc\u025bm."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 87.911,
+"t1": 93.149,
+"text": "Now hang up a whole row of swings, from short to long, and shake the bar that holds them all.",
+"ph": "n\u02c8a\u028a h\u02c8\u00e6\u014b \u02cc\u028cp \u0250 h\u02c8o\u028al \u0279\u02c8o\u028a \u028cv sw\u02c8\u026a\u014bz, f\u0279\u028cm \u0283\u02c8\u0254\u02d0\u0279t t\u0259 l\u02c8\u0254\u014b, \u00e6nd \u0283\u02c8e\u026ak \u00f0\u0259 b\u02c8\u0251\u02d0\u0279 \u00f0\u00e6t h\u02c8o\u028aldz \u00f0\u02cc\u025bm \u02c8\u0254\u02d0l."
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 93.449,
+"t1": 95.48,
+"text": "The bar moves only five millimetres.",
+"ph": "\u00f0\u0259 b\u02c8\u0251\u02d0\u0279 m\u02c8u\u02d0vz \u02c8o\u028anli f\u02c8a\u026av m\u02c8\u026al\u026am\u02cci\u02d0\u027e\u025az."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 96.28,
+"t1": 97.408,
+"text": "One of them answers.",
+"ph": "w\u02c8\u028cn \u028cv \u00f0\u02cc\u025bm \u02c8\u00e6ns\u025az."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 99.008,
+"t1": 100.958,
+"text": "Every ball feels the same shaking.",
+"ph": "\u02c8\u025bv\u0279i b\u02c8\u0254\u02d0l f\u02c8i\u02d0lz \u00f0\u0259 s\u02c8e\u026am \u0283\u02c8e\u026ak\u026a\u014b."
+},
+{
+"id": "d3",
+"i": 1,
+"t0": 101.258,
+"t1": 103.538,
+"text": "But only one has a rhythm that matches it.",
+"ph": "b\u02cc\u028ct \u02c8o\u028anli w\u02c8\u028cn h\u0250z \u0250 \u0279\u02c8\u026a\u00f0\u0259m \u00f0\u00e6t m\u02c8\u00e6t\u0283\u1d7bz \u026at."
+},
+{
+"id": "d3",
+"i": 2,
+"t0": 103.838,
+"t1": 104.917,
+"text": "That is resonance.",
+"ph": "\u00f0\u00e6t \u026az \u0279\u02c8\u025bz\u0259n\u0259ns."
+},
+{
+"id": "d4",
+"i": 0,
+"t0": 105.617,
+"t1": 108.792,
+"text": "Change the rhythm of the shaking, and a different one wakes up.",
+"ph": "t\u0283\u02c8e\u026and\u0292 \u00f0\u0259 \u0279\u02c8\u026a\u00f0\u0259m \u028cv\u00f0\u0259 \u0283\u02c8e\u026ak\u026a\u014b, \u00e6nd \u0250 d\u02c8\u026af\u0279\u0259nt w\u02c8\u028cn w\u02c8e\u026aks \u02c8\u028cp."
+},
+{
+"id": "d5",
+"i": 0,
+"t0": 109.992,
+"t1": 112.34,
+"text": "A radio picks out one station in this way.",
+"ph": "\u0250 \u0279\u02c8e\u026ad\u026a\u02cco\u028a p\u02c8\u026aks \u02c8a\u028at w\u02c8\u028cn st\u02c8e\u026a\u0283\u0259n \u026an \u00f0\u026as w\u02c8e\u026a."
+},
+{
+"id": "d5",
+"i": 1,
+"t0": 112.64,
+"t1": 116.065,
+"text": "And your inner ear sorts sound into notes in much the same way.",
+"ph": "\u00e6nd j\u028a\u0279 \u02c8\u026an\u025a\u0279 \u02c8\u026a\u0279 s\u02c8\u0254\u02d0\u0279ts s\u02c8a\u028and \u02cc\u026ant\u028a n\u02c8o\u028ats \u026an m\u02c8\u028ct\u0283 \u00f0\u0259 s\u02c8e\u026am w\u02c8e\u026a."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 116.965,
+"t1": 118.791,
+"text": "So what is swinging in a wine glass?",
+"ph": "s\u02cco\u028a w\u028ct \u026az sw\u02c8\u026a\u014b\u026a\u014b \u026an \u0250 w\u02c8a\u026an \u0261l\u02c8\u00e6s?"
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 119.091,
+"t1": 119.729,
+"text": "The rim.",
+"ph": "\u00f0\u0259 \u0279\u02c8\u026am."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 120.029,
+"t1": 126.397,
+"text": "Tap it, and the circle squeezes into an oval, one way, then the other, about six hundred times a second.",
+"ph": "t\u02c8\u00e6p \u026at, \u00e6nd \u00f0\u0259 s\u02c8\u025c\u02d0k\u0259l skw\u02c8i\u02d0z\u1d7bz \u02cc\u026ant\u028a \u0250n \u02c8o\u028av\u0259l, w\u02c8\u028cn w\u02c8e\u026a, \u00f0\u02c8\u025bn \u00f0\u026a \u02c8\u028c\u00f0\u025a, \u0250b\u02cca\u028at s\u02c8\u026aks h\u02c8\u028cnd\u0279\u026ad t\u02c8a\u026amz \u0250 s\u02c8\u025bk\u0259nd."
+},
+{
+"id": "e1",
+"i": 3,
+"t0": 126.697,
+"t1": 127.937,
+"text": "That is the note you hear.",
+"ph": "\u00f0\u00e6t \u026az \u00f0\u0259 n\u02c8o\u028at ju\u02d0 h\u02c8\u026a\u0279."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 128.537,
+"t1": 132.383,
+"text": "Play that same note back, and every wave is a push, right on time.",
+"ph": "pl\u02c8e\u026a \u00f0\u00e6t s\u02c8e\u026am n\u02c8o\u028at b\u02c8\u00e6k, \u00e6nd \u02c8\u025bv\u0279i w\u02c8e\u026av \u026az \u0250 p\u02c8\u028a\u0283, \u0279\u02c8a\u026at \u02cc\u0254n t\u02c8a\u026am."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 132.683,
+"t1": 135.872,
+"text": "Each one adds only about two thousandths of a millimetre.",
+"ph": "\u02c8i\u02d0t\u0283 w\u02c8\u028cn \u02c8\u00e6dz \u02c8o\u028anli \u0250b\u02cca\u028at t\u02c8u\u02d0 \u03b8\u02c8a\u028az\u0259nd\u03b8s \u0259v\u0259 m\u02c8\u026al\u026am\u02cci\u02d0\u027e\u025a."
+},
+{
+"id": "e3",
+"i": 0,
+"t0": 136.372,
+"t1": 138.289,
+"text": "But good glass forgets very slowly.",
+"ph": "b\u02cc\u028ct \u0261\u02c8\u028ad \u0261l\u02c8\u00e6s f\u025a\u0261\u02c8\u025bts v\u02c8\u025b\u0279i sl\u02c8o\u028ali."
+},
+{
+"id": "e3",
+"i": 1,
+"t0": 138.589,
+"t1": 141.09,
+"text": "It can carry about a thousand pushes at once.",
+"ph": "\u026at k\u00e6n k\u02c8\u00e6\u0279i \u0250b\u02cca\u028at \u0250 \u03b8\u02c8a\u028az\u0259nd p\u02c8\u028a\u0283\u1d7bz \u0250tw\u02c8\u028cns."
+},
+{
+"id": "e3",
+"i": 2,
+"t0": 141.39,
+"t1": 144.745,
+"text": "In a few seconds, the rim is swinging two millimetres each way.",
+"ph": "\u026an \u0250 fj\u02c8u\u02d0 s\u02c8\u025bk\u0259ndz, \u00f0\u0259 \u0279\u02c8\u026am \u026az sw\u02c8\u026a\u014b\u026a\u014b t\u02c8u\u02d0 m\u02c8\u026al\u026am\u02cci\u02d0\u027e\u025az \u02c8i\u02d0t\u0283 w\u02c8e\u026a."
+},
+{
+"id": "e3",
+"i": 3,
+"t0": 145.045,
+"t1": 147.791,
+"text": "A tiny flaw opens, and the glass gives way.",
+"ph": "\u0250 t\u02c8a\u026ani fl\u02c8\u0254\u02d0 \u02c8o\u028ap\u0259nz, \u00e6nd \u00f0\u0259 \u0261l\u02c8\u00e6s \u0261\u02c8\u026avz w\u02c8e\u026a."
+},
+{
+"id": "e4",
+"i": 0,
+"t0": 149.791,
+"t1": 154.534,
+"text": "Play the note just one percent too low, and the swing is about seventy times smaller.",
+"ph": "pl\u02c8e\u026a \u00f0\u0259 n\u02c8o\u028at d\u0292\u02c8\u028cst w\u02c8\u028cn p\u025as\u02c8\u025bnt t\u02c8u\u02d0 l\u02c8o\u028a, \u00e6nd \u00f0\u0259 sw\u02c8\u026a\u014b \u026az \u0250b\u02cca\u028at s\u02c8\u025bv\u0259nti t\u02c8a\u026amz sm\u02c8\u0254\u02d0l\u025a."
+},
+{
+"id": "e4",
+"i": 1,
+"t0": 154.834,
+"t1": 155.88,
+"text": "Nothing breaks.",
+"ph": "n\u02c8\u028c\u03b8\u026a\u014b b\u0279\u02c8e\u026aks."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 156.88,
+"t1": 160.011,
+"text": "In June two thousand, London opened a new footbridge.",
+"ph": "\u026an d\u0292\u02c8u\u02d0n t\u02c8u\u02d0 \u03b8\u02c8a\u028az\u0259nd, l\u02c8\u028cnd\u0259n \u02c8o\u028ap\u0259nd \u0250 n\u02c8u\u02d0 f\u02c8\u028atb\u0279\u026ad\u0292."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 160.311,
+"t1": 166.752,
+"text": "Crowds streamed across, and the whole bridge began to sway from side to side, by up to seven centimetres.",
+"ph": "k\u0279\u02c8a\u028adz st\u0279\u02c8i\u02d0md \u0259k\u0279\u02c8\u0251\u02d0s, \u00e6nd \u00f0\u0259 h\u02c8o\u028al b\u0279\u02c8\u026ad\u0292 b\u026a\u0261\u02c8\u00e6n t\u0259 sw\u02c8e\u026a f\u0279\u028cm s\u02c8a\u026ad t\u0259 s\u02c8a\u026ad, ba\u026a \u02cc\u028cp t\u0259 s\u02c8\u025bv\u0259n s\u02c8\u025bnt\u026am\u02cci\u02d0\u027e\u025az."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 167.352,
+"t1": 171.231,
+"text": "Soldiers break step on bridges, so that their marching can't do this.",
+"ph": "s\u02c8o\u028ald\u0292\u025az b\u0279\u02c8e\u026ak st\u02c8\u025bp \u02cc\u0254n b\u0279\u02c8\u026ad\u0292\u1d7bz, s\u02cco\u028a \u00f0\u00e6t \u00f0\u025b\u0279 m\u02c8\u0251\u02d0\u0279t\u0283\u026a\u014b k\u02c8\u00e6nt d\u02c8u\u02d0 \u00f0\u02c8\u026as."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 171.531,
+"t1": 173.162,
+"text": "But these people weren't marching.",
+"ph": "b\u02cc\u028ct \u00f0i\u02d0z p\u02c8i\u02d0p\u0259l w\u02cc\u025c\u02d0nt m\u02c8\u0251\u02d0\u0279t\u0283\u026a\u014b."
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 173.462,
+"t1": 174.82,
+"text": "So who was keeping time?",
+"ph": "s\u02cco\u028a h\u02ccu\u02d0 w\u028cz k\u02c8i\u02d0p\u026a\u014b t\u02c8a\u026am?"
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 175.32,
+"t1": 176.258,
+"text": "The bridge was.",
+"ph": "\u00f0\u0259 b\u0279\u02c8\u026ad\u0292 w\u028cz."
+},
+{
+"id": "f3",
+"i": 1,
+"t0": 176.558,
+"t1": 178.926,
+"text": "Every step pushes the floor a little sideways:",
+"ph": "\u02c8\u025bv\u0279i st\u02c8\u025bp p\u02c8\u028a\u0283\u1d7bz \u00f0\u0259 fl\u02c8\u0254\u02d0\u0279 \u0250 l\u02c8\u026a\u027e\u0259l s\u02c8a\u026adwe\u026az:"
+},
+{
+"id": "f3",
+"i": 2,
+"t0": 179.226,
+"t1": 180.639,
+"text": "left foot, right foot.",
+"ph": "l\u02c8\u025bft f\u02c8\u028at, \u0279\u02c8a\u026at f\u02c8\u028at."
+},
+{
+"id": "f3",
+"i": 3,
+"t0": 180.939,
+"t1": 183.44,
+"text": "On a still bridge, those pushes cancel out.",
+"ph": "\u02cc\u0254n \u0250 st\u02c8\u026al b\u0279\u02c8\u026ad\u0292, \u00f0o\u028az p\u02c8\u028a\u0283\u1d7bz k\u02c8\u00e6ns\u0259l \u02c8a\u028at."
+},
+{
+"id": "f3",
+"i": 4,
+"t0": 183.74,
+"t1": 188.333,
+"text": "But when the floor slides, it carries your foot along, and the pushes no longer match.",
+"ph": "b\u02cc\u028ct w\u025bn \u00f0\u0259 fl\u02c8\u0254\u02d0\u0279 sl\u02c8a\u026adz, \u026at k\u02c8\u00e6\u0279iz j\u028a\u0279 f\u02c8\u028at \u0250l\u02c8\u0254\u014b, \u00e6nd \u00f0\u0259 p\u02c8\u028a\u0283\u1d7bz n\u02cco\u028a l\u02c8\u0251\u02d0\u014b\u0261\u025a m\u02c8\u00e6t\u0283."
+},
+{
+"id": "f3",
+"i": 5,
+"t0": 188.633,
+"t1": 192.607,
+"text": "On average, each walker shoves the bridge the way it is already moving.",
+"ph": "\u02cc\u0254n \u02c8\u00e6v\u0279\u026ad\u0292, \u02c8i\u02d0t\u0283 w\u02c8\u0254\u02d0k\u025a \u0283\u02c8\u028cvz \u00f0\u0259 b\u0279\u02c8\u026ad\u0292 \u00f0\u0259 w\u02c8e\u026a \u026a\u027e \u026az \u0254\u02d0l\u0279\u02cc\u025bdi m\u02c8u\u02d0v\u026a\u014b."
+},
+{
+"id": "f4",
+"i": 0,
+"t0": 193.207,
+"t1": 194.921,
+"text": "One person hardly matters.",
+"ph": "w\u02c8\u028cn p\u02c8\u025c\u02d0s\u0259n h\u02c8\u0251\u02d0\u0279dli m\u02c8\u00e6\u027e\u025az."
+},
+{
+"id": "f4",
+"i": 1,
+"t0": 195.221,
+"t1": 200.046,
+"text": "In tests, the bridge stayed calm until there were about a hundred and sixty people on it.",
+"ph": "\u026an t\u02c8\u025bsts, \u00f0\u0259 b\u0279\u02c8\u026ad\u0292 st\u02c8e\u026ad k\u02c8\u0251\u02d0m \u028cnt\u02c8\u026al \u00f0\u025b\u0279w\u02cc\u025c\u02d0\u0279 \u0250b\u02cca\u028at \u0250 h\u02c8\u028cnd\u0279\u026ad \u00e6nd s\u02c8\u026aksti p\u02c8i\u02d0p\u0259l \u02c8\u0254n \u026at."
+},
+{
+"id": "f4",
+"i": 2,
+"t0": 200.346,
+"t1": 202.766,
+"text": "Add a few more, and the shoves beat the friction.",
+"ph": "\u02c8\u00e6d \u0250 fj\u02c8u\u02d0m\u02cc\u0254\u02d0\u0279, \u00e6nd \u00f0\u0259 \u0283\u02c8\u028cvz b\u02c8i\u02d0t \u00f0\u0259 f\u0279\u02c8\u026ak\u0283\u0259n."
+},
+{
+"id": "f4",
+"i": 3,
+"t0": 203.066,
+"t1": 204.676,
+"text": "The sway grows by itself.",
+"ph": "\u00f0\u0259 sw\u02c8e\u026a \u0261\u0279\u02c8o\u028az ba\u026a \u026ats\u02c8\u025blf."
+},
+{
+"id": "f5",
+"i": 0,
+"t0": 205.376,
+"t1": 210.287,
+"text": "Engineers don't call this simple resonance, because the swing times its own pushes.",
+"ph": "\u02cc\u025bnd\u0292\u026an\u02c8\u026a\u0279z d\u02c8o\u028ant k\u02c8\u0254\u02d0l \u00f0\u026as s\u02c8\u026amp\u0259l \u0279\u02c8\u025bz\u0259n\u0259ns, b\u026ak\u02c8\u028cz \u00f0\u0259 sw\u02c8\u026a\u014b t\u02c8a\u026amz \u026ats \u02c8o\u028an p\u02c8\u028a\u0283\u1d7bz."
+},
+{
+"id": "f5",
+"i": 1,
+"t0": 210.587,
+"t1": 215.075,
+"text": "In nineteen forty, wind did something similar to the Tacoma Narrows Bridge.",
+"ph": "\u026an n\u02c8a\u026anti\u02d0n f\u02c8\u0254\u02d0\u0279\u027ei, w\u02c8\u026and d\u02c8\u026ad s\u02c8\u028cm\u03b8\u026a\u014b s\u02c8\u026am\u026al\u025a t\u0259 \u00f0\u0259 t\u0259k\u02c8o\u028am\u0259 n\u02c8\u00e6\u0279o\u028az b\u0279\u02c8\u026ad\u0292."
+},
+{
+"id": "f5",
+"i": 2,
+"t0": 215.375,
+"t1": 218.953,
+"text": "As the deck twisted, it steered the very wind that was twisting it.",
+"ph": "\u00e6z \u00f0\u0259 d\u02c8\u025bk tw\u02c8\u026ast\u1d7bd, \u026at st\u02c8\u026a\u0279d \u00f0\u0259 v\u02c8\u025b\u0279i w\u02c8\u026and \u00f0\u00e6t w\u028cz tw\u02c8\u026ast\u026a\u014b \u026at."
+},
+{
+"id": "f6",
+"i": 0,
+"t0": 219.753,
+"t1": 222.238,
+"text": "London's cure was to make the bridge forget.",
+"ph": "l\u02c8\u028cnd\u0259nz kj\u02c8\u028a\u0279 w\u028cz t\u0259 m\u02cce\u026ak \u00f0\u0259 b\u0279\u02c8\u026ad\u0292 f\u025a\u0261\u02c8\u025bt."
+},
+{
+"id": "f6",
+"i": 1,
+"t0": 222.538,
+"t1": 226.167,
+"text": "Engineers added dampers, like the shock absorbers on a car.",
+"ph": "\u02cc\u025bnd\u0292\u026an\u02c8\u026a\u0279z \u02c8\u00e6d\u1d7bd d\u02c8\u00e6mp\u025az, l\u02c8a\u026ak \u00f0\u0259 \u0283\u02c8\u0251\u02d0k \u0250bs\u02c8\u0254\u02d0\u0279b\u025az \u02cc\u0254n \u0250 k\u02c8\u0251\u02d0\u0279."
+},
+{
+"id": "f6",
+"i": 2,
+"t0": 226.467,
+"t1": 229.828,
+"text": "Then two thousand people walked across, and it barely moved.",
+"ph": "\u00f0\u02c8\u025bn t\u02c8u\u02d0 \u03b8\u02c8a\u028az\u0259nd p\u02c8i\u02d0p\u0259l w\u02c8\u0254\u02d0kt \u0259k\u0279\u02c8\u0251\u02d0s, \u00e6nd \u026at b\u02c8\u025b\u0279li m\u02c8u\u02d0vd."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 230.928,
+"t1": 233.447,
+"text": "So a small push never makes a large swing.",
+"ph": "s\u02cco\u028a \u0250 sm\u02c8\u0254\u02d0l p\u02c8\u028a\u0283 n\u02c8\u025bv\u025a m\u02cce\u026aks \u0250 l\u02c8\u0251\u02d0\u0279d\u0292 sw\u02c8\u026a\u014b."
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 233.747,
+"t1": 239.129,
+"text": "Hundreds of small pushes do, when each one arrives on time, and little is lost in between.",
+"ph": "h\u02c8\u028cnd\u0279\u026adz \u028cv sm\u02c8\u0254\u02d0l p\u02c8\u028a\u0283\u1d7bz d\u02c8u\u02d0, w\u02cc\u025bn \u02c8i\u02d0t\u0283 w\u02c8\u028cn \u025a\u0279\u02c8a\u026avz \u02cc\u0254n t\u02c8a\u026am, \u00e6nd l\u02c8\u026a\u027e\u0259l \u026az l\u02c8\u0254st \u026an b\u1d7btw\u02c8i\u02d0n."
+}
+]
+}
