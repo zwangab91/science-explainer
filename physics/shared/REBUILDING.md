@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-40 of 77 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+43 of 77 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -51,6 +51,8 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - [Weighing the Earth](../weighing-the-earth/opus5.6-medium/utils/README.md)
 - [Gravitational Waves](../gravitational-waves/opus5.6-medium/utils/README.md)
 - [Falling Into a Black Hole](../black-hole-horizon/opus5.6-medium/utils/README.md)
+- [The Double Slit](../double-slit/opus5.6-medium/utils/README.md)
+- [Entanglement and Bell's Theorem](../entanglement/opus5.6-medium/utils/README.md)
 - [The Aharonov–Bohm Effect](../aharonov-bohm/opus5.6-medium/utils/README.md)
 - [Quantum Spin](../stern-gerlach/opus5.6-medium/utils/README.md)
 - [Bose–Einstein Condensate](../bose-einstein-condensate/opus5.6-medium/utils/README.md)
@@ -79,6 +81,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - [Magnets and Phase Transitions](../magnets/opus5.6-medium/utils/README.md)
 - [Renormalization](../renormalization/opus5.6-medium/utils/README.md)
 - [Maxwell's Demon](../maxwells-demon/opus5.6-medium/utils/README.md)
+- [Brownian Motion](../brownian-motion/opus5.6-medium/utils/README.md)
 - [The Hammer and the Feather](../hammer-and-feather/opus5.6-medium/utils/README.md)
 - [Symmetry and Generalized Symmetries](../symmetry/opus5.6-medium/utils/README.md)
 - [Gradient and Curl](../gradient-and-curl/opus5.6-medium/utils/README.md)

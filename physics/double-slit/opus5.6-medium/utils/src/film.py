@@ -1,3 +1,4 @@
+import root
 from core import *
 import json,sys
 C={k:(v[0],v[1]) for k,v in json.load(open('vo/cues.json'))['cues'].items()}

@@ -1,5 +1,5 @@
 # 2D Schroedinger equation (hbar=m=1), Strang split-step FFT. Double slit in an absorbing wall. argv: mode(b/u) dt save
-import numpy as np,sys
+import root,numpy as np,sys
 from scipy import fft
 m,dt,save=sys.argv[1],float(sys.argv[2]),int(sys.argv[3]);W=2
 N=1024;h=.0625;x=(np.arange(N)-N//2+.5)*h;z=np.arange(N)*h-26

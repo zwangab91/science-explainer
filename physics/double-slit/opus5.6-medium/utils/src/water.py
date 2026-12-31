@@ -1,5 +1,5 @@
 # linear wave equation, c=1, hard (Neumann) walls, paddle source; records a transient run then uses it directly
-import numpy as np,numba as nb
+import root,numpy as np,numba as nb
 h=.0625;NX,NZ=768,800;x=(np.arange(NX)-NX/2+.5)*h;z=np.arange(NZ)*h-14   # x +-24, z -14..36
 lam=1.;om=2*np.pi/lam;dt=.04
 solid=np.zeros((NZ,NX),bool);wall=(abs(z)<.5)

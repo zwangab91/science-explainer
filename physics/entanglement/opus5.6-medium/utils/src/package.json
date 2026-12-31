@@ -1,0 +1,11 @@
+{
+  "name": "entanglement-film",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@fontsource/fraunces": "^6.0.3",
+    "@fontsource/inter": "^6.0.2",
+    "puppeteer-core": "^26.3.0",
+    "three": "^0.188.0"
+  }
+}

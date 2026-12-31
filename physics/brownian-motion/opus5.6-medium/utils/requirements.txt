@@ -1,0 +1,13 @@
+bpy==5.3.1
+glcontext==3.3.0
+kokoro-onnx==0.7.0
+moderngl==5.13.0
+numpy==2.5.3
+onnxruntime==1.29.0
+OpenMM==8.6.1
+phonemizer==3.6.0
+espeakng-loader==0.2.4
+pillow==13.0.0
+pyoidn==2.5.1.0
+scipy==1.18.1
+soundfile==0.14.0
