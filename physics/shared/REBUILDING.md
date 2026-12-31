@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-79 of 85 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+80 of 86 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -42,6 +42,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - **The Twin Paradox:** rebuilt in full on another machine of a similar type, from the public package, on 31 December 2026. The sound is identical. Of 8,117 frames, 7,772 are identical pixel for pixel. The other 345 follow the one place where some old, unused frames could not be kept, so they are compressed slightly differently (lowest SSIM 0.992, which the eye can't see).
 - **The Michelson–Morley Experiment:** rebuilt in full on an empty Ubuntu 24.04 system, from the public package, on 31 December 2026. The sound was made again from the text and came out identical, and so did all 6,154 frames of the compressed picture, bit for bit. The last step, compressing the sound, came out very slightly different, because Ubuntu's build of ffmpeg differs a little from the one used for the film. The package now includes the published compressed sound, and with it the picture and sound are both identical.
 - **Falling Into a Black Hole:** rebuilt in full on an empty Ubuntu 24.04 system, from the public package, on 31 December 2026. All 5,976 frames, the compressed picture, the narration and the sound mix are identical, bit for bit. The last step, compressing the sound, came out very slightly different, because the published films used a slightly different build of the same ffmpeg version. The package now includes the published compressed sound, and with it the picture and sound are both identical.
+- **Least Action:** rebuilt in full on an empty Ubuntu 24.04 system, from the public package, on 31 December 2026, in 27 minutes. The Blender backgrounds, narration and music were made again too, not taken from the package. The sound mix came out identical. The final compression of this film's picture doesn't repeat exactly from run to run, so 2,951 of the 5,572 finished frames are identical pixel for pixel and the others differ only as two compressions of the same picture do (PSNR 41.4 dB or more, which the eye can't see).
 
 ## Films with a package
 
@@ -85,6 +86,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - [Parity Violation](../parity/opus5.6-medium/utils/README.md)
 - [Radioactive Half-Life](../half-life/opus5.6-medium/utils/README.md)
 - [Neutrino Oscillation](../neutrino-oscillation/opus5.6-medium/utils/README.md)
+- [Ghost Particles in Antarctic Ice](../ghost-particles-ice/opus5.6-medium/utils/README.md)
 - [The First Three Minutes](../first-three-minutes/opus5.6-medium/utils/README.md)
 - [Cosmic Inflation](../cosmic-inflation/opus5.6-medium/utils/README.md)
 - [The Big Bang's Afterglow](../cmb-afterglow/opus5.6-medium/utils/README.md)

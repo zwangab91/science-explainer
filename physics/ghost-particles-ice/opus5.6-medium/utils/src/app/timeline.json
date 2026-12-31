@@ -1,0 +1,201 @@
+{
+"dur": 260.71,
+"lines": [
+{
+"i": 0,
+"scene": "pole",
+"text": "At the bottom of the world, there's a telescope with no mirror, and no lens. It's buried in the ice. And it looks down.",
+"t0": 1.6,
+"t1": 8.359
+},
+{
+"i": 1,
+"scene": "dive",
+"text": "Nearly a mile under this snow, in total darkness, five thousand glass eyes are waiting for a flash of blue light.",
+"t0": 11.959,
+"t1": 19.007
+},
+{
+"i": 2,
+"scene": "dom",
+"text": "Each flash is left by a ghost: a particle that can fly through an entire planet, and never touch a thing.",
+"t0": 19.607,
+"t1": 25.863
+},
+{
+"i": 3,
+"scene": "dom",
+"text": "So why go to the end of the Earth, to catch one?",
+"t0": 26.363,
+"t1": 28.761
+},
+{
+"i": 4,
+"scene": "cosmos",
+"text": "Because something out there is firing particles at us, some with over a million times the energy of our biggest machine. And we still don't know where the most powerful ones come from.",
+"t0": 29.361,
+"t1": 39.582
+},
+{
+"i": 5,
+"scene": "cosmos",
+"text": "They can't tell us. They carry electric charge, so magnetic fields in space bend them, this way and that. By the time they arrive, they no longer point home.",
+"t0": 40.082,
+"t1": 49.267
+},
+{
+"i": 6,
+"scene": "cosmos",
+"text": "Light flies straight. But thick gas and dust can stop it.",
+"t0": 49.667,
+"t1": 53.06
+},
+{
+"i": 7,
+"scene": "cosmos",
+"text": "You'd want a messenger that flies straight, and that almost nothing can stop. And wherever those particles smash into something, they make one. The neutrino.",
+"t0": 53.46,
+"t1": 62.388
+},
+{
+"i": 8,
+"scene": "chance",
+"text": "There's just one problem. If nothing stops it, how do you catch it?",
+"t0": 63.088,
+"t1": 66.741
+},
+{
+"i": 9,
+"scene": "chance",
+"text": "You give it more chances. Put enough stuff in its way, and once in a while, one will hit. For these, you'd need about a billion tons. And it has to be clear, and dark.",
+"t0": 67.241,
+"t1": 77.054
+},
+{
+"i": 10,
+"scene": "ice",
+"text": "In nineteen eighty-eight, Francis Halzen saw that the Earth had already made it.",
+"t0": 77.654,
+"t1": 81.806
+},
+{
+"i": 11,
+"scene": "ice",
+"text": "High up, Antarctic ice is full of air bubbles. Shine a light through it, and you get fog. But a mile down, the weight is so great that the bubbles vanish into the ice itself. And it becomes one of the clearest solids on Earth.",
+"t0": 82.206,
+"t1": 95.92
+},
+{
+"i": 12,
+"scene": "drill",
+"text": "So they melted eighty-six holes with hot water, each a mile and a half deep. Down each one went sixty glass eyes on a cable. Then the water froze around them, for good.",
+"t0": 96.52,
+"t1": 106.697
+},
+{
+"i": 13,
+"scene": "cube",
+"text": "This is IceCube. The tallest building in the world would fit inside.",
+"t0": 107.197,
+"t1": 110.99
+},
+{
+"i": 14,
+"scene": "hit",
+"text": "Now watch. A neutrino comes up through the rock. It has crossed the whole planet. And here, for once, it hits the heart of an atom.",
+"t0": 111.79,
+"t1": 119.604
+},
+{
+"i": 15,
+"scene": "hit",
+"text": "Out of the crash flies a muon, a heavy cousin of the electron, going almost exactly the same way. And in ice, it outruns light.",
+"t0": 120.304,
+"t1": 128.709
+},
+{
+"i": 16,
+"scene": "cone",
+"text": "That's allowed. Nothing beats light in empty space. But ice slows light down by about a quarter, and it barely slows the muon. So the muon drags a cone of blue light behind it, like the wake of a boat.",
+"t0": 129.109,
+"t1": 141.751
+},
+{
+"i": 17,
+"scene": "track",
+"text": "As the cone sweeps past, the eyes fire, one after another. Here, red is first, and blue is last. Follow the colors back, and you know where in the sky to look.",
+"t0": 142.251,
+"t1": 151.983
+},
+{
+"i": 18,
+"scene": "rain",
+"text": "But most flashes aren't ghosts. Cosmic rays hit the air above, and knock loose muons of their own. Almost three thousand a second come down through the ice.",
+"t0": 152.683,
+"t1": 162.075
+},
+{
+"i": 19,
+"scene": "earth",
+"text": "So here's the trick. Don't look up. Look down. No muon can get through a planet. A neutrino can. The whole Earth becomes the filter.",
+"t0": 162.575,
+"t1": 170.86
+},
+{
+"i": 20,
+"scene": "earth",
+"text": "Even then, almost every neutrino they catch was made in our own air. Only about one in a thousand comes from deep space.",
+"t0": 171.46,
+"t1": 179.149
+},
+{
+"i": 21,
+"scene": "bert",
+"text": "Then, in twenty twelve, two flashes turned up that were far too bright. Each held over a hundred times the energy of a proton in the biggest collider. And each began inside the ice, with no muon coming in. The team named them Bert and Ernie.",
+"t0": 179.749,
+"t1": 194.893
+},
+{
+"i": 22,
+"scene": "count",
+"text": "They looked again, and found twenty-six more. Our own air could explain about eleven of them all. The rest pointed to deep space.",
+"t0": 195.493,
+"t1": 203.026
+},
+{
+"i": 23,
+"scene": "sky",
+"text": "So where do they come from? Lay thirteen years of tracks across the sky, and one patch is a little too crowded. About a hundred extra neutrinos, from the direction of a galaxy some forty-seven million light-years away.",
+"t0": 203.726,
+"t1": 216.793
+},
+{
+"i": 24,
+"scene": "galaxy",
+"text": "At its heart, a giant black hole is feeding, behind thick gas and dust. Light struggles to get out. Neutrinos just leave.",
+"t0": 217.393,
+"t1": 225.295
+},
+{
+"i": 25,
+"scene": "galaxy",
+"text": "The odds of that being luck are about one in thirty thousand. It's strong evidence. It isn't proof yet.",
+"t0": 225.795,
+"t1": 231.691
+},
+{
+"i": 26,
+"scene": "end",
+"text": "In twenty twenty-six, Francis Halzen won the Nobel Prize in Physics, for IceCube, and the discovery of ghosts from deep space.",
+"t0": 232.391,
+"t1": 240.407
+},
+{
+"i": 27,
+"scene": "end",
+"text": "So that's the telescope that looks down. Light shows us the outside of things. Ghosts come straight from the inside. And once in a while, one crosses the universe, slips through our whole planet, and ends as a small blue flash, in the dark, under the snow.",
+"t0": 241.007,
+"t1": 256.11
+}
+]
+}

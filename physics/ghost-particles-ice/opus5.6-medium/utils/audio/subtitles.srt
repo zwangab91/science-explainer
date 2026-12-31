@@ -1,0 +1,347 @@
+1
+00:00:01,600 --> 00:00:05,990
+At the bottom of the world, there's a telescope with no mirror, and no lens.
+
+2
+00:00:05,990 --> 00:00:07,319
+It's buried in the ice.
+
+3
+00:00:07,319 --> 00:00:08,359
+And it looks down.
+
+4
+00:00:11,959 --> 00:00:15,357
+Nearly a mile under this snow, in total darkness, five
+
+5
+00:00:15,357 --> 00:00:19,007
+thousand glass eyes are waiting for a flash of blue light.
+
+6
+00:00:19,607 --> 00:00:22,374
+Each flash is left by a ghost: a particle that
+
+7
+00:00:22,374 --> 00:00:25,863
+can fly through an entire planet, and never touch a thing.
+
+8
+00:00:26,363 --> 00:00:28,761
+So why go to the end of the Earth, to catch one?
+
+9
+00:00:29,361 --> 00:00:32,674
+Because something out there is firing particles at us, some
+
+10
+00:00:32,674 --> 00:00:36,044
+with over a million times the energy of our biggest machine.
+
+11
+00:00:36,044 --> 00:00:39,582
+And we still don't know where the most powerful ones come from.
+
+12
+00:00:40,082 --> 00:00:41,215
+They can't tell us.
+
+13
+00:00:41,215 --> 00:00:43,959
+They carry electric charge, so magnetic fields
+
+14
+00:00:43,959 --> 00:00:46,225
+in space bend them, this way and that.
+
+15
+00:00:46,225 --> 00:00:49,267
+By the time they arrive, they no longer point home.
+
+16
+00:00:49,667 --> 00:00:50,939
+Light flies straight.
+
+17
+00:00:50,939 --> 00:00:53,060
+But thick gas and dust can stop it.
+
+18
+00:00:53,460 --> 00:00:57,895
+You'd want a messenger that flies straight, and that almost nothing can stop.
+
+19
+00:00:57,895 --> 00:01:01,639
+And wherever those particles smash into something, they make one.
+
+20
+00:01:01,639 --> 00:01:02,388
+The neutrino.
+
+21
+00:01:03,088 --> 00:01:04,472
+There's just one problem.
+
+22
+00:01:04,472 --> 00:01:06,741
+If nothing stops it, how do you catch it?
+
+23
+00:01:07,241 --> 00:01:08,737
+You give it more chances.
+
+24
+00:01:08,737 --> 00:01:12,507
+Put enough stuff in its way, and once in a while, one will hit.
+
+25
+00:01:12,507 --> 00:01:15,079
+For these, you'd need about a billion tons.
+
+26
+00:01:15,079 --> 00:01:17,054
+And it has to be clear, and dark.
+
+27
+00:01:17,654 --> 00:01:21,806
+In nineteen eighty-eight, Francis Halzen saw that the Earth had already made it.
+
+28
+00:01:22,206 --> 00:01:25,048
+High up, Antarctic ice is full of air bubbles.
+
+29
+00:01:25,048 --> 00:01:27,642
+Shine a light through it, and you get fog.
+
+30
+00:01:27,642 --> 00:01:29,681
+But a mile down, the weight is so
+
+31
+00:01:29,681 --> 00:01:32,769
+great that the bubbles vanish into the ice itself.
+
+32
+00:01:32,769 --> 00:01:35,920
+And it becomes one of the clearest solids on Earth.
+
+33
+00:01:36,520 --> 00:01:41,179
+So they melted eighty-six holes with hot water, each a mile and a half deep.
+
+34
+00:01:41,179 --> 00:01:44,061
+Down each one went sixty glass eyes on a cable.
+
+35
+00:01:44,061 --> 00:01:46,697
+Then the water froze around them, for good.
+
+36
+00:01:47,197 --> 00:01:48,103
+This is IceCube.
+
+37
+00:01:48,103 --> 00:01:50,990
+The tallest building in the world would fit inside.
+
+38
+00:01:51,790 --> 00:01:52,400
+Now watch.
+
+39
+00:01:52,400 --> 00:01:54,659
+A neutrino comes up through the rock.
+
+40
+00:01:54,659 --> 00:01:56,613
+It has crossed the whole planet.
+
+41
+00:01:56,613 --> 00:01:59,604
+And here, for once, it hits the heart of an atom.
+
+42
+00:02:00,304 --> 00:02:02,859
+Out of the crash flies a muon, a heavy
+
+43
+00:02:02,859 --> 00:02:06,759
+cousin of the electron, going almost exactly the same way.
+
+44
+00:02:06,759 --> 00:02:08,709
+And in ice, it outruns light.
+
+45
+00:02:09,109 --> 00:02:10,067
+That's allowed.
+
+46
+00:02:10,067 --> 00:02:12,301
+Nothing beats light in empty space.
+
+47
+00:02:12,301 --> 00:02:17,026
+But ice slows light down by about a quarter, and it barely slows the muon.
+
+48
+00:02:17,026 --> 00:02:21,751
+So the muon drags a cone of blue light behind it, like the wake of a boat.
+
+49
+00:02:22,251 --> 00:02:25,846
+As the cone sweeps past, the eyes fire, one after another.
+
+50
+00:02:25,846 --> 00:02:28,140
+Here, red is first, and blue is last.
+
+51
+00:02:28,140 --> 00:02:31,983
+Follow the colors back, and you know where in the sky to look.
+
+52
+00:02:32,683 --> 00:02:34,574
+But most flashes aren't ghosts.
+
+53
+00:02:34,574 --> 00:02:38,599
+Cosmic rays hit the air above, and knock loose muons of their own.
+
+54
+00:02:38,599 --> 00:02:42,075
+Almost three thousand a second come down through the ice.
+
+55
+00:02:42,575 --> 00:02:43,880
+So here's the trick.
+
+56
+00:02:43,880 --> 00:02:44,793
+Don't look up.
+
+57
+00:02:44,793 --> 00:02:45,445
+Look down.
+
+58
+00:02:45,445 --> 00:02:47,598
+No muon can get through a planet.
+
+59
+00:02:47,598 --> 00:02:48,577
+A neutrino can.
+
+60
+00:02:48,577 --> 00:02:50,860
+The whole Earth becomes the filter.
+
+61
+00:02:51,460 --> 00:02:55,854
+Even then, almost every neutrino they catch was made in our own air.
+
+62
+00:02:55,854 --> 00:02:59,149
+Only about one in a thousand comes from deep space.
+
+63
+00:02:59,749 --> 00:03:04,267
+Then, in twenty twelve, two flashes turned up that were far too bright.
+
+64
+00:03:04,267 --> 00:03:09,230
+Each held over a hundred times the energy of a proton in the biggest collider.
+
+65
+00:03:09,230 --> 00:03:12,666
+And each began inside the ice, with no muon coming in.
+
+66
+00:03:12,666 --> 00:03:14,893
+The team named them Bert and Ernie.
+
+67
+00:03:15,493 --> 00:03:18,162
+They looked again, and found twenty-six more.
+
+68
+00:03:18,162 --> 00:03:21,187
+Our own air could explain about eleven of them all.
+
+69
+00:03:21,187 --> 00:03:23,026
+The rest pointed to deep space.
+
+70
+00:03:23,726 --> 00:03:25,375
+So where do they come from?
+
+71
+00:03:25,375 --> 00:03:28,061
+Lay thirteen years of tracks across the sky,
+
+72
+00:03:28,061 --> 00:03:30,382
+and one patch is a little too crowded.
+
+73
+00:03:30,382 --> 00:03:33,496
+About a hundred extra neutrinos, from the direction
+
+74
+00:03:33,496 --> 00:03:36,793
+of a galaxy some forty-seven million light-years away.
+
+75
+00:03:37,393 --> 00:03:42,108
+At its heart, a giant black hole is feeding, behind thick gas and dust.
+
+76
+00:03:42,108 --> 00:03:43,901
+Light struggles to get out.
+
+77
+00:03:43,901 --> 00:03:45,295
+Neutrinos just leave.
+
+78
+00:03:45,795 --> 00:03:49,356
+The odds of that being luck are about one in thirty thousand.
+
+79
+00:03:49,356 --> 00:03:50,582
+It's strong evidence.
+
+80
+00:03:50,582 --> 00:03:51,691
+It isn't proof yet.
+
+81
+00:03:52,391 --> 00:03:56,175
+In twenty twenty-six, Francis Halzen won the Nobel Prize in
+
+82
+00:03:56,175 --> 00:04:00,407
+Physics, for IceCube, and the discovery of ghosts from deep space.
+
+83
+00:04:01,007 --> 00:04:03,404
+So that's the telescope that looks down.
+
+84
+00:04:03,404 --> 00:04:05,622
+Light shows us the outside of things.
+
+85
+00:04:05,622 --> 00:04:07,839
+Ghosts come straight from the inside.
+
+86
+00:04:07,839 --> 00:04:12,035
+And once in a while, one crosses the universe, slips through our whole
+
+87
+00:04:12,035 --> 00:04:16,110
+planet, and ends as a small blue flash, in the dark, under the snow.

@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [least-action-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/least-action/opus5.6-medium/least-action-rebuild.tar.gz) (80 MB, SHA-256 `b21271e772c1c249e1bee9c08373f10290bf3f6f4b818d694b8ea12c771925ed`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [least-action-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/least-action/opus5.6-medium/least-action-rebuild.tar.gz) (80 MB, SHA-256 `9cd25792e326a102f9ebd25492d5844b0cf0febbb56cb52a5d8713d191c36d62`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 
 [INPUTS.md](INPUTS.md) lists every outside file with its source and licence, including those that are fetched rather than shared. The exact tool versions are in [versions.txt](versions.txt). General notes are in [Rebuilding a film](../../../shared/REBUILDING.md).

@@ -4,7 +4,7 @@ G=[('Relativity',['light-speed','twin-paradox','muon-time-dilation','simultaneit
 ('Gravity and black holes',['general-relativity','weighing-the-earth','equivalence-principle','eclipse-1919','gps-and-einstein','gravitational-waves','black-hole-horizon','photographing-black-hole','hawking-radiation']),
 ('Quantum physics',['double-slit','uncertainty-principle','quantum-tunnelling','schrodingers-cat','entanglement','quantum-eraser','quantum-teleportation','quantum-computing','aharonov-bohm','stern-gerlach','pauli-exclusion','bose-einstein-condensate','laser-cooling','superconductivity','superfluid-helium']),
 ('Atoms and light',['photoelectric-effect','blackbody-radiation','atomic-spectra','lasers','rutherford-gold-foil']),
-('Particles and forces',['standard-model','feynman-diagrams','higgs-field','antimatter','why-there-is-something','fission-and-fusion','asymptotic-freedom','parity','half-life','neutrino-oscillation']),
+('Particles and forces',['standard-model','feynman-diagrams','higgs-field','antimatter','why-there-is-something','fission-and-fusion','asymptotic-freedom','parity','half-life','neutrino-oscillation','ghost-particles-ice']),
 ('The universe and empty space',['first-three-minutes','cosmic-inflation','cmb-afterglow','where-elements-come-from','dead-stars','expanding-universe','olbers-paradox','dark-energy','dark-matter','quantum-fluctuations','casimir-effect']),
 ('What would I see?',['atom-film','electron-film','molecule','neutrino','collider-proton','neutron-star-surface','falling-into-the-sun','shrinking']),
 ('Matter, symmetry and mathematics',['magnets','renormalization','quantum-hall-effect','transistor','entropy','maxwells-demon','brownian-motion','chaos','foucaults-pendulum','synchronization','least-action','hammer-and-feather','symmetry','gradient-and-curl','divergence','maxwells-equations','fourier-transform','false-positives','what-is-a-bit','nash-equilibrium','repeated-prisoners-dilemma'])]
@@ -86,6 +86,7 @@ Data, images and tools by other people that were used to make the films. Each fi
 | GPS satellite orbits | Public GPS almanac |
 | Weather in Chaos | ERA5 reanalysis (contains modified Copernicus Climate Change Service information 2026), run forward with [NeuralGCM](https://github.com/neuralgcm/neuralgcm) (model weights CC BY-SA 4.0) |
 | World population, buildings and water in What Is a Bit? | [Kontur Population](https://data.humdata.org/dataset/kontur-population-dataset), CC BY 4.0; [Overture Maps](https://overturemaps.org) and © OpenStreetMap contributors, ODbL |
+| Positions of the IceCube sensors in Ghost Particles in Antarctic Ice | [Prometheus](https://github.com/Harvard-Neutrino/prometheus), LGPL 2.1 |
 | The 63 programs of the 1980 tournament in The Repeated Prisoner's Dilemma | [TourExec](https://github.com/Axelrod-Python/TourExec), MIT licence |
 | Coastlines | Natural Earth, through the `world-atlas` package |
 

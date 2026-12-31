@@ -14,6 +14,7 @@ Data, images and tools by other people that were used to make the films. Each fi
 | GPS satellite orbits | Public GPS almanac |
 | Weather in Chaos | ERA5 reanalysis (contains modified Copernicus Climate Change Service information 2026), run forward with [NeuralGCM](https://github.com/neuralgcm/neuralgcm) (model weights CC BY-SA 4.0) |
 | World population, buildings and water in What Is a Bit? | [Kontur Population](https://data.humdata.org/dataset/kontur-population-dataset), CC BY 4.0; [Overture Maps](https://overturemaps.org) and © OpenStreetMap contributors, ODbL |
+| Positions of the IceCube sensors in Ghost Particles in Antarctic Ice | [Prometheus](https://github.com/Harvard-Neutrino/prometheus), LGPL 2.1 |
 | The 63 programs of the 1980 tournament in The Repeated Prisoner's Dilemma | [TourExec](https://github.com/Axelrod-Python/TourExec), MIT licence |
 | Coastlines | Natural Earth, through the `world-atlas` package |
 

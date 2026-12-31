@@ -52,12 +52,16 @@ passed in; `s_pond.py` 12; `s_mid.py` 3, 6, 8 and 9; `s_end.py` 77 (the 5,200 do
 
 ## Tested
 
+**On an empty Ubuntu 24.04 system** (full `setup.sh`, then `REMAKE=1 bash build.sh`, 27 minutes on 4 cores): the sound mix is identical to the original. Against the published mp4, 2,951 of 5,572 finished frames are identical pixel for pixel, and the others have a PSNR of 41.4 dB or more.
+
+**On the machine that made the film:**
+
 The archive was unpacked into a new folder with another path (and a space in its name), on the machine that made the film. `setup.sh` was run with `NO_APT=1`
 and fetched its own Python 3.13.18 and packages. Then the whole film was built.
 
 - Pictures: all 5,572 frames were drawn again. All 117 pieces are byte for byte the originals.
 - `bash build.sh` to the end: the sound stream is identical to the published film. The picture stream was compressed again with the original command, so its
-  bytes differ (see "What can differ"); 3,564 of the 5,572 finished frames are still identical pixel for pixel,
+  bytes differ (see "What can differ"); 3,574 of the 5,572 finished frames are still identical pixel for pixel,
   and the others differ only as two compressions of the same picture do (PSNR 42.6 dB or more).
 - `REMAKE=1`, voice: all 35 lines and the line times are byte for byte the originals.
 - `REMAKE=1`, sound: the mix and the finished sound are byte for byte the originals, and so is the compressed sound stream.
@@ -98,4 +102,4 @@ Nothing needed to make the film is missing from this package, apart from the pub
 
 ## Not yet tested
 
-- `setup.sh` with its apt step, and the build on a clean system or another processor. All tests ran on the machine that made the film, with `NO_APT=1`.
+- Another type of processor.

@@ -39,6 +39,6 @@ fi
 if want encode; then
   n=$(ls work/seg/*.mp4 | wc -l); [ "$n" = 117 ] || { echo "only $n of 117 pieces are drawn: run STEP=render bash build.sh"; exit 1; }
   (cd work && printf "file '%s'\n" seg/*.mp4 > list.txt)
-  if [ -n "$REMAKE" ]; then a=(-i work/norm.wav) c=(-c:a aac -b:a 256k); else a=(-i audio/final-mix.m4a) c=(-c:a copy); fi
-  ffmpeg -y -loglevel error -f concat -safe 0 -i work/list.txt "${a[@]}" -map 0:v -map 1:a -c:v libx264 -preset veryfast -crf 20 -maxrate 9M -bufsize 18M -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 "${c[@]}" -movflags +faststart -shortest least-action.mp4
+  if [ -n "$REMAKE" ]; then a=(-i work/norm.wav) c=(-c:a aac -b:a 256k -shortest); else a=(-i audio/final-mix.m4a) c=(-c:a copy); fi
+  ffmpeg -y -loglevel error -f concat -safe 0 -i work/list.txt "${a[@]}" -map 0:v -map 1:a -c:v libx264 -preset veryfast -crf 20 -maxrate 9M -bufsize 18M -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 "${c[@]}" -movflags +faststart least-action.mp4
 fi

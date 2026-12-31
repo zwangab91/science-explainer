@@ -77,6 +77,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [Parity Violation](physics/parity/opus5.6-medium) | 4:06 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/parity/opus5.6-medium/parity.mp4) | [package](physics/parity/opus5.6-medium/utils/README.md) |
 | [Radioactive Half-Life](physics/half-life/opus5.6-medium) | 3:55 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/half-life/opus5.6-medium/half-life.mp4) | [package](physics/half-life/opus5.6-medium/utils/README.md) |
 | [Neutrino Oscillation](physics/neutrino-oscillation/opus5.6-medium) | 3:38 | [corrected](physics/neutrino-oscillation/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/neutrino-oscillation/opus5.6-medium/neutrino-oscillation.mp4) | [package](physics/neutrino-oscillation/opus5.6-medium/utils/README.md) |
+| [Ghost Particles in Antarctic Ice](physics/ghost-particles-ice/opus5.6-medium) | 4:20 | [corrected](physics/ghost-particles-ice/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/ghost-particles-ice/opus5.6-medium/ghost-particles-ice.mp4) | [package](physics/ghost-particles-ice/opus5.6-medium/utils/README.md) |
 
 ### The universe and empty space
 
@@ -158,6 +159,6 @@ Also here:
 
 ## Numbers
 
-- 85 films are published here. 51 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $798 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 86 films are published here. 52 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $808 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026.

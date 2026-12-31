@@ -1,0 +1,35 @@
+== NGC 1068: odds of a fluke (IceCube, arXiv 2510.13403) ==
+list of 110 chosen objects: 4.0 sigma -> p = 3.17e-05, 1 in 31,574; table value 10^-4.5 -> 1 in 31,623
+scan of the whole northern sky: 1.4 sigma -> p = 8.08e-02, 1 in 12; table value 10^-1.1 -> 1 in 13
+single spot, no correction: 10^-6.6 -> 1 in 3,981,072; times 110 objects -> 1 in 36,192
+
+== Energies ==
+highest cosmic rays 1e20 eV / LHC proton = 1.47e+07
+Bert: 153 times an LHC proton
+Ernie: 168 times an LHC proton
+
+== Ice ==
+cube of side 1 m: 0.917 t
+cube of side 100 m: 9.17e+05 t
+cube of side 1000 m: 9.17e+08 t
+sensors: 86 x 60 = 5160
+1350 m = 0.84 mile
+1450 m = 0.90 mile
+2450 m = 1.52 mile
+2500 m = 1.55 mile
+Burj Khalifa 828 m inside 1,000 m of instrumented depth: True
+
+== Light and muon in ice ==
+light slower by 26% (pulse), 24% (wave crests)
+light leaves at 40.2 deg to the track; half-angle of the light cone 49.8 deg
+slow motion, 265 ns of real time per second of film: 3.77e+06 times slower
+muon crosses 1,000 m in 3.3 microseconds
+
+== Counts ==
+muons per day 2.33e+08; per atmospheric neutrino 848,291
+atmospheric neutrinos per year 100,444; per neutrino from space (about 100 a year) 1,004
+2010 to 2012 search: 26 + 2 = 28 events, background 6.0 + 4.6 = 10.6
+
+== Distance and Earth ==
+14.4 Mpc = 47 million light-years
+core 0.55 and inner core 0.19 of the Earth's radius
