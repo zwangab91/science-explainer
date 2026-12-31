@@ -1,0 +1,12 @@
+# Working notes for "Euler's Formula"
+
+What the film-maker noted for later films: the story, reusable code, and traps in the physics and the pictures.
+
+- Made 2026-12-31, 3:51, 1080p24, free cloud pipeline. Fact-checked: no factual errors. Second cut the same day: the sum 40° + 70° = 110° sat on a label and faded after half a second (2:52), now clear and held over two seconds; a caption says what speed 1 means.
+- Files: folder eulers-formula (mp4, srt, sources-and-accuracy.md, rebuild/source.tar.gz with BUILD.md).
+- Story: "multiply a number by itself an imaginary number of times" is nonsense, so powers get a wider meaning: a walk. Fire = 0, you = 1. Rule: speed = distance, straight out gives e after one beat. Minus = turn around. i done twice = turn around, so i = a quarter turn. Walk with the fire at your left shoulder: a circle. Objection answered: straight pieces drift out (10 pieces end 1.60 from the fire, 100: 1.05, 1,000: 1.005). Half a circle = pi beats = minus one. Angles add. Cosine and sine (Euler 1748). Helix = wave from the side; spiral = dying wave; guitar, mains, free electron. Dawn: put a chair in the room.
+- Kept apart from the Fourier film: no adding of circles, no spinning arrows that draw shapes.
+- Reusable (three.js, src/web): world.js = snow clearing at night or dawn with footprints that press in one by one, 3D firs, camp fire, moon and stars; a walker (walker.py, Rocketbox) whose feet follow any path at any speed, idle to run; side.js = plucked string, bulb, electron wave as a corkscrew.
+- Sources: Euler's Introductio (1748), section 138, has e^(iv) = cos v + i sin v. No text of his with e^(i pi) + 1 = 0 is known, so the film credits him only with the general formula.
+- Maths traps: "speed = distance" needs the clock unit named (one beat). Other bases walk the same line at another speed (2 at 0.693); said in a caption. A quarter turn right works too, that is -i. Compute an on-screen value from the rounded t shown next to it, or viewers with a calculator find a mismatch.
+- Technical traps: Rocketbox walk clips and avatars have different rest poses, so copy bone directions in armature space, not rotations. A 2D canvas that is read back each frame needs willReadFrequently: true, or drawing slows several times. Bake tree shadows to one texture, and cull and simplify far trees: 5,573 frames then take about an hour on 4 cores. Labels on snow need dark pills. A spiral seen from above reads as a circle only from very far (112 m).

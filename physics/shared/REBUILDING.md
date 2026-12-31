@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-84 of 87 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+85 of 88 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -118,6 +118,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - [Gradient and Curl](../gradient-and-curl/opus5.6-medium/utils/README.md)
 - [Divergence](../divergence/opus5.6-medium/utils/README.md)
 - [Maxwell's Equations](../maxwells-equations/opus5.6-medium/utils/README.md)
+- [Euler's Formula](../eulers-formula/opus5.6-medium/utils/README.md)
 - [The Fourier Transform](../fourier-transform/opus5.6-medium/utils/README.md)
 - [False Positives](../false-positives/opus5.6-medium/utils/README.md)
 - [What Is a Bit?](../what-is-a-bit/opus5.6-medium/utils/README.md)

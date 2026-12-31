@@ -1,0 +1,39 @@
+walk out: 1 beat 2.71828  2 beats 7.38906  e*e 7.38906
+walk in: 1 beat 0.3679, 5 beats 0.00674, never 0
+walk around, pi beats: -1.000000 -0.000000i  distance stays 1.000000
+quarter turns: i*i = (-1+0j)  (-i)*(-i) = (-1+0j)  1*i points to 1j
+10 straight pieces end 1.6010 from the fire, at 174.41 degrees
+100 straight pieces end 1.0506 from the fire, at 179.94 degrees
+1000 straight pieces end 1.0049 from the fire, at 180.00 degrees
+one straight step of 0.9 from distance 1: 1.3454
+ln 2 = 0.6931 ; 2 to the power 3 by walking at that speed for 3 beats: 8.0000
+40 then 70 degrees: 110.0000
+labels read from the film (t, shown) against the exact value:
+  e^0.04 1.041 1.041 ok
+  e^0.81 2.248 2.248 ok
+  e^1.00 2.718 2.718 ok
+  e^1.66 5.259 5.259 ok
+  e^2.00 7.389 7.389 ok
+  e^0.37 1.448 1.448 ok
+  e^0.56 1.751 1.751 ok
+  e^1.50 4.482 4.482 ok
+  e^1.80 6.05 6.050 ok
+  e^-0.32 0.726 0.726 ok
+  e^-0.77 0.463 0.463 ok
+  e^-1.23 0.292 0.292 ok
+  e^0.70i 0.76 0.64 0.765 0.644 ok
+  e^1.47i 0.1 0.99 0.101 0.995 ok
+  e^2.24i -0.62 0.78 -0.620 0.784 ok
+  e^3.01i -0.99 0.13 -0.991 0.131 ok
+  cosine, sine labels 0.65 0.76  squares add to 1.000
+  cosine, sine labels 0.53 0.85  squares add to 1.003
+spiral (-0.17+i): after one lap the distance is 0.344  at angle 0.000
+real speeds: circle 1.35 m/s, runner at e squared 9.95 m/s
+mains arrow: 0.55 turns a second is 91 to 109 times slower than 50 to 60
+
+electron wave after 1.6 time units: largest difference from the film formula 2.3e-15 (height about 1)
+
+frame at 2:13.8:
+white circle: centre 1042 807, radius 292.6 px
+10 pieces (red) end: 1.62 from the fire (circle = 1), at 175 degrees
+100 pieces (yellow) end: 1.06 from the fire (circle = 1), at 181 degrees

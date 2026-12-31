@@ -1,0 +1,323 @@
+1
+00:00:01,000 --> 00:00:03,793
+There's a famous equation that looks like nonsense.
+
+2
+00:00:07,093 --> 00:00:09,657
+Take the number e, about two point seven.
+
+3
+00:00:09,657 --> 00:00:13,659
+Raise it to the power of pi, times the square root of minus one.
+
+4
+00:00:13,659 --> 00:00:15,410
+And the answer is minus one.
+
+5
+00:00:16,110 --> 00:00:17,822
+e squared means e times e.
+
+6
+00:00:17,822 --> 00:00:18,611
+That's fine.
+
+7
+00:00:18,611 --> 00:00:23,351
+But how do you multiply a number by itself an imaginary number of times?
+
+8
+00:00:23,951 --> 00:00:24,595
+You can't.
+
+9
+00:00:24,595 --> 00:00:27,555
+So mathematicians gave powers a wider meaning.
+
+10
+00:00:27,555 --> 00:00:30,773
+And the easiest way to see it is to go for a walk.
+
+11
+00:00:32,073 --> 00:00:35,376
+Picture a field of snow, with a number line across it.
+
+12
+00:00:35,376 --> 00:00:36,600
+The fire is at zero.
+
+13
+00:00:36,600 --> 00:00:38,007
+You're standing at one.
+
+14
+00:00:38,807 --> 00:00:39,748
+Here's the rule.
+
+15
+00:00:39,748 --> 00:00:41,923
+Walk straight away from the fire, and
+
+16
+00:00:41,923 --> 00:00:44,628
+always keep your speed equal to your distance.
+
+17
+00:00:44,628 --> 00:00:46,510
+Twice as far out, twice as fast.
+
+18
+00:00:48,410 --> 00:00:52,381
+After one beat of the clock, you've reached two point seven one eight.
+
+19
+00:00:52,381 --> 00:00:52,891
+That's e.
+
+20
+00:00:54,891 --> 00:00:57,086
+After two beats, you're at e squared.
+
+21
+00:00:57,086 --> 00:00:57,916
+And sprinting.
+
+22
+00:00:58,716 --> 00:01:03,009
+So e to the t is simply where this walk has taken you after t beats.
+
+23
+00:01:03,009 --> 00:01:05,092
+And t can be any number you like.
+
+24
+00:01:05,092 --> 00:01:08,753
+Nobody has to multiply anything a strange number of times.
+
+25
+00:01:09,753 --> 00:01:13,296
+Put a minus sign in the power, and it means: turn around.
+
+26
+00:01:13,296 --> 00:01:16,093
+Same rule, but now you walk towards the fire.
+
+27
+00:01:16,093 --> 00:01:18,455
+The closer you get, the slower you go.
+
+28
+00:01:18,455 --> 00:01:20,071
+So you never quite arrive.
+
+29
+00:01:20,771 --> 00:01:23,155
+So the number next to t is an instruction.
+
+30
+00:01:23,155 --> 00:01:24,915
+It tells you which way to walk.
+
+31
+00:01:25,915 --> 00:01:29,161
+Now, what about i, the square root of minus one?
+
+32
+00:01:29,161 --> 00:01:31,595
+Use it twice, and you get minus one.
+
+33
+00:01:31,595 --> 00:01:33,827
+And minus one means: turn around.
+
+34
+00:01:34,427 --> 00:01:36,657
+So what can you do twice, to turn around?
+
+35
+00:01:37,857 --> 00:01:38,843
+Turn a quarter.
+
+36
+00:01:38,843 --> 00:01:40,223
+Then a quarter again.
+
+37
+00:01:41,123 --> 00:01:42,333
+That's what i means.
+
+38
+00:01:42,333 --> 00:01:43,241
+A quarter turn.
+
+39
+00:01:43,241 --> 00:01:45,419
+It points clean off the number line.
+
+40
+00:01:46,542 --> 00:01:48,112
+So follow the instruction.
+
+41
+00:01:48,112 --> 00:01:51,918
+Face away from the fire, turn a quarter to your left, and walk.
+
+42
+00:01:51,918 --> 00:01:55,361
+Keep the fire exactly at your left shoulder, all the way.
+
+43
+00:01:55,361 --> 00:01:56,629
+You never get closer.
+
+44
+00:01:56,629 --> 00:01:58,260
+You never get further away.
+
+45
+00:01:58,260 --> 00:01:59,106
+You go around.
+
+46
+00:02:00,106 --> 00:02:00,656
+But wait.
+
+47
+00:02:00,656 --> 00:02:04,198
+Doesn't every step sideways take you a little further out?
+
+48
+00:02:04,198 --> 00:02:06,580
+It does, if you walk in straight lines.
+
+49
+00:02:06,580 --> 00:02:10,551
+Turn only ten times on the way, and you drift far off the circle.
+
+50
+00:02:10,551 --> 00:02:12,994
+Turn a hundred times, and you hardly do.
+
+51
+00:02:12,994 --> 00:02:15,498
+Turn all the time, and the drift is gone.
+
+52
+00:02:16,698 --> 00:02:17,946
+Now watch the clock.
+
+53
+00:02:17,946 --> 00:02:21,503
+Your distance is always one, so your speed is always one.
+
+54
+00:02:21,503 --> 00:02:24,435
+And halfway around this circle is a walk of pi.
+
+55
+00:02:24,435 --> 00:02:27,181
+So walk for pi beats, and see where you are.
+
+56
+00:02:33,681 --> 00:02:35,503
+The far side of the fire.
+
+57
+00:02:35,503 --> 00:02:36,232
+Minus one.
+
+58
+00:02:37,632 --> 00:02:39,296
+That's the whole equation.
+
+59
+00:02:39,296 --> 00:02:42,878
+Nobody multiplied anything an imaginary number of times.
+
+60
+00:02:42,878 --> 00:02:44,478
+You walked half a circle.
+
+61
+00:02:45,378 --> 00:02:47,490
+And it still behaves like a power.
+
+62
+00:02:47,490 --> 00:02:50,160
+Multiply two powers, and the exponents add.
+
+63
+00:02:50,160 --> 00:02:52,334
+Make two turns, and the angles add.
+
+64
+00:02:53,334 --> 00:02:56,506
+Stop anywhere on the way, and two numbers say
+
+65
+00:02:56,506 --> 00:02:59,749
+where you are: how far across, and how far up.
+
+66
+00:02:59,749 --> 00:03:00,948
+Cosine, and sine.
+
+67
+00:03:00,948 --> 00:03:02,569
+That's Euler's formula.
+
+68
+00:03:02,569 --> 00:03:04,261
+He published it in 1748.
+
+69
+00:03:05,461 --> 00:03:08,012
+Now let the path climb as time goes by.
+
+70
+00:03:08,012 --> 00:03:09,713
+From above, it's a circle.
+
+71
+00:03:09,713 --> 00:03:11,479
+From the side, it's a wave.
+
+72
+00:03:14,479 --> 00:03:19,289
+Mix the two instructions, a little inwards, mostly around, and you spiral in.
+
+73
+00:03:19,289 --> 00:03:21,787
+From the side, that's a wave dying away.
+
+74
+00:03:21,787 --> 00:03:23,599
+Like a plucked guitar string.
+
+75
+00:03:24,799 --> 00:03:26,874
+The same trick describes the current in
+
+76
+00:03:26,874 --> 00:03:29,269
+your walls, and the waves of quantum physics.
+
+77
+00:03:30,469 --> 00:03:33,038
+So if a friend asks what an imaginary power
+
+78
+00:03:33,038 --> 00:03:35,726
+means, put a chair in the middle of the room.
+
+79
+00:03:35,726 --> 00:03:38,294
+A real power walks you towards it, or away.
+
+80
+00:03:38,294 --> 00:03:40,624
+An imaginary power walks you around it.
+
+81
+00:03:42,024 --> 00:03:44,211
+And half a lap from one is minus one.

@@ -1,0 +1,12 @@
+walk z'=z, 1 beat 2.718282, 2 beats 7.389056, e*e 7.389056
+walk z'=-z, 1 beat 0.367879
+walk z'=iz, pi beats: -1.000000000 +1.1e-14i
+spiral at t=5: error 1.1e-15
+10 straight pieces: distance 1.600987, formula 1.600987, angle 174.406
+100 straight pieces: distance 1.050560, formula 1.050560, angle 179.941
+1000 straight pieces: distance 1.004947, formula 1.004947, angle 179.999
+straight step of 0.9: 1.3454;  ln 2 = 0.6931
+electron wave at t=-0.5: largest misfit in Schrodinger's equation 1.2e-04 (terms up to 8.8)
+electron wave at t=0.3: largest misfit in Schrodinger's equation 1.2e-04 (terms up to 8.8)
+electron wave at t=0.6: largest misfit in Schrodinger's equation 1.2e-04 (terms up to 8.8)
+film's own path ends [1.60099, 1.05056, 1.00495]; walk takes 3.141593 beats

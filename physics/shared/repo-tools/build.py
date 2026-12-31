@@ -3,7 +3,7 @@ from reword import reword
 import json,re,os,sys,shutil,hashlib,html,glob
 sys.path.insert(0,'/tmp/w'); from meta import M,HOLD
 R='/home/user/science-explainer/physics'; PF='PROJECT_FILES'; S='/tmp/w/src'
-AL={'why-there-is-something':'why-something'}  # published name: project folder
+AL={'rotated-objects':'why-fast-objects-look-rotated','why-there-is-something':'why-something'}  # published name: project folder
 P=json.load(open('/tmp/w/prompts.json')); D=json.load(open('/tmp/w/th.json')); X=json.load(open('/tmp/w/extra.json'))
 T=D['th']; HOST=json.load(open('/tmp/w/host.json')) if os.path.exists('/tmp/w/host.json') else {}
 def un(x):
@@ -20,7 +20,7 @@ def scrub(x):
     x=re.sub(r"OWNER_NAME",'the project owner',x)
     x=re.sub(r'`?MESSAGE_\w+`?','',x)
     x=re.sub(r'[^.\n]*\bOTHER_STORAGE\b[^.\n]*\.\s?','',x) if 'OTHER_STORAGE' in x else x
-    x=x.replace('physics/why-something/','physics/why-there-is-something/'); x=x.replace('vidIQ credits','paid credits'); return x.strip()+'\n'
+    x=x.replace('physics/why-something/','physics/why-there-is-something/'); x=x.replace('physics/why-fast-objects-look-rotated/','physics/rotated-objects/'); x=x.replace('vidIQ credits','paid credits'); return x.strip()+'\n'
 HUM={k:(t,un(x)) for k,(t,x) in P['hum'].items()}
 def human(i):
     t,x=HUM[i]
