@@ -40,3 +40,12 @@ Nothing of substance.
 | Rigel about 12,000 | 12,100 ± 150 K ([source](https://arxiv.org/abs/1201.0843)). Right. |
 | The kiln curve at 1,230 °C | Peak and visible edge are in the right places. |
 | Less than three degrees above absolute zero | 2.725 K. Right. |
+
+## Added later on 31 December 2026: which way round the sky map is shown
+
+**The real sky map in the afterglow shot (3:27 to 3:33) is mirror-reversed, left and right swapped.** This is a small picture fault, not a reason to re-render by itself. The caption reads "afterglow of the Big Bang, tiny differences exaggerated". It does not say "real data", and no viewer would notice.
+
+- **Which map:** the six map files are identical to those in the Big Bang's Afterglow and Cosmic Inflation films. They come from Planck's first public release, 2013 (R1.20). No release is named on screen or in the sources sheet, so nothing is labeled wrongly.
+- **Test:** I laid NASA's WMAP map, made by a different satellite, over a frame at 3:30 in all 48 possible orientations, through the film's own camera at the center looking outward. The best fit is a mirrored one (correlation 0.94). The best fit the right way round is only 0.21.
+- **Fix:** in `web/s_data.js`, in the shader of the sky dome (line 8), change `textureCube(m,normalize(p)).r` to `textureCube(m,normalize(p)*vec3(-1.,1.,1.)).r`. The camera will then look at a different part of the sky, which does no harm here.
+- **Optional:** the sources sheet could say "Planck's first public release, 2013 (R1.20), with the strip behind the Milky Way filled in".

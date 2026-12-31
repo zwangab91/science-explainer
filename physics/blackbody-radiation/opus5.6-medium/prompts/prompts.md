@@ -66,3 +66,11 @@ Removed: internal message ids, private links and storage paths, and lines about 
 **Project owner** (written 16:32 UTC):
 
 > Fact-check the finished films at high effort. --> Yeah, but let's make sure we fact-check all the films on Opus 5.6 xHigh.
+
+## 3. Follow-up (21:38 UTC)
+
+**Coordinator:**
+
+> The fact-check found one small picture error: the real sky map at 3:27 to 3:33 is mirror-reversed. The fix is one line, and it is given with the test in physics/blackbody-radiation/opus5.6-medium/fact-check/report.md. Please check it, correct that shot, and replace the finished film in place. You're also making this film's rebuild package, so please make it match the corrected cut. If you think the finding is wrong, say why instead.
+
+*(The project owner's message from 16:32 UTC, above, was attached again.)*

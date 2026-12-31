@@ -37,10 +37,11 @@
 - Rigel's temperature (12,100 ± 150 K, https://arxiv.org/abs/1201.0843) and Planck's letter to R. W. Wood (7 October 1931, Physics Today) were confirmed in the independent fact-check. Skin and tea temperatures are typical values from general knowledge.
 
 ## Credits
-- Person: Microsoft Rocketbox avatar library (MIT licence). Afterglow map: reused from "The Big Bang's Afterglow" (Planck satellite data).
+- Person: Microsoft Rocketbox avatar library (MIT licence). Afterglow map: reused from "The Big Bang's Afterglow" (Planck satellite's first public release, 2013, version R1.20, with the strip behind the Milky Way filled in).
 
 ## Rebuilding
 - source.tar.gz holds the scripts. Not included: voice models, the Rocketbox person (free on GitHub), and the rendered Blender pictures, which plates/all.sh makes again.
 
 ## Corrections
 - 31 December 2026: the narration gave Betelgeuse as 3,500 degrees while the label said 3,600 K. The line was re-recorded to say 3,600.
+- 31 December 2026: the sky map in the afterglow shot (3:27 to 3:37) was mirror-reversed. It was checked against NASA's WMAP map (match 0.95 when mirrored, 0.31 at best the right way round) and redrawn the right way round. The view now shows a different part of the sky.

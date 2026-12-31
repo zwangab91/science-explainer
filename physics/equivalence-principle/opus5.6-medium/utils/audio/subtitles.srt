@@ -1,0 +1,359 @@
+1
+00:00:00,900 --> 00:00:01,927
+Watch the balloon.
+
+2
+00:00:03,227 --> 00:00:07,280
+When this car pulls away, everything inside it gets thrown backward.
+
+3
+00:00:07,280 --> 00:00:09,426
+The charm on the mirror swings back.
+
+4
+00:00:09,426 --> 00:00:11,214
+Your head sinks into the seat.
+
+5
+00:00:11,564 --> 00:00:13,020
+But the balloon goes forward.
+
+6
+00:00:14,220 --> 00:00:15,269
+It isn't a trick.
+
+7
+00:00:15,269 --> 00:00:16,750
+You can try it yourself.
+
+8
+00:00:16,750 --> 00:00:20,082
+And the reason is one of the deepest ideas in physics.
+
+9
+00:00:23,682 --> 00:00:26,175
+Start with why a balloon goes up at all.
+
+10
+00:00:26,175 --> 00:00:28,045
+Gravity pulls down on the air.
+
+11
+00:00:28,045 --> 00:00:30,414
+Air is heavier than helium, so the air
+
+12
+00:00:30,414 --> 00:00:33,531
+sinks beneath the balloon, and squeezes it upward.
+
+13
+00:00:33,931 --> 00:00:35,829
+So a balloon is really an arrow.
+
+14
+00:00:35,829 --> 00:00:38,320
+It always points the opposite way to down.
+
+15
+00:00:39,120 --> 00:00:40,507
+Now the car speeds up.
+
+16
+00:00:40,507 --> 00:00:42,777
+And to everything inside, that feels
+
+17
+00:00:42,777 --> 00:00:45,803
+exactly like a second gravity, pulling backward.
+
+18
+00:00:46,303 --> 00:00:48,717
+Put the two together, and down has moved.
+
+19
+00:00:48,717 --> 00:00:50,837
+The charm hangs toward the new down.
+
+20
+00:00:50,837 --> 00:00:53,015
+The balloon floats toward the new up.
+
+21
+00:00:53,915 --> 00:00:56,679
+Now tilt the picture, until down is down again.
+
+22
+00:00:58,279 --> 00:01:00,826
+It looks just like a car parked on a hill.
+
+23
+00:01:00,826 --> 00:01:01,675
+The same lean.
+
+24
+00:01:01,675 --> 00:01:02,705
+The same balloon.
+
+25
+00:01:02,705 --> 00:01:07,253
+Cover the windows, and you'd have a hard time saying which car you were in.
+
+26
+00:01:08,053 --> 00:01:09,634
+Flight simulators use this.
+
+27
+00:01:09,634 --> 00:01:11,802
+They can't really race down a runway.
+
+28
+00:01:11,802 --> 00:01:15,199
+So they tip the cabin back, and your body feels a takeoff.
+
+29
+00:01:15,999 --> 00:01:18,183
+That is the equivalence principle.
+
+30
+00:01:18,183 --> 00:01:20,496
+Speeding up feels just like gravity.
+
+31
+00:01:20,496 --> 00:01:21,524
+Not only to you.
+
+32
+00:01:21,524 --> 00:01:22,423
+To everything.
+
+33
+00:01:23,823 --> 00:01:27,767
+So if speeding up can add gravity, can it also take gravity away?
+
+34
+00:01:28,367 --> 00:01:31,545
+Here is a lift, with a balloon, a candle, and an apple.
+
+35
+00:01:31,545 --> 00:01:32,643
+Now, cut the cable.
+
+36
+00:01:34,843 --> 00:01:35,930
+The apple floats.
+
+37
+00:01:35,930 --> 00:01:38,231
+The balloon forgets which way is up.
+
+38
+00:01:38,231 --> 00:01:40,852
+And the flame, which is only tall because
+
+39
+00:01:40,852 --> 00:01:43,665
+hot air rises, shrinks to a small blue dome.
+
+40
+00:01:44,465 --> 00:01:46,657
+Nothing in here can feel any gravity.
+
+41
+00:01:46,657 --> 00:01:48,849
+But the gravity hasn't gone anywhere.
+
+42
+00:01:48,849 --> 00:01:51,100
+Everything is simply falling together.
+
+43
+00:01:52,001 --> 00:01:54,522
+That's the real reason astronauts float.
+
+44
+00:01:54,522 --> 00:01:57,548
+Up at the space station, gravity is still almost
+
+45
+00:01:57,548 --> 00:02:00,573
+ninety percent as strong as it is on the ground.
+
+46
+00:02:01,073 --> 00:02:02,818
+The station is falling, too.
+
+47
+00:02:02,818 --> 00:02:07,304
+It's just moving sideways so fast that the Earth curves away beneath it.
+
+48
+00:02:07,304 --> 00:02:09,797
+So it falls, and falls, and never lands.
+
+49
+00:02:10,797 --> 00:02:14,563
+But this only works if everything falls in exactly the same way.
+
+50
+00:02:14,563 --> 00:02:17,800
+If the apple fell even slightly faster than the candle,
+
+51
+00:02:17,800 --> 00:02:20,860
+it would drift to the floor, and give the game away.
+
+52
+00:02:21,460 --> 00:02:23,879
+So a French satellite put it to the test.
+
+53
+00:02:23,879 --> 00:02:26,593
+It let two metals, titanium and platinum, fall
+
+54
+00:02:26,593 --> 00:02:29,484
+around the Earth, and watched for any difference.
+
+55
+00:02:29,984 --> 00:02:30,728
+It found none.
+
+56
+00:02:30,728 --> 00:02:33,225
+If they had fallen all the way from here to the
+
+57
+00:02:33,225 --> 00:02:36,890
+Sun, they would have arrived within about a centimetre of each other.
+
+58
+00:02:38,065 --> 00:02:39,931
+Then Einstein took a bold step.
+
+59
+00:02:39,931 --> 00:02:43,183
+If you can't tell the two apart, then whatever happens
+
+60
+00:02:43,183 --> 00:02:46,735
+in a rocket that's speeding up must happen in gravity, too.
+
+61
+00:02:46,735 --> 00:02:47,578
+Even to light.
+
+62
+00:02:47,976 --> 00:02:49,885
+Shine a light across the rocket.
+
+63
+00:02:49,885 --> 00:02:53,046
+While the light is crossing, the floor is rushing up.
+
+64
+00:02:53,046 --> 00:02:55,074
+So the light lands a little lower.
+
+65
+00:02:55,074 --> 00:02:56,983
+From the inside, the beam bends.
+
+66
+00:02:57,683 --> 00:02:59,430
+So gravity must bend light.
+
+67
+00:02:59,430 --> 00:03:00,206
+And it does.
+
+68
+00:03:00,206 --> 00:03:03,377
+Across a room, the drop is smaller than a proton.
+
+69
+00:03:03,377 --> 00:03:08,035
+But starlight bends enough, passing the Sun, for astronomers to measure.
+
+70
+00:03:09,035 --> 00:03:10,549
+It even happens to time.
+
+71
+00:03:10,549 --> 00:03:13,450
+Put a flashing clock at the top of the rocket.
+
+72
+00:03:13,450 --> 00:03:15,909
+The floor rushes up to meet each flash.
+
+73
+00:03:15,909 --> 00:03:19,693
+So down here, the flashes arrive faster than they were sent.
+
+74
+00:03:20,293 --> 00:03:23,085
+From the floor, the clock at the top runs fast.
+
+75
+00:03:23,085 --> 00:03:25,818
+So on Earth, higher clocks must run fast, too.
+
+76
+00:03:25,818 --> 00:03:27,184
+That has been measured.
+
+77
+00:03:27,184 --> 00:03:31,046
+When you stand up, your head ages slightly faster than your feet.
+
+78
+00:03:32,246 --> 00:03:33,418
+There is one catch.
+
+79
+00:03:33,418 --> 00:03:34,960
+The room has to be small.
+
+80
+00:03:34,960 --> 00:03:38,414
+In a falling room as wide as a country, two apples would
+
+81
+00:03:38,414 --> 00:03:43,164
+slowly drift together, because each one falls toward the centre of the Earth.
+
+82
+00:03:43,664 --> 00:03:47,727
+That leftover is the one part of gravity that falling can't hide.
+
+83
+00:03:47,727 --> 00:03:50,790
+Einstein saw it as the curving of space and time.
+
+84
+00:03:51,990 --> 00:03:54,653
+So here is how to explain it to a friend.
+
+85
+00:03:54,653 --> 00:03:56,667
+Speeding up feels like gravity.
+
+86
+00:03:56,667 --> 00:03:58,486
+Falling feels like floating.
+
+87
+00:03:58,486 --> 00:04:02,903
+And from inside a small, sealed room, you can't tell which is which.
+
+88
+00:04:03,703 --> 00:04:07,547
+And the next time a car pulls away with a balloon inside, watch it.
+
+89
+00:04:07,547 --> 00:04:09,211
+It isn't going the wrong way.
+
+90
+00:04:09,711 --> 00:04:11,500
+It knows exactly which way is up.

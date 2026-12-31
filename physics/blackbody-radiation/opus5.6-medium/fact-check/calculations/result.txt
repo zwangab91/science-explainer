@@ -1,0 +1,7 @@
+$ python3 blackbody_map.py PATH/frames PATH/w.fits PATH/web/tex/cmb
+sky seen from inside, "afterglow of the Big Bang, tiny differences exaggerated" (3:30)
+   correlation 0.94  MIRRORED  axes (0, 2, 1) signs (1, -1, -1)  (6830 points)
+   correlation 0.32  MIRRORED  axes (1, 2, 0) signs (1, -1, 1)  (6809 points)
+   correlation 0.22  MIRRORED  axes (2, 1, 0) signs (1, 1, 1)  (15684 points)
+   correlation 0.21  right way round  axes (0, 1, 2) signs (1, -1, -1)  (11819 points)
+   film map file against the frame: x reversed in the lookup 0.12, not reversed 0.98
