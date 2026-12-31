@@ -3,7 +3,8 @@
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
 1. Download [rutherford-gold-foil-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/rutherford-gold-foil/opus5.6-medium/rutherford-gold-foil-rebuild.tar.gz) (29 MB, SHA-256 `630188c5867830e2104f205f6aef2b453800319d1b3f6f967650d409a2e43807`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
-2. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
+2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
+3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 
 [INPUTS.md](INPUTS.md) lists every outside file with its source and licence, including those that are fetched rather than shared. The exact tool versions are in [versions.txt](versions.txt). General notes are in [Rebuilding a film](../../../shared/REBUILDING.md).
 

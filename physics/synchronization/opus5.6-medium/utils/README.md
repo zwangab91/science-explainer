@@ -3,7 +3,8 @@
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
 1. Download [synchronization-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/synchronization/opus5.6-medium/synchronization-rebuild.tar.gz) (65 MB, SHA-256 `b88dd92e6707b44635f698af9dfd85db3e30b3d3ea714b6d9a6ac16be43513d2`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
-2. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
+2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
+3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 
 [INPUTS.md](INPUTS.md) lists every outside file with its source and licence, including those that are fetched rather than shared. The exact tool versions are in [versions.txt](versions.txt). General notes are in [Rebuilding a film](../../../shared/REBUILDING.md).
 

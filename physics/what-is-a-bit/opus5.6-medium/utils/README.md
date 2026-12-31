@@ -3,7 +3,8 @@
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
 1. Download [what-is-a-bit-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/what-is-a-bit/opus5.6-medium/what-is-a-bit-rebuild.tar.gz) (160 MB, SHA-256 `5837367e66eaaec486338d500dc7d0563665f552ff2348b76abf5f45549a6223`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
-2. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
+2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
+3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 
 [INPUTS.md](INPUTS.md) lists every outside file with its source and licence, including those that are fetched rather than shared. The exact tool versions are in [versions.txt](versions.txt). General notes are in [Rebuilding a film](../../../shared/REBUILDING.md).
 

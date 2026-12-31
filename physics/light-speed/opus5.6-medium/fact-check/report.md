@@ -52,3 +52,7 @@
 | Afterglow "almost as hot as the surface of the Sun" | Right. 5,451 K at 99.99995%. |
 | "Brighter than everything else" | Right. Magnitude −21 against −17 for the dust and −3 for the stars. |
 | 1,000 years becomes 436, 141, then 1 | Right, for 90%, 99% and 99.99995%. |
+
+## Added later on 31 December 2026: which way round the microwave sky is shown
+
+**No correction needed.** The shot captioned "the real microwave sky, mapped by NASA's WMAP" (3:28 to 3:35) does not use the Planck files that came out mirror-reversed in other films. I compared the frame at 3:29 with NASA's map in all 48 possible orientations. It is the right way round and in its true place for the direction the ship faces (correlation 0.96; no other is above 0.51).

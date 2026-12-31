@@ -75,3 +75,5 @@ I laid the WMAP sky over frames of the current film, through the film's own came
 **The 3:46 shot is a small picture fault, not a reason to re-render by itself.** The caption there does not say "real data", the picture is an imagined view, and no viewer would notice. It is worth fixing if the shot is ever rendered again.
 
 - **Fix:** in the sky shader in `s_horn.js` (function `skyMat`), change `textureCube(cb,vec3(v.x,v.y,v.z))` to `textureCube(cb,vec3(-v.x,v.y,v.z))`. The ball's shader in `s_data.js` already does this, so leave it alone.
+
+**Corrected later the same day.** The film was replaced at 20:59 UTC. I ran the same test on the new file: the glowing sky at 3:49 is now the right way round (the best of all 48 fits is a correct one, 0.45, against 0.27 for the old mirrored one), and both ball shots are unchanged and correct.

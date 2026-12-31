@@ -1,0 +1,27 @@
+Triangle: 5 and 4 leave 3; clock rate 0.60
+
+Each coasting map gives the same ages
+  Ben's map            Ben 10.00, Ada 6.00
+  Ada's outbound map   Ben 10.00, Ada 6.00
+  Ada's homebound map  Ben 10.00, Ada 6.00
+
+Map 2 (outbound map keeps coasting)
+  Ben at Ada's year 3: 1.80
+  chase lasts 13.67 on this map; Ada's speed 0.9756, her clock's rate 0.2195
+  during the chase Ben ages 8.20 and Ada 3.00
+  rate at exactly 98%: 0.199; at 97.6%: 0.218
+
+Clocks started by a flash from the middle, on Ada's outbound map
+  clocks 2.40 apart; the star's starts after 0.667, Ben's after 6.000
+  star's clock when Ben's starts: 3.20 (speed x distance = 3.20)
+  star's clock when it reaches Ada 3 of her years later: 5.00; Ben's: 1.80
+  just after the turn: Ben 8.20, a jump of 6.40; plus 1.80 on the way home = 10
+
+Seen against worked out
+  at the turn Ada SEES Ben at 1, works out 1.8 before and 8.2 after
+  Ben's flashes reach Ada at her years 3.00, 3.33, 3.67, 4.00, 4.33, 4.67, 5.00, 5.33, 5.67, 6.00
+  Ada's flashes reach Ben at his years 3.00, 6.00, 9.00, 9.33, 9.67, 10.00
+
+The picture at 3:24 to 3:36
+  the star's clock passes Ada reading 0.46 (it should read 5)
+  when Ben's clock starts it is drawn 6.1 light-years from Ada (it should be 0)

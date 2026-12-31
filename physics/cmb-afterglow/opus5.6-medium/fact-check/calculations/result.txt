@@ -20,3 +20,13 @@ sky seen from the ground, "if your eyes could see it" (3:49)
    correlation 0.40  right way round  axes (0, 2, 1) signs (-1, 1, 1)  (1070 points)
    correlation 0.31  MIRRORED  axes (1, 2, 0) signs (-1, -1, -1)  (1329 points)
    film map file against the frame: x reversed in the lookup 0.04, not reversed 0.86
+
+$ python3 two_more_maps.py PATH/frames PATH/wmapV_9yr.png PATH/libbh.so PATH/web/tex/cmb PATH/w.fits
+Moving at the Speed of Light, "the real microwave sky, mapped by NASA's WMAP" (3:29). True position = axes (0, 1, 2) signs (1, 1, 1)
+   correlation 0.96  right way round  axes (0, 1, 2) signs (1, 1, 1)  (5621 points)
+   correlation 0.51  MIRRORED  axes (1, 2, 0) signs (-1, -1, -1)  (5815 points)
+   correlation 0.45  right way round  axes (0, 2, 1) signs (1, -1, 1)  (5820 points)
+Hawking Radiation, sky bent around the black hole (2:46)
+   correlation 0.85  right way round  axes (0, 1, 2) signs (1, -1, -1)  (110023 points)
+   correlation 0.30  right way round  axes (0, 2, 1) signs (1, -1, 1)  (110023 points)
+   correlation 0.30  right way round  axes (1, 2, 0) signs (-1, 1, -1)  (110023 points)

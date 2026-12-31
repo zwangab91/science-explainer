@@ -39,3 +39,7 @@ None found.
 | Spots of a few parts in 100,000 in the oldest light | Right |
 | Inflation is "our leading theory", imprint "looks like" | Right, and fairly hedged |
 | You can't run a machine on it | Right: it is already the lowest energy |
+
+## Added later on 31 December 2026: sky map
+
+This film does not use the Planck map files. It shows a simulated sky and says so on screen at 3:37: "simulated sky, standard cosmology (Planck 2018 values)". No change needed.
