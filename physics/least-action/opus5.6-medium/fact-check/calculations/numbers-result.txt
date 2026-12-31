@@ -1,0 +1,5 @@
+reversed arrow at a = 3.28e-17 m
+straight path score 2.250
+CD, track 1.6 um, first order at 16 deg: 441 nm
+CD, track 1.6 um, first order at 19 deg: 521 nm
+CD, track 1.6 um, first order at 24 deg: 651 nm

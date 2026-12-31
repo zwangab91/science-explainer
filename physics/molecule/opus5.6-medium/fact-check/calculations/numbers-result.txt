@@ -1,0 +1,3 @@
+person to molecule: 6.1e+09 times, 9.8 steps of ten
+550 nm / 0.28 nm = 1964
+mean speed 644 m/s at 353 K; sound in air 343 m/s

@@ -1,0 +1,9 @@
+0.000000000000000000003 joules = 3e-21 zeros 20
+0.00000002 joules = 2e-08 zeros 7
+0.00000008 joules = 8e-08 zeros 7
+kTln2 2.805e-21  TB 2.24e-08  mosquito 8.0e-08  N2 mean 471 rms 511
+hook 653642 2701.0
+sort 1016642 4201.0
+open 1161842 4801.0
+open2 1161842 4801.0
+flap 653642 2701.0

@@ -1,0 +1,28 @@
+D 1um dia um2/s 0.42875355886078415
+speck 1um rms/s in mm: 1D 9.26e-04 2D 1.31e-03 3D 1.60e-03 mean |2D| 1.16e-03
+10um rms/s in mm: 1D 2.93e-04 2D 4.14e-04 3D 5.07e-04 mean |2D| 3.67e-04
+pollen 100um rms/s in mm: 1D 9.26e-05 2D 1.31e-04 3D 1.60e-04 mean |2D| 1.16e-04
+person r=.3 rms/s in mm: 1D 1.20e-06 2D 1.69e-06 3D 2.07e-06 mean |2D| 1.50e-06
+person r=.25 (eq vol 65L) rms/s in mm: 1D 1.31e-06 2D 1.85e-06 3D 2.27e-06 mean |2D| 1.64e-06
+cloud 2D rms um 60 10.144005822483946
+cloud 2D rms um 240 20.28801164496789
+mean speed 586.9687304388401 flux hits/s on 1um sphere 1.5382929459627018e+19
+mean normal impulse 2.758152067469782e-23 shift fm 2.9218153310499644 proton widths(2*.841fm) 1.737107806807351
+head on mean speed 2mv 3.720170821906275 single component avg <|cos|> etc 1D avg component 2.9218153310499644
+random-hit estimate rms 1D per s um 6.616246243837689 Einstein 0.9260168020730338
+3/2kT 6.07105881525e-21 total 3/2RT 3656.077074767433 ratio 6.093461791279055e+23
+stop time s 5.824014909478167e-08
+Perrin 30s 1D rms um 4.973508041811968 2D 7.03360252530214
+Perrin 30s 1D rms um 4.926364721524213 2D 6.966931802375899
+50um/16 squares 3.125
+18 g water in ml 18.0324584251653
+one second steps: 30-s 2D 7.03360252530214 1 s 1.2841542545444276
+--- person in a bath
+60 kg a 0.244 relax h 3.6166890710852035 viscous h 16.483447915136647 v 1D m/s 6.7060275900781144e-12 v3D 1.1615180502973969e-11 1s move mm: 1D 6.7e-09 3D 1.2e-08 bare mass 3D 1.4e-08 film formula 1D 1.3e-06
+   exact Langevin 1D rms mm 8.21e-09
+70 kg a 0.257 relax h 4.008135240905216 viscous h 18.267505771642366 v 1D m/s 6.208575132523603e-12 v3D 1.0753567572139555e-11 1s move mm: 1D 6.2e-09 3D 1.1e-08 bare mass 3D 1.3e-08 film formula 1D 1.3e-06
+   exact Langevin 1D rms mm 7.60e-09
+80 kg a 0.269 relax h 4.381306792626578 viscous h 19.96827509831386 v 1D m/s 5.807590251486985e-12 v3D 1.0059041385117172e-11 1s move mm: 1D 5.8e-09 3D 1.0e-08 bare mass 3D 1.2e-08 film formula 1D 1.3e-06
+   exact Langevin 1D rms mm 7.11e-09
+radius 5e-06 relax s 5.824014909478168e-06 viscous s 2.4900398406374506e-05
+radius 5e-05 relax s 0.0005824014909478168 viscous s 0.00249003984063745

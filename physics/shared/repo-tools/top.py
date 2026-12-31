@@ -1,0 +1,180 @@
+import sys,json; sys.path.insert(0,'/tmp/w/tools'); from build import *
+A='/home/user/science-explainer'; res=json.load(open('/tmp/w/res.json'))
+G=[('Relativity',['light-speed','twin-paradox','muon-time-dilation','simultaneity','michelson-morley','emc2']),
+('Gravity and black holes',['general-relativity','weighing-the-earth','equivalence-principle','eclipse-1919','gps-and-einstein','gravitational-waves','black-hole-horizon','photographing-black-hole','hawking-radiation']),
+('Quantum physics',['double-slit','uncertainty-principle','quantum-tunnelling','schrodingers-cat','entanglement','quantum-eraser','quantum-teleportation','quantum-computing','aharonov-bohm','stern-gerlach','pauli-exclusion','bose-einstein-condensate','laser-cooling','superconductivity']),
+('Atoms and light',['photoelectric-effect','blackbody-radiation','atomic-spectra','lasers','rutherford-gold-foil']),
+('Particles and forces',['standard-model','feynman-diagrams','higgs-field','antimatter','why-there-is-something','fission-and-fusion','asymptotic-freedom','parity','half-life','neutrino-oscillation']),
+('The universe and empty space',['first-three-minutes','cmb-afterglow','where-elements-come-from','dead-stars','expanding-universe','dark-energy','quantum-fluctuations','casimir-effect']),
+('What would I see?',['atom-film','electron-film','molecule','neutrino','collider-proton','neutron-star-surface','falling-into-the-sun','shrinking']),
+('Matter, symmetry and mathematics',['magnets','quantum-hall-effect','transistor','entropy','maxwells-demon','brownian-motion','least-action','symmetry','gradient-and-curl','maxwells-equations','nash-equilibrium'])]
+assert sorted(sum([b for a,b in G],[]))==sorted(M)
+RBH=json.load(open('/tmp/w/rbhost.json')); TST=json.load(open('/tmp/w/tested.json')) if os.path.exists('/tmp/w/tested.json') else {}
+def table(pre):
+    o=''
+    for g,fs in G:
+        o+=f'\n### {g}\n\n| Film | Length | Independent fact-check | Watch | Rebuild |\n|---|---|---|---|---|\n'
+        for f in fs:
+            L=f'{pre}{f}/opus5.6-medium'
+            if f in HOLD or f not in res: o+=f'| [{M[f][1]}]({L}) | | correction in progress | not yet | |\n'
+            else:
+                r=res[f]; o+=f'| [{r["title"]}]({L}) | {r["dur"]} | '+('passed' if r['st']=='passed' else f'[corrected]({L}/fact-check/corrections.md)')+' | '+(f'[film]({HOST[f]})' if f in HOST else 'link coming')+' | '+(f'[package]({L}/utils/README.md)' if f in RBH else 'code only so far')+' |\n'
+    return o
+n=len(res); c=sum(r['st']=='corrected' for r in res.values()); cost=sum(r['cost'] for k,r in res.items() if k not in HOLD)
+ph=f'''Each topic has a folder, and inside it one folder per way of making the film. `opus5.6-medium` means Claude Opus 5.6 at medium effort, so other models or settings can be added next to it for comparison.
+
+| Folder | What is in it |
+|---|---|
+| `research/` | The scientific research behind the film: sources, derivations, known simplifications |
+| `prompts/` | Every instruction the model was given, in order |
+| `script/` | Timed narration, director's notes, script files, contact sheet |
+| `film/` | Link to the film, captions, a still, checksum |
+| `fact-check/` | The independent report and what was corrected because of it |
+| `utils/` | The code for the calculations, pictures, voice, music and edit, and how to rebuild the film |
+'''
+w(f'{A}/README.md',f'''# Science Explainer
+
+Short films, each under five minutes, about the ideas and experiments that modern physics rests on. Each one aims to be clear enough that you could explain the topic to a friend afterwards.
+
+**The films were made by an AI.** Claude Opus 5.6 did the research, derivations, scripts, animation code, music and edits, from a short brief written by a person. The voice is synthetic. A separate Claude then fact-checked every film against the literature. No human expert has reviewed them, so please [open an issue](../../issues) if you find a mistake.
+
+This repository holds everything behind each film: the research, the exact prompts, the scripts, the fact-check evidence and the code.
+
+## Films
+{table('physics/')}
+## How the folders work
+
+{ph}
+Also here:
+
+- [What was asked for all films](physics/shared/production-standards.md), and [lessons from the fact-checks](physics/shared/fact-check-lessons.md)
+- [How the fact-check was instructed](physics/shared/fact-check-prompts.md)
+- [The longer topic list](physics/topic-list.md) these films were chosen from
+- [Working notes on how the films were made](physics/shared/production-pipeline.md), and the [scripts that build this repository](physics/shared/repo-tools)
+- [How to rebuild a film exactly](physics/shared/REBUILDING.md), and what can differ
+- [Credits for data, images and tools](CREDITS.md)
+- [Licence](LICENSE.md)
+
+## Numbers
+
+- {n-len([h for h in HOLD if h in res])} films are published here. {c} of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about ${cost:,.0f} at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- All of it was made on 31 December 2026.
+''')
+w(f'{A}/physics/README.md',f'# Physics\n\n{ph}{table("")}')
+w(f'{A}/LICENSE.md','''# Licence
+
+Copyright 2026, the owner of this repository. All rights reserved.
+
+You are welcome to read, watch and link to everything here. Please ask before reusing or republishing it.
+
+Material from other people keeps its own licence. See [CREDITS](CREDITS.md).
+''')
+w(f'{A}/CREDITS.md','''# Credits
+
+Data, images and tools by other people that were used to make the films. Each film's own notes in its `research` folder say what was used where. The rebuild packages include files by others only where their licence allows sharing. Each package's `INPUTS.md` names the source and licence of every such file, and gives the address of the ones that are not included.
+
+## Data
+
+| What | Source |
+|---|---|
+| Star positions, brightness and colours | [HYG Database](https://github.com/astronexus/HYG-Database), CC BY-SA 4.0; ESA Hipparcos; Yale Bright Star Catalogue |
+| Dust in the Milky Way | Schlegel, Finkbeiner and Davis 1998 |
+| Big Bang afterglow | ESA Planck, NASA COBE and WMAP |
+| Black hole telescope data | [Event Horizon Telescope Collaboration, 2019-D01-01](https://github.com/eventhorizontelescope/2019-D01-01) |
+| Terrain | [Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/) (Mapzen and its listed sources) |
+| GPS satellite orbits | Public GPS almanac |
+| Coastlines | Natural Earth, through the `world-atlas` package |
+
+## Images and models
+
+| What | Source |
+|---|---|
+| Milky Way panorama in Standing on a Neutron Star | ESO/S. Brunier, CC BY 4.0, edited |
+| Milky Way in Hawking Radiation | Solar System Scope, CC BY 4.0 |
+| Earth and Moon surfaces | NASA Blue Marble and NASA-derived maps, through the `three` and `three-globe` packages |
+| People | [Microsoft Rocketbox avatars](https://github.com/microsoft/Microsoft-Rocketbox), MIT licence |
+| Hand model | `@webxr-input-profiles/assets` |
+
+## Tools
+
+three.js, Blender, headless Chromium, FFmpeg, NumPy, SciPy, Pillow, OpenCV, Astropy, healpy, Pythia 8, and the Kokoro synthetic voice. Fonts come from the Fontsource packages (Inter, Fraunces, Cormorant Garamond, Jost, Spectral, Old Standard TT) and DejaVu.
+
+Music and sound effects were synthesised for the films, except that the opening of Gravitational Waves is made from the published LIGO signal.
+
+If something here is missing or wrong, please open an issue.
+''')
+hum=lambda s:[k for k in HUM if k.endswith(s)][0]
+def u(s): t,x=human(hum(s)); return f'Project owner, {hm(t)}:\n\n{quote(x)}\n'
+w(f'{A}/physics/shared/production-standards.md',f'''# What was asked for every film
+
+These messages from the project owner applied to all films. Times are UTC on 31 December 2026.
+
+## The brief
+
+{u('VDNWDE')}
+## Scientific standard
+
+{u('8D6eFU')}
+## Title
+
+{u('Xo6KU9')}
+## More films
+
+{u('LsDUYs')}
+## Working notes the film-makers shared
+
+- Read credible primary literature and derive what is shown from first principles.
+- Show the title near the start, plainly naming the topic.
+- When a viewer would raise an obvious objection, answer it in the film. Prefer the most telling picture to a terse metaphor.
+- Pictures: three.js in headless Chromium, or Python renderers, drawing fixed frames that go straight to FFmpeg. 1080p at 30 frames a second takes about 10 to 30 minutes for a four-minute film with four workers.
+- Preview the whole film at low resolution first, to catch motion and timing problems.
+- Voice: Kokoro, a free synthetic voice. Check it by transcribing it again. Words with two pronunciations, such as "close", may need the sounds spelled out.
+- Music and effects: made in NumPy and lowered under the voice, at about -14.5 LUFS.
+''')
+import re as _r
+L=open('/tmp/w/lessons.md').read()
+import subprocess; subprocess.run(['python3','/tmp/w/tools/shared.py'],check=True)
+o='# How the fact-check was instructed\n\nNine separate Claudes (Claude Opus 5.6 at xhigh effort), none of which had made a film, each checked one group of films. One of them later checked Bose–Einstein Condensate as well. Times are UTC on 31 December 2026.\n\nThe coordinator had suggested checking the films at high effort. The project owner answered:\n\n'+u('yL44GS')+'\nEach checker also received the scientific standard and this instruction:\n'
+for k,v in T.items():
+    if v['title'].startswith('Fact-check'): o+=f'\n## {v["title"]}\n\n{quote(scrub(v["note"]))}\n'
+w(f'{A}/physics/shared/fact-check-prompts.md',o)
+
+R=[f for g,fs in G for f in fs if f in RBH]
+w(f'{A}/physics/shared/REBUILDING.md',f"""# Rebuilding a film
+
+The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
+
+{len(R)} of {n} films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+
+## How to do it
+
+1. Open the film's `utils/` folder and download the package named there (20 to 100 MB each). Check its SHA-256.
+2. Use a Linux machine (Ubuntu 24.04, x86-64, 4 or more processor cores, 16 GB of memory). No graphics card is needed.
+3. Follow `BUILD.md`. In most packages that means `bash setup.sh`, then `bash build.sh`. A film takes from 15 minutes to a few hours.
+
+## What "exactly" means
+
+- **On the same type of processor with the pinned tools**, the parts that were drawn again came out identical to the originals, byte for byte, unless a film's `BUILD.md` says otherwise.
+- **On another type of processor**, some calculations round differently in the last digit. The film looks and sounds the same, but its checksum differs.
+- **Compare the picture and sound streams, not the whole file.** Copying a film into storage can add a small tag to the file. This command gives comparable checksums: `ffmpeg -i film.mp4 -map 0 -c copy -f streamhash -hash md5 -`
+- **The text that the AI wrote is not repeatable.** Giving the same prompts to the model again would produce a different script and different code. What is repeatable is the step from the published code to the film.
+
+Each `BUILD.md` lists what was tested, what has not been tested yet, and, under "Known gaps", anything that is really missing. The copy of `BUILD.md` shown here on GitHub is the newest one; the copy inside a download may be older.
+
+## What is fetched instead of shared
+
+`setup.sh` downloads these from their own homes and checks each file:
+
+- the Kokoro voice model, and the Whisper model used only to check the narration
+- Chrome for Testing, three.js, and the Python packages
+- any picture or data whose licence does not allow sharing, or whose origin is not stated
+
+## Films rebuilt from start to finish on a second machine
+
+{chr(10).join(f"- **{res[f]['title']}:** {TST[f]}" for f in R if f in TST) or "None yet. This test is under way."}
+
+## Films with a package
+
+{chr(10).join(f"- [{res[f]['title']}](../{f}/opus5.6-medium/utils/README.md)" for f in R)}
+""")

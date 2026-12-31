@@ -1,0 +1,5 @@
+Tc 2.2692; the held frame at 2.16 is 4.8% below
+90% of Tc: 0.896
+97% of Tc: 0.783
+99% of Tc: 0.686
+atoms 202500

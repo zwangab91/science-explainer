@@ -1,0 +1,16 @@
+CMB/240uK 11354.166666666666  /235uK 11595.744680851065
+mean speed 300K 525.6303862358195 at 293 K 519.4618361335897
+recoil cm/s 2.9460527954324114 hits 33943.72298929638 min time ms 1.103075303866978 T_D uK 235.04292951811067
+1e-7 off: linewidths 5.194987218597657 absorption 0.009178390095369214 doppler at 5.8 m/s rel 1.9346717521492818e-08 max sat (s=1) broadened 0.018189826864013287
+ahead/behind at 5.8 m/s, detuned 1 width 17.0
+wave speed 3.748571718079226 per s into, with 0.5887301908976919 0.2442857464532473
+1 m toss flight s 0.9030472819714618 x5.6 5.057064779040186
+1 s in 100 My 3.168808781402895e-16 NIST-F4 2.2e-16 -> My 144.03676279104067
+T uK 40.0 sigma m/s 0.12027622106211057 atoms of 2600 reaching 12 mm: 0 highest mm 9.291262418075187 expected point source 0.07121699006851859
+  fraction incl. cloud size 5.325e-05  and for 15, 20 mm [5.75e-06, 0.0]
+T uK 240.0 sigma m/s 0.29461536979236186 atoms of 2600 reaching 12 mm: 125 highest mm 40.993233737568744 expected point source 129.43445260186502
+  fraction incl. cloud size 0.05099  and for 15, 20 mm [0.03347175, 0.0169625]
+my molasses (us, uK): [(0, 31723), (150, 6194), (300, 2385), (450, 1334), (600, 807), (750, 545), (900, 392), (1050, 306), (1200, 254), (1350, 253), (1500, 228)]
+head-on hits to stop a rolling 6 kg ball at 2 m/s 260 one hit 0.008325
+5.8 [(25, np.float64(5.05), 0, 25), (38, np.float64(4.59), 0, 38), (65, np.float64(3.89), 1, 64), (88, np.float64(3.41), 4, 84), (105, np.float64(3.07), 7, 98), (138, np.float64(2.44), 11, 127), (145, np.float64(2.31), 12, 133)]
+-5.8 [(25, np.float64(5.32), 24, 1), (38, np.float64(5.07), 35, 3), (65, np.float64(4.46), 58, 7), (88, np.float64(3.83), 78, 10), (105, np.float64(3.42), 92, 13), (138, np.float64(2.68), 121, 17), (145, np.float64(2.49), 128, 17)]

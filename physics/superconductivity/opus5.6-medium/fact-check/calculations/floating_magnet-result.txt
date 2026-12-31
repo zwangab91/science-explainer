@@ -1,0 +1,14 @@
+14 32 0.034 lift/weight [3.04 2.02 1.39 0.98 0.69 0.49 0.34 0.23 0.16] floats at cm [np.float64(0.19)]
+20 44 0.034 lift/weight [3.05 2.02 1.39 0.97 0.69 0.48 0.34 0.23 0.16] floats at cm [np.float64(0.19)]
+20 44 0.0355 lift/weight [2.13 1.46 1.03 0.74 0.53 0.37 0.27 0.19 0.13] floats at cm [np.float64(0.02)]
+h 0.18531479273113685
+x +1mm force/weight [-0.034  0.     1.005] torque uN m [  0.   -24.83   0.  ]
+y +1mm force/weight [-0.    -0.023  1.002] torque uN m [0. 0. 0.]
+tilt +5deg force/weight [0.059 0.    1.01 ] torque uN m [ 0.   79.63  0.  ]
+peak field 2.5 mm above lead mT 8.405185010343907
+film h cm 0.19554007050536926 z0 1.7794442342556085 {'h': (), 'z0': (), 'HS': (22,), 'L': (22, 26, 300, 3), 'KK': (22, 1160, 3), 'free': (26, 300, 3), 'c': (1160, 3), 'n': (1160, 3)}
+height 0.2 lines kept 26 of 26 points inside lead in kept lines 0
+height 1.48 lines kept 24 of 26 points inside lead in kept lines 0
+height 4.08 lines kept 26 of 26 points inside lead in kept lines 0
+film skin current under the magnet (x along magnet, N at +x): [  -31.1230393  -6479.70344055  -180.86467894] normal [-0.02372628 -0.0277799   0.99933245] expected n x H with H about -x
+closest approach of ball lines to centre, cm 1.6502159256443996

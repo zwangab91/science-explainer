@@ -137,6 +137,7 @@ Also here:
 - [What was asked for all films](physics/shared/production-standards.md), and [lessons from the fact-checks](physics/shared/fact-check-lessons.md)
 - [How the fact-check was instructed](physics/shared/fact-check-prompts.md)
 - [The longer topic list](physics/topic-list.md) these films were chosen from
+- [Working notes on how the films were made](physics/shared/production-pipeline.md), and the [scripts that build this repository](physics/shared/repo-tools)
 - [How to rebuild a film exactly](physics/shared/REBUILDING.md), and what can differ
 - [Credits for data, images and tools](CREDITS.md)
 - [Licence](LICENSE.md)

@@ -1,0 +1,20 @@
+10000 days from 4 Aug 1995: 2022-12-20
+ring L 8.97e-08 r 2.10e-04 tau 0.427 ms; left at 1 ms 9.6%, 1.4 ms 3.8%, 2 ms 0.93%
+ring L 8.97e-08 r 2.15e-04 tau 0.417 ms; left at 1 ms 9.1%, 1.4 ms 3.5%, 2 ms 0.83%
+internal diffusion time ms 0.05172856278143422
+37 days left 99.999915 %
+37 days left 99.999930 %
+2D/kT Nb 8.427092465727556 kT meV 0.3619279143315627 BCS 3.53kTc 9.25K meV 2.8137741006455594
+Al BCS xi0 nm (free vF) 2501.8594153507815 atoms: 1600nm/.286 5594.4055944055945
+pairs in sphere of diameter xi, all electrons /2 1.9e+11  radius xi: 1.6e+12
+pairs in sphere of diameter xi, fraction Delta/EF 4.2e+06  radius xi: 3.4e+07
+xi=1 um, 1e-4 of electrons: 2.6e+06
+trail: vF/omega_D: Al 428K 36.228064932171606 nm
+MRI windings: 1.5T, .5 m2, 3000 turns: 1.1e+18 ; gravimeter .02T, 1.3e-3 m2 x1 turn 1.3e+10
+magnet g 3.732212072464674 over a flat sheet floats at cm 1.2822705676419104 bowl depth cm 1.6205557657443916 film height above bottom 1.8205557657443916
+Hc lead mT at 4.2, 6.8: 52.899635175574176 8.475007399010776
+4.2 K = -268.9
+9.25 K = -263.9
+133 K = -140.1
+151 K = -122.1
+alpha 0.44445409431422683

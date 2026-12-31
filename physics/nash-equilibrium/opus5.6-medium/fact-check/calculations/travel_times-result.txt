@@ -1,0 +1,4 @@
+all north 85.0 empty south 45.0
+split evenly 65.0 one switches 65.01
+first on the shortcut 40.01 all on it 80.0 going back alone 85.0
+minutes on screen against drivers: 81 and 49 -> 3600 400 ; 66 and 64 -> 2100 1900

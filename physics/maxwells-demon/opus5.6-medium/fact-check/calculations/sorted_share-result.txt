@@ -1,0 +1,8 @@
+41.0 fast half right 0.62 slow half left 0.57 L -83 R 113
+41.75 fast half right 0.62 slow half left 0.57 L -83 R 113
+42.5 fast half right 0.62 slow half left 0.57 L -83 R 113
+43.25 fast half right 0.70 slow half left 0.65 L -83 R 113
+44.0 fast half right 0.68 slow half left 0.62 L -83 R 113
+44.75 fast half right 0.68 slow half left 0.62 L -83 R 113
+45.5 fast half right 0.65 slow half left 0.60 L -83 R 113
+46.25 fast half right 0.65 slow half left 0.60 L -83 R 113

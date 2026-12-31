@@ -1,0 +1,9 @@
+# Working notes for "Maxwell's Equations"
+
+What the film-maker noted for later films: the story, reusable code, and traps in the physics and the pictures.
+
+- "Goes right through your skin" needs X-rays near 10 billion billion a second (41 keV); at 1 billion billion skin stops them. Fizeau's 314,858 is labelled "as Maxwell quoted it" (Fizeau's own figure is about 315,300).
+- Story: 1850s jar of static electricity discharged through a coil kicks a magnet; hidden in the numbers is the speed of light (310,740 km/s, Maxwell's figure from Weber and Kohlrausch); four rules; hole in rule 4 filled by Maxwell; rules 3 and 4 stir each other; one shake of a charge, ripple runs out; two table-top strengths, divide, square root = c; Hertz; spectrum; star to eye.
+- Reusable: phys.py = exact field lines of any moving charge (a line keeps its angle in the charge's rest frame), closed magnet loops as contours of the exact flux; kit.py = fast lit 3D arrows, tubes, balls, mirror floor, typeset equations and photo plates (moderngl on CPU, about 0.75 s a frame per worker, 40 min for the film on 4 cores). Blender sets with separate light passes: candlelit 1850s bench with jar, coil and hanging magnet (33 angles), Hertz's room and wire loop, printed page, person under the stars.
+- Physics traps: keep the shaken charge under light speed (peak 0.56c here). In a wave the two fields rise and fall together, so say "each stirs the other", never "one then the other". Rule 1 lines run plus to minus, but induced electric arrows make loops: caption it. The needle in 1856 did carry a mirror, so "no mirror" is false. Weber's own constant is root 2 times c. The four-equation form is Heaviside's (1884-85); Maxwell had 20.
+- Render traps: field-line grids cut at the edge leave lines stopping in mid-air; extend the grid until every contour closes, and trace charge lines out to 70 units. Light text on dense amber lines needs a dark blob behind it.

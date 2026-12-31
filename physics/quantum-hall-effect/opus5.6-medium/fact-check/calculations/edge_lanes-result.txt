@@ -1,0 +1,5 @@
+field, 1 lane clean 1.0 flaw at edge 1.0 random 1.0
+field, 2 lanes clean 2.0 flaw at edge 2.0 random 2.0
+field, 3 lanes clean 3.0 flaw at edge 3.0 random 3.0
+no field EF 0.05 clean 4.0 flaw 1.9988 flaw at edge 2.9708
+no field EF 0.12 clean 6.0 flaw 3.9241 flaw at edge 4.815
