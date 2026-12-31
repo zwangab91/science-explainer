@@ -66,3 +66,11 @@ Removed: internal message ids, private links and storage paths, and lines about 
 **Project owner** (written 16:32 UTC):
 
 > Fact-check the finished films at high effort. --> Yeah, but let's make sure we fact-check all the films on Opus 5.6 xHigh.
+
+## 3. Follow-up (23:00 UTC)
+
+**Coordinator:**
+
+> Please go ahead with your recommendation: redraw 3:22 to 3:38 with a steady, seeded crowd, replace the finished film in place, and update the rebuild package to match. It serves the goal of films that can be rebuilt exactly, and it's easy to undo.
+
+*(The project owner's message from 16:32 UTC, above, was attached again.)*

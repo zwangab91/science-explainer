@@ -1,0 +1,303 @@
+1
+00:00:01,600 --> 00:00:03,838
+There's something hidden inside this cloud.
+
+2
+00:00:03,838 --> 00:00:05,972
+You can't see it, and you can't reach in.
+
+3
+00:00:06,472 --> 00:00:08,080
+But you can throw things at it.
+
+4
+00:00:09,580 --> 00:00:12,331
+Thousands go straight through, as if nothing's there.
+
+5
+00:00:13,631 --> 00:00:15,665
+And then, one comes straight back at you.
+
+6
+00:00:16,665 --> 00:00:18,670
+That one tells you almost everything.
+
+7
+00:00:18,670 --> 00:00:21,270
+And it's how we found out what's inside an atom.
+
+8
+00:00:24,870 --> 00:00:27,480
+Manchester, England, nineteen oh nine.
+
+9
+00:00:27,480 --> 00:00:31,189
+Ernest Rutherford's team is firing tiny particles at a
+
+10
+00:00:31,189 --> 00:00:34,211
+sheet of gold foil, far thinner than a hair.
+
+11
+00:00:34,711 --> 00:00:37,539
+The bullets are alpha particles, flung out by
+
+12
+00:00:37,539 --> 00:00:41,686
+radioactive atoms at nearly twenty thousand kilometers per second.
+
+13
+00:00:42,186 --> 00:00:45,330
+Each one that lands on this screen makes a tiny flash.
+
+14
+00:00:45,330 --> 00:00:48,474
+So they sit in the dark, with a microscope, and count.
+
+15
+00:00:49,674 --> 00:00:53,749
+Back then, a leading idea was that an atom is soft all the way
+
+16
+00:00:53,749 --> 00:00:59,730
+through: a ball of positive charge, spread thin like pudding, with electrons dotted inside.
+
+17
+00:01:00,230 --> 00:01:03,766
+Fire an alpha particle into that, and it should sail through.
+
+18
+00:01:03,766 --> 00:01:06,781
+The charge is spread too thin to push hard anywhere.
+
+19
+00:01:07,181 --> 00:01:09,626
+Even after more than a thousand atoms, it
+
+20
+00:01:09,626 --> 00:01:12,428
+should drift off course by only about a degree.
+
+21
+00:01:12,928 --> 00:01:14,716
+And mostly, that's what they saw.
+
+22
+00:01:15,716 --> 00:01:18,282
+Then Rutherford suggested that a student,
+
+23
+00:01:18,282 --> 00:01:20,723
+Ernest Marsden, look on the wrong side.
+
+24
+00:01:20,723 --> 00:01:22,789
+The side the particles came from.
+
+25
+00:01:23,389 --> 00:01:24,587
+There should have been nothing.
+
+26
+00:01:27,187 --> 00:01:30,461
+About one particle in eight thousand was bouncing back.
+
+27
+00:01:31,561 --> 00:01:35,242
+Rutherford later said it was as if you fired a fifteen-inch shell
+
+28
+00:01:35,242 --> 00:01:38,470
+at a piece of tissue paper, and it came back and hit you.
+
+29
+00:01:39,670 --> 00:01:41,046
+So what could do that?
+
+30
+00:01:41,046 --> 00:01:42,172
+Not the electrons.
+
+31
+00:01:42,172 --> 00:01:45,925
+An alpha particle is more than seven thousand times heavier.
+
+32
+00:01:45,925 --> 00:01:49,177
+It's a bowling ball plowing through ping-pong balls.
+
+33
+00:01:49,977 --> 00:01:51,845
+And not lots of little nudges.
+
+34
+00:01:51,845 --> 00:01:55,331
+Those point in random directions, and mostly cancel out.
+
+35
+00:01:55,331 --> 00:01:59,876
+To be turned right around that way is so unlikely, it would never happen.
+
+36
+00:02:00,576 --> 00:02:01,995
+It has to be one hit.
+
+37
+00:02:01,995 --> 00:02:03,212
+One enormous push.
+
+38
+00:02:04,112 --> 00:02:04,884
+So try this.
+
+39
+00:02:04,884 --> 00:02:07,842
+Take all that positive charge, and squeeze it.
+
+40
+00:02:07,842 --> 00:02:09,515
+Same charge, smaller ball.
+
+41
+00:02:09,515 --> 00:02:14,467
+Now a particle can get close to all of it at once, and the push gets fiercer.
+
+42
+00:02:14,967 --> 00:02:16,140
+Ten times smaller.
+
+43
+00:02:16,140 --> 00:02:16,792
+A hundred.
+
+44
+00:02:16,792 --> 00:02:17,509
+A thousand.
+
+45
+00:02:17,509 --> 00:02:19,073
+Still, they get through.
+
+46
+00:02:19,773 --> 00:02:22,986
+But past about three thousand, the push finally wins.
+
+47
+00:02:24,786 --> 00:02:29,634
+So the charge must be packed into a tiny core, heavy enough to stand its ground.
+
+48
+00:02:29,634 --> 00:02:31,997
+Rutherford came to call it the nucleus.
+
+49
+00:02:32,697 --> 00:02:34,229
+And now everything fits.
+
+50
+00:02:34,229 --> 00:02:39,334
+Most particles miss the core by a long way, and fly on as if nothing were there.
+
+51
+00:02:39,734 --> 00:02:41,501
+A few pass close, and swerve.
+
+52
+00:02:41,501 --> 00:02:44,975
+And the rare one, heading almost dead center, comes back.
+
+53
+00:02:46,175 --> 00:02:47,627
+Here's the clever part.
+
+54
+00:02:47,627 --> 00:02:49,520
+The rarity tells you the size.
+
+55
+00:02:49,520 --> 00:02:51,035
+Throw darts blindfolded.
+
+56
+00:02:51,035 --> 00:02:53,812
+The smaller the bullseye, the rarer the hit.
+
+57
+00:02:54,512 --> 00:02:57,686
+In thin gold foil, about one in twenty thousand
+
+58
+00:02:57,686 --> 00:03:01,197
+came back, after passing more than a thousand atoms.
+
+59
+00:03:01,197 --> 00:03:05,316
+So at any single atom, the odds were one in tens of millions.
+
+60
+00:03:05,716 --> 00:03:08,993
+That makes the target thousands of times narrower than the atom.
+
+61
+00:03:09,893 --> 00:03:11,057
+Then came the test.
+
+62
+00:03:11,057 --> 00:03:15,772
+If Rutherford was right, one formula should predict the count at every angle.
+
+63
+00:03:15,772 --> 00:03:18,834
+They counted more than a hundred thousand flashes.
+
+64
+00:03:18,834 --> 00:03:20,977
+And the numbers followed the curve.
+
+65
+00:03:22,077 --> 00:03:24,566
+If a gold atom were as wide as a football
+
+66
+00:03:24,566 --> 00:03:27,661
+stadium, its nucleus would be the size of a marble.
+
+67
+00:03:28,461 --> 00:03:30,552
+And that marble would hold more than
+
+68
+00:03:30,552 --> 00:03:33,165
+ninety-nine point nine percent of the weight.
+
+69
+00:03:33,165 --> 00:03:37,346
+The rest of the stadium belongs to seventy-nine featherweight electrons.
+
+70
+00:03:38,346 --> 00:03:40,506
+Physicists still use this trick.
+
+71
+00:03:40,506 --> 00:03:44,083
+In the late nineteen sixties, they fired electrons at
+
+72
+00:03:44,083 --> 00:03:48,133
+protons, and far more bounced off hard than anyone expected.
+
+73
+00:03:48,133 --> 00:03:49,416
+Inside were quarks.
+
+74
+00:03:50,316 --> 00:03:53,145
+So how do you find something far too small to see?
+
+75
+00:03:53,145 --> 00:03:54,446
+You throw things at it.
+
+76
+00:03:54,446 --> 00:03:57,218
+And you pay attention to the one that comes back.

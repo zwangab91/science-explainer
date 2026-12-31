@@ -22,7 +22,7 @@ _yy=(np.arange(48)-23.5)*110/48;VIG=1-ss(37,52,np.hypot(*np.meshgrid(_yy,_yy))) 
 def stripe(r): return np.cos(TAU*UA*(r[3]*GX+r[4]*GY)-np.arctan2(r[6],r[5]))
 def stc(s): return lin(np.stack([.10+.80*(s*.5+.5)**1.3,.05+.42*(s*.5+.5)**2,.03+.10*(s*.5+.5)**3],-1))
 def runs(n):
-    z=np.load(f'/root/w/data/r_{n}.npz');return z['H'],z['I']
+    z=np.load(f'data/r_{n}.npz');return z['H'],z['I']
 RUN={}
 def run_at(n,u):
     if n not in RUN: RUN[n]=runs(n)
@@ -155,10 +155,11 @@ def s_huge(t):
         text("Neptune's orbit",960,540-30.07*AU*p-20,26,'i',(.6,.75,1.),win(t,90.4,94.0),'m')
     text('55 million light-years',960,930,46,'c',tW,win(t,94.8,97.25,.5,.3),'m')
     text('SIMULATION, TO SCALE',1860,1050,18,'im',tG,win(t,84.6,94)*.8,'r',tr=3)
-def plate(sc,T):
-    i=int(max(T,0)*24+1e-6);n=max(j for j in range(12) if os.path.exists(f'plates/{sc}_{j:02d}.raw'));i=min(i,n*12+11)
-    a=np.fromfile(f'plates/{sc}_{i//12:02d}.raw','u2',1920*1080*3,offset=(i%12)*1920*1080*6).reshape(1080,1920,3)/65535.;return a*a*6
 import os
+PL=os.environ.get('PLATES','plates')   # test.sh points this at single test pictures
+def plate(sc,T):
+    i=int(max(T,0)*24+1e-6);n=max(j for j in range(12) if os.path.exists(f'{PL}/{sc}_{j:02d}.raw'));i=min(i,n*12+11)
+    a=np.fromfile(f'{PL}/{sc}_{i//12:02d}.raw','u2',1920*1080*3,offset=(i%12)*1920*1080*6).reshape(1080,1920,3)/65535.;return a*a*6
 def s_moon(t):
     w=win(t,97.05,102.9,.35,.6);P=plate(0,t-97.05);bg(P*(P.mean(2,keepdims=True)+.02)**.35,(.40*w,.41*w,.43*w));text('Seen from Earth, this is how big the ring looks: a doughnut 8 cm across, 384,000 km away',960,270,26,'i',tW,win(t,99.6,102.8),'m')
 # ---------------------------------------------------------------- 7 the dish you would need

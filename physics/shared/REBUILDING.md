@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-73 of 84 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+75 of 84 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -58,6 +58,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - [GPS and Einstein](../gps-and-einstein/opus5.6-medium/utils/README.md)
 - [Gravitational Waves](../gravitational-waves/opus5.6-medium/utils/README.md)
 - [Falling Into a Black Hole](../black-hole-horizon/opus5.6-medium/utils/README.md)
+- [Photographing a Black Hole](../photographing-black-hole/opus5.6-medium/utils/README.md)
 - [Hawking Radiation](../hawking-radiation/opus5.6-medium/utils/README.md)
 - [The Double Slit](../double-slit/opus5.6-medium/utils/README.md)
 - [Entanglement and Bell's Theorem](../entanglement/opus5.6-medium/utils/README.md)
@@ -73,6 +74,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - [Blackbody Radiation](../blackbody-radiation/opus5.6-medium/utils/README.md)
 - [Atomic Spectra](../atomic-spectra/opus5.6-medium/utils/README.md)
 - [Lasers](../lasers/opus5.6-medium/utils/README.md)
+- [Rutherford's Gold Foil](../rutherford-gold-foil/opus5.6-medium/utils/README.md)
 - [Feynman Diagrams](../feynman-diagrams/opus5.6-medium/utils/README.md)
 - [The Higgs Field](../higgs-field/opus5.6-medium/utils/README.md)
 - [Antimatter](../antimatter/opus5.6-medium/utils/README.md)
