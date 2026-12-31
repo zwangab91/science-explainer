@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [uncertainty-principle-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/uncertainty-principle/opus5.6-medium/uncertainty-principle-rebuild.tar.gz) (63 MB, SHA-256 `600d28f92182d919ca1f3f0c5a80c4d1e0ab632406cd90eee11a2b1e7a2f8060`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [uncertainty-principle-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/uncertainty-principle/opus5.6-medium/uncertainty-principle-rebuild.tar.gz) (63 MB, SHA-256 `c746cb0b100fc80725ea83b8c7d96296039332db2fae71aa73c78edde7b77f3f`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

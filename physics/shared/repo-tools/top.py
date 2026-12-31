@@ -155,7 +155,7 @@ The films are made by programs. The programs work out the physics, draw every fr
 
 ## How to do it
 
-1. Open the film's `utils/` folder and download the package named there (mostly 20 to 100 MB). Check its SHA-256.
+1. Open the film's `utils/` folder and download the package named there (mostly 20 to 100 MB). Check its SHA-256. Unpack it into a folder whose path has no spaces, because some packages don't handle them.
 2. Use a Linux machine (Ubuntu 24.04, x86-64, 4 or more processor cores, 16 GB of memory). No graphics card is needed.
 3. Follow `BUILD.md`. In most packages that means `bash setup.sh`, then `bash build.sh`. A film takes from 15 minutes to a few hours.
 

@@ -38,8 +38,8 @@ Times are for 4 cores of an Intel Xeon at 2.1 GHz.
 | Physics (REMAKE=1) | `cache/*.npz` | 20 s |
 | Sound (REMAKE=1) | `audio/vo.wav`, `cues.json`, `audio/mix.wav`, `out/sound.m4a` | 1 min 40 s |
 | Captions | `uncertainty-principle.srt` | under 1 s |
-| Drawing, four pieces at a time | `seg/000.mp4` to `seg/032.mp4`, 240 frames each (the last has 120) | about 16 min |
-| Join and encode | `uncertainty-principle.mp4` | about 3 min |
+| Drawing, four pieces at a time | `seg/000.mp4` to `seg/032.mp4`, 240 frames each (the last has 120) | about 14 min |
+| Join and encode | `uncertainty-principle.mp4` | 2 to 3 min |
 
 ## Random numbers
 
@@ -48,7 +48,7 @@ All are seeded, so nothing changes from run to run. `film.py` uses numpy generat
 
 ## Tested
 
-In a new, empty folder with a space in its path, after `setup.sh` (with `NO_APT=1`), on the same type of machine that made the film.
+In a new, empty folder with a space in its path, after `setup.sh` (with `NO_APT=1`), on the same machine that made the film.
 
 Nine frames against the published mp4 (which is compressed, so 1.0 is not expected):
 
@@ -64,10 +64,10 @@ Nine frames against the published mp4 (which is compressed, so 1.0 is not expect
 | 6480 | 216.000 s | 0.978 | 45.1 dB |
 | 7470 | 249.000 s | 0.981 | 46.6 dB |
 
-- Pieces 000, 011, 017, 026, 027 and 032 (1,320 of the 7,800 frames), drawn again in full: each file is byte for byte the original piece.
+- **Whole film:** `bash build.sh`, with the saved sound and tables, took 16 min 13 s. All 33 pieces (7,800 frames) are byte for byte the original pieces, and the picture and
+  sound streams of the finished file are identical to the published film (picture SHA-256 `cae5e6a3…`, sound `0e681e48…`). The captions are identical too.
 - `STEP=physics REMAKE=1`: all four tables hold exactly the original numbers.
 - `STEP=sound REMAKE=1`: the whole narration (not only one line), `cues.json`, the compressed sound stream and the captions are identical to the originals.
-- `STEP=encode`, given the original pieces for the 27 that were not redrawn: picture and sound streams identical to the published film (same SHA-256 of both streams).
 
 Nothing needed to make the film is missing from this package, apart from the public downloads that `setup.sh` fetches.
 
@@ -81,16 +81,16 @@ Nothing needed to make the film is missing from this package, apart from the pub
   `ffmpeg -i film.mp4 -map 0 -c copy -f streamhash -`.
 - On another processor, or with another Mesa or LLVM version, the software OpenGL, the voice model or the numeric libraries may round differently in the last digit.
   Mesa comes from Ubuntu and is not pinned; `versions.txt` names the version used.
-- The last encode uses a bit-rate cap and several threads. The one repeat came out identical here, but this is not guaranteed, least of all with another number of cores.
-- The machine that made the film carried its own builds of ffmpeg's and x264's libraries. Plain Ubuntu's may compress slightly differently. The published
-  film's own compressed sound is included and used, unless you set REMAKE=1.
+- The last encode uses a bit-rate cap and several threads. Two repeats came out identical here, but this is not guaranteed, least of all with another number of cores.
+- The machine that made the film had locally rebuilt copies of two Ubuntu libraries, libavcodec60 and libx264 (see `versions.txt`). Ubuntu's own copies may compress slightly
+  differently. The published film's compressed sound is included and used, unless you set REMAKE=1.
 - The film was made with Python 3.13. The packages are pinned, but Python itself is whatever `python3` is on your machine (3.12 or newer).
-- A few details of `film.py` were changed after the first full drawing, in two scenes (the two travelling waves and the electron burst), and only their pieces were redrawn. The
-  condition `t<216` in the electron burst reproduces that exactly: it covers a fade of nine frames that kept the earlier look.
+- One line of `film.py` (the electron burst) was changed after piece 27 had been drawn. The condition `t<216` in it keeps piece 27 as published.
 
 ## Not yet tested
 
-- A full rebuild of all 33 pieces in one go, and a rebuild on another machine or on plain Ubuntu.
+- A rebuild on another machine or on plain Ubuntu.
+- `REMAKE=1` in one single run. The physics and sound steps were each redone separately, with identical results.
 - The `apt-get` line of `setup.sh`, and the download of the voice model (the test used an already downloaded copy with the same SHA-256).
 
 ## Checking the physics
