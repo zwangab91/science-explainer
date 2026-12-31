@@ -1,0 +1,236 @@
+{
+"dur": 258.6599583333334,
+"lines": [
+{
+"i": 0,
+"scene": "hook",
+"text": "This is a box of ordinary air. And it's about to do something that should be impossible.",
+"t0": 0.9,
+"t1": 5.76
+},
+{
+"i": 1,
+"scene": "hook",
+"text": "The right side is heating up. The left side is freezing. There's no heater, no fridge, and no power.",
+"t0": 6.26,
+"t1": 12.035
+},
+{
+"i": 2,
+"scene": "hook",
+"text": "Just a tiny door, and somebody working it.",
+"t0": 12.535,
+"t1": 14.942
+},
+{
+"i": 3,
+"scene": "sort",
+"text": "Air feels still. But its molecules are racing around, hundreds of meters every second. Some are fast, and some are slow. Hot air is just air whose molecules are, on average, moving faster.",
+"t0": 19.542,
+"t1": 31.97
+},
+{
+"i": 4,
+"scene": "sort",
+"text": "In 1867, James Clerk Maxwell imagined a tiny creature, sitting at a tiny door, between two rooms full of air.",
+"t0": 32.67,
+"t1": 41.386
+},
+{
+"i": 5,
+"scene": "sort",
+"text": "When a fast one comes from the left, it opens the door. When a slow one comes from the right, it opens it again. Everyone else bounces off.",
+"t0": 41.886,
+"t1": 50.007
+},
+{
+"i": 6,
+"scene": "sort",
+"text": "Nobody gets pushed. And a perfect door would take no effort to move. But after a while, most of the fast ones are on one side, and most of the slow ones are on the other.",
+"t0": 50.607,
+"t1": 60.643
+},
+{
+"i": 7,
+"scene": "stakes",
+"text": "That's a big deal. Heat flows from hot things to cold things, and never goes back by itself. That is the second law of thermodynamics.",
+"t0": 61.343,
+"t1": 69.848
+},
+{
+"i": 8,
+"scene": "stakes",
+"text": "With a demon, you could break it. You could run your lights on nothing but the warmth of the air, forever.",
+"t0": 70.348,
+"t1": 75.803
+},
+{
+"i": 9,
+"scene": "flap",
+"text": "So what stops it? Maybe you don't even need the creature. Just hang a one-way flap, so molecules can push through to the right, but never back.",
+"t0": 76.403,
+"t1": 84.546
+},
+{
+"i": 10,
+"scene": "flap",
+"text": "But molecules hit the flap, too. Soon it's jiggling just as wildly as they are. It swings open by itself, and they slip back, just as often as they came.",
+"t0": 85.146,
+"t1": 94.845
+},
+{
+"i": 11,
+"scene": "flap",
+"text": "A dumb door can't do it. Something has to know what's coming.",
+"t0": 95.445,
+"t1": 98.617
+},
+{
+"i": 12,
+"scene": "szil",
+"text": "So, what is knowing worth? In 1929, Leo Szilard shrank the problem down to a single molecule.",
+"t0": 99.417,
+"t1": 106.158
+},
+{
+"i": 13,
+"scene": "szil",
+"text": "Slide a wall into the middle. Is it on the left, or on the right? Look, and write it down.",
+"t0": 106.658,
+"t1": 111.616
+},
+{
+"i": 14,
+"scene": "szil",
+"text": "Now you know which side is empty. So put a piston there, take away the wall, and the molecule will push it for you.",
+"t0": 112.316,
+"t1": 118.785
+},
+{
+"i": 15,
+"scene": "szil",
+"text": "That push lifts a weight. And the molecule doesn't run down, because the warm walls keep kicking it back up to speed.",
+"t0": 119.285,
+"t1": 125.896
+},
+{
+"i": 16,
+"scene": "szil",
+"text": "Heat from the room became work. And all it took was one note: left, or right.",
+"t0": 126.396,
+"t1": 130.811
+},
+{
+"i": 17,
+"scene": "szil",
+"text": "Do it again, and again. Every note lifts the weight a little higher. It looks like free energy.",
+"t0": 131.411,
+"t1": 136.715
+},
+{
+"i": 18,
+"scene": "catch",
+"text": "So where's the catch? For decades, many physicists thought it was in the looking. But in principle, looking can cost almost nothing.",
+"t0": 137.415,
+"t1": 145.092
+},
+{
+"i": 19,
+"scene": "catch",
+"text": "The catch is the notebook.",
+"t0": 145.692,
+"t1": 147.028
+},
+{
+"i": 20,
+"scene": "erase",
+"text": "The demon has to keep its notes somewhere. Here, each note is a marble in a tray, on the left, or on the right. And now the tray is full.",
+"t0": 147.928,
+"t1": 156.333
+},
+{
+"i": 21,
+"scene": "erase",
+"text": "To keep going, it has to wipe the notes. That means every marble goes back to the left, wherever it was before.",
+"t0": 156.933,
+"t1": 163.365
+},
+{
+"i": 22,
+"scene": "erase",
+"text": "But look at what that is. Squeezing a molecule from the whole box into one half. That's our engine, running backward. It takes work, and it gives off heat.",
+"t0": 163.965,
+"t1": 172.892
+},
+{
+"i": 23,
+"scene": "erase",
+"text": "And the least it can cost, for each note, is exactly the most that note could earn.",
+"t0": 173.492,
+"t1": 177.892
+},
+{
+"i": 24,
+"scene": "erase",
+"text": "The weight comes all the way back down. Profit: zero.",
+"t0": 178.392,
+"t1": 181.683
+},
+{
+"i": 25,
+"scene": "obj",
+"text": "Couldn't it peek first, and only move the ones on the right? Sure. But then it has to remember what it saw. And that's another note.",
+"t0": 182.583,
+"t1": 189.865
+},
+{
+"i": 26,
+"scene": "obj",
+"text": "Or never wipe at all, and just keep buying blank trays? Then the blank trays are the fuel. And one by one, they get used up.",
+"t0": 190.465,
+"t1": 197.79
+},
+{
+"i": 27,
+"scene": "real",
+"text": "This isn't only a story. In 2010, a team in Japan watched a tiny bead jiggle. By blocking it at just the right moments, they got it to climb a staircase, powered by information.",
+"t0": 198.59,
+"t1": 210.539
+},
+{
+"i": 28,
+"scene": "real",
+"text": "In 2012, a team in France wiped a single note: one glass bead, held by laser light. And they measured the heat. The slower they went, the closer they came to the limit. On average, never below it.",
+"t0": 211.139,
+"t1": 224.039
+},
+{
+"i": 29,
+"scene": "real",
+"text": "It's a tiny price. In principle, wiping a whole terabyte could cost less energy than one mosquito carries as it flies.",
+"t0": 224.639,
+"t1": 232.309
+},
+{
+"i": 30,
+"scene": "end",
+"text": "So, can information beat the second law? Information really is worth something. If you know what a molecule is about to do, you can make it work for you.",
+"t0": 233.109,
+"t1": 241.988
+},
+{
+"i": 31,
+"scene": "end",
+"text": "But you have to keep what you know somewhere. And sooner or later, you have to forget it. And forgetting costs at least as much as knowing ever earned.",
+"t0": 242.588,
+"t1": 250.755
+},
+{
+"i": 32,
+"scene": "end",
+"text": "The demon never got anything for free. It was only borrowing.",
+"t0": 251.455,
+"t1": 255.06
+}
+]
+}

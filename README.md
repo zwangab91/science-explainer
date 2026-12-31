@@ -102,7 +102,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [Magnets and Phase Transitions](physics/magnets/opus5.6-medium) | 3:55 | [corrected](physics/magnets/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/magnets/opus5.6-medium/magnets.mp4) |
 | [The Quantum Hall Effect](physics/quantum-hall-effect/opus5.6-medium) | 4:06 | [corrected](physics/quantum-hall-effect/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-hall-effect/opus5.6-medium/quantum-hall-effect.mp4) |
 | [Entropy and the Arrow of Time](physics/entropy/opus5.6-medium) | 3:32 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/entropy/opus5.6-medium/entropy.mp4) |
-| [Maxwell's Demon](physics/maxwells-demon/opus5.6-medium) | | correction in progress | not yet |
+| [Maxwell's Demon](physics/maxwells-demon/opus5.6-medium) | 4:18 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/maxwells-demon/opus5.6-medium/maxwells-demon.mp4) |
 | [Brownian Motion](physics/brownian-motion/opus5.6-medium) | 3:59 | [corrected](physics/brownian-motion/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/brownian-motion/opus5.6-medium/brownian-motion.mp4) |
 | [Least Action](physics/least-action/opus5.6-medium) | 3:52 | [corrected](physics/least-action/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/least-action/opus5.6-medium/least-action.mp4) |
 | [Symmetry and Generalized Symmetries](physics/symmetry/opus5.6-medium) | 4:11 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/symmetry/opus5.6-medium/symmetry.mp4) |
@@ -132,6 +132,6 @@ Also here:
 
 ## Numbers
 
-- 60 films are published here. 30 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $524 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 61 films are published here. 30 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $533 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026.

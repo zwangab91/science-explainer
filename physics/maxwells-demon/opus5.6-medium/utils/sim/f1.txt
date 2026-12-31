@@ -1,0 +1,14 @@
+t 0  L 40 20C  R 40 20C  dE 0.0e+00  cross > 0 < 0
+t 125  L 42 7C  R 38 33C  dE 0.0e+00  cross > 55 < 57
+t 250  L 42 26C  R 38 -4C  dE -1.1e-16  cross > 107 < 109
+t 375  L 39 -27C  R 41 65C  dE 0.0e+00  cross > 167 < 166
+t 500  L 35 -28C  R 45 56C  dE -1.2e-15  cross > 229 < 224
+t 625  L 37 -45C  R 43 76C  dE -2.6e-15  cross > 281 < 278
+t 750  L 42 51C  R 38 -17C  dE -1.4e-15  cross > 326 < 328
+t 875  L 45 59C  R 35 -30C  dE -2.2e-15  cross > 380 < 385
+t 1000  L 37 17C  R 43 21C  dE -4.4e-16  cross > 438 < 435
+t 1125  L 33 -27C  R 47 50C  dE 1.3e-15  cross > 484 < 477
+t 1250  L 41 95C  R 39 -65C  dE 3.8e-15  cross > 527 < 528
+t 1375  L 35 35C  R 45 2C  dE 1.8e-15  cross > 587 < 582
+t 1500  L 40 -10C  R 40 47C  dE 2.4e-15  cross > 648 < 648
+mean left 39.07 of 80, flap energy/(kT/2) 0.95, open frac 0.78, frames 90001

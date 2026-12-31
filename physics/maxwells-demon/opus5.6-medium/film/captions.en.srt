@@ -1,0 +1,371 @@
+1
+00:00:00,900 --> 00:00:02,576
+This is a box of ordinary air.
+
+2
+00:00:02,576 --> 00:00:05,760
+And it's about to do something that should be impossible.
+
+3
+00:00:06,260 --> 00:00:07,969
+The right side is heating up.
+
+4
+00:00:07,969 --> 00:00:09,501
+The left side is freezing.
+
+5
+00:00:09,501 --> 00:00:12,035
+There's no heater, no fridge, and no power.
+
+6
+00:00:12,535 --> 00:00:14,942
+Just a tiny door, and somebody working it.
+
+7
+00:00:19,542 --> 00:00:20,617
+Air feels still.
+
+8
+00:00:20,617 --> 00:00:25,252
+But its molecules are racing around, hundreds of meters every second.
+
+9
+00:00:25,252 --> 00:00:27,469
+Some are fast, and some are slow.
+
+10
+00:00:27,469 --> 00:00:31,970
+Hot air is just air whose molecules are, on average, moving faster.
+
+11
+00:00:32,670 --> 00:00:37,674
+In 1867, James Clerk Maxwell imagined a tiny creature, sitting
+
+12
+00:00:37,674 --> 00:00:41,386
+at a tiny door, between two rooms full of air.
+
+13
+00:00:41,886 --> 00:00:45,146
+When a fast one comes from the left, it opens the door.
+
+14
+00:00:45,146 --> 00:00:48,466
+When a slow one comes from the right, it opens it again.
+
+15
+00:00:48,466 --> 00:00:50,007
+Everyone else bounces off.
+
+16
+00:00:50,607 --> 00:00:51,749
+Nobody gets pushed.
+
+17
+00:00:51,749 --> 00:00:54,633
+And a perfect door would take no effort to move.
+
+18
+00:00:54,633 --> 00:00:57,458
+But after a while, most of the fast ones are on
+
+19
+00:00:57,458 --> 00:01:00,643
+one side, and most of the slow ones are on the other.
+
+20
+00:01:01,343 --> 00:01:02,503
+That's a big deal.
+
+21
+00:01:02,503 --> 00:01:07,206
+Heat flows from hot things to cold things, and never goes back by itself.
+
+22
+00:01:07,206 --> 00:01:09,848
+That is the second law of thermodynamics.
+
+23
+00:01:10,348 --> 00:01:12,062
+With a demon, you could break it.
+
+24
+00:01:12,062 --> 00:01:15,803
+You could run your lights on nothing but the warmth of the air, forever.
+
+25
+00:01:16,403 --> 00:01:17,392
+So what stops it?
+
+26
+00:01:17,392 --> 00:01:19,660
+Maybe you don't even need the creature.
+
+27
+00:01:19,660 --> 00:01:22,103
+Just hang a one-way flap, so molecules can
+
+28
+00:01:22,103 --> 00:01:24,546
+push through to the right, but never back.
+
+29
+00:01:25,146 --> 00:01:27,201
+But molecules hit the flap, too.
+
+30
+00:01:27,201 --> 00:01:30,156
+Soon it's jiggling just as wildly as they are.
+
+31
+00:01:30,156 --> 00:01:34,845
+It swings open by itself, and they slip back, just as often as they came.
+
+32
+00:01:35,445 --> 00:01:36,714
+A dumb door can't do it.
+
+33
+00:01:36,714 --> 00:01:38,617
+Something has to know what's coming.
+
+34
+00:01:39,417 --> 00:01:41,322
+So, what is knowing worth?
+
+35
+00:01:41,322 --> 00:01:46,158
+In 1929, Leo Szilard shrank the problem down to a single molecule.
+
+36
+00:01:46,658 --> 00:01:48,292
+Slide a wall into the middle.
+
+37
+00:01:48,292 --> 00:01:50,264
+Is it on the left, or on the right?
+
+38
+00:01:50,264 --> 00:01:51,616
+Look, and write it down.
+
+39
+00:01:52,316 --> 00:01:54,205
+Now you know which side is empty.
+
+40
+00:01:54,205 --> 00:01:56,266
+So put a piston there, take away the
+
+41
+00:01:56,266 --> 00:01:58,785
+wall, and the molecule will push it for you.
+
+42
+00:01:59,285 --> 00:02:00,722
+That push lifts a weight.
+
+43
+00:02:00,722 --> 00:02:03,367
+And the molecule doesn't run down, because the
+
+44
+00:02:03,367 --> 00:02:05,896
+warm walls keep kicking it back up to speed.
+
+45
+00:02:06,396 --> 00:02:08,197
+Heat from the room became work.
+
+46
+00:02:08,197 --> 00:02:10,811
+And all it took was one note: left, or right.
+
+47
+00:02:11,411 --> 00:02:12,723
+Do it again, and again.
+
+48
+00:02:12,723 --> 00:02:15,232
+Every note lifts the weight a little higher.
+
+49
+00:02:15,232 --> 00:02:16,715
+It looks like free energy.
+
+50
+00:02:17,415 --> 00:02:18,655
+So where's the catch?
+
+51
+00:02:18,655 --> 00:02:22,139
+For decades, many physicists thought it was in the looking.
+
+52
+00:02:22,139 --> 00:02:25,092
+But in principle, looking can cost almost nothing.
+
+53
+00:02:25,692 --> 00:02:27,028
+The catch is the notebook.
+
+54
+00:02:27,928 --> 00:02:30,543
+The demon has to keep its notes somewhere.
+
+55
+00:02:30,543 --> 00:02:34,777
+Here, each note is a marble in a tray, on the left, or on the right.
+
+56
+00:02:34,777 --> 00:02:36,333
+And now the tray is full.
+
+57
+00:02:36,933 --> 00:02:39,272
+To keep going, it has to wipe the notes.
+
+58
+00:02:39,272 --> 00:02:43,365
+That means every marble goes back to the left, wherever it was before.
+
+59
+00:02:43,965 --> 00:02:45,433
+But look at what that is.
+
+60
+00:02:45,433 --> 00:02:48,605
+Squeezing a molecule from the whole box into one half.
+
+61
+00:02:48,605 --> 00:02:50,719
+That's our engine, running backward.
+
+62
+00:02:50,719 --> 00:02:52,892
+It takes work, and it gives off heat.
+
+63
+00:02:53,492 --> 00:02:55,370
+And the least it can cost, for each
+
+64
+00:02:55,370 --> 00:02:57,892
+note, is exactly the most that note could earn.
+
+65
+00:02:58,392 --> 00:03:00,860
+The weight comes all the way back down.
+
+66
+00:03:00,860 --> 00:03:01,683
+Profit: zero.
+
+67
+00:03:02,583 --> 00:03:05,970
+Couldn't it peek first, and only move the ones on the right?
+
+68
+00:03:05,970 --> 00:03:06,252
+Sure.
+
+69
+00:03:06,252 --> 00:03:08,510
+But then it has to remember what it saw.
+
+70
+00:03:08,510 --> 00:03:09,865
+And that's another note.
+
+71
+00:03:10,465 --> 00:03:13,767
+Or never wipe at all, and just keep buying blank trays?
+
+72
+00:03:13,767 --> 00:03:15,809
+Then the blank trays are the fuel.
+
+73
+00:03:15,809 --> 00:03:17,790
+And one by one, they get used up.
+
+74
+00:03:18,590 --> 00:03:20,238
+This isn't only a story.
+
+75
+00:03:20,238 --> 00:03:23,809
+In 2010, a team in Japan watched a tiny bead jiggle.
+
+76
+00:03:23,809 --> 00:03:26,968
+By blocking it at just the right moments, they
+
+77
+00:03:26,968 --> 00:03:30,539
+got it to climb a staircase, powered by information.
+
+78
+00:03:31,139 --> 00:03:33,356
+In 2012, a team in France wiped a
+
+79
+00:03:33,356 --> 00:03:36,648
+single note: one glass bead, held by laser light.
+
+80
+00:03:36,648 --> 00:03:38,462
+And they measured the heat.
+
+81
+00:03:38,462 --> 00:03:42,225
+The slower they went, the closer they came to the limit.
+
+82
+00:03:42,225 --> 00:03:44,039
+On average, never below it.
+
+83
+00:03:44,639 --> 00:03:45,829
+It's a tiny price.
+
+84
+00:03:45,829 --> 00:03:49,003
+In principle, wiping a whole terabyte could cost
+
+85
+00:03:49,003 --> 00:03:52,309
+less energy than one mosquito carries as it flies.
+
+86
+00:03:53,109 --> 00:03:55,461
+So, can information beat the second law?
+
+87
+00:03:55,461 --> 00:03:57,696
+Information really is worth something.
+
+88
+00:03:57,696 --> 00:04:01,988
+If you know what a molecule is about to do, you can make it work for you.
+
+89
+00:04:02,588 --> 00:04:05,055
+But you have to keep what you know somewhere.
+
+90
+00:04:05,055 --> 00:04:07,411
+And sooner or later, you have to forget it.
+
+91
+00:04:07,411 --> 00:04:10,755
+And forgetting costs at least as much as knowing ever earned.
+
+92
+00:04:11,455 --> 00:04:13,738
+The demon never got anything for free.
+
+93
+00:04:13,738 --> 00:04:15,060
+It was only borrowing.
