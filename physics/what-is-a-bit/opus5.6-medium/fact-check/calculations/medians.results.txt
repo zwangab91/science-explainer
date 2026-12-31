@@ -1,0 +1,12 @@
+Kontur 2023, hexagons of 36 square km: 8.03 billion people; median longitude 73.43 E, then median latitude to the west 23.02 N
+   film line 73.43 E: 50.0% east;  film line 23.01 N: 50.0% of the west is north of it
+   box after 3 answers holds 1.000 of its exact share 1/2^3
+   box after 4 answers holds 0.999 of its exact share 1/2^4
+   box after 7 answers holds 1.007 of its exact share 1/2^7
+   box after 10 answers holds 1.036 of its exact share 1/2^10
+Country totals shared over towns (rough): 7.67 billion people; median longitude 73.07 E, then median latitude to the west 23.03 N
+   film line 73.43 E: 49.2% east;  film line 23.01 N: 50.1% of the west is north of it
+   box after 3 answers holds 0.996 of its exact share 1/2^3
+   box after 4 answers holds 1.005 of its exact share 1/2^4
+   box after 7 answers holds 1.229 of its exact share 1/2^7
+   box after 10 answers holds 3.449 of its exact share 1/2^10

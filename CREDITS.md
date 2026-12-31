@@ -13,6 +13,7 @@ Data, images and tools by other people that were used to make the films. Each fi
 | Terrain | [Terrain Tiles on AWS](https://registry.opendata.aws/terrain-tiles/) (Mapzen and its listed sources) |
 | GPS satellite orbits | Public GPS almanac |
 | Weather in Chaos | ERA5 reanalysis (contains modified Copernicus Climate Change Service information 2026), run forward with [NeuralGCM](https://github.com/neuralgcm/neuralgcm) (model weights CC BY-SA 4.0) |
+| World population, buildings and water in What Is a Bit? | [Kontur Population](https://data.humdata.org/dataset/kontur-population-dataset), CC BY 4.0; [Overture Maps](https://overturemaps.org) and © OpenStreetMap contributors, ODbL |
 | Coastlines | Natural Earth, through the `world-atlas` package |
 
 ## Images and models

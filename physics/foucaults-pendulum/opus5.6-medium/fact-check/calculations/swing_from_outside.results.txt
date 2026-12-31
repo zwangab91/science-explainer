@@ -1,0 +1,9 @@
+Pantheon         one swing 16.43 s; turns -11.33 deg/h (rule -11.33); each return 2.71 mm further; passes 0.43 mm from the centre
+North Pole       one swing 16.41 s; turns -15.03 deg/h (rule -15.04); each return 3.59 mm further; passes 0.57 mm from the centre
+equator          one swing 16.44 s; turns +0.00 deg/h (rule -0.00); each return 0.00 mm further; passes 0.00 mm from the centre
+South Pole 2001  one swing 11.52 s; turns +15.04 deg/h (rule +15.04); each return 0.84 mm further; passes 0.13 mm from the centre
+full turn: Paris 31.79 h = 31 h 47 min, pole 23.93 h
+Paris floor speed 1104 km/h; steering per lap: Paris 271.1 deg = 0.753 of a turn, latitude 80 354.5
+11.3 deg/h means latitude 48.7; 2.1 deg/h means 8.0
+28 kg ball: lead 16.8 cm across
+small pendulum, 26.2 cm: 1.03 s a swing

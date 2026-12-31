@@ -1,0 +1,355 @@
+1
+00:00:00,900 --> 00:00:02,987
+Here are sixty-four locked boxes.
+
+2
+00:00:02,987 --> 00:00:06,085
+One of them holds a prize, and you have no clues.
+
+3
+00:00:06,435 --> 00:00:10,870
+Try them one by one, and it will take you about thirty-two tries, on average.
+
+4
+00:00:11,570 --> 00:00:13,328
+A quantum computer needs six.
+
+5
+00:00:17,528 --> 00:00:19,499
+You may have heard how it does this.
+
+6
+00:00:19,499 --> 00:00:21,141
+It tries every answer at once.
+
+7
+00:00:21,841 --> 00:00:23,023
+That isn't quite true.
+
+8
+00:00:23,023 --> 00:00:25,226
+And what it really does is much stranger.
+
+9
+00:00:26,126 --> 00:00:28,565
+An ordinary computer runs on bits.
+
+10
+00:00:28,565 --> 00:00:30,574
+Each one is a zero or a one.
+
+11
+00:00:30,574 --> 00:00:35,452
+Six bits can point to any of these boxes, but only to one at a time.
+
+12
+00:00:35,952 --> 00:00:39,968
+A quantum bit, or qubit, can be in a blend of zero and one.
+
+13
+00:00:39,968 --> 00:00:43,711
+So six qubits can hold a blend of all sixty-four boxes.
+
+14
+00:00:44,311 --> 00:00:46,428
+So in a way, every box is in there.
+
+15
+00:00:46,428 --> 00:00:47,699
+But here's the catch.
+
+16
+00:00:47,699 --> 00:00:51,328
+The moment you look, you get just one box, picked at random.
+
+17
+00:00:52,228 --> 00:00:53,903
+That's no better than guessing.
+
+18
+00:00:53,903 --> 00:00:57,470
+If this were the whole story, a quantum computer would be useless.
+
+19
+00:00:58,470 --> 00:01:01,767
+The secret is something ordinary chance can never do.
+
+20
+00:01:01,767 --> 00:01:02,762
+Flip some coins.
+
+21
+00:01:02,762 --> 00:01:04,130
+About half land heads.
+
+22
+00:01:04,130 --> 00:01:07,054
+Flip them all again, and it's still about half.
+
+23
+00:01:07,754 --> 00:01:09,434
+Now flip some quantum coins.
+
+24
+00:01:09,434 --> 00:01:12,313
+Look at them now, and about half would be heads.
+
+25
+00:01:12,313 --> 00:01:13,212
+But don't look.
+
+26
+00:01:13,212 --> 00:01:14,952
+Just flip them a second time.
+
+27
+00:01:15,852 --> 00:01:16,523
+All heads.
+
+28
+00:01:16,523 --> 00:01:17,731
+Every single time.
+
+29
+00:01:19,031 --> 00:01:19,848
+Here is why.
+
+30
+00:01:19,848 --> 00:01:24,274
+Inside a quantum computer, every possibility behaves like a wave.
+
+31
+00:01:24,274 --> 00:01:27,134
+And there are two ways to end up at tails.
+
+32
+00:01:27,134 --> 00:01:29,109
+One wave arrives upside down.
+
+33
+00:01:29,109 --> 00:01:32,037
+So the two cancel, and tails never happens.
+
+34
+00:01:32,737 --> 00:01:35,472
+The two waves that lead to heads arrive in step.
+
+35
+00:01:35,472 --> 00:01:36,156
+So they add.
+
+36
+00:01:36,956 --> 00:01:38,291
+That is the whole game.
+
+37
+00:01:38,291 --> 00:01:41,543
+Make the wrong answers cancel, and the right answer add.
+
+38
+00:01:42,643 --> 00:01:43,983
+So, back to our boxes.
+
+39
+00:01:43,983 --> 00:01:46,419
+Give each one a wave of the same height.
+
+40
+00:01:46,419 --> 00:01:51,047
+The taller the wave, the more likely you are to find that box when you look.
+
+41
+00:01:51,547 --> 00:01:54,267
+The computer doesn't know where the prize is.
+
+42
+00:01:54,267 --> 00:01:55,294
+But it can check.
+
+43
+00:01:55,294 --> 00:01:57,772
+It runs one check on the whole blend, and
+
+44
+00:01:57,772 --> 00:02:00,431
+the wave of the right box turns upside down.
+
+45
+00:02:01,031 --> 00:02:03,162
+On its own, that tells you nothing.
+
+46
+00:02:03,162 --> 00:02:06,816
+An upside-down wave is just as tall, so it's just as likely.
+
+47
+00:02:07,416 --> 00:02:09,391
+But now, let all the waves mix.
+
+48
+00:02:09,391 --> 00:02:11,939
+For the wrong boxes, they partly cancel.
+
+49
+00:02:11,939 --> 00:02:13,914
+For the right box, they add up.
+
+50
+00:02:13,914 --> 00:02:15,889
+It's almost three times taller.
+
+51
+00:02:16,589 --> 00:02:17,698
+Then do it again.
+
+52
+00:02:17,698 --> 00:02:18,677
+Check, and mix.
+
+53
+00:02:18,677 --> 00:02:19,656
+Check, and mix.
+
+54
+00:02:23,256 --> 00:02:24,539
+After six rounds, look.
+
+55
+00:02:24,539 --> 00:02:28,220
+More than ninety-nine times out of a hundred, there is your prize.
+
+56
+00:02:29,220 --> 00:02:30,587
+And if you keep going?
+
+57
+00:02:30,587 --> 00:02:31,457
+It gets worse.
+
+58
+00:02:31,457 --> 00:02:34,439
+The waves begin to cancel the right answer, too.
+
+59
+00:02:34,439 --> 00:02:39,161
+After twelve rounds, the prize is in the one box you will almost never find.
+
+60
+00:02:39,861 --> 00:02:42,944
+A machine that simply tried everything would never do that.
+
+61
+00:02:43,844 --> 00:02:48,178
+And with a million boxes, one by one would take about half a million tries.
+
+62
+00:02:48,178 --> 00:02:50,259
+This takes fewer than eight hundred.
+
+63
+00:02:51,259 --> 00:02:53,857
+But it isn't a faster computer for everything.
+
+64
+00:02:53,857 --> 00:02:56,569
+It only helps when we know how to make the wrong
+
+65
+00:02:56,569 --> 00:03:00,127
+answers cancel, and that works for just a few kinds of problem.
+
+66
+00:03:00,727 --> 00:03:03,457
+The most famous is splitting a big number into
+
+67
+00:03:03,457 --> 00:03:06,306
+the two numbers that were multiplied to make it.
+
+68
+00:03:06,306 --> 00:03:09,214
+Hidden inside that problem is a repeating rhythm.
+
+69
+00:03:09,714 --> 00:03:12,120
+Waves that don't fit the rhythm cancel.
+
+70
+00:03:12,120 --> 00:03:14,649
+Waves that fit pile up into sharp spikes.
+
+71
+00:03:14,649 --> 00:03:16,931
+And the rhythm gives the answer away.
+
+72
+00:03:17,731 --> 00:03:21,429
+Much of the internet's security relies on that problem being hard.
+
+73
+00:03:21,429 --> 00:03:24,119
+So a big enough quantum computer could break it.
+
+74
+00:03:24,119 --> 00:03:26,921
+That's why new codes are already being rolled out.
+
+75
+00:03:27,821 --> 00:03:29,392
+So where is this machine?
+
+76
+00:03:29,392 --> 00:03:33,916
+In many of them, it's down here, on a chip kept colder than outer space.
+
+77
+00:03:33,916 --> 00:03:37,812
+A little heat, or a stray signal, is enough to ruin the waves.
+
+78
+00:03:38,512 --> 00:03:40,034
+And that's the hard part.
+
+79
+00:03:40,034 --> 00:03:43,505
+Today, a good qubit slips about once in a thousand steps.
+
+80
+00:03:43,505 --> 00:03:46,550
+Breaking those codes would take billions of steps.
+
+81
+00:03:47,050 --> 00:03:52,132
+The fix is teamwork: many qubits guarding a single piece of information.
+
+82
+00:03:52,132 --> 00:03:55,025
+In 2024, Google showed that each time the
+
+83
+00:03:55,025 --> 00:03:57,919
+team grew, the errors fell by about half.
+
+84
+00:03:58,419 --> 00:03:59,439
+It's a real step.
+
+85
+00:03:59,439 --> 00:04:03,399
+But today's machines are still far too small to break those codes.
+
+86
+00:04:04,499 --> 00:04:06,000
+So here is how to explain it to a friend.
+
+87
+00:04:06,000 --> 00:04:11,025
+A quantum computer doesn't try every answer and pick the best one.
+
+88
+00:04:11,525 --> 00:04:14,994
+It turns the possible answers into waves, and makes the wrong
+
+89
+00:04:14,994 --> 00:04:18,350
+ones cancel, until the right one is almost all that's left.

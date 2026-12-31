@@ -1,0 +1,47 @@
+[
+ {
+  "name": "Pantheon, 6 m swing",
+  "period": 16.423,
+  "deg_per_hour": -11.3166,
+  "theory": -11.3251,
+  "full_turn_h": 31.81,
+  "shift_per_swing_mm": 2.703,
+  "miss_centre_mm": 0.43
+ },
+ {
+  "name": "Pantheon, 2.5 m half swing",
+  "period": 16.423,
+  "deg_per_hour": -11.3192,
+  "theory": -11.3251,
+  "full_turn_h": 31.8,
+  "shift_per_swing_mm": 2.253,
+  "miss_centre_mm": 0.359
+ },
+ {
+  "name": "North Pole",
+  "period": 16.404,
+  "deg_per_hour": -15.0298,
+  "theory": -15.0411,
+  "full_turn_h": 23.95,
+  "shift_per_swing_mm": 3.586,
+  "miss_centre_mm": 0.571
+ },
+ {
+  "name": "Equator",
+  "period": 16.448,
+  "deg_per_hour": -0.0,
+  "theory": -0.0,
+  "full_turn_h": null,
+  "shift_per_swing_mm": 0.0,
+  "miss_centre_mm": 0.0
+ },
+ {
+  "name": "South Pole 2001, 33 m",
+  "period": 11.519,
+  "deg_per_hour": 15.0359,
+  "theory": 15.0411,
+  "full_turn_h": 23.94,
+  "shift_per_swing_mm": 0.84,
+  "miss_centre_mm": 0.134
+ }
+]

@@ -1,0 +1,11 @@
+numpy==2.5.3
+scipy==1.18.1
+soundfile==0.14.0
+pillow==13.0.0
+shapely==2.2.0
+pyarrow==27.0.0
+pycairo==1.29.2
+kokoro-onnx==0.7.0
+onnxruntime==1.29.0
+phonemizer==3.6.0
+espeakng-loader==0.2.4

@@ -1,0 +1,219 @@
+1
+00:00:00,800 --> 00:00:05,174
+Think of one person. Anyone, anywhere on Earth. Don't tell me who.
+
+2
+00:00:05,474 --> 00:00:09,241
+I'm going to find them. And all I need is thirty-three answers.
+
+3
+00:00:09,291 --> 00:00:11,045
+Each one, just yes or no.
+
+4
+00:00:14,845 --> 00:00:16,042
+This is all of us.
+
+5
+00:00:16,092 --> 00:00:21,707
+More than eight billion people, drawn as points of light, in the places where we really live.
+
+6
+00:00:22,107 --> 00:00:24,879
+Question one. Do they live east of this line?
+
+7
+00:00:24,929 --> 00:00:28,850
+I put it where exactly half of everyone is on each side. No.
+
+8
+00:00:28,900 --> 00:00:30,579
+So half the lights go out.
+
+9
+00:00:30,879 --> 00:00:35,441
+Question two. North of this line? Yes. Half of us again.
+
+10
+00:00:35,641 --> 00:00:40,253
+Every answer throws away half of whoever is left. Two billion becomes one.
+
+11
+00:00:40,303 --> 00:00:41,610
+One becomes half.
+
+12
+00:00:43,710 --> 00:00:47,062
+After ten questions, we're down to eight million people.
+
+13
+00:00:49,462 --> 00:00:52,790
+After twenty, eight thousand. That's a neighborhood.
+
+14
+00:00:53,890 --> 00:00:58,205
+And after twenty-three, about a thousand. Few enough to fit in one square.
+
+15
+00:00:58,705 --> 00:01:02,593
+Here, we can ask anything, as long as it splits the crowd in half.
+
+16
+00:01:02,643 --> 00:01:06,269
+Is their birthday before July? Is their house number even?
+
+17
+00:01:06,319 --> 00:01:08,509
+Are they older than the person next to them?
+
+18
+00:01:08,909 --> 00:01:13,969
+Thirty-one people left. Sixteen. Eight. Four. Two.
+
+19
+00:01:14,469 --> 00:01:17,263
+And with question thirty-three. There you are.
+
+20
+00:01:18,363 --> 00:01:20,887
+Every one of those answers is called a bit.
+
+21
+00:01:20,937 --> 00:01:24,633
+One bit is what you learn when the possibilities get cut in half.
+
+22
+00:01:25,033 --> 00:01:28,931
+So picking you out, from everyone alive, takes just thirty-three bits.
+
+23
+00:01:28,981 --> 00:01:32,096
+On a computer, the word hello usually takes forty.
+
+24
+00:01:32,796 --> 00:01:37,547
+Halving is that powerful. Ten forks in the road lead to a thousand places.
+
+25
+00:01:37,597 --> 00:01:39,118
+Twenty lead to a million.
+
+26
+00:01:39,168 --> 00:01:45,107
+With fewer than three hundred, you could pick out one single atom, anywhere in the universe we can see.
+
+27
+00:01:45,907 --> 00:01:48,031
+But not every answer is worth a bit.
+
+28
+00:01:48,081 --> 00:01:53,382
+Suppose my first question had been: is it the Pope? No. Well, of course not.
+
+29
+00:01:53,432 --> 00:01:56,391
+One light goes out, and I've learned almost nothing.
+
+30
+00:01:56,891 --> 00:02:00,938
+But what if the answer had been yes? Then everyone else goes out at once.
+
+31
+00:02:00,988 --> 00:02:04,010
+That single word would have been worth all thirty-three bits.
+
+32
+00:02:04,510 --> 00:02:06,840
+So what a bit really measures is surprise.
+
+33
+00:02:06,890 --> 00:02:09,836
+The less you saw an answer coming, the more it tells you.
+
+34
+00:02:10,636 --> 00:02:13,769
+But aren't bits the ones and zeros inside a computer?
+
+35
+00:02:13,819 --> 00:02:15,411
+Those are the containers.
+
+36
+00:02:15,461 --> 00:02:18,341
+A switch that can be on or off has room for one bit.
+
+37
+00:02:18,391 --> 00:02:22,112
+And computers usually set aside eight of them for every letter.
+
+38
+00:02:22,712 --> 00:02:26,745
+So how full are they? Let's play a game. Guess the next letter.
+
+39
+00:02:28,945 --> 00:02:31,990
+You probably said A, for mat. It's an O.
+
+40
+00:02:32,040 --> 00:02:34,505
+That was a surprise, so it carries more.
+
+41
+00:02:34,555 --> 00:02:36,827
+But by now, you hardly need to look.
+
+42
+00:02:37,147 --> 00:02:43,943
+In nineteen fifty-one, Claude Shannon, the founder of information theory, reported playing this game with a volunteer.
+
+43
+00:02:43,993 --> 00:02:47,756
+He found that each letter of English carries only about one bit.
+
+44
+00:02:47,806 --> 00:02:51,213
+The rest, you could have guessed. That's why a file can be zipped.
+
+45
+00:02:51,263 --> 00:02:53,569
+You squeeze out whatever was predictable.
+
+46
+00:02:54,169 --> 00:02:58,805
+And here's the strange part. If a monkey types, every letter is a surprise.
+
+47
+00:02:58,855 --> 00:03:02,184
+So by this count, nonsense holds more bits than a poem.
+
+48
+00:03:02,234 --> 00:03:05,054
+Bits don't measure meaning. Only surprise.
+
+49
+00:03:05,854 --> 00:03:09,905
+Shannon's great insight was that any message can be turned into bits.
+
+50
+00:03:09,955 --> 00:03:14,465
+A voice. A song. A face. All of it, just yes or no.
+
+51
+00:03:14,515 --> 00:03:18,132
+This film reached you as hundreds of millions of them, at least.
+
+52
+00:03:18,643 --> 00:03:21,992
+So, what is a bit? It isn't just a one, or a zero.
+
+53
+00:03:22,042 --> 00:03:23,712
+It's a doubt, cut in half.
+
+54
+00:03:24,412 --> 00:03:28,589
+And somewhere, among eight billion lights, one person is watching this.
+
+55
+00:03:28,639 --> 00:03:30,884
+Thirty-three answers, and I'd find you.
