@@ -39,7 +39,7 @@ All are seeded, so nothing changes from run to run. In the pictures, `hash(n)` i
 ## What should match
 
 With the same Chrome, ffmpeg and packages, pictures, voice and sound came out identical on the type of processor that made the film, apart
-from the frames under "Known gaps". On another processor the 3D drawing, the voice model or the encoder may differ in the last digit.
+from the frames at the end of this page. On another processor the 3D drawing, the voice model or the encoder may differ in the last digit.
 
 ## Tested
 
@@ -60,7 +60,7 @@ Seven frames against the finished mp4 (which is compressed, so 1.0 is not expect
 Closer checks against the original working files:
 
 - Pieces `s02` (270 frames) and `s27` (the last 116 frames) were drawn again: byte for byte the original.
-- Piece `s14` was drawn again: 231 of 270 frames identical, 39 slightly different (see "Known gaps").
+- Piece `s14` was drawn again: 231 of 270 frames identical, 39 slightly different (see the end of this page).
 - `REMAKE=1`: `beta.json`, the whole narration (so every line), `cues.json`, the mix, the final sound and the captions are byte for byte the original.
 - `STEP=encode`, given the original pieces: picture and sound streams identical to the finished film (same MD5).
 
@@ -68,10 +68,15 @@ The whole film was not drawn again from start to finish, and the apt steps of `s
 
 ## Known gaps
 
+What is really missing:
+
 - After the first full render, a drawing fault was fixed (the mirror flashed white when seen exactly edge-on) and some titles were
   changed. Only the affected pieces were drawn again for the film: 0 to 6, 10 to 12, 18, 19 and 23 to 25. The other pieces come from the code just before
   the fix. This package holds the final code, so frames in those pieces that show the mirror (parts of 13, 14, 20 and 21) can differ very slightly.
   Measured on piece 14: 39 frames, lowest SSIM 0.9955 between the two renders.
+
+## What can differ, and notes
+
 - The published file may carry extra provenance information added on upload, so compare pictures and sound, not file checksums.
 - The film was made with Python 3.13. The packages are pinned, but Python itself is whatever `python3` is on your machine.
 

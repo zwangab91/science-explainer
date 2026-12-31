@@ -70,7 +70,9 @@ Closer checks against the original working files, all identical to the last bit:
 
 The film was not drawn again from start to finish. The apt steps of `setup.sh` were not run.
 
-## Known gaps
+Nothing needed to make the film is missing from this package, apart from the public downloads that `setup.sh` fetches.
+
+## What can differ, and notes
 
 - The film was made with Pillow 13.0.0.post1, a build that is not on PyPI. `setup.sh` installs 13.0.0. The two parts and the six frames above were drawn with 13.0.0 and matched.
 - Python itself is not pinned by `setup.sh`. Blender's package (bpy 5.2.6) needs Python 3.13.

@@ -1,0 +1,677 @@
+{
+"dur": 242.0185,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 1.6,
+"t1": 3.018,
+"text": "Look at the gold in this ring.",
+"ph": "l\u02c8\u028ak \u00e6t \u00f0\u0259 \u0261\u02c8o\u028ald \u026an \u00f0\u026as \u0279\u02c8\u026a\u014b."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 3.318,
+"t1": 5.61,
+"text": "A jeweler shaped it, but nobody made it.",
+"ph": "\u0250 d\u0292\u02c8u\u02d0\u0259l\u025a \u0283\u02c8e\u026apt \u026at, b\u02cc\u028ct n\u02c8o\u028ab\u0251\u02d0di m\u02c8e\u026ad \u026at."
+},
+{
+"id": "a1",
+"i": 2,
+"t0": 5.91,
+"t1": 7.705,
+"text": "Its atoms are older than the Earth.",
+"ph": "\u026ats \u02c8\u00e6\u027e\u0259mz \u0251\u02d0\u0279 \u02c8o\u028ald\u025a \u00f0\u0250n \u00f0\u026a \u02c8\u025c\u02d0\u03b8."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 8.155,
+"t1": 11.471,
+"text": "And ordinary stars, like our Sun, make hardly any of it.",
+"ph": "\u00e6nd \u02c8\u0254\u02d0\u0279d\u026an\u02cc\u025b\u0279i st\u02c8\u0251\u02d0\u0279z, l\u02c8a\u026ak \u02cca\u028a\u025a s\u02c8\u028cn, m\u02cce\u026ak h\u02c8\u0251\u02d0\u0279dli \u02cc\u025bni \u028cv \u026at."
+},
+{
+"id": "a2",
+"i": 1,
+"t0": 11.771,
+"t1": 13.481,
+"text": "So, which star made your gold?",
+"ph": "s\u02c8o\u028a, w\u02cc\u026at\u0283 st\u02c8\u0251\u02d0\u0279 m\u02cce\u026ad j\u028a\u0279 \u0261\u02c8o\u028ald?"
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 17.081,
+"t1": 19.191,
+"text": "Here is everything the world is built from.",
+"ph": "h\u02c8\u026a\u0279 \u026az \u02c8\u025bv\u0279\u026a\u03b8\u02cc\u026a\u014b \u00f0\u0259 w\u02c8\u025c\u02d0ld \u026az b\u02c8\u026alt f\u0279\u028cm."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 19.491,
+"t1": 21.23,
+"text": "One tile for each kind of atom.",
+"ph": "w\u02c8\u028cn t\u02c8a\u026al f\u0254\u02d0\u0279 \u02c8i\u02d0t\u0283 k\u02c8a\u026and \u028cv \u02c8\u00e6\u027e\u0259m."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 21.529,
+"t1": 24.18,
+"text": "What makes each kind different is a single number:",
+"ph": "w\u02cc\u028ct m\u02cce\u026aks \u02c8i\u02d0t\u0283 k\u02c8a\u026and d\u02c8\u026af\u0279\u0259nt \u026az \u0250 s\u02c8\u026a\u014b\u0261\u0259l n\u02c8\u028cmb\u025a:"
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 24.48,
+"t1": 26.304,
+"text": "how many protons sit in its heart.",
+"ph": "h\u02cca\u028a m\u02c8\u025bni p\u0279\u02c8o\u028at\u0251\u02d0nz s\u02c8\u026at \u026an \u026ats h\u02c8\u0251\u02d0\u0279t."
+},
+{
+"id": "b2",
+"i": 2,
+"t0": 26.604,
+"t1": 28.385,
+"text": "One proton is hydrogen.",
+"ph": "w\u02c8\u028cn p\u0279\u02c8o\u028at\u0251\u02d0n \u026az h\u02c8a\u026ad\u0279\u0259d\u0292\u0259n."
+},
+{
+"id": "b2",
+"i": 3,
+"t0": 28.685,
+"t1": 29.901,
+"text": "Eight is oxygen.",
+"ph": "\u02c8e\u026at \u026az \u02c8\u0251\u02d0ks\u026ad\u0292\u0259n."
+},
+{
+"id": "b2",
+"i": 4,
+"t0": 30.201,
+"t1": 31.703,
+"text": "And seventy-nine is gold.",
+"ph": "\u00e6nd s\u02c8\u025bv\u0259ntin\u02c8a\u026an \u026az \u0261\u02c8o\u028ald."
+},
+{
+"id": "b3",
+"i": 0,
+"t0": 32.303,
+"t1": 34.26,
+"text": "At first, the whole table was dark.",
+"ph": "\u00e6t f\u02c8\u025c\u02d0st, \u00f0\u0259 h\u02c8o\u028al t\u02c8e\u026ab\u0259l w\u028cz d\u02c8\u0251\u02d0\u0279k."
+},
+{
+"id": "b3",
+"i": 1,
+"t0": 34.56,
+"t1": 39.728,
+"text": "The Big Bang lit just two tiles, hydrogen and helium, plus a faint trace of a third.",
+"ph": "\u00f0\u0259 b\u02c8\u026a\u0261 b\u02c8\u00e6\u014b l\u02c8\u026at d\u0292\u02c8\u028cst t\u02c8u\u02d0 t\u02c8a\u026alz, h\u02c8a\u026ad\u0279\u0259d\u0292\u0259n \u00e6nd h\u02c8i\u02d0li\u0259m, pl\u02c8\u028cs \u0250 f\u02c8e\u026ant t\u0279\u02c8e\u026as \u0259v\u0259 \u03b8\u02c8\u025c\u02d0d."
+},
+{
+"id": "b4",
+"i": 0,
+"t0": 40.078,
+"t1": 42.155,
+"text": "Everything else had to wait for the stars.",
+"ph": "\u02c8\u025bv\u0279\u026a\u03b8\u02cc\u026a\u014b \u02c8\u025bls h\u00e6dt\u0259 w\u02c8e\u026at f\u025a\u00f0\u0259 st\u02c8\u0251\u02d0\u0279z."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 42.855,
+"t1": 44.184,
+"text": "A star is a furnace.",
+"ph": "\u0250 st\u02c8\u0251\u02d0\u0279 \u026az \u0250 f\u02c8\u025c\u02d0n\u026as."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 44.484,
+"t1": 47.178,
+"text": "It presses small nuclei together into bigger ones.",
+"ph": "\u026at p\u0279\u02c8\u025bs\u1d7bz sm\u02c8\u0254\u02d0l n\u02c8u\u02d0kl\u026ai t\u0259\u0261\u02cc\u025b\u00f0\u025a\u0279 \u02cc\u026ant\u028a b\u02c8\u026a\u0261\u025a w\u02cc\u028cnz."
+},
+{
+"id": "c1",
+"i": 2,
+"t0": 47.478,
+"t1": 49.426,
+"text": "And when it dies, it gives them away.",
+"ph": "\u00e6nd w\u025bn \u026at d\u02c8a\u026az, \u026at \u0261\u02c8\u026avz \u00f0\u02cc\u025bm \u0250w\u02c8e\u026a."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 49.826,
+"t1": 53.807,
+"text": "Giant stars explode, and scatter oxygen, the stuff you breathe.",
+"ph": "d\u0292\u02c8a\u026a\u0259nt st\u02c8\u0251\u02d0\u0279z \u025bkspl\u02c8o\u028ad, \u00e6nd sk\u02c8\u00e6\u027e\u025a\u0279 \u02c8\u0251\u02d0ks\u026ad\u0292\u0259n, \u00f0\u0259 st\u02c8\u028cf ju\u02d0 b\u0279\u02c8i\u02d0\u00f0."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 54.307,
+"t1": 58.22,
+"text": "Smaller stars die gently, and puff out carbon and nitrogen.",
+"ph": "sm\u02c8\u0254\u02d0l\u025a st\u02c8\u0251\u02d0\u0279z d\u02c8a\u026a d\u0292\u02c8\u025bntli, \u00e6nd p\u02c8\u028cf \u02c8a\u028at k\u02c8\u0251\u02d0\u0279b\u0259n \u00e6nd n\u02c8a\u026at\u0279\u0259d\u0292\u0259n."
+},
+{
+"id": "c4",
+"i": 0,
+"t0": 58.833,
+"t1": 63.499,
+"text": "And a burnt-out star, a white dwarf, can blow up like a bomb, and throw out iron.",
+"ph": "\u00e6nd \u0250 b\u02c8\u025c\u02d0nt\u02c8a\u028at st\u02c8\u0251\u02d0\u0279, \u0250 w\u02c8a\u026at dw\u02c8\u0254\u02d0\u0279f, k\u00e6n bl\u02c8o\u028a \u02cc\u028cp l\u02c8a\u026ak \u0250 b\u02c8\u0251\u02d0m, \u00e6nd \u03b8\u0279\u02c8o\u028a \u02c8a\u028at \u02c8a\u026a\u025an."
+},
+{
+"id": "c5",
+"i": 0,
+"t0": 63.999,
+"t1": 66.514,
+"text": "Tile by tile, the table fills with light.",
+"ph": "t\u02c8a\u026al ba\u026a t\u02c8a\u026al, \u00f0\u0259 t\u02c8e\u026ab\u0259l f\u02c8\u026alz w\u026a\u00f0 l\u02c8a\u026at."
+},
+{
+"id": "c5",
+"i": 1,
+"t0": 66.814,
+"t1": 68.88,
+"text": "And then, just past iron, it stalls.",
+"ph": "\u00e6nd \u00f0\u02c8\u025bn, d\u0292\u02c8\u028cst p\u02c8\u00e6st \u02c8a\u026a\u025an, \u026at st\u02c8\u0254\u02d0lz."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 69.58,
+"t1": 70.432,
+"text": "Here is why.",
+"ph": "h\u02c8\u026a\u0279 \u026az w\u02c8a\u026a."
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 70.732,
+"t1": 72.492,
+"text": "Protons push each other away.",
+"ph": "p\u0279\u02c8o\u028at\u0251\u02d0nz p\u02c8\u028a\u0283 \u02c8i\u02d0t\u0283 \u02c8\u028c\u00f0\u025a\u0279 \u0250w\u02c8e\u026a."
+},
+{
+"id": "d1",
+"i": 2,
+"t0": 72.792,
+"t1": 77.059,
+"text": "Pack twenty-six of them together in iron, and the next one gets thrown back.",
+"ph": "p\u02c8\u00e6k tw\u02c8\u025bntis\u02c8\u026aks \u028cv \u00f0\u02cc\u025bm t\u0259\u0261\u02cc\u025b\u00f0\u025a\u0279 \u026an \u02c8a\u026a\u025an, \u00e6nd \u00f0\u0259 n\u02c8\u025bkst w\u02c8\u028cn \u0261\u02c8\u025bts \u03b8\u0279\u02c8o\u028an b\u02c8\u00e6k."
+},
+{
+"id": "d1",
+"i": 3,
+"t0": 77.359,
+"t1": 81.193,
+"text": "And past iron, forcing nuclei together no longer feeds the star.",
+"ph": "\u00e6nd p\u02c8\u00e6st \u02c8a\u026a\u025an, f\u02c8\u0254\u02d0\u0279s\u026a\u014b n\u02c8u\u02d0kl\u026ai t\u0259\u0261\u02cc\u025b\u00f0\u025a n\u02cco\u028a l\u02c8\u0251\u02d0\u014b\u0261\u025a f\u02c8i\u02d0dz \u00f0\u0259 st\u02c8\u0251\u02d0\u0279."
+},
+{
+"id": "d1",
+"i": 4,
+"t0": 81.493,
+"t1": 82.377,
+"text": "It drains it.",
+"ph": "\u026at d\u0279\u02c8e\u026anz \u026at."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 82.777,
+"t1": 85.404,
+"text": "So how does anything ever get to seventy-nine?",
+"ph": "s\u02cco\u028a h\u02cca\u028a d\u02c8\u028cz \u02c8\u025bn\u026a\u03b8\u02cc\u026a\u014b \u02c8\u025bv\u025a \u0261\u025bt t\u0259 s\u02c8\u025bv\u0259ntin\u02c8a\u026an?"
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 86.104,
+"t1": 86.946,
+"text": "With a trick:",
+"ph": "w\u026a\u00f0 \u0250 t\u0279\u02c8\u026ak:"
+},
+{
+"id": "d3",
+"i": 1,
+"t0": 87.246,
+"t1": 88.067,
+"text": "the neutron.",
+"ph": "\u00f0\u0259 n\u02c8u\u02d0t\u0279\u0251\u02d0n."
+},
+{
+"id": "d3",
+"i": 2,
+"t0": 88.367,
+"t1": 91.04,
+"text": "It has no charge, so nothing pushes it away.",
+"ph": "\u026at h\u0250z n\u02c8o\u028a t\u0283\u02c8\u0251\u02d0\u0279d\u0292, s\u02cco\u028a n\u02c8\u028c\u03b8\u026a\u014b p\u02c8\u028a\u0283\u1d7bz \u026a\u027e \u0250w\u02c8e\u026a."
+},
+{
+"id": "d3",
+"i": 3,
+"t0": 91.34,
+"t1": 92.422,
+"text": "It just walks in.",
+"ph": "\u026at d\u0292\u02c8\u028cst w\u02c8\u0254\u02d0ks \u02c8\u026an."
+},
+{
+"id": "d4",
+"i": 0,
+"t0": 92.922,
+"t1": 96.77,
+"text": "And when a nucleus has too many neutrons, something wonderful happens.",
+"ph": "\u00e6nd w\u025bn \u0250 n\u02c8u\u02d0kl\u026a\u0259s h\u0250z t\u02c8u\u02d0 m\u025bni n\u02c8u\u02d0t\u0279\u0251\u02d0nz, s\u02c8\u028cm\u03b8\u026a\u014b w\u02c8\u028cnd\u025af\u0259l h\u02c8\u00e6p\u0259nz."
+},
+{
+"id": "d4",
+"i": 1,
+"t0": 97.07,
+"t1": 98.953,
+"text": "One of them turns into a proton.",
+"ph": "w\u02c8\u028cn \u028cv \u00f0\u02cc\u025bm t\u02c8\u025c\u02d0nz \u02cc\u026ant\u028a \u0250 p\u0279\u02c8o\u028at\u0251\u02d0n."
+},
+{
+"id": "d5",
+"i": 0,
+"t0": 99.453,
+"t1": 101.302,
+"text": "Twenty-six becomes twenty-seven.",
+"ph": "tw\u02c8\u025bntis\u02c8\u026aks b\u026ak\u02cc\u028cmz tw\u02c8\u025bntis\u02c8\u025bv\u0259n."
+},
+{
+"id": "d5",
+"i": 1,
+"t0": 101.602,
+"t1": 103.186,
+"text": "Iron has become cobalt.",
+"ph": "\u02c8a\u026a\u025an h\u0250z b\u026ak\u02cc\u028cm k\u02c8o\u028ab\u0254lt."
+},
+{
+"id": "d5",
+"i": 2,
+"t0": 103.486,
+"t1": 107.118,
+"text": "Feed a nucleus neutrons, and it climbs the table on its own.",
+"ph": "f\u02c8i\u02d0d \u0250 n\u02c8u\u02d0kl\u026a\u0259s n\u02c8u\u02d0t\u0279\u0251\u02d0nz, \u00e6nd \u026at kl\u02c8a\u026amz \u00f0\u0259 t\u02c8e\u026ab\u0259l \u02cc\u0254n \u026ats \u02c8o\u028an."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 107.818,
+"t1": 109.441,
+"text": "There is a slow way to do this.",
+"ph": "\u00f0\u025b\u0279 \u026az \u0250 sl\u02c8o\u028a w\u02c8e\u026a t\u0259 d\u02c8u\u02d0 \u00f0\u02c8\u026as."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 109.741,
+"t1": 117.271,
+"text": "Deep inside old, swollen stars, a nucleus catches one neutron, and then waits years, even centuries, for the next.",
+"ph": "d\u02c8i\u02d0p \u026ans\u02c8a\u026ad \u02c8o\u028ald, sw\u02c8o\u028al\u0259n st\u02c8\u0251\u02d0\u0279z, \u0250 n\u02c8u\u02d0kl\u026a\u0259s k\u02c8\u00e6t\u0283\u1d7bz w\u02c8\u028cn n\u02c8u\u02d0t\u0279\u0251\u02d0n, \u00e6nd \u00f0\u02c8\u025bn w\u02c8e\u026ats j\u02c8\u026a\u0279z, \u02c8i\u02d0v\u0259n s\u02c8\u025bnt\u0283\u025a\u0279iz, f\u025a\u00f0\u0259 n\u02c8\u025bkst."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 117.621,
+"t1": 118.744,
+"text": "It sounds hopeless.",
+"ph": "\u026at s\u02c8a\u028andz h\u02c8o\u028apl\u0259s."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 119.044,
+"t1": 123.911,
+"text": "But in nineteen fifty-two, an astronomer found technetium in the light of old stars.",
+"ph": "b\u02cc\u028ct \u026an n\u02c8a\u026anti\u02d0n f\u02c8\u026aftit\u02c8u\u02d0, \u0250n \u0250st\u0279\u02c8\u0251\u02d0n\u0259m\u025a f\u02c8a\u028and t\u025bkn\u02c8i\u02d0\u027ei\u0259m \u026an\u00f0\u0259 l\u02c8a\u026at \u028cv \u02c8o\u028ald st\u02c8\u0251\u02d0\u0279z."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 124.211,
+"t1": 126.91,
+"text": "Technetium falls apart in a few million years.",
+"ph": "t\u025bkn\u02c8i\u02d0\u027ei\u0259m f\u02c8\u0254\u02d0lz \u0250p\u02c8\u0251\u02d0\u0279t \u026an \u0250 fj\u02c8u\u02d0 m\u02c8\u026ali\u0259n j\u02c8\u026a\u0279z."
+},
+{
+"id": "e2",
+"i": 3,
+"t0": 127.21,
+"t1": 128.883,
+"text": "Those stars are far older.",
+"ph": "\u00f0o\u028az st\u02c8\u0251\u02d0\u0279z \u0251\u02d0\u0279 f\u02c8\u0251\u02d0\u0279 \u02c8o\u028ald\u025a."
+},
+{
+"id": "e2",
+"i": 4,
+"t0": 129.183,
+"t1": 131.172,
+"text": "So they had to be making it, right there.",
+"ph": "s\u02cco\u028a \u00f0e\u026a h\u00e6dt\u0259 bi\u02d0 m\u02c8e\u026ak\u026a\u014b \u026at, \u0279\u02c8a\u026at \u00f0\u02c8\u025b\u0279."
+},
+{
+"id": "e3",
+"i": 0,
+"t0": 131.622,
+"t1": 135.356,
+"text": "The slow way lights up strontium, barium, and most of our lead.",
+"ph": "\u00f0\u0259 sl\u02c8o\u028a w\u02c8e\u026a l\u02c8a\u026ats \u02cc\u028cp st\u0279\u02c8\u0254nti\u0259m, b\u02c8\u025b\u0279i\u0259m, \u00e6nd m\u02c8o\u028ast \u0259v \u02cca\u028a\u025a l\u02c8i\u02d0d."
+},
+{
+"id": "e3",
+"i": 1,
+"t0": 135.656,
+"t1": 137.807,
+"text": "But only about six percent of our gold.",
+"ph": "b\u02cc\u028ct \u02c8o\u028anli \u0250b\u02cca\u028at s\u02c8\u026aks p\u025as\u02c8\u025bnt \u028cv \u02cca\u028a\u025a \u0261\u02c8o\u028ald."
+},
+{
+"id": "e3",
+"i": 2,
+"t0": 138.107,
+"t1": 139.742,
+"text": "For the rest, you need a flood.",
+"ph": "f\u025a\u00f0\u0259 \u0279\u02c8\u025bst, ju\u02d0 n\u02c8i\u02d0d \u0250 fl\u02c8\u028cd."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 140.442,
+"t1": 142.741,
+"text": "Picture a nucleus in a storm of neutrons.",
+"ph": "p\u02c8\u026akt\u0283\u025a\u0279 \u0250 n\u02c8u\u02d0kl\u026a\u0259s \u026an \u0250 st\u02c8\u0254\u02d0\u0279m \u028cv n\u02c8u\u02d0t\u0279\u0251\u02d0nz."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 143.041,
+"t1": 145.189,
+"text": "It swallows them faster than it can change.",
+"ph": "\u026at sw\u02c8\u0254lo\u028az \u00f0\u02cc\u025bm f\u02c8\u00e6st\u025a \u00f0\u0250n \u026at k\u00e6n t\u0283\u02c8e\u026and\u0292."
+},
+{
+"id": "f1",
+"i": 2,
+"t0": 145.489,
+"t1": 147.744,
+"text": "In about a second, it is swollen with them.",
+"ph": "\u026an \u0250b\u02cca\u028at \u0250 s\u02c8\u025bk\u0259nd, \u026a\u027e \u026az sw\u02c8o\u028al\u0259n w\u026a\u00f0 \u00f0\u02cc\u025bm."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 148.194,
+"t1": 150.466,
+"text": "Then the storm ends, and the clicks begin.",
+"ph": "\u00f0\u02c8\u025bn \u00f0\u0259 st\u02c8\u0254\u02d0\u0279m \u02c8\u025bndz, \u00e6nd \u00f0\u0259 kl\u02c8\u026aks b\u026a\u0261\u02c8\u026an."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 150.766,
+"t1": 153.464,
+"text": "One by one, neutrons turn into protons.",
+"ph": "w\u02c8\u028cn ba\u026a w\u02cc\u028cn, n\u02c8u\u02d0t\u0279\u0251\u02d0nz t\u02c8\u025c\u02d0n \u02cc\u026ant\u028a p\u0279\u02c8o\u028at\u0251\u02d0nz."
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 154.464,
+"t1": 155.477,
+"text": "Seventy-six.",
+"ph": "s\u02c8\u025bv\u0259ntis\u02c8\u026aks."
+},
+{
+"id": "f3",
+"i": 1,
+"t0": 155.777,
+"t1": 156.802,
+"text": "Seventy-seven.",
+"ph": "s\u02c8\u025bv\u0259ntis\u02c8\u025bv\u0259n."
+},
+{
+"id": "f3",
+"i": 2,
+"t0": 157.102,
+"t1": 158.063,
+"text": "Seventy-eight.",
+"ph": "s\u02c8\u025bv\u0259nti\u02c8e\u026at."
+},
+{
+"id": "f3",
+"i": 3,
+"t0": 158.363,
+"t1": 160.002,
+"text": "And then, about a day later:",
+"ph": "\u00e6nd \u00f0\u02c8\u025bn, \u0250b\u02cca\u028at \u0250 d\u02c8e\u026a l\u02c8e\u026a\u027e\u025a:"
+},
+{
+"id": "f3",
+"i": 4,
+"t0": 160.302,
+"t1": 161.326,
+"text": "seventy-nine.",
+"ph": "s\u02c8\u025bv\u0259ntin\u02c8a\u026an."
+},
+{
+"id": "f3",
+"i": 5,
+"t0": 161.626,
+"t1": 162.262,
+"text": "Gold.",
+"ph": "\u0261\u02c8o\u028ald."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 163.562,
+"t1": 165.444,
+"text": "But where do you find a flood of neutrons?",
+"ph": "b\u02cc\u028ct w\u02cc\u025b\u0279 d\u02c8u\u02d0 ju\u02d0 f\u02c8a\u026and \u0250 fl\u02c8\u028cd \u028cv n\u02c8u\u02d0t\u0279\u0251\u02d0nz?"
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 165.744,
+"t1": 167.404,
+"text": "In the corpse of a giant star.",
+"ph": "\u026an\u00f0\u0259 k\u02c8\u0254\u02d0\u0279ps \u0259v\u0259 d\u0292\u02c8a\u026a\u0259nt st\u02c8\u0251\u02d0\u0279."
+},
+{
+"id": "g1",
+"i": 2,
+"t0": 167.704,
+"t1": 172.651,
+"text": "A neutron star has more mass than our Sun, crushed into a ball the size of a city.",
+"ph": "\u0250 n\u02c8u\u02d0t\u0279\u0251\u02d0n st\u02c8\u0251\u02d0\u0279 h\u0250z m\u02c8\u0254\u02d0\u0279 m\u02c8\u00e6s \u00f0\u0250n \u02cca\u028a\u025a s\u02c8\u028cn, k\u0279\u02c8\u028c\u0283t \u02cc\u026ant\u028a \u0250 b\u02c8\u0254\u02d0l \u00f0\u0259 s\u02c8a\u026az \u0259v\u0259 s\u02c8\u026a\u027ei."
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 173.051,
+"t1": 175.189,
+"text": "Now take two of them, circling each other.",
+"ph": "n\u02c8a\u028a t\u02c8e\u026ak t\u02c8u\u02d0 \u028cv \u00f0\u02cc\u025bm, s\u02c8\u025c\u02d0kl\u026a\u014b \u02c8i\u02d0t\u0283 \u02c8\u028c\u00f0\u025a."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 175.489,
+"t1": 177.8,
+"text": "Over millions of years, they drift closer.",
+"ph": "\u02cco\u028av\u025a m\u02c8\u026ali\u0259nz \u028cv j\u02c8\u026a\u0279z, \u00f0e\u026a d\u0279\u02c8\u026aft kl\u02c8o\u028as\u025a."
+},
+{
+"id": "g2",
+"i": 2,
+"t0": 178.1,
+"t1": 178.951,
+"text": "And closer.",
+"ph": "\u00e6nd kl\u02c8o\u028as\u025a."
+},
+{
+"id": "g2",
+"i": 3,
+"t0": 179.251,
+"t1": 179.935,
+"text": "And then...",
+"ph": "\u00e6nd \u00f0\u02c8\u025bn..."
+},
+{
+"id": "g3",
+"i": 0,
+"t0": 183.135,
+"t1": 185.894,
+"text": "In August, twenty seventeen, we caught it happening.",
+"ph": "\u026an \u02c8\u0254\u02d0\u0261\u0259st, tw\u02c8\u025bnti s\u02c8\u025bv\u0259nt\u02cci\u02d0n, wi\u02d0 k\u02c8\u0254\u02d0t \u026at h\u02c8\u00e6p\u0259n\u026a\u014b."
+},
+{
+"id": "g3",
+"i": 1,
+"t0": 186.194,
+"t1": 188.041,
+"text": "First, space itself trembled.",
+"ph": "f\u02c8\u025c\u02d0st, sp\u02c8e\u026as \u026ats\u02c8\u025blf t\u0279\u02c8\u025bmb\u0259ld."
+},
+{
+"id": "g3",
+"i": 2,
+"t0": 188.341,
+"t1": 190.018,
+"text": "Two seconds later, a flash.",
+"ph": "t\u02c8u\u02d0 s\u02c8\u025bk\u0259ndz l\u02c8e\u026a\u027e\u025a, \u0250 fl\u02c8\u00e6\u0283."
+},
+{
+"id": "g3",
+"i": 3,
+"t0": 190.318,
+"t1": 196.1,
+"text": "Then a glow, that turned from blue to red within days, just as a cloud of fresh, heavy atoms should.",
+"ph": "\u00f0\u02c8\u025bn \u0250 \u0261l\u02c8o\u028a, \u00f0\u00e6t t\u02c8\u025c\u02d0nd f\u0279\u028cm bl\u02c8u\u02d0 t\u0259 \u0279\u02c8\u025bd w\u026a\u00f0\u02cc\u026an d\u02c8e\u026az, d\u0292\u02c8\u028cst \u00e6z \u0250 kl\u02c8a\u028ad \u028cv f\u0279\u02c8\u025b\u0283, h\u02c8\u025bvi \u02c8\u00e6\u027e\u0259mz \u0283\u02c8\u028ad."
+},
+{
+"id": "g4",
+"i": 0,
+"t0": 196.5,
+"t1": 199.504,
+"text": "That one crash may have made several Earths' worth of gold.",
+"ph": "\u00f0\u02c8\u00e6tw\u02cc\u028cn k\u0279\u02c8\u00e6\u0283 m\u02cce\u026ah\u0250v m\u02cce\u026ad s\u02c8\u025bv\u0279\u0259l \u02c8\u025c\u02d0\u03b8s w\u02c8\u025c\u02d0\u03b8 \u028cv \u0261\u02c8o\u028ald."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 200.104,
+"t1": 202.462,
+"text": "Is every bit of gold from crashes like this?",
+"ph": "\u026az \u02c8\u025bv\u0279i b\u02c8\u026at \u028cv \u0261\u02c8o\u028ald f\u0279\u028cm k\u0279\u02c8\u00e6\u0283\u1d7bz l\u02c8a\u026ak \u00f0\u02c8\u026as?"
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 202.762,
+"t1": 203.755,
+"text": "We don't know yet.",
+"ph": "wi\u02d0 d\u02c8o\u028ant n\u02c8o\u028a j\u02c8\u025bt."
+},
+{
+"id": "h1",
+"i": 2,
+"t0": 204.055,
+"t1": 206.392,
+"text": "Some rare exploding stars may make it too.",
+"ph": "s\u02cc\u028cm \u0279\u02c8\u025b\u0279 \u025bkspl\u02c8o\u028ad\u026a\u014b st\u02c8\u0251\u02d0\u0279z m\u02c8e\u026a m\u02cce\u026ak \u026at t\u02c8u\u02d0."
+},
+{
+"id": "i1",
+"i": 0,
+"t0": 206.992,
+"t1": 208.426,
+"text": "But now the table is full.",
+"ph": "b\u02cc\u028ct n\u02c8a\u028a \u00f0\u0259 t\u02c8e\u026ab\u0259l \u026az f\u02c8\u028al."
+},
+{
+"id": "i1",
+"i": 1,
+"t0": 208.726,
+"t1": 210.435,
+"text": "So, which star made your gold?",
+"ph": "s\u02c8o\u028a, w\u02cc\u026at\u0283 st\u02c8\u0251\u02d0\u0279 m\u02cce\u026ad j\u028a\u0279 \u0261\u02c8o\u028ald?"
+},
+{
+"id": "i1",
+"i": 2,
+"t0": 210.735,
+"t1": 211.736,
+"text": "Not one star.",
+"ph": "n\u02cc\u0251\u02d0t w\u02c8\u028cn st\u02c8\u0251\u02d0\u0279."
+},
+{
+"id": "i2",
+"i": 0,
+"t0": 212.136,
+"t1": 215.158,
+"text": "Wreck after wreck was stirred into the gas between the stars.",
+"ph": "\u0279\u02c8\u025bk \u02c8\u00e6ft\u025a \u0279\u02c8\u025bk w\u028cz st\u02c8\u025c\u02d0d \u02cc\u026ant\u028a \u00f0\u0259 \u0261\u02c8\u00e6s b\u1d7btw\u02cci\u02d0n \u00f0\u0259 st\u02c8\u0251\u02d0\u0279z."
+},
+{
+"id": "i2",
+"i": 1,
+"t0": 215.458,
+"t1": 221.879,
+"text": "And about four and a half billion years ago, some of that gas became the Sun, the Earth, and the gold in the ground.",
+"ph": "\u00e6nd \u0250b\u02cca\u028at f\u02c8\u0254\u02d0\u0279 \u00e6nd \u0250 h\u02c8\u00e6f b\u02c8\u026ali\u0259n j\u02c8\u026a\u0279z \u0250\u0261\u02c8o\u028a, s\u02cc\u028cm \u028cv \u00f0\u00e6t \u0261\u02c8\u00e6s b\u026ak\u02cce\u026am \u00f0\u0259 s\u02c8\u028cn, \u00f0\u026a \u02c8\u025c\u02d0\u03b8, \u00e6nd \u00f0\u0259 \u0261\u02c8o\u028ald \u026an\u00f0\u0259 \u0261\u0279\u02c8a\u028and."
+},
+{
+"id": "i2",
+"i": 2,
+"t0": 222.179,
+"t1": 225.074,
+"text": "Your ring is probably a blend of ten wrecks, or more.",
+"ph": "j\u028a\u0279 \u0279\u02c8\u026a\u014b \u026az p\u0279\u02c8\u0251\u02d0b\u0259bli \u0250 bl\u02c8\u025bnd \u028cv t\u02c8\u025bn \u0279\u02c8\u025bks, \u0254\u02d0\u0279 m\u02c8\u0254\u02d0\u0279."
+},
+{
+"id": "j1",
+"i": 0,
+"t0": 225.874,
+"t1": 226.76,
+"text": "And look at you.",
+"ph": "\u00e6nd l\u02c8\u028ak \u00e6t ju\u02d0."
+},
+{
+"id": "j1",
+"i": 1,
+"t0": 227.06,
+"t1": 229.801,
+"text": "The hydrogen in your body came from the Big Bang.",
+"ph": "\u00f0\u0259 h\u02c8a\u026ad\u0279\u0259d\u0292\u0259n \u026an j\u028a\u0279 b\u02c8\u0251\u02d0di k\u02c8e\u026am f\u0279\u028cm\u00f0\u0259 b\u02c8\u026a\u0261 b\u02c8\u00e6\u014b."
+},
+{
+"id": "j1",
+"i": 2,
+"t0": 230.101,
+"t1": 232.439,
+"text": "Nearly everything else, from dying stars.",
+"ph": "n\u02cc\u026a\u0279li \u02c8\u025bv\u0279\u026a\u03b8\u02cc\u026a\u014b \u02c8\u025bls, f\u0279\u028cm d\u02c8a\u026a\u026a\u014b st\u02c8\u0251\u02d0\u0279z."
+},
+{
+"id": "j2",
+"i": 0,
+"t0": 232.939,
+"t1": 238.418,
+"text": "And on your finger, most likely, a little wreckage, from stars that had already died, and then met.",
+"ph": "\u00e6nd \u02cc\u0254n j\u028a\u0279 f\u02c8\u026a\u014b\u0261\u025a, m\u02c8o\u028ast l\u02c8a\u026akli, \u0250 l\u02c8\u026a\u027e\u0259l \u0279\u02c8\u025bk\u026ad\u0292, f\u0279\u028cm st\u02c8\u0251\u02d0\u0279z \u00f0\u00e6t h\u00e6d \u0254\u02d0l\u0279\u02cc\u025bdi d\u02c8a\u026ad, \u00e6nd \u00f0\u02c8\u025bn m\u02c8\u025bt."
+}
+]
+}

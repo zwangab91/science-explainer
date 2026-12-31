@@ -1,0 +1,400 @@
+1
+00:00:01,600 --> 00:00:03,018
+Look at the gold in this ring.
+
+2
+00:00:03,318 --> 00:00:05,610
+A jeweler shaped it, but nobody made it.
+
+3
+00:00:05,910 --> 00:00:07,705
+Its atoms are older than the Earth.
+
+4
+00:00:08,155 --> 00:00:11,471
+And ordinary stars, like our
+Sun, make hardly any of it.
+
+5
+00:00:11,771 --> 00:00:13,481
+So, which star made your gold?
+
+6
+00:00:17,081 --> 00:00:19,191
+Here is everything the
+world is built from.
+
+7
+00:00:19,491 --> 00:00:21,230
+One tile for each kind of atom.
+
+8
+00:00:21,529 --> 00:00:24,180
+What makes each kind
+different is a single number:
+
+9
+00:00:24,480 --> 00:00:26,304
+how many protons sit in its heart.
+
+10
+00:00:26,604 --> 00:00:28,385
+One proton is hydrogen.
+
+11
+00:00:28,685 --> 00:00:29,901
+Eight is oxygen.
+
+12
+00:00:30,201 --> 00:00:31,703
+And seventy-nine is gold.
+
+13
+00:00:32,303 --> 00:00:34,260
+At first, the whole table was dark.
+
+14
+00:00:34,560 --> 00:00:36,552
+The Big Bang lit just two tiles,
+
+15
+00:00:36,552 --> 00:00:39,728
+hydrogen and helium, plus
+a faint trace of a third.
+
+16
+00:00:40,078 --> 00:00:42,155
+Everything else had to wait for the stars.
+
+17
+00:00:42,855 --> 00:00:44,184
+A star is a furnace.
+
+18
+00:00:44,484 --> 00:00:47,178
+It presses small nuclei
+together into bigger ones.
+
+19
+00:00:47,478 --> 00:00:49,426
+And when it dies, it gives them away.
+
+20
+00:00:49,826 --> 00:00:53,807
+Giant stars explode, and scatter
+oxygen, the stuff you breathe.
+
+21
+00:00:54,307 --> 00:00:58,220
+Smaller stars die gently, and
+puff out carbon and nitrogen.
+
+22
+00:00:58,833 --> 00:01:00,933
+And a burnt-out star, a white dwarf,
+
+23
+00:01:00,933 --> 00:01:03,499
+can blow up like a bomb,
+and throw out iron.
+
+24
+00:01:03,999 --> 00:01:06,514
+Tile by tile, the table fills with light.
+
+25
+00:01:06,814 --> 00:01:08,880
+And then, just past iron, it stalls.
+
+26
+00:01:09,580 --> 00:01:10,432
+Here is why.
+
+27
+00:01:10,732 --> 00:01:12,492
+Protons push each other away.
+
+28
+00:01:12,792 --> 00:01:17,059
+Pack twenty-six of them together in
+iron, and the next one gets thrown back.
+
+29
+00:01:17,359 --> 00:01:21,193
+And past iron, forcing nuclei
+together no longer feeds the star.
+
+30
+00:01:21,493 --> 00:01:22,377
+It drains it.
+
+31
+00:01:22,777 --> 00:01:25,404
+So how does anything ever
+get to seventy-nine?
+
+32
+00:01:26,104 --> 00:01:26,946
+With a trick:
+
+33
+00:01:27,246 --> 00:01:28,067
+the neutron.
+
+34
+00:01:28,367 --> 00:01:31,040
+It has no charge, so
+nothing pushes it away.
+
+35
+00:01:31,340 --> 00:01:32,422
+It just walks in.
+
+36
+00:01:32,922 --> 00:01:36,770
+And when a nucleus has too many
+neutrons, something wonderful happens.
+
+37
+00:01:37,070 --> 00:01:38,953
+One of them turns into a proton.
+
+38
+00:01:39,453 --> 00:01:41,302
+Twenty-six becomes twenty-seven.
+
+39
+00:01:41,602 --> 00:01:43,186
+Iron has become cobalt.
+
+40
+00:01:43,486 --> 00:01:47,118
+Feed a nucleus neutrons, and it
+climbs the table on its own.
+
+41
+00:01:47,818 --> 00:01:49,441
+There is a slow way to do this.
+
+42
+00:01:49,741 --> 00:01:53,873
+Deep inside old, swollen stars,
+a nucleus catches one neutron,
+
+43
+00:01:53,873 --> 00:01:57,271
+and then waits years, even
+centuries, for the next.
+
+44
+00:01:57,621 --> 00:01:58,744
+It sounds hopeless.
+
+45
+00:01:59,044 --> 00:02:00,569
+But in nineteen fifty-two,
+
+46
+00:02:00,569 --> 00:02:03,911
+an astronomer found technetium
+in the light of old stars.
+
+47
+00:02:04,211 --> 00:02:06,910
+Technetium falls apart
+in a few million years.
+
+48
+00:02:07,210 --> 00:02:08,883
+Those stars are far older.
+
+49
+00:02:09,183 --> 00:02:11,172
+So they had to be making it, right there.
+
+50
+00:02:11,622 --> 00:02:15,356
+The slow way lights up strontium,
+barium, and most of our lead.
+
+51
+00:02:15,656 --> 00:02:17,807
+But only about six percent of our gold.
+
+52
+00:02:18,107 --> 00:02:19,742
+For the rest, you need a flood.
+
+53
+00:02:20,442 --> 00:02:22,741
+Picture a nucleus in a storm of neutrons.
+
+54
+00:02:23,041 --> 00:02:25,189
+It swallows them faster
+than it can change.
+
+55
+00:02:25,489 --> 00:02:27,744
+In about a second, it
+is swollen with them.
+
+56
+00:02:28,194 --> 00:02:30,466
+Then the storm ends, and the clicks begin.
+
+57
+00:02:30,766 --> 00:02:33,464
+One by one, neutrons turn into protons.
+
+58
+00:02:34,464 --> 00:02:35,477
+Seventy-six.
+
+59
+00:02:35,777 --> 00:02:36,802
+Seventy-seven.
+
+60
+00:02:37,102 --> 00:02:38,063
+Seventy-eight.
+
+61
+00:02:38,363 --> 00:02:40,002
+And then, about a day later:
+
+62
+00:02:40,302 --> 00:02:41,326
+seventy-nine.
+
+63
+00:02:41,626 --> 00:02:42,262
+Gold.
+
+64
+00:02:43,562 --> 00:02:45,444
+But where do you find a flood of neutrons?
+
+65
+00:02:45,744 --> 00:02:47,404
+In the corpse of a giant star.
+
+66
+00:02:47,704 --> 00:02:50,269
+A neutron star has more mass than our Sun,
+
+67
+00:02:50,269 --> 00:02:52,651
+crushed into a ball the size of a city.
+
+68
+00:02:53,051 --> 00:02:55,189
+Now take two of them, circling each other.
+
+69
+00:02:55,489 --> 00:02:57,800
+Over millions of years, they drift closer.
+
+70
+00:02:58,100 --> 00:02:58,951
+And closer.
+
+71
+00:02:59,251 --> 00:02:59,935
+And then...
+
+72
+00:03:03,135 --> 00:03:05,894
+In August, twenty seventeen,
+we caught it happening.
+
+73
+00:03:06,194 --> 00:03:08,041
+First, space itself trembled.
+
+74
+00:03:08,341 --> 00:03:10,018
+Two seconds later, a flash.
+
+75
+00:03:10,318 --> 00:03:13,472
+Then a glow, that turned from
+blue to red within days,
+
+76
+00:03:13,472 --> 00:03:16,100
+just as a cloud of fresh,
+heavy atoms should.
+
+77
+00:03:16,500 --> 00:03:19,504
+That one crash may have made
+several Earths' worth of gold.
+
+78
+00:03:20,104 --> 00:03:22,462
+Is every bit of gold
+from crashes like this?
+
+79
+00:03:22,762 --> 00:03:23,755
+We don't know yet.
+
+80
+00:03:24,055 --> 00:03:26,392
+Some rare exploding stars may make it too.
+
+81
+00:03:26,992 --> 00:03:28,426
+But now the table is full.
+
+82
+00:03:28,726 --> 00:03:30,435
+So, which star made your gold?
+
+83
+00:03:30,735 --> 00:03:31,736
+Not one star.
+
+84
+00:03:32,136 --> 00:03:35,158
+Wreck after wreck was stirred
+into the gas between the stars.
+
+85
+00:03:35,458 --> 00:03:37,915
+And about four and a
+half billion years ago,
+
+86
+00:03:37,915 --> 00:03:41,879
+some of that gas became the Sun, the
+Earth, and the gold in the ground.
+
+87
+00:03:42,179 --> 00:03:45,074
+Your ring is probably a
+blend of ten wrecks, or more.
+
+88
+00:03:45,874 --> 00:03:46,760
+And look at you.
+
+89
+00:03:47,060 --> 00:03:49,801
+The hydrogen in your body
+came from the Big Bang.
+
+90
+00:03:50,101 --> 00:03:52,439
+Nearly everything else, from dying stars.
+
+91
+00:03:52,939 --> 00:03:55,790
+And on your finger, most
+likely, a little wreckage,
+
+92
+00:03:55,790 --> 00:03:58,418
+from stars that had
+already died, and then met.

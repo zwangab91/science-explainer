@@ -51,7 +51,7 @@ stars of later scenes (4, 12), hills (3), music and effects (1, and 3, 5, 6, 7 f
 On the same type of processor the narration, sound, captions and rendered pieces come out identical. The renderer is compiled for the processor
 it runs on, with fast arithmetic, so on another one the last digit of a pixel can differ. Nobody would see it.
 The Blender pictures differ very slightly each time, below what can be seen. That is why the originals are included.
-The last encode is not repeatable, see "Known gaps".
+The last encode is not repeatable, see the end of this page.
 
 ## Tested
 
@@ -83,7 +83,9 @@ Closer checks against the original working files:
 
 The whole film was not drawn again from start to finish. The apt lines of `setup.sh`, and the other 20 Blender pictures, were not run.
 
-## Known gaps
+Nothing needed to make the film is missing from this package, apart from the public downloads that `setup.sh` fetches.
+
+## What can differ, and notes
 
 - The last encode never gives the same bytes twice. x264 with a bit rate limit and several threads makes slightly different choices each run
   (two runs of the same command on the same pieces differ). The pictures going in are the same.

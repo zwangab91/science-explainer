@@ -89,12 +89,19 @@ Closer checks against the original working files:
 - `STEP=encode`, given the original parts: a file with the same picture and sound streams as the published film (same MD5 of both:
   picture `54431d5233ccc3a33ff86c50b36b7022`, sound `115a62dd39609378d580325cb1dabe94`).
 
-## Known gaps
+Nothing needed to make the film is missing from this package, apart from the public downloads that `setup.sh` fetches.
+
+## What can differ, and notes
+
+- The published file may carry extra provenance information added on upload, so compare pictures and sound, not file checksums:
+  `ffmpeg -i film.mp4 -map 0:v -c copy -f md5 -` (and `0:a`).
+
+## Not yet tested
+
+Nothing is missing here. These points simply have not been tried yet:
 
 - The four long `old` parts (8415 frames) were checked at their openings and at single frames, not drawn again in full.
 - The apt steps of `setup.sh` were not run.
-- The published file may carry extra provenance information added on upload, so compare pictures and sound, not file checksums:
-  `ffmpeg -i film.mp4 -map 0:v -c copy -f md5 -` (and `0:a`).
 
 ## Checking the physics
 

@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-19 of 68 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+21 of 70 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -17,7 +17,7 @@ The films are made by programs. The programs work out the physics, draw every fr
 - **Compare the picture and sound streams, not the whole file.** Copying a film into storage can add a small tag to the file. This command gives comparable checksums: `ffmpeg -i film.mp4 -map 0 -c copy -f streamhash -hash md5 -`
 - **The text that the AI wrote is not repeatable.** Giving the same prompts to the model again would produce a different script and different code. What is repeatable is the step from the published code to the film.
 
-Each `BUILD.md` lists what its maker tested and the known gaps.
+Each `BUILD.md` lists what was tested, what has not been tested yet, and, under "Known gaps", anything that is really missing. The copy of `BUILD.md` shown here on GitHub is the newest one; the copy inside a download may be older.
 
 ## What is fetched instead of shared
 
@@ -44,6 +44,7 @@ Each `BUILD.md` lists what its maker tested and the known gaps.
 - [Antimatter](../antimatter/opus5.6-medium/utils/README.md)
 - [Fission and Fusion](../fission-and-fusion/opus5.6-medium/utils/README.md)
 - [Parity Violation](../parity/opus5.6-medium/utils/README.md)
+- [Where Elements Come From](../where-elements-come-from/opus5.6-medium/utils/README.md)
 - [What Holds Up a Dead Star?](../dead-stars/opus5.6-medium/utils/README.md)
 - [The Expanding Universe](../expanding-universe/opus5.6-medium/utils/README.md)
 - [Dark Energy](../dark-energy/opus5.6-medium/utils/README.md)
@@ -52,3 +53,4 @@ Each `BUILD.md` lists what its maker tested and the known gaps.
 - [What If You Were an Atom?](../atom-film/opus5.6-medium/utils/README.md)
 - [What If You Were an Electron?](../electron-film/opus5.6-medium/utils/README.md)
 - [Maxwell's Demon](../maxwells-demon/opus5.6-medium/utils/README.md)
+- [Maxwell's Equations](../maxwells-equations/opus5.6-medium/utils/README.md)

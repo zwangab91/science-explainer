@@ -82,6 +82,7 @@ This repository holds everything behind each film: the research, the exact promp
 |---|---|---|---|---|
 | [The First Three Minutes](physics/first-three-minutes/opus5.6-medium) | 4:13 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/first-three-minutes/opus5.6-medium/first-three-minutes.mp4) | code only so far |
 | [The Big Bang's Afterglow](physics/cmb-afterglow/opus5.6-medium) | 4:02 | [corrected](physics/cmb-afterglow/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/cmb-afterglow/opus5.6-medium/cmb-afterglow.mp4) | code only so far |
+| [Where Elements Come From](physics/where-elements-come-from/opus5.6-medium) | 4:02 | [corrected](physics/where-elements-come-from/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/where-elements-come-from/opus5.6-medium/where-elements-come-from.mp4) | [package](physics/where-elements-come-from/opus5.6-medium/utils/README.md) |
 | [What Holds Up a Dead Star?](physics/dead-stars/opus5.6-medium) | 4:48 | [corrected](physics/dead-stars/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/dead-stars/opus5.6-medium/dead-stars.mp4) | [package](physics/dead-stars/opus5.6-medium/utils/README.md) |
 | [The Expanding Universe](physics/expanding-universe/opus5.6-medium) | 4:15 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/expanding-universe/opus5.6-medium/expanding-universe.mp4) | [package](physics/expanding-universe/opus5.6-medium/utils/README.md) |
 | [Dark Energy](physics/dark-energy/opus5.6-medium) | 4:30 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/dark-energy/opus5.6-medium/dark-energy.mp4) | [package](physics/dark-energy/opus5.6-medium/utils/README.md) |
@@ -114,6 +115,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [Least Action](physics/least-action/opus5.6-medium) | 3:52 | [corrected](physics/least-action/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/least-action/opus5.6-medium/least-action.mp4) | code only so far |
 | [Symmetry and Generalized Symmetries](physics/symmetry/opus5.6-medium) | 4:11 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/symmetry/opus5.6-medium/symmetry.mp4) | code only so far |
 | [Gradient and Curl](physics/gradient-and-curl/opus5.6-medium) | 3:47 | [corrected](physics/gradient-and-curl/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/gradient-and-curl/opus5.6-medium/gradient-and-curl.mp4) | code only so far |
+| [Maxwell's Equations](physics/maxwells-equations/opus5.6-medium) | 4:12 | [corrected](physics/maxwells-equations/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/maxwells-equations/opus5.6-medium/maxwells-equations.mp4) | [package](physics/maxwells-equations/opus5.6-medium/utils/README.md) |
 | [Nash Equilibrium](physics/nash-equilibrium/opus5.6-medium) | 4:01 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/nash-equilibrium/opus5.6-medium/nash-equilibrium.mp4) | code only so far |
 
 ## How the folders work
@@ -140,6 +142,6 @@ Also here:
 
 ## Numbers
 
-- 68 films are published here. 34 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $601 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 70 films are published here. 36 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $623 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026.

@@ -52,7 +52,7 @@ On the same type of processor, with the pinned packages, the simulations, voice,
 On another processor, the simulations, voice model and software renderer may round differently. The galaxy simulation can then place
 single particles slightly differently, but the pattern stays. The particle code is compiled for the processor it runs on.
 
-The final compressed picture is never bit-identical, even on the same machine: see "Known gaps".
+The final compressed picture is never bit-identical, even on the same machine: see the end of this page.
 
 ## Tested
 
@@ -82,10 +82,17 @@ Closer checks against the original working files:
 
 The other 30 parts were not drawn again, and the apt step of `setup.sh` was not run.
 
-## Known gaps
+Nothing needed to make the film is missing from this package, apart from the public downloads that `setup.sh` fetches.
+
+## What can differ, and notes
 
 - The last compression step limits the bitrate, and x264 does that slightly differently on every run when it uses several threads.
   Three runs of the same command gave three different files. So the published picture cannot be repeated bit for bit. The parts it is made from can.
 - The published file carries a few extra bytes added on upload, so its checksum differs from the original encode.
+
+## Not yet tested
+
+Nothing is missing here. These points simply have not been tried yet:
+
 - The film was made with Python 3.13. If only another version is installed, `setup.sh` uses that, which was not tested.
 - The ffmpeg and x264 packages on the original machine were Ubuntu's with a vendor patch suffix (see `versions.txt`). Stock Ubuntu packages were not tested.

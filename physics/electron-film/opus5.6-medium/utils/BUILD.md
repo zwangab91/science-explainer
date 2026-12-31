@@ -86,7 +86,9 @@ Closer checks against the original working files:
 
 The whole film was not drawn again from start to finish, and the apt line of `setup.sh` was not run.
 
-## Known gaps
+Nothing needed to make the film is missing from this package, apart from the public downloads that `setup.sh` fetches.
+
+## What can differ, and notes
 
 - The last encode cannot be repeated bit for bit (see above).
 - The film was drawn with pillow 13.0.0.post1, a build that is not on PyPI. `requirements.txt` pins 13.0.0, which gave identical segments.

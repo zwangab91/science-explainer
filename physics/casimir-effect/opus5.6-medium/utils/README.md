@@ -3,7 +3,7 @@
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
 1. Download [casimir-effect-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/casimir-effect/opus5.6-medium/casimir-effect-rebuild.tar.gz) (27 MB, SHA-256 `5b6c7168dbc53f228fda66f8a6fee0377dbb7762b13fb1d9bf1dd183b613f29d`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
-2. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and the known gaps.
+2. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 
 [INPUTS.md](INPUTS.md) lists every outside file with its source and licence, including those that are fetched rather than shared. The exact tool versions are in [versions.txt](versions.txt). General notes are in [Rebuilding a film](../../../shared/REBUILDING.md).
 

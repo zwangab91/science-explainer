@@ -3,7 +3,7 @@
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
 1. Download [weighing-the-earth-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/weighing-the-earth/opus5.6-medium/weighing-the-earth-rebuild.tar.gz) (95 MB, SHA-256 `1c377bee62d80c90799377c4145031e9fac3ff2071d5ec28f3d430dc04605f8d`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
-2. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and the known gaps.
+2. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 
 [INPUTS.md](INPUTS.md) lists every outside file with its source and licence, including those that are fetched rather than shared. The exact tool versions are in [versions.txt](versions.txt). General notes are in [Rebuilding a film](../../../shared/REBUILDING.md).
 

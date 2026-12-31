@@ -55,7 +55,7 @@ crowd of clocks, muon decays). In the sound, `music.py` uses numpy's generator w
 
 With the same Chrome, ffmpeg and packages, the pictures, voice and sound should come out identical, as tested below on the
 same type of processor. On another processor the 3D drawing, the voice model or the encoder may differ in the last digit, which nobody would see.
-The finished file will not have the same checksum as the published one, for the reasons under "Known gaps".
+The finished file will not have the same checksum as the published one, for the reasons at the end of this page.
 
 ## Tested
 
@@ -91,9 +91,14 @@ That run found a mistake in the join step of `build.sh`, which is corrected here
 
 ## Known gaps
 
+What is really missing:
+
 - Part `p2` will differ slightly from the original file. It once held 312 frames of an older version of the turn scene (`v2` frames 4362 to 4673).
   They are cut out of the film, and their code was not kept, so the build repeats one picture there. The frames after them are
   drawn the same but compressed slightly differently.
+
+## What can differ, and notes
+
 - The published file may carry extra provenance information added on upload, so compare pictures and sound, not file checksums.
 - The film was made with Python 3.13. The packages are pinned, but Python itself is whatever `python3` is on your machine.
 

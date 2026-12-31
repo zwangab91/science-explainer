@@ -74,7 +74,11 @@ In new empty folders with different paths, on 4 cores:
 - All files in `assets/` made by prep.py, and the captions, are identical.
 - One piece was also encoded with Ubuntu's own ffmpeg and x264 packages: identical.
 
-## Known gaps
+Nothing needed to make the film is missing from this package, apart from the public downloads that `setup.sh` fetches.
+
+## Not yet tested
+
+Nothing is missing here. These points simply have not been tried yet:
 
 - The whole film was not rendered again from this package in one go. The 8 pieces above are 16 of its 249 seconds.
 - setup.sh was tested on the machine that already had the Ubuntu packages and the voice model; the lines that install the packages with apt and

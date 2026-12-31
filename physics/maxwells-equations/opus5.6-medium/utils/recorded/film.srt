@@ -1,0 +1,403 @@
+1
+00:00:01,600 --> 00:00:05,606
+In the eighteen fifties, two German
+physicists did an odd experiment.
+
+2
+00:00:05,906 --> 00:00:08,645
+They filled a glass jar
+with static electricity,
+
+3
+00:00:08,645 --> 00:00:11,155
+then let it rush out
+through a coil of wire.
+
+4
+00:00:11,455 --> 00:00:14,260
+And next to the coil, a
+magnet gave a little kick.
+
+5
+00:00:14,860 --> 00:00:15,552
+That's all.
+
+6
+00:00:15,852 --> 00:00:17,148
+They weren't studying light.
+
+7
+00:00:17,448 --> 00:00:19,303
+They only needed it to see the table.
+
+8
+00:00:19,603 --> 00:00:21,525
+But hidden in their numbers was a speed.
+
+9
+00:00:21,825 --> 00:00:24,979
+About three hundred thousand
+kilometers, every second.
+
+10
+00:00:25,479 --> 00:00:26,539
+The speed of light.
+
+11
+00:00:26,839 --> 00:00:29,400
+So what was light doing
+in a jar of electricity?
+
+12
+00:00:33,800 --> 00:00:36,156
+To find out, picture
+something you can't see.
+
+13
+00:00:36,456 --> 00:00:40,120
+Around every electric charge,
+space is full of little arrows.
+
+14
+00:00:40,420 --> 00:00:42,098
+Put down a plus charge anywhere,
+
+15
+00:00:42,098 --> 00:00:44,772
+and the arrow there shows
+which way it gets pushed.
+
+16
+00:00:45,072 --> 00:00:46,457
+That's an electric field.
+
+17
+00:00:47,057 --> 00:00:49,059
+Around a magnet, there are arrows too.
+
+18
+00:00:49,359 --> 00:00:51,414
+A compass needle lines up with them.
+
+19
+00:00:51,714 --> 00:00:53,087
+That's a magnetic field.
+
+20
+00:00:53,687 --> 00:00:55,767
+And the arrows obey just four rules.
+
+21
+00:00:56,067 --> 00:00:57,950
+We call them Maxwell's equations.
+
+22
+00:00:58,650 --> 00:00:59,432
+Rule one.
+
+23
+00:00:59,732 --> 00:01:04,092
+Electric arrows start on plus
+charges, and end on minus charges.
+
+24
+00:01:04,692 --> 00:01:05,499
+Rule two.
+
+25
+00:01:05,799 --> 00:01:08,372
+Magnetic arrows never
+start, and never end.
+
+26
+00:01:08,672 --> 00:01:09,903
+They only make loops.
+
+27
+00:01:10,203 --> 00:01:13,116
+Cut a magnet in half, and
+you just get two magnets.
+
+28
+00:01:13,716 --> 00:01:14,561
+Rule three.
+
+29
+00:01:14,861 --> 00:01:18,928
+When magnetism changes, electric
+arrows curl around the change.
+
+30
+00:01:19,228 --> 00:01:21,621
+That's how a power
+station makes electricity.
+
+31
+00:01:22,221 --> 00:01:23,020
+Rule four.
+
+32
+00:01:23,320 --> 00:01:26,875
+When electricity flows, magnetic
+arrows curl around the flow.
+
+33
+00:01:27,175 --> 00:01:29,096
+That's how an electromagnet works.
+
+34
+00:01:29,896 --> 00:01:31,534
+But rule four had a hole in it.
+
+35
+00:01:31,834 --> 00:01:35,288
+Let a current run into two metal
+plates, with a gap between them.
+
+36
+00:01:35,588 --> 00:01:37,974
+Around the wire, the magnetic arrows curl.
+
+37
+00:01:38,274 --> 00:01:40,258
+But no electricity crosses the gap.
+
+38
+00:01:40,558 --> 00:01:42,278
+So do the arrows just stop there?
+
+39
+00:01:42,978 --> 00:01:44,853
+James Clerk Maxwell said no.
+
+40
+00:01:45,153 --> 00:01:47,405
+In the gap, the electric field is growing.
+
+41
+00:01:47,705 --> 00:01:51,283
+And a changing electric field
+counts too, just like a current.
+
+42
+00:01:51,583 --> 00:01:52,712
+The hole is filled.
+
+43
+00:01:53,612 --> 00:01:56,009
+Now put rules three and four side by side.
+
+44
+00:01:56,309 --> 00:01:59,679
+Change the magnetism, and
+you stir up electric arrows.
+
+45
+00:01:59,979 --> 00:02:03,499
+Change the electric field, and
+you stir up magnetic arrows.
+
+46
+00:02:03,799 --> 00:02:05,293
+Each one can stir the other.
+
+47
+00:02:05,993 --> 00:02:08,771
+So take one charge, and
+give it a single shake.
+
+48
+00:02:10,371 --> 00:02:12,087
+The arrows close by must shift.
+
+49
+00:02:12,387 --> 00:02:15,986
+But a change in one kind stirs
+the other kind, right next to it.
+
+50
+00:02:16,286 --> 00:02:17,976
+That stirs the next bit of space.
+
+51
+00:02:18,276 --> 00:02:19,121
+And the next.
+
+52
+00:02:19,421 --> 00:02:21,784
+The shake runs outward, all by itself.
+
+53
+00:02:22,484 --> 00:02:24,310
+It needs no wire, and no air.
+
+54
+00:02:24,610 --> 00:02:25,865
+The charge can stop.
+
+55
+00:02:26,165 --> 00:02:27,424
+The ripple keeps going.
+
+56
+00:02:28,424 --> 00:02:29,293
+How fast?
+
+57
+00:02:29,593 --> 00:02:30,790
+The rules decide.
+
+58
+00:02:31,090 --> 00:02:34,744
+They contain only two numbers, and
+you can measure both on a table.
+
+59
+00:02:35,044 --> 00:02:36,820
+How hard do two charges push?
+
+60
+00:02:37,120 --> 00:02:38,862
+And how hard do two currents pull?
+
+61
+00:02:39,462 --> 00:02:41,161
+Divide the first by the second.
+
+62
+00:02:41,461 --> 00:02:42,599
+Take the square root.
+
+63
+00:02:42,899 --> 00:02:44,225
+And out comes a speed.
+
+64
+00:02:46,425 --> 00:02:48,080
+That's what was hiding in the jar.
+
+65
+00:02:48,380 --> 00:02:50,290
+It had compared those same two strengths.
+
+66
+00:02:50,590 --> 00:02:52,828
+And Maxwell understood
+what that number meant.
+
+67
+00:02:53,127 --> 00:02:56,103
+Light is a ripple in
+electricity and magnetism.
+
+68
+00:02:56,403 --> 00:02:57,560
+And he added, dryly,
+
+69
+00:02:57,560 --> 00:03:01,723
+that the only use of light in the
+experiment was to see the instruments.
+
+70
+00:03:02,923 --> 00:03:06,331
+If that's right, there should be
+other ripples, that no eye can see.
+
+71
+00:03:06,631 --> 00:03:11,057
+In the eighteen eighties, Heinrich Hertz
+made a big spark on one side of a room.
+
+72
+00:03:11,357 --> 00:03:15,086
+On the other side, in a loop
+of wire connected to nothing,
+
+73
+00:03:15,086 --> 00:03:16,500
+a tiny spark answered.
+
+74
+00:03:17,300 --> 00:03:18,750
+Something had crossed the room.
+
+75
+00:03:19,050 --> 00:03:20,691
+Today, we call it radio.
+
+76
+00:03:21,491 --> 00:03:23,141
+Radio, light, X-rays.
+
+77
+00:03:23,441 --> 00:03:24,638
+They're all the same thing.
+
+78
+00:03:24,938 --> 00:03:27,345
+All that changes is how fast it wiggles.
+
+79
+00:03:27,645 --> 00:03:30,969
+A hundred million times a
+second, that's FM radio.
+
+80
+00:03:31,269 --> 00:03:33,178
+A few billion, and it's your Wi-Fi.
+
+81
+00:03:33,678 --> 00:03:36,407
+Five hundred trillion, and
+suddenly, you can see it.
+
+82
+00:03:36,707 --> 00:03:38,129
+A bit slower looks red.
+
+83
+00:03:38,429 --> 00:03:39,828
+A bit faster looks blue.
+
+84
+00:03:40,128 --> 00:03:42,662
+Much faster, and it goes
+right through your skin.
+
+85
+00:03:42,962 --> 00:03:43,777
+X-rays.
+
+86
+00:03:44,577 --> 00:03:46,068
+So tonight, find a star.
+
+87
+00:03:46,368 --> 00:03:49,513
+Years ago, in its hot,
+glowing gas, charges shook.
+
+88
+00:03:49,813 --> 00:03:53,647
+The ripple left, and crossed trillions
+of kilometers of almost nothing.
+
+89
+00:03:53,947 --> 00:03:56,565
+Then it reached your eye,
+and shook the charges there.
+
+90
+00:03:57,365 --> 00:03:58,498
+That's what light is.
+
+91
+00:03:58,798 --> 00:04:02,910
+Electricity and magnetism, stirring
+each other across empty space.
+
+92
+00:04:03,610 --> 00:04:07,851
+And its speed was there all along,
+in a jar of electricity, on a table.

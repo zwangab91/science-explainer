@@ -59,8 +59,15 @@ In a new folder, with a new Python environment made by `setup.sh` (system packag
 
 On another processor or Mesa version, expect tiny differences in colour rounding and in the voice's sample values.
 
-## Known gaps
+Nothing needed to make the film is missing from this package, apart from the public downloads that `setup.sh` fetches.
+
+## What can differ, and notes
+
+- The film was made with a Pillow build labelled 13.0.0.post1, which PyPI does not offer. The package uses 13.0.0; the four pieces tested came out identical with it.
+
+## Not yet tested
+
+Nothing is missing here. These points simply have not been tried yet:
 
 - The whole film was not rendered again in one go; the parts above were tested separately.
 - `setup.sh` was tested without its `apt-get` step, on Ubuntu 24.04 only.
-- The film was made with a Pillow build labelled 13.0.0.post1, which PyPI does not offer. The package uses 13.0.0; the four pieces tested came out identical with it.

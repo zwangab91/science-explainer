@@ -46,5 +46,10 @@ The archive was unpacked into a new folder, setup.sh and build.sh were run, and 
 The frames differ only where there is lettering, by a fraction of a pixel. The mp4 column is lower because H.264 smooths fine texture and its color rounding makes the picture about 1% darker; ssim there runs from 0.84 (dark grass) to 0.99. The original frames, compared with the mp4, give the same figures.
 One narration line was recorded again ("Newton thought it was hopeless."): same length, largest difference 0.00003 of full scale. The REMAKE=1 route was not run from start to finish in the test folder; each of its scripts was run on the building machine.
 
-## Known gaps
-The Blender models and light maps were not rebuilt in the test folder, so whether they come out bit for bit the same is unproven; the saved ones are included. The narration and mix in recorded/ are the ones used in the film.
+Nothing needed to make the film is missing from this package, apart from the public downloads that `setup.sh` fetches.
+
+## Not yet tested
+
+Nothing is missing here. These points simply have not been tried yet:
+
+- The Blender models and light maps were not rebuilt in the test folder, so whether they come out bit for bit the same is unproven; the saved ones are included. The narration and mix in recorded/ are the ones used in the film.

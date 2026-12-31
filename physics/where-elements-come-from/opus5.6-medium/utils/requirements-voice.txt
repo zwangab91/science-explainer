@@ -1,0 +1,5 @@
+espeakng-loader==0.2.4
+kokoro-onnx==0.7.0
+onnxruntime==1.29.0
+sherpa-onnx-core==2.0.4
+sherpa-onnx==2.0.4

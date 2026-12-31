@@ -3,7 +3,7 @@
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
 1. Download [parity-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/parity/opus5.6-medium/parity-rebuild.tar.gz) (25 MB, SHA-256 `b842da2f2d7e103008ea1a26ed2ec91c766aef1952822310a9c33942fd370124`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
-2. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and the known gaps.
+2. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 
 [INPUTS.md](INPUTS.md) lists every outside file with its source and licence, including those that are fetched rather than shared. The exact tool versions are in [versions.txt](versions.txt). General notes are in [Rebuilding a film](../../../shared/REBUILDING.md).
 

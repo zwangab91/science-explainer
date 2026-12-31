@@ -79,7 +79,7 @@ published mp4 in the same way. They show how much of the difference is only the 
 Closer checks against the original working files:
 
 - Eight pieces of 50 frames were drawn again in full. Pieces 300, 600, 1250 and 1550 are identical to the originals. Pieces 2200, 3300, 4500
-  and 5600 are not, but very close: SSIM 0.991 to 0.997, PSNR 49 to 55 dB (see "Known gaps").
+  and 5600 are not, but very close: SSIM 0.991 to 0.997, PSNR 49 to 55 dB (see the end of this page).
 - `REMAKE=1`: the whole narration, both sets of sentence times, the mix, the final sound, the labels and the captions are byte for byte the originals.
 - `STEP=encode`, given the original pieces: the sound stream is identical to the published one. Every frame compared from the start to 240 s is identical
   too. From 243.7 s to the end the picture differs slightly (about 34 dB at worst), because the encoder reaches its size limit at 244 s.
@@ -90,9 +90,14 @@ copied in and passed the SHA-256 check, rather than being downloaded again.
 
 ## Known gaps
 
+What is really missing:
+
 - Most of the film was drawn by an earlier version of `main.cpp`, which was not kept. One scene, the distant atom coming closer (drawn frames
   1250 to 1599), was then changed and drawn again with the version here. That is the likely reason why some later pieces differ in the
   last digits. The scenes, positions and timing are the same, and the difference cannot be seen.
+
+## What can differ, and notes
+
 - The water differs if you simulate it again, as explained above.
 - The working pieces are stored with ffmpeg's default colour conversion (BT.601), while the finished file is labelled BT.709. Players therefore
   show colours slightly shifted from what the renderer calculated. The build keeps this so that it matches the published film.

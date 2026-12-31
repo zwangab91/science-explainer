@@ -77,6 +77,16 @@ Ten frames against the same frames of the published mp4. The mp4 is compressed, 
 
 ## Known gaps
 
-- The whole film was not drawn again from this package, only the ten frames above.
+What is really missing:
+
 - The film was drawn with a locally patched build of the same browser version (159.0.8154.112), which may not be shared. The package uses the public build. With the patched build, five of six test frames were identical files and the sixth differed by at most 3 levels of 255. With the public build the small differences in the table remain. The flag `--font-render-hinting=none` in `render.mjs` is there so that text falls in the same place.
+
+## What can differ, and notes
+
 - A few shots were redrawn during the making (glare in frames 1878 to 2183 and in the chain of magnets, a caption near 3:23). The code here is the final state and draws all of them directly.
+
+## Not yet tested
+
+Nothing is missing here. These points simply have not been tried yet:
+
+- The whole film was not drawn again from this package, only the ten frames above.

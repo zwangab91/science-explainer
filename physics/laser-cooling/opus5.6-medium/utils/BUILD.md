@@ -75,8 +75,15 @@ SSIM here uses a Gaussian window of 1.5 pixels on 8-bit brightness. Every new fr
 
 One sentence was changed after an independent fact-check ("The best cesium clocks toss ...", 4:14). It is placed so that it ends at the same moment as before, so every other sentence and every picture is unchanged. The published film has the original picture stream with the new sound; this package holds the new narration and mix, and build.sh gives the corrected film directly. The frame comparisons above were made before the change, the voice, mix and caption tests after it.
 
-## Known gaps
+Nothing needed to make the film is missing from this package, apart from the public downloads that `setup.sh` fetches.
+
+## What can differ, and notes
+
+- The font files came through npm; the package version was not recorded, so check them by the SHA-256 in INPUTS.md. They are included.
+
+## Not yet tested
+
+Nothing is missing here. These points simply have not been tried yet:
 
 - Not tried on a different processor. The installs in setup.sh were not run on an empty machine; the compile step, the voice model checksums and every step after that were.
 - The whole film was not rendered a second time, only the frames above.
-- The font files came through npm; the package version was not recorded, so check them by the SHA-256 in INPUTS.md. They are included.

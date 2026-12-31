@@ -81,11 +81,18 @@ the film. The whole film was made again there from start to finish:
 
 Frame 47 is below 0.97 only because moving grass and film grain lose most in compression. The drawn frame itself is identical to the original.
 
-## Known gaps
+Nothing needed to make the film is missing from this package, apart from the public downloads that `setup.sh` fetches.
+
+## What can differ, and notes
 
 - The mp4 will not have the published file's checksum, for the reason above. The published file may also carry extra provenance information added on upload.
-- The apt steps of `setup.sh` were not run, and nothing was tested on another type of processor.
 - The film was made with Python 3.13. The packages are pinned, but Python itself is whatever `python3` is on your machine.
+
+## Not yet tested
+
+Nothing is missing here. These points simply have not been tried yet:
+
+- The apt steps of `setup.sh` were not run, and nothing was tested on another type of processor.
 
 ## Checks (optional)
 

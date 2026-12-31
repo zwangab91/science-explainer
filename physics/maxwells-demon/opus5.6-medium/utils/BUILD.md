@@ -67,6 +67,11 @@ The archive was unpacked into a new folder with a different path, containing a s
 
 ## Known gaps
 
+What is really missing:
+
 - The exact video encoding command of the first 5,815 frames was not saved. The one in `build.sh` has the same encoder settings as recorded inside the published file, and gives the same picture with slightly different compression: SSIM 0.992 against the published file over the whole film, 0.982 for the worst frame.
 - The tuned renderer used for the published frames may not be shared, so frames match closely rather than exactly.
+
+## What can differ, and notes
+
 - The seed searches are included, but the film's shots were timed by eye to the chosen runs. Another seed would need new timing in `shots.js`.

@@ -1,0 +1,709 @@
+{
+"dur": 252.85104166666667,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 1.6,
+"t1": 5.606,
+"text": "In the eighteen fifties, two German physicists did an odd experiment.",
+"ph": "\u026an\u00f0\u026a \u02c8e\u026ati\u02d0n f\u02c8\u026aftiz, t\u02c8u\u02d0 d\u0292\u02c8\u025c\u02d0m\u0259n f\u02c8\u026az\u026as\u02cc\u026asts d\u02c8\u026ad \u0250n \u02c8\u0251\u02d0d \u025bksp\u02c8\u025b\u0279\u026am\u0259nt."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 5.906,
+"t1": 11.155,
+"text": "They filled a glass jar with static electricity, then let it rush out through a coil of wire.",
+"ph": "\u00f0e\u026a f\u02c8\u026ald \u0250 \u0261l\u02c8\u00e6s d\u0292\u02c8\u0251\u02d0\u0279 w\u026a\u00f0 st\u02c8\u00e6\u027e\u026ak \u1d7bl\u025bkt\u0279\u02c8\u026as\u1d7b\u027ei, \u00f0\u02c8\u025bn l\u02c8\u025bt \u026at \u0279\u02c8\u028c\u0283 \u02c8a\u028at \u03b8\u0279u\u02d0 \u0250 k\u02c8\u0254\u026al \u028cv w\u02c8a\u026a\u025a."
+},
+{
+"id": "a1",
+"i": 2,
+"t0": 11.455,
+"t1": 14.26,
+"text": "And next to the coil, a magnet gave a little kick.",
+"ph": "\u00e6nd n\u02c8\u025bkst t\u0259 \u00f0\u0259 k\u02c8\u0254\u026al, \u0250 m\u02c8\u00e6\u0261n\u026at \u0261\u02c8e\u026av \u0250 l\u02c8\u026a\u027e\u0259l k\u02c8\u026ak."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 14.86,
+"t1": 15.552,
+"text": "That's all.",
+"ph": "\u00f0\u00e6ts \u02c8\u0254\u02d0l."
+},
+{
+"id": "a2",
+"i": 1,
+"t0": 15.852,
+"t1": 17.148,
+"text": "They weren't studying light.",
+"ph": "\u00f0e\u026a w\u02cc\u025c\u02d0nt st\u02c8\u028cdi\u026a\u014b l\u02c8a\u026at."
+},
+{
+"id": "a2",
+"i": 2,
+"t0": 17.448,
+"t1": 19.303,
+"text": "They only needed it to see the table.",
+"ph": "\u00f0e\u026a \u02c8o\u028anli n\u02c8i\u02d0d\u1d7bd \u026at t\u0259 s\u02c8i\u02d0 \u00f0\u0259 t\u02c8e\u026ab\u0259l."
+},
+{
+"id": "a2",
+"i": 3,
+"t0": 19.603,
+"t1": 21.525,
+"text": "But hidden in their numbers was a speed.",
+"ph": "b\u02cc\u028ct h\u02c8\u026ad\u0259n \u026an \u00f0\u025b\u0279 n\u02c8\u028cmb\u025az w\u028cz\u0250 sp\u02c8i\u02d0d."
+},
+{
+"id": "a2",
+"i": 4,
+"t0": 21.825,
+"t1": 24.979,
+"text": "About three hundred thousand kilometers, every second.",
+"ph": "\u0250b\u02cca\u028at \u03b8\u0279\u02c8i\u02d0 h\u02c8\u028cnd\u0279\u026ad \u03b8\u02c8a\u028az\u0259nd k\u026al\u02c8\u0251\u02d0m\u026a\u027e\u025az, \u02c8\u025bv\u0279i s\u02c8\u025bk\u0259nd."
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 25.479,
+"t1": 26.539,
+"text": "The speed of light.",
+"ph": "\u00f0\u0259 sp\u02c8i\u02d0d \u028cv l\u02c8a\u026at."
+},
+{
+"id": "a3",
+"i": 1,
+"t0": 26.839,
+"t1": 29.4,
+"text": "So what was light doing in a jar of electricity?",
+"ph": "s\u02cco\u028a w\u028ct w\u028cz l\u02c8a\u026at d\u02ccu\u02d0\u026a\u014b \u026an \u0250 d\u0292\u02c8\u0251\u02d0\u0279 \u028cv \u1d7bl\u025bkt\u0279\u02c8\u026as\u1d7b\u027ei?"
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 33.8,
+"t1": 36.156,
+"text": "To find out, picture something you can't see.",
+"ph": "t\u0259 f\u02c8a\u026and \u02c8a\u028at, p\u02c8\u026akt\u0283\u025a s\u02c8\u028cm\u03b8\u026a\u014b ju\u02d0 k\u02c8\u00e6nt s\u02c8i\u02d0."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 36.456,
+"t1": 40.12,
+"text": "Around every electric charge, space is full of little arrows.",
+"ph": "\u025a\u0279\u02c8a\u028and \u02c8\u025bv\u0279i \u1d7bl\u02c8\u025bkt\u0279\u026ak t\u0283\u02c8\u0251\u02d0\u0279d\u0292, sp\u02c8e\u026as \u026az f\u02c8\u028al \u028cv l\u02c8\u026a\u027e\u0259l \u02c8\u00e6\u0279o\u028az."
+},
+{
+"id": "b1",
+"i": 2,
+"t0": 40.42,
+"t1": 44.772,
+"text": "Put down a plus charge anywhere, and the arrow there shows which way it gets pushed.",
+"ph": "p\u02cc\u028at d\u02cca\u028an \u0250 pl\u02c8\u028cs t\u0283\u02c8\u0251\u02d0\u0279d\u0292 \u02c8\u025bn\u026aw\u02cc\u025b\u0279, \u00e6nd \u00f0\u026a \u02c8\u00e6\u0279o\u028a \u00f0\u025b\u0279 \u0283\u02c8o\u028az w\u02cc\u026at\u0283 w\u02c8e\u026a \u026at \u0261\u02c8\u025bts p\u02c8\u028a\u0283t."
+},
+{
+"id": "b1",
+"i": 3,
+"t0": 45.072,
+"t1": 46.457,
+"text": "That's an electric field.",
+"ph": "\u00f0\u00e6ts \u0250n \u1d7bl\u02c8\u025bkt\u0279\u026ak f\u02c8i\u02d0ld."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 47.057,
+"t1": 49.059,
+"text": "Around a magnet, there are arrows too.",
+"ph": "\u025a\u0279\u02c8a\u028and \u0250 m\u02c8\u00e6\u0261n\u026at, \u00f0\u025b\u0279\u02cc\u0251\u02d0\u0279 \u02c8\u00e6\u0279o\u028az t\u02c8u\u02d0."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 49.359,
+"t1": 51.414,
+"text": "A compass needle lines up with them.",
+"ph": "\u0250 k\u02c8\u028cmp\u0259s n\u02c8i\u02d0d\u0259l l\u02c8a\u026anz \u02c8\u028cp w\u026a\u00f0 \u00f0\u02cc\u025bm."
+},
+{
+"id": "b2",
+"i": 2,
+"t0": 51.714,
+"t1": 53.087,
+"text": "That's a magnetic field.",
+"ph": "\u00f0\u00e6ts \u0250 m\u00e6\u0261n\u02c8\u025b\u027e\u026ak f\u02c8i\u02d0ld."
+},
+{
+"id": "b3",
+"i": 0,
+"t0": 53.687,
+"t1": 55.767,
+"text": "And the arrows obey just four rules.",
+"ph": "\u00e6nd \u00f0\u026a \u02c8\u00e6\u0279o\u028az o\u028ab\u02c8e\u026a d\u0292\u02c8\u028cst f\u02c8\u0254\u02d0\u0279 \u0279\u02c8u\u02d0lz."
+},
+{
+"id": "b3",
+"i": 1,
+"t0": 56.067,
+"t1": 57.95,
+"text": "We call them Maxwell's equations.",
+"ph": "wi\u02d0 k\u02c8\u0254\u02d0l \u00f0\u02cc\u025bm m\u02c8\u00e6ksw\u025blz \u1d7bkw\u02c8e\u026a\u0292\u0259nz."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 58.65,
+"t1": 59.432,
+"text": "Rule one.",
+"ph": "\u0279\u02c8u\u02d0l w\u02cc\u028cn."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 59.732,
+"t1": 64.092,
+"text": "Electric arrows start on plus charges, and end on minus charges.",
+"ph": "\u1d7bl\u02c8\u025bkt\u0279\u026ak \u02c8\u00e6\u0279o\u028az st\u02c8\u0251\u02d0\u0279t \u02cc\u0254n pl\u02c8\u028cs t\u0283\u02c8\u0251\u02d0\u0279d\u0292\u1d7bz, \u00e6nd \u02c8\u025bnd \u02cc\u0254n m\u02c8a\u026an\u0259s t\u0283\u02c8\u0251\u02d0\u0279d\u0292\u1d7bz."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 64.692,
+"t1": 65.499,
+"text": "Rule two.",
+"ph": "\u0279\u02c8u\u02d0l t\u02c8u\u02d0."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 65.799,
+"t1": 68.372,
+"text": "Magnetic arrows never start, and never end.",
+"ph": "m\u00e6\u0261n\u02c8\u025b\u027e\u026ak \u02c8\u00e6\u0279o\u028az n\u02c8\u025bv\u025a st\u02c8\u0251\u02d0\u0279t, \u00e6nd n\u02c8\u025bv\u025a\u0279 \u02c8\u025bnd."
+},
+{
+"id": "c2",
+"i": 2,
+"t0": 68.672,
+"t1": 69.903,
+"text": "They only make loops.",
+"ph": "\u00f0e\u026a \u02c8o\u028anli m\u02cce\u026ak l\u02c8u\u02d0ps."
+},
+{
+"id": "c2",
+"i": 3,
+"t0": 70.203,
+"t1": 73.116,
+"text": "Cut a magnet in half, and you just get two magnets.",
+"ph": "k\u02c8\u028ct \u0250 m\u02c8\u00e6\u0261n\u026at \u026an h\u02c8\u00e6f, \u00e6nd ju\u02d0 d\u0292\u02c8\u028cst \u0261\u025bt t\u02c8u\u02d0 m\u02c8\u00e6\u0261n\u026ats."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 73.716,
+"t1": 74.561,
+"text": "Rule three.",
+"ph": "\u0279\u02c8u\u02d0l \u03b8\u0279\u02c8i\u02d0."
+},
+{
+"id": "c3",
+"i": 1,
+"t0": 74.861,
+"t1": 78.928,
+"text": "When magnetism changes, electric arrows curl around the change.",
+"ph": "w\u02cc\u025bn m\u02c8\u00e6\u0261n\u026at\u02cc\u026az\u0259m t\u0283\u02c8e\u026and\u0292\u1d7bz, \u1d7bl\u02c8\u025bkt\u0279\u026ak \u02c8\u00e6\u0279o\u028az k\u02c8\u025c\u02d0l \u025a\u0279\u02c8a\u028and \u00f0\u0259 t\u0283\u02c8e\u026and\u0292."
+},
+{
+"id": "c3",
+"i": 2,
+"t0": 79.228,
+"t1": 81.621,
+"text": "That's how a power station makes electricity.",
+"ph": "\u00f0\u00e6ts h\u02cca\u028a \u0250 p\u02c8a\u028a\u025a st\u02c8e\u026a\u0283\u0259n m\u02cce\u026aks \u1d7bl\u025bkt\u0279\u02c8\u026as\u1d7b\u027ei."
+},
+{
+"id": "c4",
+"i": 0,
+"t0": 82.221,
+"t1": 83.02,
+"text": "Rule four.",
+"ph": "\u0279\u02c8u\u02d0l f\u02c8\u0254\u02d0\u0279."
+},
+{
+"id": "c4",
+"i": 1,
+"t0": 83.32,
+"t1": 86.875,
+"text": "When electricity flows, magnetic arrows curl around the flow.",
+"ph": "w\u02cc\u025bn \u1d7bl\u025bkt\u0279\u02c8\u026as\u1d7b\u027ei fl\u02c8o\u028az, m\u00e6\u0261n\u02c8\u025b\u027e\u026ak \u02c8\u00e6\u0279o\u028az k\u02c8\u025c\u02d0l \u025a\u0279\u02c8a\u028and \u00f0\u0259 fl\u02c8o\u028a."
+},
+{
+"id": "c4",
+"i": 2,
+"t0": 87.175,
+"t1": 89.096,
+"text": "That's how an electromagnet works.",
+"ph": "\u00f0\u00e6ts h\u02cca\u028a \u0250n \u026al\u02cc\u025bkt\u0279o\u028am\u02c8\u00e6\u0261n\u026at w\u02c8\u025c\u02d0ks."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 89.896,
+"t1": 91.534,
+"text": "But rule four had a hole in it.",
+"ph": "b\u02cc\u028ct \u0279\u02c8u\u02d0l f\u02c8\u0254\u02d0\u0279 h\u00e6d \u0250 h\u02c8o\u028al \u026an \u026at."
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 91.834,
+"t1": 95.288,
+"text": "Let a current run into two metal plates, with a gap between them.",
+"ph": "l\u02c8\u025bt \u0250 k\u02c8\u025c\u02d0\u0279\u0259nt \u0279\u02c8\u028cn \u02cc\u026ant\u028a t\u02c8u\u02d0 m\u02c8\u025b\u027e\u0259l pl\u02c8e\u026ats, w\u026a\u00f0 \u0250 \u0261\u02c8\u00e6p b\u1d7btw\u02c8i\u02d0n \u00f0\u02cc\u025bm."
+},
+{
+"id": "d1",
+"i": 2,
+"t0": 95.588,
+"t1": 97.974,
+"text": "Around the wire, the magnetic arrows curl.",
+"ph": "\u025a\u0279\u02c8a\u028and \u00f0\u0259 w\u02c8a\u026a\u025a, \u00f0\u0259 m\u00e6\u0261n\u02c8\u025b\u027e\u026ak \u02c8\u00e6\u0279o\u028az k\u02c8\u025c\u02d0l."
+},
+{
+"id": "d1",
+"i": 3,
+"t0": 98.274,
+"t1": 100.258,
+"text": "But no electricity crosses the gap.",
+"ph": "b\u02cc\u028ct n\u02c8o\u028a \u1d7bl\u025bkt\u0279\u02c8\u026as\u1d7b\u027ei k\u0279\u02c8\u0254s\u1d7bz \u00f0\u0259 \u0261\u02c8\u00e6p."
+},
+{
+"id": "d1",
+"i": 4,
+"t0": 100.558,
+"t1": 102.278,
+"text": "So do the arrows just stop there?",
+"ph": "s\u02cco\u028a d\u02c8u\u02d0 \u00f0\u026a \u02c8\u00e6\u0279o\u028az d\u0292\u02c8\u028cst st\u02c8\u0251\u02d0p \u00f0\u02c8\u025b\u0279?"
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 102.978,
+"t1": 104.853,
+"text": "James Clerk Maxwell said no.",
+"ph": "d\u0292\u02c8e\u026amz kl\u02c8\u025c\u02d0k m\u02c8\u00e6ksw\u025bl s\u02c8\u025bd n\u02c8o\u028a."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 105.153,
+"t1": 107.405,
+"text": "In the gap, the electric field is growing.",
+"ph": "\u026an\u00f0\u0259 \u0261\u02c8\u00e6p, \u00f0\u026a \u1d7bl\u02c8\u025bkt\u0279\u026ak f\u02c8i\u02d0ld \u026az \u0261\u0279\u02c8o\u028a\u026a\u014b."
+},
+{
+"id": "d2",
+"i": 2,
+"t0": 107.705,
+"t1": 111.283,
+"text": "And a changing electric field counts too, just like a current.",
+"ph": "\u00e6nd \u0250 t\u0283\u02c8e\u026and\u0292\u026a\u014b \u1d7bl\u02c8\u025bkt\u0279\u026ak f\u02c8i\u02d0ld k\u02c8a\u028ants t\u02c8u\u02d0, d\u0292\u02c8\u028cst l\u02c8a\u026ak \u0250 k\u02c8\u025c\u02d0\u0279\u0259nt."
+},
+{
+"id": "d2",
+"i": 3,
+"t0": 111.583,
+"t1": 112.712,
+"text": "The hole is filled.",
+"ph": "\u00f0\u0259 h\u02c8o\u028al \u026az f\u02c8\u026ald."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 113.612,
+"t1": 116.009,
+"text": "Now put rules three and four side by side.",
+"ph": "n\u02c8a\u028a p\u02cc\u028at \u0279\u02c8u\u02d0lz \u03b8\u0279\u02c8i\u02d0 \u00e6nd f\u02c8\u0254\u02d0\u0279 s\u02c8a\u026ad ba\u026a s\u02c8a\u026ad."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 116.309,
+"t1": 119.679,
+"text": "Change the magnetism, and you stir up electric arrows.",
+"ph": "t\u0283\u02c8e\u026and\u0292 \u00f0\u0259 m\u02c8\u00e6\u0261n\u026at\u02cc\u026az\u0259m, \u00e6nd ju\u02d0 st\u02c8\u025c\u02d0\u0279 \u02cc\u028cp \u1d7bl\u02c8\u025bkt\u0279\u026ak \u02c8\u00e6\u0279o\u028az."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 119.979,
+"t1": 123.499,
+"text": "Change the electric field, and you stir up magnetic arrows.",
+"ph": "t\u0283\u02c8e\u026and\u0292 \u00f0\u026a \u1d7bl\u02c8\u025bkt\u0279\u026ak f\u02c8i\u02d0ld, \u00e6nd ju\u02d0 st\u02c8\u025c\u02d0\u0279 \u02cc\u028cp m\u00e6\u0261n\u02c8\u025b\u027e\u026ak \u02c8\u00e6\u0279o\u028az."
+},
+{
+"id": "e1",
+"i": 3,
+"t0": 123.799,
+"t1": 125.293,
+"text": "Each one can stir the other.",
+"ph": "\u02c8i\u02d0t\u0283 w\u02c8\u028cn k\u00e6n st\u02c8\u025c\u02d0 \u00f0\u026a \u02c8\u028c\u00f0\u025a."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 125.993,
+"t1": 128.771,
+"text": "So take one charge, and give it a single shake.",
+"ph": "s\u02cco\u028a t\u02c8e\u026ak w\u02c8\u028cn t\u0283\u02c8\u0251\u02d0\u0279d\u0292, \u00e6nd \u0261\u02c8\u026av \u026a\u027e \u0250 s\u02c8\u026a\u014b\u0261\u0259l \u0283\u02c8e\u026ak."
+},
+{
+"id": "e3",
+"i": 0,
+"t0": 130.371,
+"t1": 132.087,
+"text": "The arrows close by must shift.",
+"ph": "\u00f0\u026a \u02c8\u00e6\u0279o\u028az kl\u02c8o\u028as ba\u026a m\u02c8\u028cst \u0283\u02c8\u026aft."
+},
+{
+"id": "e3",
+"i": 1,
+"t0": 132.387,
+"t1": 135.986,
+"text": "But a change in one kind stirs the other kind, right next to it.",
+"ph": "b\u02cc\u028ct \u0250 t\u0283\u02c8e\u026and\u0292 \u026an w\u02c8\u028cn k\u02c8a\u026and st\u02c8\u025c\u02d0z \u00f0\u026a \u02c8\u028c\u00f0\u025a k\u02c8a\u026and, \u0279\u02c8a\u026at n\u02c8\u025bkst t\u028a \u026at."
+},
+{
+"id": "e3",
+"i": 2,
+"t0": 136.286,
+"t1": 137.976,
+"text": "That stirs the next bit of space.",
+"ph": "\u00f0\u00e6t st\u02c8\u025c\u02d0z \u00f0\u0259 n\u02c8\u025bkst b\u02c8\u026at \u028cv sp\u02c8e\u026as."
+},
+{
+"id": "e3",
+"i": 3,
+"t0": 138.276,
+"t1": 139.121,
+"text": "And the next.",
+"ph": "\u00e6nd \u00f0\u0259 n\u02c8\u025bkst."
+},
+{
+"id": "e3",
+"i": 4,
+"t0": 139.421,
+"t1": 141.784,
+"text": "The shake runs outward, all by itself.",
+"ph": "\u00f0\u0259 \u0283\u02c8e\u026ak \u0279\u02c8\u028cnz \u02c8a\u028atw\u025ad, \u02c8\u0254\u02d0l ba\u026a \u026ats\u02c8\u025blf."
+},
+{
+"id": "e4",
+"i": 0,
+"t0": 142.484,
+"t1": 144.31,
+"text": "It needs no wire, and no air.",
+"ph": "\u026at n\u02c8i\u02d0dz n\u02c8o\u028a w\u02c8a\u026a\u025a, \u00e6nd n\u02c8o\u028a \u02c8\u025b\u0279."
+},
+{
+"id": "e4",
+"i": 1,
+"t0": 144.61,
+"t1": 145.865,
+"text": "The charge can stop.",
+"ph": "\u00f0\u0259 t\u0283\u02c8\u0251\u02d0\u0279d\u0292 k\u00e6n st\u02c8\u0251\u02d0p."
+},
+{
+"id": "e4",
+"i": 2,
+"t0": 146.165,
+"t1": 147.424,
+"text": "The ripple keeps going.",
+"ph": "\u00f0\u0259 \u0279\u02c8\u026ap\u0259l k\u02c8i\u02d0ps \u0261\u02c8o\u028a\u026a\u014b."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 148.424,
+"t1": 149.293,
+"text": "How fast?",
+"ph": "h\u02cca\u028a f\u02c8\u00e6st?"
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 149.593,
+"t1": 150.79,
+"text": "The rules decide.",
+"ph": "\u00f0\u0259 \u0279\u02c8u\u02d0lz d\u1d7bs\u02c8a\u026ad."
+},
+{
+"id": "f1",
+"i": 2,
+"t0": 151.09,
+"t1": 154.744,
+"text": "They contain only two numbers, and you can measure both on a table.",
+"ph": "\u00f0e\u026a k\u0259nt\u02c8e\u026an \u02c8o\u028anli t\u02c8u\u02d0 n\u02c8\u028cmb\u025az, \u00e6nd ju\u02d0 k\u00e6n m\u02c8\u025b\u0292\u025a b\u02c8o\u028a\u03b8 \u02cc\u0254n \u0250 t\u02c8e\u026ab\u0259l."
+},
+{
+"id": "f1",
+"i": 3,
+"t0": 155.044,
+"t1": 156.82,
+"text": "How hard do two charges push?",
+"ph": "h\u02cca\u028a h\u02c8\u0251\u02d0\u0279d d\u02c8u\u02d0 t\u02c8u\u02d0 t\u0283\u02c8\u0251\u02d0\u0279d\u0292\u1d7bz p\u02c8\u028a\u0283?"
+},
+{
+"id": "f1",
+"i": 4,
+"t0": 157.12,
+"t1": 158.862,
+"text": "And how hard do two currents pull?",
+"ph": "\u00e6nd h\u02cca\u028a h\u02c8\u0251\u02d0\u0279d d\u02c8u\u02d0 t\u02c8u\u02d0 k\u02c8\u025c\u02d0\u0279\u0259nts p\u02c8\u028al?"
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 159.462,
+"t1": 161.161,
+"text": "Divide the first by the second.",
+"ph": "d\u1d7bv\u02c8a\u026ad \u00f0\u0259 f\u02c8\u025c\u02d0st ba\u026a \u00f0\u0259 s\u02c8\u025bk\u0259nd."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 161.461,
+"t1": 162.599,
+"text": "Take the square root.",
+"ph": "t\u02c8e\u026ak \u00f0\u0259 skw\u02c8\u025b\u0279 \u0279\u02c8u\u02d0t."
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 162.899,
+"t1": 164.225,
+"text": "And out comes a speed.",
+"ph": "\u00e6nd \u02c8a\u028at k\u02c8\u028cmz \u0250 sp\u02c8i\u02d0d."
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 166.425,
+"t1": 168.08,
+"text": "That's what was hiding in the jar.",
+"ph": "\u00f0\u00e6ts w\u028ct w\u028cz h\u02c8a\u026ad\u026a\u014b \u026an\u00f0\u0259 d\u0292\u02c8\u0251\u02d0\u0279."
+},
+{
+"id": "f3",
+"i": 1,
+"t0": 168.38,
+"t1": 170.29,
+"text": "It had compared those same two strengths.",
+"ph": "\u026at h\u00e6d k\u0259mp\u02c8\u025b\u0279d \u00f0o\u028az s\u02c8e\u026am t\u02c8u\u02d0 st\u0279\u02c8\u025b\u014b\u03b8s."
+},
+{
+"id": "f3",
+"i": 2,
+"t0": 170.59,
+"t1": 172.828,
+"text": "And Maxwell understood what that number meant.",
+"ph": "\u00e6nd m\u02c8\u00e6ksw\u025bl \u02cc\u028cnd\u025ast\u02c8\u028ad w\u028ct \u00f0\u00e6t n\u02c8\u028cmb\u025a m\u02c8\u025bnt."
+},
+{
+"id": "f3",
+"i": 3,
+"t0": 173.127,
+"t1": 176.103,
+"text": "Light is a ripple in electricity and magnetism.",
+"ph": "l\u02c8a\u026at \u026az \u0250 \u0279\u02c8\u026ap\u0259l \u026an \u1d7bl\u025bkt\u0279\u02c8\u026as\u1d7b\u027ei \u00e6nd m\u02c8\u00e6\u0261n\u026at\u02cc\u026az\u0259m."
+},
+{
+"id": "f3",
+"i": 4,
+"t0": 176.403,
+"t1": 181.723,
+"text": "And he added, dryly, that the only use of light in the experiment was to see the instruments.",
+"ph": "\u00e6nd hi\u02d0 \u02c8\u00e6d\u1d7bd, d\u0279\u02c8a\u026ali, \u00f0\u00e6t\u00f0\u026a \u02c8o\u028anli j\u02c8u\u02d0s \u028cv l\u02c8a\u026at \u026an\u00f0\u026a \u025bksp\u02c8\u025b\u0279\u026am\u0259nt w\u028cz t\u0259 s\u02c8i\u02d0 \u00f0\u026a \u02c8\u026anst\u0279\u0259m\u0259nts."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 182.923,
+"t1": 186.331,
+"text": "If that's right, there should be other ripples, that no eye can see.",
+"ph": "\u026af \u00f0\u00e6ts \u0279\u02c8a\u026at, \u00f0\u025b\u0279 \u0283\u02cc\u028ad bi\u02d0 \u02c8\u028c\u00f0\u025a \u0279\u02c8\u026ap\u0259lz, \u00f0\u00e6t n\u02c8o\u028a \u02c8a\u026a k\u00e6n s\u02c8i\u02d0."
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 186.631,
+"t1": 191.057,
+"text": "In the eighteen eighties, Heinrich Hertz made a big spark on one side of a room.",
+"ph": "\u026an\u00f0\u026a \u02c8e\u026ati\u02d0n \u02c8e\u026a\u027eiz, h\u02c8a\u026an\u0279\u026at\u0283 h\u02c8\u025c\u02d0ts m\u02cce\u026ad \u0250 b\u02c8\u026a\u0261 sp\u02c8\u0251\u02d0\u0279k \u02cc\u0254n w\u02c8\u028cn s\u02c8a\u026ad \u0259v\u025a \u0279\u02c8u\u02d0m."
+},
+{
+"id": "g1",
+"i": 2,
+"t0": 191.357,
+"t1": 196.5,
+"text": "On the other side, in a loop of wire connected to nothing, a tiny spark answered.",
+"ph": "\u0254n\u00f0\u026a \u02c8\u028c\u00f0\u025a s\u02c8a\u026ad, \u026an \u0250 l\u02c8u\u02d0p \u028cv w\u02c8a\u026a\u025a k\u0259n\u02c8\u025bkt\u1d7bd t\u0259 n\u02c8\u028c\u03b8\u026a\u014b, \u0250 t\u02c8a\u026ani sp\u02c8\u0251\u02d0\u0279k \u02c8\u00e6ns\u025ad."
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 197.3,
+"t1": 198.75,
+"text": "Something had crossed the room.",
+"ph": "s\u02c8\u028cm\u03b8\u026a\u014b h\u00e6d k\u0279\u02c8\u0254st \u00f0\u0259 \u0279\u02c8u\u02d0m."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 199.05,
+"t1": 200.691,
+"text": "Today, we call it radio.",
+"ph": "t\u0259d\u02c8e\u026a, wi\u02d0 k\u02c8\u0254\u02d0l \u026at \u0279\u02c8e\u026ad\u026a\u02cco\u028a."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 201.491,
+"t1": 203.141,
+"text": "Radio, light, X-rays.",
+"ph": "\u0279\u02c8e\u026ad\u026a\u02cco\u028a, l\u02c8a\u026at, \u02c8\u025bks\u0279\u02c8e\u026az."
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 203.441,
+"t1": 204.638,
+"text": "They're all the same thing.",
+"ph": "\u00f0e\u026a\u025a\u0279 \u02c8\u0254\u02d0l \u00f0\u0259 s\u02c8e\u026am \u03b8\u02c8\u026a\u014b."
+},
+{
+"id": "h1",
+"i": 2,
+"t0": 204.938,
+"t1": 207.345,
+"text": "All that changes is how fast it wiggles.",
+"ph": "\u02c8\u0254\u02d0l \u00f0\u00e6t t\u0283\u02c8e\u026and\u0292\u1d7bz \u026az h\u02cca\u028a f\u02c8\u00e6st \u026at w\u02c8\u026a\u0261\u0259lz."
+},
+{
+"id": "h1",
+"i": 3,
+"t0": 207.645,
+"t1": 210.969,
+"text": "A hundred million times a second, that's F M radio.",
+"ph": "\u0250 h\u02c8\u028cnd\u0279\u026ad m\u02c8\u026ali\u0259n t\u02c8a\u026amz \u0250 s\u02c8\u025bk\u0259nd, \u00f0\u00e6ts \u02c8\u025bf \u02c8\u025bm \u0279\u02c8e\u026ad\u026a\u02cco\u028a."
+},
+{
+"id": "h1",
+"i": 4,
+"t0": 211.269,
+"t1": 213.178,
+"text": "A few billion, and it's your wifi.",
+"ph": "\u0250 fj\u02c8u\u02d0 b\u02c8\u026ali\u0259n, \u00e6nd \u026ats j\u028a\u0279 w\u02c8a\u026afa\u026a."
+},
+{
+"id": "h2",
+"i": 0,
+"t0": 213.678,
+"t1": 216.407,
+"text": "Five hundred trillion, and suddenly, you can see it.",
+"ph": "f\u02c8a\u026av h\u02c8\u028cnd\u0279\u026ad t\u0279\u02c8\u026ali\u0259n, \u00e6nd s\u02c8\u028cd\u0259nli, ju\u02d0 k\u00e6n s\u02c8i\u02d0 \u026at."
+},
+{
+"id": "h2",
+"i": 1,
+"t0": 216.707,
+"t1": 218.129,
+"text": "A bit slower looks red.",
+"ph": "\u0250 b\u02c8\u026at sl\u02c8o\u028a\u025a l\u02c8\u028aks \u0279\u02c8\u025bd."
+},
+{
+"id": "h2",
+"i": 2,
+"t0": 218.429,
+"t1": 219.828,
+"text": "A bit faster looks blue.",
+"ph": "\u0250 b\u02c8\u026at f\u02c8\u00e6st\u025a l\u02c8\u028aks bl\u02c8u\u02d0."
+},
+{
+"id": "h2",
+"i": 3,
+"t0": 220.128,
+"t1": 222.662,
+"text": "Much faster, and it goes right through your skin.",
+"ph": "m\u02c8\u028ct\u0283 f\u02c8\u00e6st\u025a, \u00e6nd \u026at \u0261o\u028az \u0279\u02c8a\u026at \u03b8\u0279u\u02d0 j\u028a\u0279 sk\u02c8\u026an."
+},
+{
+"id": "h2",
+"i": 4,
+"t0": 222.962,
+"t1": 223.777,
+"text": "X-rays.",
+"ph": "\u02c8\u025bks\u0279\u02c8e\u026az."
+},
+{
+"id": "i1",
+"i": 0,
+"t0": 224.577,
+"t1": 226.068,
+"text": "So tonight, find a star.",
+"ph": "s\u02cco\u028a t\u0259n\u02c8a\u026at, f\u02c8a\u026and \u0250 st\u02c8\u0251\u02d0\u0279."
+},
+{
+"id": "i1",
+"i": 1,
+"t0": 226.368,
+"t1": 229.513,
+"text": "Years ago, in its hot, glowing gas, charges shook.",
+"ph": "j\u02c8\u026a\u0279z \u0250\u0261\u02c8o\u028a, \u026an \u026ats h\u02c8\u0251\u02d0t, \u0261l\u02c8o\u028a\u026a\u014b \u0261\u02c8\u00e6s, t\u0283\u02c8\u0251\u02d0\u0279d\u0292\u1d7bz \u0283\u02c8\u028ak."
+},
+{
+"id": "i1",
+"i": 2,
+"t0": 229.813,
+"t1": 233.647,
+"text": "The ripple left, and crossed trillions of kilometers of almost nothing.",
+"ph": "\u00f0\u0259 \u0279\u02c8\u026ap\u0259l l\u02c8\u025bft, \u00e6nd k\u0279\u02c8\u0254st t\u0279\u02c8\u026ali\u0259nz \u028cv k\u026al\u02c8\u0251\u02d0m\u026a\u027e\u025az \u028cv \u02c8\u0254\u02d0lmo\u028ast n\u02c8\u028c\u03b8\u026a\u014b."
+},
+{
+"id": "i1",
+"i": 3,
+"t0": 233.947,
+"t1": 236.565,
+"text": "Then it reached your eye, and shook the charges there.",
+"ph": "\u00f0\u02c8\u025bn \u026at \u0279\u02c8i\u02d0t\u0283t j\u028a\u0279 \u02c8a\u026a, \u00e6nd \u0283\u02c8\u028ak \u00f0\u0259 t\u0283\u02c8\u0251\u02d0\u0279d\u0292\u1d7bz \u00f0\u02c8\u025b\u0279."
+},
+{
+"id": "i2",
+"i": 0,
+"t0": 237.365,
+"t1": 238.498,
+"text": "That's what light is.",
+"ph": "\u00f0\u00e6ts w\u028ct l\u02c8a\u026at \u026az."
+},
+{
+"id": "i2",
+"i": 1,
+"t0": 238.798,
+"t1": 242.91,
+"text": "Electricity and magnetism, stirring each other across empty space.",
+"ph": "\u1d7bl\u025bkt\u0279\u02c8\u026as\u1d7b\u027ei \u00e6nd m\u02c8\u00e6\u0261n\u026at\u02cc\u026az\u0259m, st\u02c8\u025c\u02d0\u0279\u026a\u014b \u02c8i\u02d0t\u0283 \u02c8\u028c\u00f0\u025a\u0279 \u0259k\u0279\u02cc\u0251\u02d0s \u02c8\u025bmpti sp\u02c8e\u026as."
+},
+{
+"id": "i3",
+"i": 0,
+"t0": 243.61,
+"t1": 247.851,
+"text": "And its speed was there all along, in a jar of electricity, on a table.",
+"ph": "\u00e6nd \u026ats sp\u02c8i\u02d0d w\u028cz \u00f0\u025b\u0279 \u02c8\u0254\u02d0l \u0250l\u02c8\u0254\u014b, \u026an \u0250 d\u0292\u02c8\u0251\u02d0\u0279 \u028cv \u1d7bl\u025bkt\u0279\u02c8\u026as\u1d7b\u027ei, \u02cc\u0254n \u0250 t\u02c8e\u026ab\u0259l."
+}
+]
+}

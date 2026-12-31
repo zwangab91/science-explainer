@@ -62,7 +62,7 @@ Six frames against the published mp4 (which is compressed, so 1.0 is not expecte
 Closer checks against the original working files:
 
 - Eight of the 93 pieces were drawn again in full (01980, 02070, 02160, 02970, 03240, 03690, 04770, 06480). Each file is byte for byte the original.
-- 464 frames, five from nearly every piece, were drawn again and compared with the original pieces to look for local differences (a missing label, a moved line). None were left after the fix described under "Known gaps".
+- 464 frames, five from nearly every piece, were drawn again and compared with the original pieces to look for local differences (a missing label, a moved line). None were left after the fix described at the end of this page.
 - `prepare`: all five data files and the compiled `fx.so` are byte for byte the original.
 - `REMAKE=1 STEP=sound`: the whole narration, `cues.json`, the mix, the title card, its sound and the captions are byte for byte the original.
 - `REMAKE=1 STEP=blender`: 21 of the 37 astronaut pictures are identical, and the other 16 differ by at most 1 step out of 255. The ship differs by at most 13 steps in any pixel. The cockpit differs slightly too: at most 0.04 and 0.005 in two of the lightings, and up to 3.1 (linear light) at the worst point of the third.
@@ -72,12 +72,22 @@ The whole film was not drawn again from start to finish, and the apt steps and t
 
 ## Known gaps
 
+What is really missing:
+
 - After the pieces at 1:12 to 1:17 were drawn, a rule in `render.py` that hides labels low in the window was tightened, and those pieces were not drawn again. So the published film shows the word
   "Scorpion" there, just below the window. The rule as first written was not kept. `labels()` now has an exception for these frames (render frames 2070 to 2249), which gives the published picture exactly.
-- The film was made with rebuilt packages of Pillow (13.0.0.post1), certifi, the ffmpeg libraries and libx264, which are not public. `setup.sh` installs the public Pillow, and frames drawn with it are identical. The public
-  ffmpeg and libx264 of Ubuntu 24.04 (the same version numbers) were not tested, so the encoded file may differ in its bytes.
+
+## What can differ, and notes
+
 - The published file carries extra information added on upload, so compare pictures and sound, not file checksums.
 - The exact options once typed for the Blender stills were read back from the files (2112 pixels wide, 140 samples), not from a record.
+
+## Not yet tested
+
+Nothing is missing here. These points simply have not been tried yet:
+
+- The film was made with rebuilt packages of Pillow (13.0.0.post1), certifi, the ffmpeg libraries and libx264, which are not public. `setup.sh` installs the public Pillow, and frames drawn with it are identical. The public
+  ffmpeg and libx264 of Ubuntu 24.04 (the same version numbers) were not tested, so the encoded file may differ in its bytes.
 
 ## Checking the physics
 

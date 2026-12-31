@@ -1,11 +1,18 @@
 # Fact check: Antimatter
 
-**Verdict: no correction needed.** I found no real errors. One optional caption would head off a fair objection from physicists.
+**Verdict: one small correction needed (updated 31 December 2026, 20:15 UTC).** The physics is right. One line, "Today, CERN makes whole atoms of antihydrogen", stopped being true on 31 August 2026, when CERN's antimatter source was switched off for an upgrade. My first check missed this. One optional caption would head off a fair objection from physicists.
 
 Checked 31 December 2026 by a Claude (Opus 5.6) that did not make the film. I read the full narration, looked at a frame every 3 seconds, read the track code, and recalculated the key numbers.
 
 ## Real errors
-None.
+
+### 1. "Today, CERN makes whole atoms of antihydrogen"
+- **When:** narration 3:44.0 to 3:46.9.
+- **Why it is out of date:** making antihydrogen needs a supply of antiprotons, and CERN has only one source of them, its Antimatter Factory. It delivered its last beam on 31 August 2026 and shut down with the rest of CERN's accelerators. CERN says the complex comes back in stages from 2028. A film released now would be wrong about "today" for a year or more.
+- **Sources:** CERN, 31 August 2026, https://home.cern/all-cern-accelerators-now-on-the-road-to-hilumi/ ; CERN, 29 June 2026, restart "from 2028", https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/
+- **Suggested fix, narration:** "CERN has made whole atoms of antihydrogen." This stays true whether the machines are on or off. No picture needs to change.
+- **In the same recording, 4:08.1 to 4:12.6:** change "All the antiprotons CERN makes in a year" to "All the antiprotons CERN can make in a year". The number is right, but it assumes the source runs non-stop for a whole year, which it does not do even in a normal year, and it makes none during the shutdown. On its own I would not send the film back for this line.
+- **No change needed:** the next two sentences (3:47 to 3:54) and the labels "ALPHA experiment, CERN" and "First direct test: ALPHA-g at CERN, 2023" describe results already obtained.
 
 ## What I recalculated or confirmed
 | In the film | Result |
@@ -31,10 +38,14 @@ None.
 - A small caption around 0:12 to 0:16, or a line in the video description: "Other potassium decays also release antineutrinos, which fly straight out."
 
 ## Not verified
+- The exact month in which the Antimatter Factory restarts. CERN gives only "from 2028" for the whole complex.
 - ALPHA's 2018 and 2023 papers: I did not open them in this check.
 - The newer, smaller positron rate for potassium-40 is a theoretical estimate. A 2025 talk by the KDK+ team, which is measuring it, gave no result yet. "Every few hours" holds either way.
 
 ## Sources I opened
+- CERN, all accelerators stopped, 31 August 2026: https://home.cern/all-cern-accelerators-now-on-the-road-to-hilumi/
+- CERN, start of the long shutdown, 29 June 2026: https://home.cern/cern-bids-farewell-to-the-lhc-and-enters-long-shutdown-3/
+- CERN Courier on the shutdown, 13 November 2026: https://cerncourier.com/a/a-shutdown-in-name-only/
 - Dirac 1931: https://wucj.lab.westlake.edu.cn/teach/CNYang/Lec7_dirac1931.pdf
 - Anderson 1933, The Positive Electron: https://aibolem.github.io/A_SPEc/barion_particles/b_uclphys/antimatter/anderson.pdf
 - CERN, Antimatter: https://home.cern/science/physics/antimatter
