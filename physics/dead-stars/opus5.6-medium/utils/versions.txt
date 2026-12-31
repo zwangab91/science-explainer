@@ -1,0 +1,127 @@
+Python: Python 3.13.18
+
+ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+built with gcc 13 (Ubuntu 13.2.0-23ubuntu3)
+configuration: --prefix=/usr --extra-version=3ubuntu5 --toolchain=hardened --libdir=/usr/lib/x86_64-linux-gnu --incdir=/usr/include/x86_64-linux-gnu --arch=amd64 --enable-gpl --disable-stripping --disable-omx --enable-gnutls --enable-libaom --enable-libass --enable-libbs2b --enable-libcaca --enable-libcdio --enable-libcodec2 --enable-libdav1d --enable-libflite --enable-libfontconfig --enable-libfreetype --enable-libfribidi --enable-libglslang --enable-libgme --enable-libgsm --enable-libharfbuzz --enable-libmp3lame --enable-libmysofa --enable-libopenjpeg --enable-libopenmpt --enable-libopus --enable-librubberband --enable-libshine --enable-libsnappy --enable-libsoxr --enable-libspeex --enable-libtheora --enable-libtwolame --enable-libvidstab --enable-libvorbis --enable-libvpx --enable-libwebp --enable-libx265 --enable-libxml2 --enable-libxvid --enable-libzimg --enable-openal --enable-opencl --enable-opengl --disable-sndio --enable-libvpl --disable-libmfx --enable-libdc1394 --enable-libdrm --enable-libiec61883 --enable-chromaprint --enable-frei0r --enable-ladspa --enable-libbluray --enable-libjack --enable-libpulse --enable-librabbitmq --enable-librist --enable-libsrt --enable-libssh --enable-libsvtav1 --enable-libx264 --enable-libzmq --enable-libzvbi --enable-lv2 --enable-sdl2 --enable-libplacebo --enable-librav1e --enable-pocketsphinx --enable-librsvg --enable-libjxl --enable-shared
+
+ffmpeg 7:6.1.1-3ubuntu5
+libegl1:amd64 1.7.0-1build1
+libgl1-mesa-dri:amd64 25.2.8-0ubuntu0.24.04.5
+libllvm17t64:amd64 1:17.0.6-9ubuntu1
+libllvm18:amd64 1:18.1.3-1ubuntu1
+libllvm20:amd64 1:20.1.2-0ubuntu1~24.04.3
+libx264-164:amd64 2:0.164.3108+git31e19f9-1anthropic2
+
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+
+pip freeze:
+affine==3.0.1
+annotated-types==0.8.0
+anyio==4.15.1
+argcomplete==3.1.4
+ast_serialize==0.11.2
+attrs==26.1.0
+beautifulsoup4==4.15.0
+blinker==1.7.0
+certifi==2026.10.19.post1
+cffi==2.1.1
+charset-normalizer==3.5.1
+click==8.5.0
+cloudpickle==3.1.3
+colorama==0.4.6
+conan==2.32.0
+cryptography==50.0.1
+dbus-python==1.3.2
+defusedxml==0.7.1
+distro==1.9.0
+dlinfo==2.0.0
+espeakng-loader==0.2.4
+et_xmlfile==2.0.0
+fasteners==0.20
+flatbuffers==25.12.19
+glcontext==3.3.0
+h11==0.16.0
+httpcore2==2.13.1
+httplib2==0.20.4
+httpx2==2.13.1
+idna==3.19
+iniconfig==2.3.1
+Jinja2==3.1.6
+joblib==1.6.0
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+kokoro-onnx==0.7.0
+launchpadlib==1.11.0
+lazr.restfulclient==0.14.6
+lazr.uri==1.0.6
+librt==0.15.0
+lxml==6.1.3
+magika==1.0.3
+markdownify==1.2.4
+markitdown==0.1.9
+MarkupSafe==3.0.4
+mcp==2.3.0
+mcp-types==2.3.0
+moderngl==5.13.0
+mypy==2.3.1
+mypy_extensions==1.1.0
+numpy==2.5.3
+oauthlib==3.2.2
+onnxruntime==1.29.0
+openpyxl==3.1.5
+opentelemetry-api==1.45.0
+packaging==26.3
+pandas==3.0.5
+patch-ng==1.19.1
+pathspec==1.1.1
+pdfminer.six==20260107
+pdfplumber==0.11.11
+phonemizer==3.6.0
+pillow==13.0.0.post1
+pluggy==1.6.0
+protobuf==7.36.2
+pybind11==3.1.0
+pycparser==3.12
+pydantic==2.13.5
+pydantic_core==2.46.5
+Pygments==2.21.0
+PyGObject==3.48.2
+PyJWT==2.15.0
+pyparsing==3.1.1
+pypdf==6.21.4
+pypdfium2==5.15.2
+pytest==9.1.1
+python-apt==2.7.7+ubuntu5.3
+python-dateutil==2.9.0.post0
+python-docx==1.2.0
+python-dotenv==1.2.4
+python-multipart==0.0.36
+python-pptx==1.0.2
+PyYAML==6.0.3
+rasterio==1.5.2
+referencing==0.37.0
+reportlab==5.1.3
+requests==2.34.2
+rpds-py==2026.9.1
+scipy==1.18.1
+setuptools==68.1.2
+sherpa-onnx-core==2.0.4
+sherpa_onnx==2.0.4
+six==1.17.0
+skia-python==144.1
+sniffio==1.3.1
+soundfile==0.14.0
+soupsieve==4.1.3
+sse-starlette==3.4.11
+starlette==1.7.0
+toml==0.10.2
+truststore==0.10.5
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+urllib3==2.8.1
+uvicorn==0.55.0
+wadllib==1.3.6
+wheel==0.42.0
+xlsxwriter==3.3.5
+xmltodict==0.13.0
+yq==3.1.0

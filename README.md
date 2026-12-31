@@ -82,6 +82,7 @@ This repository holds everything behind each film: the research, the exact promp
 |---|---|---|---|---|
 | [The First Three Minutes](physics/first-three-minutes/opus5.6-medium) | 4:13 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/first-three-minutes/opus5.6-medium/first-three-minutes.mp4) | code only so far |
 | [The Big Bang's Afterglow](physics/cmb-afterglow/opus5.6-medium) | 4:02 | [corrected](physics/cmb-afterglow/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/cmb-afterglow/opus5.6-medium/cmb-afterglow.mp4) | code only so far |
+| [What Holds Up a Dead Star?](physics/dead-stars/opus5.6-medium) | 4:48 | [corrected](physics/dead-stars/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/dead-stars/opus5.6-medium/dead-stars.mp4) | [package](physics/dead-stars/opus5.6-medium/utils/README.md) |
 | [The Expanding Universe](physics/expanding-universe/opus5.6-medium) | 4:15 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/expanding-universe/opus5.6-medium/expanding-universe.mp4) | [package](physics/expanding-universe/opus5.6-medium/utils/README.md) |
 | [Dark Energy](physics/dark-energy/opus5.6-medium) | 4:30 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/dark-energy/opus5.6-medium/dark-energy.mp4) | [package](physics/dark-energy/opus5.6-medium/utils/README.md) |
 | [Quantum Fluctuations](physics/quantum-fluctuations/opus5.6-medium) | 4:26 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-fluctuations/opus5.6-medium/quantum-fluctuations.mp4) | [package](physics/quantum-fluctuations/opus5.6-medium/utils/README.md) |
@@ -139,6 +140,6 @@ Also here:
 
 ## Numbers
 
-- 67 films are published here. 33 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $591 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 68 films are published here. 34 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $601 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026.

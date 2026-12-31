@@ -1,0 +1,458 @@
+1
+00:00:01,600 --> 00:00:04,549
+This is Sirius, the brightest
+star in the night sky.
+
+2
+00:00:04,819 --> 00:00:05,852
+And it's not alone.
+
+3
+00:00:06,122 --> 00:00:08,090
+That speck beside it is a dead star.
+
+4
+00:00:08,642 --> 00:00:10,736
+There's as much matter
+in it as in the Sun.
+
+5
+00:00:11,006 --> 00:00:12,337
+But it's smaller than the Earth.
+
+6
+00:00:12,981 --> 00:00:16,395
+Its gravity is four hundred
+thousand times stronger than ours.
+
+7
+00:00:16,665 --> 00:00:18,712
+And the fire inside went out long ago.
+
+8
+00:00:18,982 --> 00:00:20,473
+So why hasn't it collapsed?
+
+9
+00:00:24,153 --> 00:00:26,014
+Let's start with a star that's alive.
+
+10
+00:00:26,284 --> 00:00:28,170
+The Sun is a giant ball of gas,
+
+11
+00:00:28,170 --> 00:00:31,150
+and its own gravity is
+always trying to crush it.
+
+12
+00:00:31,610 --> 00:00:32,886
+What holds it up is heat.
+
+13
+00:00:33,156 --> 00:00:36,318
+Hot particles fly around
+inside, and push outward.
+
+14
+00:00:36,778 --> 00:00:38,621
+But heat leaks away, as sunlight.
+
+15
+00:00:38,891 --> 00:00:42,291
+So the Sun has to keep burning
+fuel, just to stay standing.
+
+16
+00:00:42,843 --> 00:00:44,503
+One day, the fuel will run out.
+
+17
+00:00:44,773 --> 00:00:48,560
+The outer layers will drift away,
+and gravity will squeeze what's left.
+
+18
+00:00:48,830 --> 00:00:50,098
+Smaller, and smaller.
+
+19
+00:00:50,368 --> 00:00:52,167
+Until it's about the size of the Earth.
+
+20
+00:00:52,719 --> 00:00:53,861
+And there, it stops.
+
+21
+00:00:54,131 --> 00:00:55,678
+Something new is pushing back.
+
+22
+00:00:56,415 --> 00:00:57,556
+Let's go inside.
+
+23
+00:00:57,826 --> 00:00:59,748
+The atoms here have been crushed apart.
+
+24
+00:01:00,018 --> 00:01:03,831
+The push comes from the loose electrons,
+and they follow a strange rule.
+
+25
+00:01:04,101 --> 00:01:06,957
+No two of them can ever do
+exactly the same thing.
+
+26
+00:01:07,509 --> 00:01:10,385
+Put some in a box, and only
+certain speeds are allowed.
+
+27
+00:01:10,655 --> 00:01:12,501
+Slow ones here, fast ones there.
+
+28
+00:01:12,771 --> 00:01:14,487
+Each speed has room for just two.
+
+29
+00:01:14,757 --> 00:01:18,040
+So when the slow spots fill
+up, the rest have to go faster.
+
+30
+00:01:18,592 --> 00:01:19,899
+Now squeeze the box.
+
+31
+00:01:20,169 --> 00:01:23,332
+The speeds spread apart, and
+everyone has to hurry up.
+
+32
+00:01:23,602 --> 00:01:26,959
+The tighter the squeeze, the faster
+they go, and the harder they push.
+
+33
+00:01:27,511 --> 00:01:30,867
+And they can't slow down, because
+every slower spot is taken.
+
+34
+00:01:31,137 --> 00:01:34,893
+Cool this star to almost absolute
+zero, and they'd still be racing.
+
+35
+00:01:35,445 --> 00:01:37,469
+So it isn't heat that holds up this star.
+
+36
+00:01:37,739 --> 00:01:38,558
+It's crowding.
+
+37
+00:01:38,828 --> 00:01:40,223
+It's called a white dwarf.
+
+38
+00:01:41,051 --> 00:01:42,256
+How strong is crowding?
+
+39
+00:01:42,526 --> 00:01:43,801
+Let's pour on more mass.
+
+40
+00:01:44,071 --> 00:01:44,736
+And look.
+
+41
+00:01:45,006 --> 00:01:46,247
+The star gets smaller.
+
+42
+00:01:46,891 --> 00:01:48,023
+It's a tug of war.
+
+43
+00:01:48,293 --> 00:01:50,150
+Squeeze a star to half its width,
+
+44
+00:01:50,150 --> 00:01:52,796
+and gravity's grip gets
+sixteen times stronger.
+
+45
+00:01:53,066 --> 00:01:55,468
+But the electrons push
+thirty-two times harder.
+
+46
+00:01:55,738 --> 00:01:58,884
+So the push catches up, and
+the star finds a new balance.
+
+47
+00:01:59,436 --> 00:02:02,796
+But keep going, and the
+electrons get faster, and faster,
+
+48
+00:02:02,796 --> 00:02:05,861
+until they run into the
+speed limit of the universe.
+
+49
+00:02:06,131 --> 00:02:07,180
+The speed of light.
+
+50
+00:02:07,732 --> 00:02:11,657
+Now squeeze to half the width, and
+the push only grows sixteen times.
+
+51
+00:02:11,927 --> 00:02:13,140
+The same as gravity.
+
+52
+00:02:13,410 --> 00:02:14,662
+It can never catch up.
+
+53
+00:02:15,306 --> 00:02:17,576
+That happens at about one point four Suns.
+
+54
+00:02:17,846 --> 00:02:23,693
+In nineteen thirty, a nineteen-year-old named
+Subrahmanyan Chandrasekhar worked on this at sea,
+
+55
+00:02:23,693 --> 00:02:25,417
+bound from India to England.
+
+56
+00:02:25,632 --> 00:02:29,045
+He saw that a heavy enough star
+can never rest as a white dwarf.
+
+57
+00:02:29,781 --> 00:02:34,423
+A few white dwarfs blow themselves to
+pieces before they ever reach that line.
+
+58
+00:02:34,670 --> 00:02:38,174
+But deep inside a giant star,
+a core of iron crosses it.
+
+59
+00:02:38,444 --> 00:02:41,527
+And it falls in, at up to about
+a quarter of the speed of light.
+
+60
+00:02:42,079 --> 00:02:46,404
+Electrons get rammed into protons,
+and together they turn into neutrons.
+
+61
+00:02:46,674 --> 00:02:49,446
+So the very thing that was
+holding it up, disappears.
+
+62
+00:02:50,090 --> 00:02:51,306
+In less than a second,
+
+63
+00:02:51,306 --> 00:02:55,065
+something the size of a planet
+becomes something the size of a city.
+
+64
+00:02:55,335 --> 00:02:56,824
+And then, it stops again.
+
+65
+00:02:57,468 --> 00:02:58,839
+This is a neutron star.
+
+66
+00:02:59,109 --> 00:03:02,906
+More matter than the Sun, in a ball
+about twenty-four kilometers wide.
+
+67
+00:03:03,734 --> 00:03:05,023
+How do we know they're real?
+
+68
+00:03:05,293 --> 00:03:06,511
+Because some of them tick.
+
+69
+00:03:09,179 --> 00:03:10,759
+In nineteen sixty-seven,
+
+70
+00:03:10,759 --> 00:03:13,261
+a student named Jocelyn Bell noticed a
+
+71
+00:03:13,261 --> 00:03:16,421
+strange mark on the charts
+of a radio telescope.
+
+72
+00:03:16,691 --> 00:03:18,883
+A pulse, every one and a third seconds.
+
+73
+00:03:19,435 --> 00:03:23,497
+When a star shrinks, it spins faster,
+like a skater pulling in her arms.
+
+74
+00:03:23,767 --> 00:03:27,278
+And beams of radio waves sweep
+around with it, like a lighthouse.
+
+75
+00:03:27,548 --> 00:03:28,729
+It's called a pulsar.
+
+76
+00:03:29,465 --> 00:03:31,356
+Some turn thirty times a second.
+
+77
+00:03:31,626 --> 00:03:33,267
+A white dwarf would fly apart.
+
+78
+00:03:33,537 --> 00:03:37,653
+The fastest one we know turns seven
+hundred and sixteen times a second.
+
+79
+00:03:37,923 --> 00:03:39,777
+Play that as sound, and it's a note.
+
+80
+00:03:41,801 --> 00:03:43,228
+So what's holding this one up?
+
+81
+00:03:43,498 --> 00:03:46,242
+Neutrons follow the
+same rule as electrons.
+
+82
+00:03:46,512 --> 00:03:50,319
+But crowding alone could only
+hold about zero point seven Suns.
+
+83
+00:03:50,779 --> 00:03:52,683
+The rest comes from the nuclear force.
+
+84
+00:03:52,953 --> 00:03:56,947
+Push two neutrons too close together,
+and they shove each other away, hard.
+
+85
+00:03:57,499 --> 00:03:58,925
+So let's pour on more mass.
+
+86
+00:03:59,195 --> 00:04:00,352
+One and a half Suns.
+
+87
+00:04:00,622 --> 00:04:01,169
+Two.
+
+88
+00:04:01,439 --> 00:04:02,667
+But now there's a catch.
+
+89
+00:04:02,937 --> 00:04:05,440
+Einstein found that pressure
+makes gravity, too.
+
+90
+00:04:05,710 --> 00:04:09,150
+So the harder this star pushes
+back, the harder it gets crushed.
+
+91
+00:04:09,702 --> 00:04:13,086
+Somewhere past two Suns, and
+nobody knows exactly where,
+
+92
+00:04:13,086 --> 00:04:14,718
+the last support gives way.
+
+93
+00:04:14,988 --> 00:04:17,498
+And this time, nothing
+we know of can stop it.
+
+94
+00:04:20,626 --> 00:04:22,369
+So, what holds up a dead star?
+
+95
+00:04:22,639 --> 00:04:24,532
+A living star is held up by heat.
+
+96
+00:04:24,802 --> 00:04:26,783
+A dead star is held up by crowding.
+
+97
+00:04:27,053 --> 00:04:28,250
+First, electrons.
+
+98
+00:04:28,520 --> 00:04:31,413
+Then, neutrons, with help
+from the nuclear force.
+
+99
+00:04:31,683 --> 00:04:32,990
+And after that, nothing.
+
+100
+00:04:33,634 --> 00:04:35,810
+Our Sun is much too light to go that far.
+
+101
+00:04:36,080 --> 00:04:39,467
+It'll stop at the first step,
+and slowly go cold and dark.
+
+102
+00:04:39,737 --> 00:04:40,757
+But it won't fall.
+
+103
+00:04:41,217 --> 00:04:42,272
+Heat runs out.
+
+104
+00:04:42,542 --> 00:04:43,723
+Crowding never does.

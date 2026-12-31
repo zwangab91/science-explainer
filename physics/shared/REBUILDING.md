@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-17 of 67 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+18 of 68 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -43,6 +43,7 @@ Each `BUILD.md` lists what its maker tested and the known gaps.
 - [Antimatter](../antimatter/opus5.6-medium/utils/README.md)
 - [Fission and Fusion](../fission-and-fusion/opus5.6-medium/utils/README.md)
 - [Parity Violation](../parity/opus5.6-medium/utils/README.md)
+- [What Holds Up a Dead Star?](../dead-stars/opus5.6-medium/utils/README.md)
 - [The Expanding Universe](../expanding-universe/opus5.6-medium/utils/README.md)
 - [Dark Energy](../dark-energy/opus5.6-medium/utils/README.md)
 - [Quantum Fluctuations](../quantum-fluctuations/opus5.6-medium/utils/README.md)
