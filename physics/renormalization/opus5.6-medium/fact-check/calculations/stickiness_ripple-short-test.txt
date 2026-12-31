@@ -1,0 +1,6 @@
+L 128 drift removed 0 A 0.10 boxes 8 nu 0.1225 +- 0.0053
+L 128 drift removed 1 A 0.10 boxes 8 nu 0.1234 +- 0.0016
+L 32 drift removed 0 A 0.10 boxes 300 nu 0.1164 +- 0.0017
+L 32 drift removed 1 A 0.10 boxes 300 nu 0.1148 +- 0.0018
+L 8 drift removed 0 A 0.10 boxes 2000 nu 0.1060 +- 0.0028
+L 8 drift removed 1 A 0.10 boxes 2000 nu 0.0983 +- 0.0026

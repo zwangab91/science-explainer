@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-26 of 71 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+31 of 73 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -35,6 +35,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 
 - [Moving at the Speed of Light](../light-speed/opus5.6-medium/utils/README.md)
 - [The Twin Paradox](../twin-paradox/opus5.6-medium/utils/README.md)
+- [The Michelson–Morley Experiment](../michelson-morley/opus5.6-medium/utils/README.md)
 - [General Relativity](../general-relativity/opus5.6-medium/utils/README.md)
 - [Weighing the Earth](../weighing-the-earth/opus5.6-medium/utils/README.md)
 - [Gravitational Waves](../gravitational-waves/opus5.6-medium/utils/README.md)
@@ -44,18 +45,22 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - [Superconductivity](../superconductivity/opus5.6-medium/utils/README.md)
 - [Antimatter](../antimatter/opus5.6-medium/utils/README.md)
 - [Fission and Fusion](../fission-and-fusion/opus5.6-medium/utils/README.md)
+- [Asymptotic Freedom](../asymptotic-freedom/opus5.6-medium/utils/README.md)
 - [Parity Violation](../parity/opus5.6-medium/utils/README.md)
 - [Where Elements Come From](../where-elements-come-from/opus5.6-medium/utils/README.md)
 - [What Holds Up a Dead Star?](../dead-stars/opus5.6-medium/utils/README.md)
 - [The Expanding Universe](../expanding-universe/opus5.6-medium/utils/README.md)
 - [Dark Energy](../dark-energy/opus5.6-medium/utils/README.md)
+- [Dark Matter](../dark-matter/opus5.6-medium/utils/README.md)
 - [Quantum Fluctuations](../quantum-fluctuations/opus5.6-medium/utils/README.md)
 - [The Casimir Effect](../casimir-effect/opus5.6-medium/utils/README.md)
 - [What If You Were an Atom?](../atom-film/opus5.6-medium/utils/README.md)
 - [What If You Were an Electron?](../electron-film/opus5.6-medium/utils/README.md)
 - [What If You Were a Molecule?](../molecule/opus5.6-medium/utils/README.md)
 - [Magnets and Phase Transitions](../magnets/opus5.6-medium/utils/README.md)
+- [Renormalization](../renormalization/opus5.6-medium/utils/README.md)
 - [Maxwell's Demon](../maxwells-demon/opus5.6-medium/utils/README.md)
 - [Symmetry and Generalized Symmetries](../symmetry/opus5.6-medium/utils/README.md)
+- [Gradient and Curl](../gradient-and-curl/opus5.6-medium/utils/README.md)
 - [Maxwell's Equations](../maxwells-equations/opus5.6-medium/utils/README.md)
 - [Nash Equilibrium](../nash-equilibrium/opus5.6-medium/utils/README.md)

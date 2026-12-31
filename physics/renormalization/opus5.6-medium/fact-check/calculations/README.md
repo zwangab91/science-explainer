@@ -1,0 +1,9 @@
+# Fact-check calculations: renormalization
+Written by the fact-checker (Claude, Opus 5.6), separate from the film's own code. Needs Python 3 with numpy (run with Python 3.13, numpy 2.5).
+The C++ files need a compiler: `g++ -O3 -march=native -o ripple stickiness_ripple.cpp` and `g++ -O3 -march=native -o equilibrium stickiness_equilibrium.cpp`.
+
+- `stickiness_ripple.cpp`: the check behind the one error found (2:41). A sideways ripple fades in many boxes of fake water, with each box's overall drift left in (0) or taken out (1). Run `./ripple SIZE BOXES 0or1 STRENGTH SEED` for sizes 8, 32 and 128. Result in the report: 0.101, 0.117, 0.130 with drift; 0.096, 0.112, 0.122 without. Those runs used more boxes; their exact settings and printouts were not kept. `stickiness_ripple-short-test.txt` is a later short test (strength 0.1; 2,000, 300 and 8 boxes; seeds 5 and 6). It only shows that the code runs. It is too noisy to show the shift.
+- `stickiness_equilibrium.cpp`: a second method that follows ripples the fluid makes by itself. Run `./equilibrium SIZE STEPS SEED 0`. Result in the report: 0.099 and 0.109 for sizes 8 and 32, from runs whose printouts were not kept. `stickiness_equilibrium-L128.txt` has the four runs at size 128, which scatter too much to use. `stickiness_equilibrium-short-test.txt` is a later short test (size 8 for 400,000 steps, size 32 for 60,000); at size 32 it is too short to be reliable.
+- `flow_past_post.py`: a small solver of the water equation past a round post. Run `python3 flow_past_post.py 120` (about 90 seconds). Result: 0.193 swings per post width, against 0.19 in the film; no whirlpools at 30. Output for 120 in `flow_past_post-result.txt`.
+
+The code is as first run, unchanged. The comparison of the magnets' energies with the exact solution was typed into the shell and not kept.

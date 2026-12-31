@@ -16,7 +16,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [The Twin Paradox](physics/twin-paradox/opus5.6-medium) | 4:30 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/twin-paradox/opus5.6-medium/twin-paradox.mp4) | [package](physics/twin-paradox/opus5.6-medium/utils/README.md) |
 | [Time Dilation](physics/muon-time-dilation/opus5.6-medium) | 3:57 | [corrected](physics/muon-time-dilation/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/muon-time-dilation/opus5.6-medium/muon-time-dilation.mp4) | code only so far |
 | [The Relativity of Simultaneity](physics/simultaneity/opus5.6-medium) | 3:40 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/simultaneity/opus5.6-medium/simultaneity.mp4) | code only so far |
-| [The Michelson–Morley Experiment](physics/michelson-morley/opus5.6-medium) | 4:16 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/michelson-morley/opus5.6-medium/michelson-morley.mp4) | code only so far |
+| [The Michelson–Morley Experiment](physics/michelson-morley/opus5.6-medium) | 4:16 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/michelson-morley/opus5.6-medium/michelson-morley.mp4) | [package](physics/michelson-morley/opus5.6-medium/utils/README.md) |
 | [E = mc²](physics/emc2/opus5.6-medium) | 3:36 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/emc2/opus5.6-medium/emc2.mp4) | code only so far |
 
 ### Gravity and black holes
@@ -72,7 +72,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [Antimatter](physics/antimatter/opus5.6-medium) | 4:36 | [corrected](physics/antimatter/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/antimatter/opus5.6-medium/antimatter.mp4) | [package](physics/antimatter/opus5.6-medium/utils/README.md) |
 | [Why Is There Something?](physics/why-there-is-something/opus5.6-medium) | 4:01 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/why-there-is-something/opus5.6-medium/why-there-is-something.mp4) | code only so far |
 | [Fission and Fusion](physics/fission-and-fusion/opus5.6-medium) | 4:27 | [corrected](physics/fission-and-fusion/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/fission-and-fusion/opus5.6-medium/fission-and-fusion.mp4) | [package](physics/fission-and-fusion/opus5.6-medium/utils/README.md) |
-| [Asymptotic Freedom](physics/asymptotic-freedom/opus5.6-medium) | 4:26 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/asymptotic-freedom/opus5.6-medium/asymptotic-freedom.mp4) | code only so far |
+| [Asymptotic Freedom](physics/asymptotic-freedom/opus5.6-medium) | 4:26 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/asymptotic-freedom/opus5.6-medium/asymptotic-freedom.mp4) | [package](physics/asymptotic-freedom/opus5.6-medium/utils/README.md) |
 | [Parity Violation](physics/parity/opus5.6-medium) | 4:06 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/parity/opus5.6-medium/parity.mp4) | [package](physics/parity/opus5.6-medium/utils/README.md) |
 | [Radioactive Half-Life](physics/half-life/opus5.6-medium) | 3:55 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/half-life/opus5.6-medium/half-life.mp4) | code only so far |
 | [Neutrino Oscillation](physics/neutrino-oscillation/opus5.6-medium) | 3:38 | [corrected](physics/neutrino-oscillation/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/neutrino-oscillation/opus5.6-medium/neutrino-oscillation.mp4) | code only so far |
@@ -87,6 +87,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [What Holds Up a Dead Star?](physics/dead-stars/opus5.6-medium) | 4:48 | [corrected](physics/dead-stars/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/dead-stars/opus5.6-medium/dead-stars.mp4) | [package](physics/dead-stars/opus5.6-medium/utils/README.md) |
 | [The Expanding Universe](physics/expanding-universe/opus5.6-medium) | 4:15 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/expanding-universe/opus5.6-medium/expanding-universe.mp4) | [package](physics/expanding-universe/opus5.6-medium/utils/README.md) |
 | [Dark Energy](physics/dark-energy/opus5.6-medium) | 4:30 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/dark-energy/opus5.6-medium/dark-energy.mp4) | [package](physics/dark-energy/opus5.6-medium/utils/README.md) |
+| [Dark Matter](physics/dark-matter/opus5.6-medium) | 4:42 | [corrected](physics/dark-matter/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/dark-matter/opus5.6-medium/dark-matter.mp4) | [package](physics/dark-matter/opus5.6-medium/utils/README.md) |
 | [Quantum Fluctuations](physics/quantum-fluctuations/opus5.6-medium) | 4:26 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-fluctuations/opus5.6-medium/quantum-fluctuations.mp4) | [package](physics/quantum-fluctuations/opus5.6-medium/utils/README.md) |
 | [The Casimir Effect](physics/casimir-effect/opus5.6-medium) | 4:43 | [corrected](physics/casimir-effect/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/casimir-effect/opus5.6-medium/casimir-effect.mp4) | [package](physics/casimir-effect/opus5.6-medium/utils/README.md) |
 
@@ -108,6 +109,7 @@ This repository holds everything behind each film: the research, the exact promp
 | Film | Length | Independent fact-check | Watch | Rebuild |
 |---|---|---|---|---|
 | [Magnets and Phase Transitions](physics/magnets/opus5.6-medium) | 3:55 | [corrected](physics/magnets/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/magnets/opus5.6-medium/magnets.mp4) | [package](physics/magnets/opus5.6-medium/utils/README.md) |
+| [Renormalization](physics/renormalization/opus5.6-medium) | 4:12 | [corrected](physics/renormalization/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/renormalization/opus5.6-medium/renormalization.mp4) | [package](physics/renormalization/opus5.6-medium/utils/README.md) |
 | [The Quantum Hall Effect](physics/quantum-hall-effect/opus5.6-medium) | 4:06 | [corrected](physics/quantum-hall-effect/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/quantum-hall-effect/opus5.6-medium/quantum-hall-effect.mp4) | code only so far |
 | [The Transistor](physics/transistor/opus5.6-medium) | 3:52 | [corrected](physics/transistor/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/transistor/opus5.6-medium/transistor.mp4) | code only so far |
 | [Entropy and the Arrow of Time](physics/entropy/opus5.6-medium) | 3:32 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/entropy/opus5.6-medium/entropy.mp4) | code only so far |
@@ -115,7 +117,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [Brownian Motion](physics/brownian-motion/opus5.6-medium) | 3:59 | [corrected](physics/brownian-motion/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/brownian-motion/opus5.6-medium/brownian-motion.mp4) | code only so far |
 | [Least Action](physics/least-action/opus5.6-medium) | 3:52 | [corrected](physics/least-action/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/least-action/opus5.6-medium/least-action.mp4) | code only so far |
 | [Symmetry and Generalized Symmetries](physics/symmetry/opus5.6-medium) | 4:11 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/symmetry/opus5.6-medium/symmetry.mp4) | [package](physics/symmetry/opus5.6-medium/utils/README.md) |
-| [Gradient and Curl](physics/gradient-and-curl/opus5.6-medium) | 3:47 | [corrected](physics/gradient-and-curl/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/gradient-and-curl/opus5.6-medium/gradient-and-curl.mp4) | code only so far |
+| [Gradient and Curl](physics/gradient-and-curl/opus5.6-medium) | 3:47 | [corrected](physics/gradient-and-curl/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/gradient-and-curl/opus5.6-medium/gradient-and-curl.mp4) | [package](physics/gradient-and-curl/opus5.6-medium/utils/README.md) |
 | [Maxwell's Equations](physics/maxwells-equations/opus5.6-medium) | 4:12 | [corrected](physics/maxwells-equations/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/maxwells-equations/opus5.6-medium/maxwells-equations.mp4) | [package](physics/maxwells-equations/opus5.6-medium/utils/README.md) |
 | [Nash Equilibrium](physics/nash-equilibrium/opus5.6-medium) | 4:01 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/nash-equilibrium/opus5.6-medium/nash-equilibrium.mp4) | [package](physics/nash-equilibrium/opus5.6-medium/utils/README.md) |
 
@@ -144,6 +146,6 @@ Also here:
 
 ## Numbers
 
-- 71 films are published here. 38 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $634 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 73 films are published here. 40 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $659 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026.

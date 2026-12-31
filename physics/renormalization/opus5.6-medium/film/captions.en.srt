@@ -1,0 +1,383 @@
+1
+00:00:01,200 --> 00:00:03,165
+Watch the water behind this post.
+
+2
+00:00:03,375 --> 00:00:04,378
+Whirlpools.
+
+3
+00:00:04,588 --> 00:00:07,042
+Left, right, left, right, like clockwork.
+
+4
+00:00:07,692 --> 00:00:12,257
+But a single drop of this stream holds over a billion trillion molecules.
+
+5
+00:00:12,467 --> 00:00:15,123
+And not one of them knows what a whirlpool is.
+
+6
+00:00:15,333 --> 00:00:16,884
+They just jiggle, and bump.
+
+7
+00:00:17,534 --> 00:00:19,318
+So who is drawing the swirls?
+
+8
+00:00:19,528 --> 00:00:21,390
+And here is the stranger part.
+
+9
+00:00:21,600 --> 00:00:25,954
+Engineers can calculate this pattern, and they never mention a molecule.
+
+10
+00:00:26,164 --> 00:00:28,962
+To describe the water, they need just two numbers.
+
+11
+00:00:29,172 --> 00:00:31,121
+How heavy it is, and how sticky.
+
+12
+00:00:31,771 --> 00:00:33,399
+So where did all the atoms go?
+
+13
+00:00:38,849 --> 00:00:41,618
+Let's build a fake water, as silly as we can.
+
+14
+00:00:41,828 --> 00:00:43,368
+Little dots, on a grid.
+
+15
+00:00:43,578 --> 00:00:46,234
+At every tick, each dot hops one step.
+
+16
+00:00:46,444 --> 00:00:48,139
+When dots meet, they scatter.
+
+17
+00:00:48,349 --> 00:00:51,919
+No dot is ever lost, and their total push stays the same.
+
+18
+00:00:52,129 --> 00:00:53,573
+Those are all the rules.
+
+19
+00:00:54,123 --> 00:00:55,908
+Does that look like water to you?
+
+20
+00:00:56,758 --> 00:00:57,920
+Now, zoom out.
+
+21
+00:00:58,130 --> 00:01:01,736
+Take each little patch of dots, and replace it with one arrow.
+
+22
+00:01:01,946 --> 00:01:02,892
+The average.
+
+23
+00:01:03,102 --> 00:01:04,317
+Then do it again.
+
+24
+00:01:04,527 --> 00:01:05,382
+And again.
+
+25
+00:01:06,432 --> 00:01:07,660
+The jitter fades.
+
+26
+00:01:07,870 --> 00:01:09,454
+And something else comes through.
+
+27
+00:01:10,504 --> 00:01:13,050
+Because upstream, there is a post in the way.
+
+28
+00:01:13,260 --> 00:01:14,636
+Just like in the stream.
+
+29
+00:01:14,846 --> 00:01:16,143
+Now add some dye.
+
+30
+00:01:19,193 --> 00:01:20,196
+Whirlpools.
+
+31
+00:01:20,406 --> 00:01:21,935
+Left, right, left, right.
+
+32
+00:01:22,145 --> 00:01:23,822
+Nobody put them in the rules.
+
+33
+00:01:25,072 --> 00:01:26,448
+Maybe we got lucky.
+
+34
+00:01:26,658 --> 00:01:29,299
+So let's try a completely different fake world.
+
+35
+00:01:29,509 --> 00:01:30,471
+No grid.
+
+36
+00:01:30,681 --> 00:01:35,066
+These dots fly anywhere, at any speed, and neighbors shuffle their speeds.
+
+37
+00:01:35,276 --> 00:01:36,205
+Zoom out.
+
+38
+00:01:39,455 --> 00:01:40,791
+The same whirlpools.
+
+39
+00:01:41,001 --> 00:01:43,937
+And here is the textbook equation for real water.
+
+40
+00:01:44,147 --> 00:01:46,654
+The same again, to nearly the same rhythm.
+
+41
+00:01:47,304 --> 00:01:49,153
+Three different worlds underneath.
+
+42
+00:01:49,363 --> 00:01:51,007
+One kind of flow on top.
+
+43
+00:01:52,257 --> 00:01:52,963
+Why?
+
+44
+00:01:53,173 --> 00:01:55,101
+Because zooming out is a filter.
+
+45
+00:01:55,311 --> 00:01:58,501
+Random jiggles point every which way, so they cancel.
+
+46
+00:01:58,711 --> 00:02:02,225
+Average a hundred dots, and the jitter is ten times smaller.
+
+47
+00:02:02,435 --> 00:02:05,572
+Average a million, and it is a thousand times smaller.
+
+48
+00:02:06,222 --> 00:02:07,836
+But some things can't cancel.
+
+49
+00:02:08,046 --> 00:02:11,184
+When two dots collide, they can't destroy their push.
+
+50
+00:02:11,394 --> 00:02:12,971
+They can only pass it on.
+
+51
+00:02:13,181 --> 00:02:15,142
+And no dot ever disappears.
+
+52
+00:02:15,352 --> 00:02:18,562
+So when everything else has faded, that is what is left.
+
+53
+00:02:18,772 --> 00:02:21,275
+How much stuff there is, and where it is going.
+
+54
+00:02:22,025 --> 00:02:23,091
+And the atoms?
+
+55
+00:02:23,301 --> 00:02:24,536
+They haven't vanished.
+
+56
+00:02:24,746 --> 00:02:26,866
+They are packed inside those two numbers.
+
+57
+00:02:27,076 --> 00:02:30,864
+Honey is made of different molecules, so it gets different numbers.
+
+58
+00:02:31,074 --> 00:02:34,513
+It is thousands of times stickier, so no whirlpools here.
+
+59
+00:02:34,723 --> 00:02:36,573
+But it follows the same equation.
+
+60
+00:02:37,623 --> 00:02:38,943
+This trick has a name.
+
+61
+00:02:39,153 --> 00:02:40,082
+Zoom out.
+
+62
+00:02:40,292 --> 00:02:41,710
+Work out the new numbers.
+
+63
+00:02:41,920 --> 00:02:43,063
+Zoom out again.
+
+64
+00:02:43,273 --> 00:02:45,013
+That is renormalization.
+
+65
+00:02:45,223 --> 00:02:47,564
+Leo Kadanoff pictured it with blocks.
+
+66
+00:02:47,774 --> 00:02:50,464
+Kenneth Wilson turned it into a working tool,
+
+67
+00:02:50,464 --> 00:02:53,187
+and won the nineteen eighty-two Nobel Prize.
+
+68
+00:02:53,837 --> 00:02:55,362
+And it does more than erase.
+
+69
+00:02:55,572 --> 00:02:57,100
+Here are three magnets.
+
+70
+00:02:57,310 --> 00:03:00,035
+Each square is an atom, pointing up, or down.
+
+71
+00:03:00,245 --> 00:03:02,978
+Their temperatures are just one percent apart.
+
+72
+00:03:03,188 --> 00:03:04,719
+Can you see which is which?
+
+73
+00:03:05,769 --> 00:03:06,863
+Now zoom out.
+
+74
+00:03:07,073 --> 00:03:09,033
+Every block of nine takes a vote.
+
+75
+00:03:09,243 --> 00:03:10,097
+And again.
+
+76
+00:03:10,307 --> 00:03:11,162
+And again.
+
+77
+00:03:12,612 --> 00:03:14,848
+The warm one dissolves into noise.
+
+78
+00:03:15,058 --> 00:03:17,415
+The cool one settles on a single answer.
+
+79
+00:03:17,625 --> 00:03:19,643
+And the one in the middle, right at the
+
+80
+00:03:19,643 --> 00:03:22,265
+tipping point, keeps the same look at every zoom.
+
+81
+00:03:22,815 --> 00:03:25,221
+So most differences fade as you zoom out.
+
+82
+00:03:25,431 --> 00:03:26,786
+But a few of them grow.
+
+83
+00:03:26,996 --> 00:03:29,789
+Renormalization tells you which ones matter.
+
+84
+00:03:30,939 --> 00:03:33,187
+That is why physics is possible at all.
+
+85
+00:03:33,397 --> 00:03:37,971
+George Stokes wrote down the laws of flowing water in eighteen forty-five.
+
+86
+00:03:38,181 --> 00:03:41,230
+It took about sixty more years for experiments to
+
+87
+00:03:41,230 --> 00:03:44,550
+convince the last serious doubters that atoms exist.
+
+88
+00:03:44,760 --> 00:03:45,976
+He didn't need them.
+
+89
+00:03:46,726 --> 00:03:48,254
+Does the trick ever fail?
+
+90
+00:03:48,464 --> 00:03:49,235
+Yes.
+
+91
+00:03:49,445 --> 00:03:52,647
+Squeeze water into a gap about three molecules wide,
+
+92
+00:03:52,647 --> 00:03:55,092
+and there is no crowd left to average.
+
+93
+00:03:55,302 --> 00:03:57,543
+Now every molecule matters again.
+
+94
+00:03:58,393 --> 00:04:00,903
+But for a stream, you can forget the atoms.
+
+95
+00:04:01,113 --> 00:04:04,783
+Step back far enough, and almost everything about them cancels.
+
+96
+00:04:04,993 --> 00:04:07,440
+What is left over is what we call water.

@@ -1,0 +1,269 @@
+{
+"total": 247.331,
+"lines": [
+{
+"id": "h1",
+"s": 2.2,
+"e": 5.256,
+"text": "Right now, you are moving at thirty kilometers per second."
+},
+{
+"id": "h2",
+"s": 5.706,
+"e": 10.605,
+"text": "That's how fast the Earth circles the Sun. New York to Boston, in ten seconds."
+},
+{
+"id": "h3",
+"s": 11.205,
+"e": 12.515,
+"text": "And you can't feel a thing."
+},
+{
+"id": "h4",
+"s": 13.415,
+"e": 20.948,
+"text": "But in 1887, two scientists were sure they could catch it happening, using nothing but a beam of light."
+},
+{
+"id": "h5",
+"s": 21.648,
+"e": 22.473,
+"text": "They failed."
+},
+{
+"id": "h6",
+"s": 23.073,
+"e": 26.354,
+"text": "And that failure helped change what we mean by space, and time."
+},
+{
+"id": "a1",
+"s": 30.554,
+"e": 34.42,
+"text": "Back then, the logic seemed airtight. Sound is a wave, in air."
+},
+{
+"id": "a2",
+"s": 34.87,
+"e": 36.674,
+"text": "Ripples are a wave, in water."
+},
+{
+"id": "a3",
+"s": 37.124,
+"e": 40.538,
+"text": "And light is a wave too. So it must be a wave, in something."
+},
+{
+"id": "a4",
+"s": 41.338,
+"e": 45.084,
+"text": "Nobody had ever seen this something. But it had a name. The ether."
+},
+{
+"id": "a5",
+"s": 45.584,
+"e": 48.152,
+"text": "An invisible ocean, filling all of space."
+},
+{
+"id": "a6",
+"s": 48.752,
+"e": 56.23,
+"text": "And if the Earth is racing through that ocean, there should be a wind. An ether wind, blowing through everything. Even through you."
+},
+{
+"id": "b1",
+"s": 57.23,
+"e": 60.987,
+"text": "So how do you catch a wind that nobody can feel? You hold a race."
+},
+{
+"id": "b2",
+"s": 61.687,
+"e": 69.73,
+"text": "Picture a river, and two identical boats. One goes straight across, and back. The other goes the same distance downstream, and back."
+},
+{
+"id": "b3",
+"s": 70.23,
+"e": 73.099,
+"text": "Same boats. Same distance. So, who wins?"
+},
+{
+"id": "b4",
+"s": 75.099,
+"e": 77.772,
+"text": "With the current behind it, this one flies ahead."
+},
+{
+"id": "b5",
+"s": 78.122,
+"e": 81.604,
+"text": "But then it has to turn around, and crawl home, against the flow."
+},
+{
+"id": "b6",
+"s": 84.404,
+"e": 86.954,
+"text": "The boat going across wins. Every time."
+},
+{
+"id": "b7",
+"s": 89.354,
+"e": 94.677,
+"text": "And here's the trick. Even if you couldn't see the water at all, the race would tell you it was moving."
+},
+{
+"id": "c1",
+"s": 95.777,
+"e": 99.284,
+"text": "Albert Michelson and Edward Morley built that race, for light."
+},
+{
+"id": "c2",
+"s": 99.884,
+"e": 107.751,
+"text": "One beam hits a half-silvered mirror, and splits in two. Each half runs down its own arm, bounces off a mirror, and comes home."
+},
+{
+"id": "c3",
+"s": 108.351,
+"e": 111.702,
+"text": "If there's an ether wind, one of them has to come home late."
+},
+{
+"id": "c4",
+"s": 112.402,
+"e": 115.741,
+"text": "How late? By about a thousandth of the width of a human hair."
+},
+{
+"id": "c5",
+"s": 116.441,
+"e": 118.205,
+"text": "No clock on Earth could time that."
+},
+{
+"id": "d1",
+"s": 119.005,
+"e": 123.559,
+"text": "But light can time itself. When the two beams meet again, their waves add up."
+},
+{
+"id": "d2",
+"s": 123.959,
+"e": 128.282,
+"text": "Crest on crest, you get bright. Crest on trough, they cancel out. Dark."
+},
+{
+"id": "d3",
+"s": 128.982,
+"e": 137.043,
+"text": "Across the whole view, that makes a pattern of stripes. And if one beam falls behind, by even a fraction of a wave, the stripes slide."
+},
+{
+"id": "e1",
+"s": 138.043,
+"e": 146.065,
+"text": "Now, the clever part. They built it all on a huge block of stone, floating on a pool of liquid mercury, so the whole thing could turn."
+},
+{
+"id": "e2",
+"s": 146.565,
+"e": 151.935,
+"text": "As it turns, the two beams trade places. First one is fighting the wind, then the other."
+},
+{
+"id": "e3",
+"s": 152.435,
+"e": 157.703,
+"text": "So the stripes should slide back and forth, by almost half a stripe. Impossible to miss."
+},
+{
+"id": "e4",
+"s": 158.603,
+"e": 160.576,
+"text": "They set it turning. And they looked."
+},
+{
+"id": "f1",
+"s": 166.576,
+"e": 167.259,
+"text": "Nothing."
+},
+{
+"id": "f2",
+"s": 168.859,
+"e": 172.538,
+"text": "This is what the ether predicted. And this, is what they measured."
+},
+{
+"id": "f3",
+"s": 173.838,
+"e": 180.697,
+"text": "Others tried again. On a mountaintop. In a balloon. And the better the instruments got, the more perfect the tie."
+},
+{
+"id": "g1",
+"s": 181.797,
+"e": 188.916,
+"text": "There was no wind. And in 1905, Albert Einstein drew the bold conclusion. There is no ocean either."
+},
+{
+"id": "g2",
+"s": 189.516,
+"e": 196.612,
+"text": "Light doesn't need anything to travel through. And its speed is the same for everyone, no matter how fast they're moving."
+},
+{
+"id": "g3",
+"s": 197.412,
+"e": 206.924,
+"text": "That is deeply strange. Chase a boat, and you start to catch up. Chase a beam of light, as fast as you like, and it still races away from you at full speed."
+},
+{
+"id": "g4",
+"s": 207.724,
+"e": 213.878,
+"text": "And if the speed of light won't budge, something else has to. That something, is time and distance themselves."
+},
+{
+"id": "i1",
+"s": 215.178,
+"e": 217.047,
+"text": "So here's how to tell it to a friend."
+},
+{
+"id": "i2",
+"s": 217.447,
+"e": 225.083,
+"text": "If light were a ripple in some invisible ocean, the Earth's motion would make a wind, and light would be slower one way than another."
+},
+{
+"id": "i3",
+"s": 225.483,
+"e": 229.079,
+"text": "So two people raced light against itself. And it was a tie."
+},
+{
+"id": "i4",
+"s": 229.679,
+"e": 233.686,
+"text": "No wind. No ocean. Just light, at one speed, for everyone."
+},
+{
+"id": "i5",
+"s": 235.486,
+"e": 239.675,
+"text": "And since this video started, you've traveled about seven thousand kilometers."
+},
+{
+"id": "i6",
+"s": 240.375,
+"e": 241.331,
+"text": "Did you feel it?"
+}
+]
+}

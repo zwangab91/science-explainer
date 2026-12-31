@@ -5,9 +5,9 @@ G=[('Relativity',['light-speed','twin-paradox','muon-time-dilation','simultaneit
 ('Quantum physics',['double-slit','uncertainty-principle','quantum-tunnelling','schrodingers-cat','entanglement','quantum-eraser','quantum-teleportation','quantum-computing','aharonov-bohm','stern-gerlach','pauli-exclusion','bose-einstein-condensate','laser-cooling','superconductivity']),
 ('Atoms and light',['photoelectric-effect','blackbody-radiation','atomic-spectra','lasers','rutherford-gold-foil']),
 ('Particles and forces',['standard-model','feynman-diagrams','higgs-field','antimatter','why-there-is-something','fission-and-fusion','asymptotic-freedom','parity','half-life','neutrino-oscillation']),
-('The universe and empty space',['first-three-minutes','cmb-afterglow','where-elements-come-from','dead-stars','expanding-universe','dark-energy','quantum-fluctuations','casimir-effect']),
+('The universe and empty space',['first-three-minutes','cmb-afterglow','where-elements-come-from','dead-stars','expanding-universe','dark-energy','dark-matter','quantum-fluctuations','casimir-effect']),
 ('What would I see?',['atom-film','electron-film','molecule','neutrino','collider-proton','neutron-star-surface','falling-into-the-sun','shrinking']),
-('Matter, symmetry and mathematics',['magnets','quantum-hall-effect','transistor','entropy','maxwells-demon','brownian-motion','least-action','symmetry','gradient-and-curl','maxwells-equations','nash-equilibrium'])]
+('Matter, symmetry and mathematics',['magnets','renormalization','quantum-hall-effect','transistor','entropy','maxwells-demon','brownian-motion','least-action','symmetry','gradient-and-curl','maxwells-equations','nash-equilibrium'])]
 assert sorted(sum([b for a,b in G],[]))==sorted(M)
 RBH=json.load(open('/tmp/w/rbhost.json')); TST=json.load(open('/tmp/w/tested.json')) if os.path.exists('/tmp/w/tested.json') else {}
 def table(pre):
@@ -91,7 +91,7 @@ Data, images and tools by other people that were used to make the films. Each fi
 | What | Source |
 |---|---|
 | Milky Way panorama in Standing on a Neutron Star | ESO/S. Brunier, CC BY 4.0, edited |
-| Milky Way in Hawking Radiation | Solar System Scope, CC BY 4.0 |
+| Milky Way in Hawking Radiation; Earth in The Michelson–Morley Experiment | Solar System Scope, CC BY 4.0 |
 | Earth and Moon surfaces | NASA Blue Marble and NASA-derived maps, through the `three` and `three-globe` packages |
 | People | [Microsoft Rocketbox avatars](https://github.com/microsoft/Microsoft-Rocketbox), MIT licence |
 | Hand model | `@webxr-input-profiles/assets` |

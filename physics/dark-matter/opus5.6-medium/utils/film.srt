@@ -1,0 +1,391 @@
+1
+00:00:05,400 --> 00:00:06,867
+This is a galaxy.
+
+2
+00:00:06,907 --> 00:00:09,899
+Billions of suns, all circling one center.
+
+3
+00:00:10,299 --> 00:00:11,820
+And it has a problem.
+
+4
+00:00:11,860 --> 00:00:15,158
+It is spinning so fast that it
+should be flying apart.
+
+5
+00:00:15,358 --> 00:00:18,402
+If the only thing holding it
+together were the gravity of
+
+6
+00:00:18,402 --> 00:00:21,319
+everything we can see, this is
+what would happen.
+
+7
+00:00:24,619 --> 00:00:25,766
+But it doesn't.
+
+8
+00:00:25,806 --> 00:00:28,012
+Something we can't see is holding on.
+
+9
+00:00:30,112 --> 00:00:32,847
+To track it down, you need just one idea.
+
+10
+00:00:32,887 --> 00:00:35,138
+Speed tells you how strong the pull is.
+
+11
+00:00:35,438 --> 00:00:38,929
+The Earth circles the Sun at thirty
+kilometers a second.
+
+12
+00:00:38,969 --> 00:00:42,626
+The Sun's gravity is just strong enough
+to keep bending its path.
+
+13
+00:00:42,666 --> 00:00:45,622
+Push it past forty-two, and the Sun loses it.
+
+14
+00:00:46,522 --> 00:00:50,126
+Farther out, the pull is weaker, so
+planets have to go slower.
+
+15
+00:00:50,166 --> 00:00:51,965
+Neptune does only five.
+
+16
+00:00:52,265 --> 00:00:55,581
+So if you know how fast something
+circles, and how far out
+
+17
+00:00:55,581 --> 00:00:58,454
+it is, you can weigh whatever it is circling.
+
+18
+00:00:59,154 --> 00:01:00,620
+Now weigh a galaxy.
+
+19
+00:01:00,660 --> 00:01:03,552
+Most of its starlight is bunched
+up near the middle.
+
+20
+00:01:03,592 --> 00:01:07,069
+So the outskirts should drift along
+slowly, like Neptune.
+
+21
+00:01:07,369 --> 00:01:10,620
+In the nineteen seventies, Vera
+Rubin and Kent Ford
+
+22
+00:01:10,620 --> 00:01:13,278
+checked, in one galaxy after another.
+
+23
+00:01:13,318 --> 00:01:15,978
+The side turning toward us looks slightly bluer.
+
+24
+00:01:16,018 --> 00:01:18,527
+The side turning away looks slightly redder.
+
+25
+00:01:18,567 --> 00:01:21,026
+The size of that shift gives you the speed.
+
+26
+00:01:21,626 --> 00:01:23,858
+Here is one well measured galaxy.
+
+27
+00:01:23,898 --> 00:01:27,573
+This is how fast it should turn, if
+what we see is all there is.
+
+28
+00:01:27,613 --> 00:01:29,042
+Up, and then down.
+
+29
+00:01:29,542 --> 00:01:31,858
+And this is how fast it really turns.
+
+30
+00:01:34,558 --> 00:01:36,438
+It barely slows down at all.
+
+31
+00:01:36,478 --> 00:01:40,091
+To hold on to its outer edge, you
+need about five times more
+
+32
+00:01:40,091 --> 00:01:43,041
+gravity than everything we can see provides.
+
+33
+00:01:43,841 --> 00:01:45,552
+So let's add what's missing.
+
+34
+00:01:45,592 --> 00:01:50,270
+A huge, round cloud of extra mass, with
+the galaxy sitting inside it.
+
+35
+00:01:50,970 --> 00:01:52,238
+Same stars.
+
+36
+00:01:52,438 --> 00:01:53,713
+Same speeds.
+
+37
+00:01:53,913 --> 00:01:56,062
+On the left, only what we can see.
+
+38
+00:01:56,102 --> 00:01:57,744
+On the right, with the cloud.
+
+39
+00:02:01,844 --> 00:02:03,671
+That cloud is called a halo.
+
+40
+00:02:03,711 --> 00:02:06,610
+And whatever it is made of is
+called dark matter.
+
+41
+00:02:06,650 --> 00:02:08,921
+Though dark is not quite the right word.
+
+42
+00:02:08,961 --> 00:02:10,198
+It isn't black.
+
+43
+00:02:10,238 --> 00:02:11,414
+It's see-through.
+
+44
+00:02:11,454 --> 00:02:14,466
+Light goes straight through it, as
+if nothing were there.
+
+45
+00:02:15,066 --> 00:02:16,383
+And it's enormous.
+
+46
+00:02:16,423 --> 00:02:18,279
+This is our own Milky Way.
+
+47
+00:02:18,879 --> 00:02:20,428
+And this is its halo.
+
+48
+00:02:22,728 --> 00:02:25,442
+Could it just be ordinary stuff
+that doesn't shine?
+
+49
+00:02:25,482 --> 00:02:28,240
+Dead stars, stray planets, black holes?
+
+50
+00:02:28,440 --> 00:02:29,888
+Astronomers looked.
+
+51
+00:02:29,928 --> 00:02:33,693
+When a dark object drifts in front of
+a star, its gravity bends
+
+52
+00:02:33,693 --> 00:02:37,161
+the star's light, and the star
+brightens for a while.
+
+53
+00:02:37,861 --> 00:02:41,503
+So they watched nearly eighty million
+stars, for twenty years.
+
+54
+00:02:41,543 --> 00:02:44,099
+If the halo were full of dark stars, they should
+
+55
+00:02:44,099 --> 00:02:46,316
+have seen hundreds of these flashes.
+
+56
+00:02:46,816 --> 00:02:48,316
+They saw thirteen.
+
+57
+00:02:48,356 --> 00:02:50,709
+And ordinary stars explain them all.
+
+58
+00:02:51,709 --> 00:02:53,764
+Or maybe we have gravity wrong?
+
+59
+00:02:53,804 --> 00:02:57,559
+It's a fair question, and some
+physicists are still working on it.
+
+60
+00:02:57,599 --> 00:02:59,250
+But look at what happened here.
+
+61
+00:02:59,650 --> 00:03:03,180
+Two giant clusters of galaxies
+ran into each other.
+
+62
+00:03:03,220 --> 00:03:06,765
+The galaxies are so far apart that
+they slip right past.
+
+63
+00:03:06,805 --> 00:03:08,880
+But the hot gas between them can't.
+
+64
+00:03:08,920 --> 00:03:11,656
+It slams together, and gets left behind.
+
+65
+00:03:12,956 --> 00:03:17,500
+That gas outweighs all the stars in those
+galaxies, several times over.
+
+66
+00:03:17,540 --> 00:03:22,263
+So if there were no dark matter, most of the
+gravity should be here, with the gas.
+
+67
+00:03:22,763 --> 00:03:25,747
+But gravity bends light, so we
+can map it, by how it
+
+68
+00:03:25,747 --> 00:03:28,170
+warps the galaxies in the background.
+
+69
+00:03:28,210 --> 00:03:30,421
+And most of it isn't with the gas.
+
+70
+00:03:30,461 --> 00:03:32,583
+It's out here, with the galaxies.
+
+71
+00:03:32,983 --> 00:03:37,296
+Most of the mass sailed straight through the
+crash, as if nothing were in the way.
+
+72
+00:03:38,596 --> 00:03:41,797
+Add it all up, and the universe
+holds about five times
+
+73
+00:03:41,797 --> 00:03:44,349
+more dark matter than ordinary matter.
+
+74
+00:03:44,649 --> 00:03:47,207
+It is probably streaming through you right now.
+
+75
+00:03:47,247 --> 00:03:49,139
+But it's spread incredibly thin.
+
+76
+00:03:49,179 --> 00:03:53,943
+Inside the whole Earth, at any moment, there
+is about one bag of sugar's worth.
+
+77
+00:03:54,843 --> 00:03:56,645
+That's why you never notice it.
+
+78
+00:03:56,685 --> 00:03:59,256
+But a galaxy is mostly empty space.
+
+79
+00:03:59,296 --> 00:04:03,095
+Fill all of that, even this thinly,
+and it outweighs the stars.
+
+80
+00:04:03,795 --> 00:04:05,348
+So what is it made of?
+
+81
+00:04:05,388 --> 00:04:06,718
+Nobody knows.
+
+82
+00:04:06,918 --> 00:04:11,296
+A mile underground, in South Dakota,
+tons of liquid xenon wait in
+
+83
+00:04:11,296 --> 00:04:15,300
+the dark, for one particle of it
+to bump into one atom.
+
+84
+00:04:16,000 --> 00:04:21,311
+In twenty twenty-six, the team reported a single
+flash they couldn't easily explain.
+
+85
+00:04:21,351 --> 00:04:23,542
+One flash is not a discovery.
+
+86
+00:04:23,582 --> 00:04:25,077
+They are still watching.
+
+87
+00:04:25,977 --> 00:04:28,283
+So, why don't galaxies fly apart?
+
+88
+00:04:28,323 --> 00:04:31,196
+Because the part we can see is the small part.
+
+89
+00:04:31,696 --> 00:04:33,315
+Switch off every star.
+
+90
+00:04:34,815 --> 00:04:36,922
+Most of the galaxy is still there.

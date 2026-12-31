@@ -1,0 +1,572 @@
+{
+"dur": 282.1220416666667,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 5.4,
+"t1": 6.567,
+"text": "This is a galaxy."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 6.907,
+"t1": 9.599,
+"text": "Billions of suns, all circling one center."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 10.299,
+"t1": 11.52,
+"text": "And it has a problem."
+},
+{
+"id": "a2",
+"i": 1,
+"t0": 11.86,
+"t1": 14.858,
+"text": "It is spinning so fast that it should be flying apart."
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 15.358,
+"t1": 21.019,
+"text": "If the only thing holding it together were the gravity of everything we can see, this is what would happen."
+},
+{
+"id": "a4",
+"i": 0,
+"t0": 24.619,
+"t1": 25.466,
+"text": "But it doesn't."
+},
+{
+"id": "a4",
+"i": 1,
+"t0": 25.806,
+"t1": 27.712,
+"text": "Something we can't see is holding on."
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 30.112,
+"t1": 32.547,
+"text": "To track it down, you need just one idea."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 32.887,
+"t1": 34.838,
+"text": "Speed tells you how strong the pull is."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 35.438,
+"t1": 38.629,
+"text": "The Earth circles the Sun at thirty kilometers a second."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 38.969,
+"t1": 42.326,
+"text": "The Sun's gravity is just strong enough to keep bending its path."
+},
+{
+"id": "b2",
+"i": 2,
+"t0": 42.666,
+"t1": 45.322,
+"text": "Push it past forty-two, and the Sun loses it."
+},
+{
+"id": "b3",
+"i": 0,
+"t0": 46.522,
+"t1": 49.826,
+"text": "Farther out, the pull is weaker, so planets have to go slower."
+},
+{
+"id": "b3",
+"i": 1,
+"t0": 50.166,
+"t1": 51.665,
+"text": "Neptune does only five."
+},
+{
+"id": "b4",
+"i": 0,
+"t0": 52.265,
+"t1": 58.154,
+"text": "So if you know how fast something circles, and how far out it is, you can weigh whatever it is circling."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 59.154,
+"t1": 60.32,
+"text": "Now weigh a galaxy."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 60.66,
+"t1": 63.252,
+"text": "Most of its starlight is bunched up near the middle."
+},
+{
+"id": "c1",
+"i": 2,
+"t0": 63.592,
+"t1": 66.769,
+"text": "So the outskirts should drift along slowly, like Neptune."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 67.369,
+"t1": 72.978,
+"text": "In the nineteen seventies, Vera Rubin and Kent Ford checked, in one galaxy after another."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 73.318,
+"t1": 75.678,
+"text": "The side turning toward us looks slightly bluer."
+},
+{
+"id": "c2",
+"i": 2,
+"t0": 76.018,
+"t1": 78.227,
+"text": "The side turning away looks slightly redder."
+},
+{
+"id": "c2",
+"i": 3,
+"t0": 78.567,
+"t1": 80.726,
+"text": "The size of that shift gives you the speed."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 81.626,
+"t1": 83.558,
+"text": "Here is one well measured galaxy."
+},
+{
+"id": "c3",
+"i": 1,
+"t0": 83.898,
+"t1": 87.273,
+"text": "This is how fast it should turn, if what we see is all there is."
+},
+{
+"id": "c3",
+"i": 2,
+"t0": 87.613,
+"t1": 88.742,
+"text": "Up, and then down."
+},
+{
+"id": "c4",
+"i": 0,
+"t0": 89.542,
+"t1": 91.558,
+"text": "And this is how fast it really turns."
+},
+{
+"id": "c5",
+"i": 0,
+"t0": 94.558,
+"t1": 96.138,
+"text": "It barely slows down at all."
+},
+{
+"id": "c5",
+"i": 1,
+"t0": 96.478,
+"t1": 102.741,
+"text": "To hold on to its outer edge, you need about five times more gravity than everything we can see provides."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 103.841,
+"t1": 105.252,
+"text": "So let's add what's missing."
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 105.592,
+"t1": 109.97,
+"text": "A huge, round cloud of extra mass, with the galaxy sitting inside it."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 110.97,
+"t1": 111.938,
+"text": "Same stars."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 112.438,
+"t1": 113.413,
+"text": "Same speeds."
+},
+{
+"id": "d2",
+"i": 2,
+"t0": 113.913,
+"t1": 115.762,
+"text": "On the left, only what we can see."
+},
+{
+"id": "d2",
+"i": 3,
+"t0": 116.102,
+"t1": 117.444,
+"text": "On the right, with the cloud."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 121.844,
+"t1": 123.371,
+"text": "That cloud is called a halo."
+},
+{
+"id": "d3",
+"i": 1,
+"t0": 123.711,
+"t1": 126.31,
+"text": "And whatever it is made of is called dark matter."
+},
+{
+"id": "d3",
+"i": 2,
+"t0": 126.65,
+"t1": 128.621,
+"text": "Though dark is not quite the right word."
+},
+{
+"id": "d3",
+"i": 3,
+"t0": 128.961,
+"t1": 129.898,
+"text": "It isn't black."
+},
+{
+"id": "d3",
+"i": 4,
+"t0": 130.238,
+"t1": 131.114,
+"text": "It's see-through."
+},
+{
+"id": "d3",
+"i": 5,
+"t0": 131.454,
+"t1": 134.166,
+"text": "Light goes straight through it, as if nothing were there."
+},
+{
+"id": "d4",
+"i": 0,
+"t0": 135.066,
+"t1": 136.083,
+"text": "And it's enormous."
+},
+{
+"id": "d4",
+"i": 1,
+"t0": 136.423,
+"t1": 137.979,
+"text": "This is our own Milky Way."
+},
+{
+"id": "d4",
+"i": 2,
+"t0": 138.879,
+"t1": 140.128,
+"text": "And this is its halo."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 142.728,
+"t1": 145.142,
+"text": "Could it just be ordinary stuff that doesn't shine?"
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 145.482,
+"t1": 147.94,
+"text": "Dead stars, stray planets, black holes?"
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 148.44,
+"t1": 149.588,
+"text": "Astronomers looked."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 149.928,
+"t1": 156.861,
+"text": "When a dark object drifts in front of a star, its gravity bends the star's light, and the star brightens for a while."
+},
+{
+"id": "e3",
+"i": 0,
+"t0": 157.861,
+"t1": 161.203,
+"text": "So they watched nearly eighty million stars, for twenty years."
+},
+{
+"id": "e3",
+"i": 1,
+"t0": 161.543,
+"t1": 166.016,
+"text": "If the halo were full of dark stars, they should have seen hundreds of these flashes."
+},
+{
+"id": "e4",
+"i": 0,
+"t0": 166.816,
+"t1": 168.016,
+"text": "They saw thirteen."
+},
+{
+"id": "e4",
+"i": 1,
+"t0": 168.356,
+"t1": 170.409,
+"text": "And ordinary stars explain them all."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 171.709,
+"t1": 173.464,
+"text": "Or maybe we have gravity wrong?"
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 173.804,
+"t1": 177.259,
+"text": "It's a fair question, and some physicists are still working on it."
+},
+{
+"id": "f1",
+"i": 2,
+"t0": 177.599,
+"t1": 178.95,
+"text": "But look at what happened here."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 179.65,
+"t1": 182.88,
+"text": "Two giant clusters of galaxies ran into each other."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 183.22,
+"t1": 186.465,
+"text": "The galaxies are so far apart that they slip right past."
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 186.805,
+"t1": 188.58,
+"text": "But the hot gas between them can't."
+},
+{
+"id": "f2",
+"i": 3,
+"t0": 188.92,
+"t1": 191.356,
+"text": "It slams together, and gets left behind."
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 192.956,
+"t1": 197.2,
+"text": "That gas outweighs all the stars in those galaxies, several times over."
+},
+{
+"id": "f3",
+"i": 1,
+"t0": 197.54,
+"t1": 201.963,
+"text": "So if there were no dark matter, most of the gravity should be here, with the gas."
+},
+{
+"id": "f4",
+"i": 0,
+"t0": 202.763,
+"t1": 207.87,
+"text": "But gravity bends light, so we can map it, by how it warps the galaxies in the background."
+},
+{
+"id": "f4",
+"i": 1,
+"t0": 208.21,
+"t1": 210.121,
+"text": "And most of it isn't with the gas."
+},
+{
+"id": "f4",
+"i": 2,
+"t0": 210.461,
+"t1": 212.283,
+"text": "It's out here, with the galaxies."
+},
+{
+"id": "f5",
+"i": 0,
+"t0": 212.983,
+"t1": 216.996,
+"text": "Most of the mass sailed straight through the crash, as if nothing were in the way."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 218.596,
+"t1": 224.049,
+"text": "Add it all up, and the universe holds about five times more dark matter than ordinary matter."
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 224.649,
+"t1": 226.907,
+"text": "It is probably streaming through you right now."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 227.247,
+"t1": 228.839,
+"text": "But it's spread incredibly thin."
+},
+{
+"id": "g2",
+"i": 2,
+"t0": 229.179,
+"t1": 233.643,
+"text": "Inside the whole Earth, at any moment, there is about one bag of sugar's worth."
+},
+{
+"id": "g3",
+"i": 0,
+"t0": 234.843,
+"t1": 236.345,
+"text": "That's why you never notice it."
+},
+{
+"id": "g3",
+"i": 1,
+"t0": 236.685,
+"t1": 238.956,
+"text": "But a galaxy is mostly empty space."
+},
+{
+"id": "g3",
+"i": 2,
+"t0": 239.296,
+"t1": 242.795,
+"text": "Fill all of that, even this thinly, and it outweighs the stars."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 243.795,
+"t1": 245.048,
+"text": "So what is it made of?"
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 245.388,
+"t1": 246.418,
+"text": "Nobody knows."
+},
+{
+"id": "h1",
+"i": 2,
+"t0": 246.918,
+"t1": 255.0,
+"text": "A mile underground, in South Dakota, tons of liquid xenon wait in the dark, for one particle of it to bump into one atom."
+},
+{
+"id": "h2",
+"i": 0,
+"t0": 256.0,
+"t1": 261.011,
+"text": "In twenty twenty-six, the team reported a single flash they couldn't easily explain."
+},
+{
+"id": "h2",
+"i": 1,
+"t0": 261.351,
+"t1": 263.242,
+"text": "One flash is not a discovery."
+},
+{
+"id": "h2",
+"i": 2,
+"t0": 263.582,
+"t1": 264.777,
+"text": "They are still watching."
+},
+{
+"id": "i1",
+"i": 0,
+"t0": 265.977,
+"t1": 267.983,
+"text": "So, why don't galaxies fly apart?"
+},
+{
+"id": "i1",
+"i": 1,
+"t0": 268.323,
+"t1": 270.896,
+"text": "Because the part we can see is the small part."
+},
+{
+"id": "i2",
+"i": 0,
+"t0": 271.696,
+"t1": 273.015,
+"text": "Switch off every star."
+},
+{
+"id": "i3",
+"i": 0,
+"t0": 274.815,
+"t1": 276.622,
+"text": "Most of the galaxy is still there."
+}
+]
+}
