@@ -1,0 +1,339 @@
+1
+00:00:00,700 --> 00:00:02,125
+Here's a warm cup of tea.
+
+2
+00:00:02,125 --> 00:00:05,204
+Follow the rules of nineteenth century physics all the
+
+3
+00:00:05,204 --> 00:00:08,168
+way, and it should be shining brighter than the Sun.
+
+4
+00:00:09,068 --> 00:00:10,440
+And not just the tea.
+
+5
+00:00:10,440 --> 00:00:11,094
+The spoon.
+
+6
+00:00:11,094 --> 00:00:11,748
+The table.
+
+7
+00:00:11,748 --> 00:00:12,009
+You.
+
+8
+00:00:13,509 --> 00:00:15,386
+Luckily, none of that happens.
+
+9
+00:00:15,386 --> 00:00:19,828
+And explaining how hot things really glow is how quantum physics began.
+
+10
+00:00:21,128 --> 00:00:22,332
+First, a surprise.
+
+11
+00:00:22,332 --> 00:00:24,138
+Your tea really is glowing.
+
+12
+00:00:24,138 --> 00:00:25,141
+And so are you.
+
+13
+00:00:25,141 --> 00:00:28,218
+Everything warm gives off light, all the time.
+
+14
+00:00:28,218 --> 00:00:31,963
+It's just infrared: waves too long for your eyes to see.
+
+15
+00:00:32,863 --> 00:00:35,911
+Heat something up, and its glow creeps into view.
+
+16
+00:00:35,911 --> 00:00:40,702
+At around five hundred degrees Celsius, iron shows the faintest, dullest red.
+
+17
+00:00:41,302 --> 00:00:43,136
+Hotter, and it turns orange.
+
+18
+00:00:43,136 --> 00:00:43,921
+Then yellow.
+
+19
+00:00:43,921 --> 00:00:45,100
+Then nearly white.
+
+20
+00:00:45,900 --> 00:00:47,366
+The red never goes away.
+
+21
+00:00:47,366 --> 00:00:50,786
+The other colors join in, and together, they look white.
+
+22
+00:00:51,786 --> 00:00:53,315
+Now for the strange part.
+
+23
+00:00:53,315 --> 00:00:55,394
+It doesn't matter what is glowing.
+
+24
+00:00:55,394 --> 00:00:57,595
+Cold, these pots look nothing alike.
+
+25
+00:00:58,195 --> 00:01:02,725
+But seal them in a kiln, and heat everything to exactly the same temperature.
+
+26
+00:01:04,925 --> 00:01:05,762
+They vanish.
+
+27
+00:01:05,762 --> 00:01:06,530
+Same color.
+
+28
+00:01:06,530 --> 00:01:07,646
+Same brightness.
+
+29
+00:01:08,546 --> 00:01:10,268
+A black pot glows strongly.
+
+30
+00:01:10,268 --> 00:01:14,477
+A shiny one glows weakly, but it also reflects the glow around it.
+
+31
+00:01:14,477 --> 00:01:17,284
+And the two always add up to the same light.
+
+32
+00:01:17,284 --> 00:01:19,516
+All that counts is the temperature.
+
+33
+00:01:20,316 --> 00:01:23,275
+That perfect glow is called blackbody radiation.
+
+34
+00:01:24,375 --> 00:01:26,048
+So what should it look like?
+
+35
+00:01:26,048 --> 00:01:30,232
+Picture the light inside the kiln as waves, trapped between the walls.
+
+36
+00:01:30,232 --> 00:01:31,786
+Only certain patterns fit.
+
+37
+00:01:32,386 --> 00:01:35,051
+There are just a few ways to fit long waves.
+
+38
+00:01:35,051 --> 00:01:37,655
+There are many more ways to fit short ones.
+
+39
+00:01:37,655 --> 00:01:39,533
+And shorter still, without end.
+
+40
+00:01:40,333 --> 00:01:45,495
+The old rule of heat was simple: every pattern gets an equal share of energy.
+
+41
+00:01:45,495 --> 00:01:49,652
+But an equal share, for endless patterns, means endless light.
+
+42
+00:01:49,652 --> 00:01:51,864
+Most of it ultraviolet, or worse.
+
+43
+00:01:52,464 --> 00:01:54,851
+That is the cup of tea that outshines the Sun.
+
+44
+00:01:55,751 --> 00:01:58,240
+A real kiln does nothing of the kind.
+
+45
+00:01:58,240 --> 00:02:01,402
+Its glow rises, then turns over, and dies away.
+
+46
+00:02:02,402 --> 00:02:05,987
+In October nineteen hundred, in Berlin, new measurements
+
+47
+00:02:05,987 --> 00:02:09,124
+broke the best formula anyone had for that curve.
+
+48
+00:02:09,124 --> 00:02:11,364
+Max Planck soon found one that fit.
+
+49
+00:02:11,964 --> 00:02:15,865
+But to explain why it worked, he had to assume something very odd.
+
+50
+00:02:15,865 --> 00:02:18,288
+He later called it an act of desperation.
+
+51
+00:02:18,988 --> 00:02:20,997
+Energy isn't handed out smoothly.
+
+52
+00:02:20,997 --> 00:02:22,093
+It comes in steps.
+
+53
+00:02:22,093 --> 00:02:24,893
+And the shorter the wave, the bigger the step.
+
+54
+00:02:25,793 --> 00:02:28,231
+Picture each kind of wave as a staircase,
+
+55
+00:02:28,231 --> 00:02:30,906
+and heat as a floor that never stops shaking.
+
+56
+00:02:31,806 --> 00:02:34,037
+For long waves, the steps are tiny.
+
+57
+00:02:34,037 --> 00:02:36,905
+The shaking tosses marbles up them with ease.
+
+58
+00:02:37,805 --> 00:02:40,570
+But for short waves, every step is a wall.
+
+59
+00:02:40,570 --> 00:02:42,083
+Almost nothing gets up.
+
+60
+00:02:42,083 --> 00:02:43,729
+So those waves stay dark.
+
+61
+00:02:44,429 --> 00:02:47,577
+And that is why hot iron doesn't glow ultraviolet.
+
+62
+00:02:47,577 --> 00:02:49,655
+Its shaking can't climb the step.
+
+63
+00:02:50,555 --> 00:02:51,998
+Now, turn up the heat.
+
+64
+00:02:51,998 --> 00:02:56,063
+The shaking gets stronger, and taller steps come within reach.
+
+65
+00:02:56,063 --> 00:02:56,719
+First red.
+
+66
+00:02:56,719 --> 00:02:57,440
+Then green.
+
+67
+00:02:57,440 --> 00:02:58,096
+Then blue.
+
+68
+00:02:59,096 --> 00:03:00,796
+You may hear that Planck was
+
+69
+00:03:00,796 --> 00:03:04,073
+fighting something called the ultraviolet catastrophe.
+
+70
+00:03:04,073 --> 00:03:04,680
+He wasn't.
+
+71
+00:03:04,680 --> 00:03:06,744
+That name came eleven years later.
+
+72
+00:03:06,744 --> 00:03:08,747
+He was trying to explain a curve.
+
+73
+00:03:09,347 --> 00:03:12,726
+He didn't even believe that light itself came in packets.
+
+74
+00:03:12,726 --> 00:03:15,038
+That was Einstein, in nineteen oh five.
+
+75
+00:03:16,038 --> 00:03:19,505
+Today, that curve is a thermometer for the universe.
+
+76
+00:03:19,505 --> 00:03:23,438
+Betelgeuse glows red, at around thirty six hundred degrees.
+
+77
+00:03:23,438 --> 00:03:26,771
+Rigel glows blue white, at around twelve thousand.
+
+78
+00:03:27,421 --> 00:03:31,903
+Even empty space glows, at less than three degrees above absolute zero.
+
+79
+00:03:31,903 --> 00:03:36,953
+It's the afterglow of the Big Bang, and it fits Planck's curve almost perfectly.
+
+80
+00:03:38,053 --> 00:03:40,444
+So, when a friend asks why hot iron
+
+81
+00:03:40,444 --> 00:03:43,655
+glows red, and not ultraviolet, tell them this.
+
+82
+00:03:43,655 --> 00:03:44,748
+Heat is shaking.
+
+83
+00:03:44,748 --> 00:03:46,661
+Light takes energy in steps.
+
+84
+00:03:46,661 --> 00:03:50,213
+And the steps for ultraviolet are too tall to climb.
+
+85
+00:03:51,113 --> 00:03:54,935
+Which is why you can sit in the dark, with a nice, warm cup of tea.

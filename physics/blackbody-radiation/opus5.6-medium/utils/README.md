@@ -1,17 +1,44 @@
-# Utility scripts for "Blackbody Radiation"
+# Rebuild "Blackbody Radiation"
 
-The code used for the calculations, narration, pictures, sound and final edit. It is published as it was used, as a record: it expects the folders and tools of the cloud machine it ran on, so paths need changing before it runs elsewhere. `PROJECT_FILES` stands for the shared storage folder.
+Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-## Files left out
+1. Download [blackbody-radiation-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/blackbody-radiation/opus5.6-medium/blackbody-radiation-rebuild.tar.gz) (87 MB, SHA-256 `6cc376df1727976e73eb72f4ff33fbcc0b4fbe634737673e4c5a4d047610f99e`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+2. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 
-Fonts, 3D models, textures, caches and rendered images are not included, either because they belong to other people or because the scripts make them. See [CREDITS](../../../../CREDITS.md).
+[INPUTS.md](INPUTS.md) lists every outside file with its source and licence, including those that are fetched rather than shared. The exact tool versions are in [versions.txt](versions.txt). General notes are in [Rebuilding a film](../../../shared/REBUILDING.md).
+
+## Files that are only in the download
 
 | File | Kind | Size | SHA-256 (first 16) |
 |---|---|---|---|
-| `web/tex/wood.jpg` | picture | 419 kB | `11e8a226d0610aa5` |
-| `web/tex/cmb/nx.png` | picture | 773 kB | `6286cb983a877a58` |
-| `web/tex/cmb/ny.png` | picture | 773 kB | `8a88bb6e87ed0306` |
-| `web/tex/cmb/nz.png` | picture | 773 kB | `0fe56c258f65dcd9` |
-| `web/tex/cmb/px.png` | picture | 773 kB | `2e212fee9ac92586` |
-| `web/tex/cmb/py.png` | picture | 772 kB | `a69ccc70c7e04a7c` |
-| `web/tex/cmb/pz.png` | picture | 772 kB | `a13273a526810c44` |
+| `inputs.sha256` | other | 6 kB | `b073bd1f008f76c1` |
+| `plates-packed/i_h0.xz` | other | 1,605 kB | `91fc60796992673b` |
+| `plates-packed/i_h1.xz` | other | 1,544 kB | `7816cf0e64636078` |
+| `plates-packed/i_h2.xz` | other | 1,573 kB | `74649b122d37df3b` |
+| `plates-packed/i_h3.xz` | other | 1,497 kB | `2efb313feb36883b` |
+| `plates-packed/i_h4.xz` | other | 1,506 kB | `076f953c726fb3f6` |
+| `plates-packed/i_h5.xz` | other | 1,258 kB | `7ad51a8ad0f7263c` |
+| `plates-packed/i_lamp.xz` | other | 2,763 kB | `ace0cb0588705bbd` |
+| `plates-packed/k_black.xz` | other | 4,229 kB | `2f6ea7cee2ad8c74` |
+| `plates-packed/k_blue.xz` | other | 4,530 kB | `801621c43fbecfac` |
+| `plates-packed/k_clay.xz` | other | 4,474 kB | `ae2f5755309861ae` |
+| `plates-packed/k_lamp.xz` | other | 4,410 kB | `7efcd59cebf9069f` |
+| `plates-packed/k_shiny.xz` | other | 4,507 kB | `b7a17d77b18936b4` |
+| `plates-packed/k_walls.xz` | other | 3,780 kB | `2096116e884a0e8a` |
+| `plates-packed/k_white.xz` | other | 4,343 kB | `2518b8e40f9110d9` |
+| `plates-packed/t_cup.xz` | other | 2,482 kB | `58786412ee087f85` |
+| `plates-packed/t_lamp.xz` | other | 3,174 kB | `8bd4317d1634ea61` |
+| `plates-packed/t_person.xz` | other | 3,279 kB | `8bea3a375ae78da1` |
+| `plates-packed/t_room.xz` | other | 2,821 kB | `67833d1d8ebd5307` |
+| `plates-packed/t_spoon.xz` | other | 1,187 kB | `84df4b1b6c2ebbf7` |
+| `plates-packed/t_table.xz` | other | 3,015 kB | `3f5549502666bfa2` |
+| `plates-packed/t_tea.xz` | other | 608 kB | `5acfb13424811c3b` |
+| `plates-packed/t_therm.xz` | other | 2,235 kB | `9e8a97a03e5ca9cd` |
+| `audio/final-mix.flac` | other | 19,242 kB | `76f37b12462bb69d` |
+| `audio/narration.flac` | other | 5,668 kB | `05f7333fde7a8cc7` |
+| `fonts/Inter-Medium.otf` | other | 622 kB | `1e65171fccd6f445` |
+| `fonts/Inter-Regular.otf` | other | 605 kB | `be6d709dcb730dda` |
+| `fonts/Inter-SemiBold.otf` | other | 624 kB | `bd68706b7bf8b3c5` |
+| `fonts/InterDisplay-Medium.otf` | other | 618 kB | `cf438d4cd4979fda` |
+| `fonts/InterDisplay-Regular.otf` | other | 603 kB | `42263268dce7a121` |
+| `fonts/InterDisplay-SemiBold.otf` | other | 619 kB | `12aec2b9f93d2c7a` |

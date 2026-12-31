@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-39 of 77 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+40 of 77 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -57,6 +57,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - [Laser Cooling](../laser-cooling/opus5.6-medium/utils/README.md)
 - [Superconductivity](../superconductivity/opus5.6-medium/utils/README.md)
 - [Superfluid Helium](../superfluid-helium/opus5.6-medium/utils/README.md)
+- [Blackbody Radiation](../blackbody-radiation/opus5.6-medium/utils/README.md)
 - [Antimatter](../antimatter/opus5.6-medium/utils/README.md)
 - [Fission and Fusion](../fission-and-fusion/opus5.6-medium/utils/README.md)
 - [Asymptotic Freedom](../asymptotic-freedom/opus5.6-medium/utils/README.md)

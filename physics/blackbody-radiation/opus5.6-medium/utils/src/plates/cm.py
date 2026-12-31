@@ -5,7 +5,7 @@ def arg(k,d):
     for a in sys.argv:
         if a.startswith(k+'='): return a.split('=',1)[1]
     return d
-RES=int(arg('res',270)); SPP=int(arg('spp',24)); OUT=arg('out','/tmp/o'); PASS=arg('pass','all').split(','); TH=int(arg('th',4))
+RES=int(arg('res',270)); SPP=int(arg('spp',24)); OUT=arg('out','out'); PASS=arg('pass','all').split(','); TH=int(arg('th',4))
 bpy.ops.wm.read_factory_settings(use_empty=True); sc=bpy.context.scene
 r=sc.render; r.engine='CYCLES'; cy=sc.cycles; cy.device='CPU'; cy.samples=SPP; cy.use_denoising=True; cy.denoiser='OPENIMAGEDENOISE'; cy.use_adaptive_sampling=True; cy.adaptive_threshold=.02
 cy.max_bounces=12; cy.diffuse_bounces=6; cy.glossy_bounces=8; cy.transmission_bounces=10; cy.transparent_max_bounces=16; cy.caustics_refractive=False; cy.caustics_reflective=True; cy.sample_clamp_indirect=0; cy.blur_glossy=.5
