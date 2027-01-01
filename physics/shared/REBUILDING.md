@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-92 of 92 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+92 of 93 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -44,7 +44,7 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | Film | Installs | Test frames |
 |---|---|---|
 | [Moving at the Speed of Light](../light-speed/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [Why Fast Objects Look Rotated](../rotated-objects/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [Why Fast Objects Look Rotated](../rotated-objects/opus5.6-medium/utils/README.md) | yes | not finished yet |
 | [The Twin Paradox](../twin-paradox/opus5.6-medium/utils/README.md) | yes | rebuilt in full, see above |
 | [Time Dilation](../muon-time-dilation/opus5.6-medium/utils/README.md) | yes | 16 drawn, as expected |
 | [The Relativity of Simultaneity](../simultaneity/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
@@ -53,7 +53,7 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [General Relativity](../general-relativity/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Weighing the Earth](../weighing-the-earth/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
 | [The Equivalence Principle](../equivalence-principle/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [The 1919 Eclipse](../eclipse-1919/opus5.6-medium/utils/README.md) | not yet |  |
+| [The 1919 Eclipse](../eclipse-1919/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [GPS and Einstein](../gps-and-einstein/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Gravitational Waves](../gravitational-waves/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Falling Into a Black Hole](../black-hole-horizon/opus5.6-medium/utils/README.md) | yes | rebuilt in full, see above |
@@ -65,11 +65,11 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Schrödinger's Cat](../schrodingers-cat/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Entanglement and Bell's Theorem](../entanglement/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Quantum Eraser](../quantum-eraser/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [Quantum Teleportation](../quantum-teleportation/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [Quantum Teleportation](../quantum-teleportation/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Quantum Computing](../quantum-computing/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [The Aharonov–Bohm Effect](../aharonov-bohm/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Quantum Spin](../stern-gerlach/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
-| [The Pauli Exclusion Principle](../pauli-exclusion/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [The Pauli Exclusion Principle](../pauli-exclusion/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [Bose–Einstein Condensate](../bose-einstein-condensate/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Laser Cooling](../laser-cooling/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
 | [Superconductivity](../superconductivity/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
@@ -79,17 +79,17 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Atomic Spectra](../atomic-spectra/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Lasers](../lasers/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Rutherford's Gold Foil](../rutherford-gold-foil/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [The Standard Model](../standard-model/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [The Standard Model](../standard-model/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Feynman Diagrams](../feynman-diagrams/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [The Higgs Field](../higgs-field/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Antimatter](../antimatter/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
-| [Why Is There Something?](../why-there-is-something/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [Why Is There Something?](../why-there-is-something/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Fission and Fusion](../fission-and-fusion/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Asymptotic Freedom](../asymptotic-freedom/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [The Glueball](../glueball/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [The Glueball](../glueball/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Parity Violation](../parity/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Radioactive Half-Life](../half-life/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
-| [Nuclear Clocks](../nuclear-clocks/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [Nuclear Clocks](../nuclear-clocks/opus5.6-medium/utils/README.md) | yes | 12 drawn, as expected |
 | [Neutrino Oscillation](../neutrino-oscillation/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Ghost Particles in Antarctic Ice](../ghost-particles-ice/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The First Three Minutes](../first-three-minutes/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
@@ -97,7 +97,7 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [The Big Bang's Afterglow](../cmb-afterglow/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [Where Elements Come From](../where-elements-come-from/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [What Holds Up a Dead Star?](../dead-stars/opus5.6-medium/utils/README.md) | not yet |  |
-| [The Expanding Universe](../expanding-universe/opus5.6-medium/utils/README.md) | yes | not finished yet |
+| [The Expanding Universe](../expanding-universe/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Olbers' Paradox](../olbers-paradox/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Dark Energy](../dark-energy/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Dark Matter](../dark-matter/opus5.6-medium/utils/README.md) | not tried yet |  |
@@ -111,27 +111,27 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Standing on a Neutron Star](../neutron-star-surface/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [What If You Fell Into the Sun?](../falling-into-the-sun/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [What If I Kept Shrinking?](../shrinking/opus5.6-medium/utils/README.md) | yes | not finished yet |
-| [Magnets and Phase Transitions](../magnets/opus5.6-medium/utils/README.md) | yes | not finished yet |
+| [Magnets and Phase Transitions](../magnets/opus5.6-medium/utils/README.md) | yes | 17 drawn, as expected |
 | [Renormalization](../renormalization/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [The Quantum Hall Effect](../quantum-hall-effect/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [The Transistor](../transistor/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [The Transistor](../transistor/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Entropy and the Arrow of Time](../entropy/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Maxwell's Demon](../maxwells-demon/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
 | [Brownian Motion](../brownian-motion/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Chaos](../chaos/opus5.6-medium/utils/README.md) | yes | 9 drawn, as expected |
 | [Foucault's Pendulum](../foucaults-pendulum/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Synchronization](../synchronization/opus5.6-medium/utils/README.md) | yes | not finished yet |
-| [Resonance](../resonance/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [Resonance](../resonance/opus5.6-medium/utils/README.md) | not yet |  |
 | [Least Action](../least-action/opus5.6-medium/utils/README.md) | yes | rebuilt in full, see above |
-| [The Hammer and the Feather](../hammer-and-feather/opus5.6-medium/utils/README.md) | yes | not finished yet |
+| [The Hammer and the Feather](../hammer-and-feather/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [Symmetry and Generalized Symmetries](../symmetry/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [Gradient and Curl](../gradient-and-curl/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [Divergence](../divergence/opus5.6-medium/utils/README.md) | yes | 10 drawn, as expected |
 | [Maxwell's Equations](../maxwells-equations/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
-| [Euler's Formula](../eulers-formula/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [Euler's Formula](../eulers-formula/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [The Fourier Transform](../fourier-transform/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [False Positives](../false-positives/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [What Is a Bit?](../what-is-a-bit/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
-| [Random Walks and the Bell Curve](../random-walks-bell-curve/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [Random Walks and the Bell Curve](../random-walks-bell-curve/opus5.6-medium/utils/README.md) | yes | not finished yet |
 | [Nash Equilibrium](../nash-equilibrium/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Repeated Prisoner's Dilemma](../repeated-prisoners-dilemma/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |

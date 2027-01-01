@@ -1,0 +1,6 @@
+# Fact-check calculations: Curved Surfaces
+Written by the fact-checker (Claude, Opus 5.6), separate from the film's own code. Needs Python 3 with numpy, scipy, mpmath, pyproj, shapely and jax.
+
+- `recalculation.py`: the paper triangle flat and rolled, Gauss's number on the twisting surface from lengths alone, Greenland and Africa on the globe and on the map, circles on both maps, the ant's walk, and the light triangle around the Sun from exact paths. Run `python3 -I recalculation.py countries50m.geojson` (Natural Earth country outlines, in the film's `assets` folder). Result: the film's numbers agree. Output in `recalculation-result.txt`.
+- `pizza_slice.py`: the drooping, curled and pushed slice solved as one smooth sheet, without a mesh. Run `python3 -I pizza_slice.py` (about two minutes). Result: the shapes in the film fit a 71 g slice with a base 2.5 mm thick and 11 MPa stiff, not the 5 mm and 1.1 MPa given in the accuracy sheet. Output in `pizza-slice-result.txt`.
+- `film_mesh_test.py`: tests the film's own sheet code on shapes with a known answer. Build `shell.cpp` from the film's source first (command in the file), then run `python3 -I film_mesh_test.py shell.so`. Result: on the film's mesh, bending is 31% too stiff along the slice, 32% too soft across it, and couples the two bends the wrong way. Output in `film-mesh-test-result.txt`.

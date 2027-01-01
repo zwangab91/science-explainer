@@ -1,0 +1,443 @@
+1
+00:00:01,600 --> 00:00:03,676
+This slice of pizza has a problem.
+
+2
+00:00:03,976 --> 00:00:06,034
+Let go of the tip, and down it goes.
+
+3
+00:00:07,635 --> 00:00:10,908
+But curl the crust, just a
+little, and the tip comes back up.
+
+4
+00:00:12,408 --> 00:00:13,526
+Nothing was added.
+
+5
+00:00:13,826 --> 00:00:16,033
+It's the same dough, and the same cheese.
+
+6
+00:00:16,333 --> 00:00:17,737
+So what is holding it up?
+
+7
+00:00:18,637 --> 00:00:21,208
+The answer was found almost
+two hundred years ago.
+
+8
+00:00:21,508 --> 00:00:24,753
+It's also the reason every flat
+map of the world is wrong.
+
+9
+00:00:25,053 --> 00:00:27,873
+And it set the stage for
+Einstein's theory of gravity.
+
+10
+00:00:33,073 --> 00:00:34,600
+Start with a sheet of paper.
+
+11
+00:00:34,900 --> 00:00:36,267
+Draw a triangle on it.
+
+12
+00:00:36,566 --> 00:00:39,673
+Its three corners add up to
+a hundred and eighty degrees.
+
+13
+00:00:40,473 --> 00:00:42,330
+Now roll the paper into a tube.
+
+14
+00:00:42,630 --> 00:00:43,461
+Is it curved?
+
+15
+00:00:43,761 --> 00:00:45,272
+To you, of course it is.
+
+16
+00:00:46,072 --> 00:00:49,347
+But imagine an ant who has
+only ever known this paper.
+
+17
+00:00:49,647 --> 00:00:52,381
+Every line is still
+exactly as long as before.
+
+18
+00:00:52,681 --> 00:00:54,112
+Every corner is the same.
+
+19
+00:00:54,412 --> 00:00:55,835
+The ant would never notice.
+
+20
+00:00:56,735 --> 00:00:58,298
+So there are two kinds of curved.
+
+21
+00:00:58,598 --> 00:01:00,425
+One you can only see from outside.
+
+22
+00:01:00,725 --> 00:01:02,979
+The other is built into
+the surface itself.
+
+23
+00:01:04,079 --> 00:01:08,520
+The mathematician Carl Friedrich Gauss
+found a number that tells them apart.
+
+24
+00:01:08,820 --> 00:01:09,662
+Pick a point.
+
+25
+00:01:09,962 --> 00:01:12,630
+Take the direction where
+the surface bends the most,
+
+26
+00:01:12,630 --> 00:01:14,529
+and the direction straight across it.
+
+27
+00:01:14,829 --> 00:01:16,577
+Then multiply the two bends.
+
+28
+00:01:17,477 --> 00:01:20,606
+On a ball, it bends the same
+way in both directions.
+
+29
+00:01:20,906 --> 00:01:23,489
+Multiply, and you get a number above zero.
+
+30
+00:01:24,289 --> 00:01:27,653
+On a potato chip, it bends up
+one way, and down the other.
+
+31
+00:01:27,953 --> 00:01:29,036
+Opposite bends.
+
+32
+00:01:29,336 --> 00:01:30,957
+So the number is below zero.
+
+33
+00:01:31,757 --> 00:01:32,609
+And the tube?
+
+34
+00:01:32,909 --> 00:01:34,233
+Around it, there's a bend.
+
+35
+00:01:34,533 --> 00:01:36,858
+But along it, the line
+is perfectly straight.
+
+36
+00:01:37,158 --> 00:01:39,193
+And anything times zero, is zero.
+
+37
+00:01:39,493 --> 00:01:41,083
+Exactly like the flat sheet.
+
+38
+00:01:42,283 --> 00:01:44,243
+Then Gauss proved something astonishing.
+
+39
+00:01:44,543 --> 00:01:46,255
+Bend a surface however you like.
+
+40
+00:01:46,555 --> 00:01:49,701
+As long as you don't stretch it,
+that number can never change.
+
+41
+00:01:50,001 --> 00:01:51,155
+Not at any point.
+
+42
+00:01:53,555 --> 00:01:55,036
+Even Gauss was impressed.
+
+43
+00:01:55,336 --> 00:01:58,195
+In his paper, he named it
+the remarkable theorem.
+
+44
+00:01:59,395 --> 00:02:00,811
+So, back to the pizza.
+
+45
+00:02:01,111 --> 00:02:03,068
+A flat slice has the number zero.
+
+46
+00:02:03,368 --> 00:02:05,919
+And dough is far easier
+to bend than to stretch.
+
+47
+00:02:06,219 --> 00:02:08,427
+So the number has to stay close to zero.
+
+48
+00:02:09,227 --> 00:02:11,024
+Lying flat, it's free to droop.
+
+49
+00:02:11,324 --> 00:02:13,152
+It bends one way, not the other.
+
+50
+00:02:13,452 --> 00:02:15,529
+And a bend times zero is still zero.
+
+51
+00:02:16,429 --> 00:02:20,281
+But curl it sideways, and now
+there's already a bend going across.
+
+52
+00:02:20,581 --> 00:02:24,539
+The only way to keep zero is for the
+other direction to stay straight.
+
+53
+00:02:24,839 --> 00:02:26,351
+And a straight slice sticks out.
+
+54
+00:02:27,351 --> 00:02:31,183
+If you force the tip down anyway,
+the raised edges have to stretch.
+
+55
+00:02:31,483 --> 00:02:32,794
+That's what fights back.
+
+56
+00:02:34,294 --> 00:02:35,785
+You've seen this trick before.
+
+57
+00:02:36,085 --> 00:02:37,026
+A tape measure.
+
+58
+00:02:37,326 --> 00:02:38,420
+A blade of grass.
+
+59
+00:02:38,720 --> 00:02:40,002
+A wavy metal roof.
+
+60
+00:02:40,302 --> 00:02:42,162
+Thin things, made stiff by a bend.
+
+61
+00:02:43,462 --> 00:02:45,671
+The theorem works in the
+other direction, too.
+
+62
+00:02:45,971 --> 00:02:47,754
+A ball's number is above zero.
+
+63
+00:02:48,054 --> 00:02:49,622
+A table's number is zero.
+
+64
+00:02:49,922 --> 00:02:54,016
+So an orange peel can never lie
+flat, unless it rips or stretches.
+
+65
+00:02:55,316 --> 00:02:57,228
+And the Earth is a very big orange.
+
+66
+00:02:57,528 --> 00:02:58,840
+To make this famous map,
+
+67
+00:02:58,840 --> 00:03:02,065
+the north and the south had to
+be stretched, more and more.
+
+68
+00:03:03,065 --> 00:03:04,112
+Look at Greenland.
+
+69
+00:03:04,412 --> 00:03:06,330
+It seems about as big as Africa.
+
+70
+00:03:06,630 --> 00:03:08,272
+So slide it down there, and see.
+
+71
+00:03:11,872 --> 00:03:13,740
+Africa is fourteen times bigger.
+
+72
+00:03:14,940 --> 00:03:17,318
+You can make a map that
+gets the sizes right.
+
+73
+00:03:17,618 --> 00:03:19,016
+But then the shapes go wrong.
+
+74
+00:03:19,316 --> 00:03:20,962
+No flat map can get both.
+
+75
+00:03:21,262 --> 00:03:22,873
+It isn't the mapmaker's fault.
+
+76
+00:03:23,173 --> 00:03:24,117
+It's the theorem.
+
+77
+00:03:25,317 --> 00:03:26,794
+But here is the best part.
+
+78
+00:03:27,094 --> 00:03:30,753
+The ant can discover all this
+without ever leaving the surface.
+
+79
+00:03:31,553 --> 00:03:32,786
+Put the ant on a ball.
+
+80
+00:03:33,086 --> 00:03:34,251
+It walks straight ahead.
+
+81
+00:03:34,551 --> 00:03:37,128
+It makes a square turn,
+and walks just as far.
+
+82
+00:03:37,428 --> 00:03:40,312
+Another square turn, and it
+walks just as far again.
+
+83
+00:03:40,612 --> 00:03:41,459
+And it's home.
+
+84
+00:03:42,459 --> 00:03:44,984
+Three straight lines,
+and three square corners.
+
+85
+00:03:45,284 --> 00:03:47,773
+That adds up to two hundred
+and seventy degrees.
+
+86
+00:03:48,073 --> 00:03:50,211
+On flat paper, that's impossible.
+
+87
+00:03:50,511 --> 00:03:52,573
+So the ant knows its world is curved.
+
+88
+00:03:52,873 --> 00:03:54,715
+And it never had to look from outside.
+
+89
+00:03:56,015 --> 00:03:58,242
+Which is lucky, because that ant is us.
+
+90
+00:03:58,542 --> 00:04:02,271
+We live inside space and time,
+and we can't step outside to look.
+
+91
+00:04:03,071 --> 00:04:05,095
+Gauss's student, Bernhard Riemann,
+
+92
+00:04:05,095 --> 00:04:08,011
+showed that the same idea
+works for space itself.
+
+93
+00:04:08,311 --> 00:04:12,107
+And sixty years later, Einstein
+used it to explain gravity.
+
+94
+00:04:12,907 --> 00:04:15,572
+Picture three beams of
+light, sent around the Sun.
+
+95
+00:04:15,872 --> 00:04:17,907
+Each one bends a little as it passes.
+
+96
+00:04:18,207 --> 00:04:22,077
+So the corners add up to slightly more
+than a hundred and eighty degrees.
+
+97
+00:04:22,377 --> 00:04:24,181
+Just like the triangle on the ball.
+
+98
+00:04:25,581 --> 00:04:29,177
+So, when a friend asks why you
+fold your pizza, tell them this.
+
+99
+00:04:29,477 --> 00:04:33,269
+If you bend it one way, it can't bend
+the other way, unless it stretches.
+
+100
+00:04:34,169 --> 00:04:35,701
+It's why the slice stays up.
+
+101
+00:04:36,001 --> 00:04:37,466
+It's why flat maps lie.
+
+102
+00:04:37,766 --> 00:04:41,593
+And it's how you can tell that your
+world is curved, without ever leaving it.

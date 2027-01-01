@@ -1,0 +1,23 @@
+== 1. Triangle on paper (59, 59, 62 degrees) and on the tube
+  flat: corners 59.000 59.000 62.000 sum 180.0000, sides 15.00000 14.56203 14.56203 cm
+  tube: corners 59.000 59.000 62.000 sum 180.0000, sides 15.00000 14.56203 14.56203 cm
+== 2. The bending surface (waist surface to spiral ramp): Gauss's number from lengths alone
+  label -1.00: exact -1/cosh^4 = -1.000; from a small patch, at four stages of bending: -1.000 -1.000 -1.000 -1.000
+  label -0.48: exact -1/cosh^4 = -0.485; from a small patch, at four stages of bending: -0.485 -0.485 -0.485 -0.485
+  label -0.15: exact -1/cosh^4 = -0.151; from a small patch, at four stages of bending: -0.151 -0.151 -0.151 -0.151
+  length of one line drawn on it at those stages: 3.025046 3.025046 3.025046 3.025046
+== 3. Maps
+  Greenland 2.171, Africa 29.89 million square km: Africa is 13.8 times bigger. On the Mercator map Greenland covers 1.06 of Africa's area
+  with the published 2.166 and 30.37 million square km: 14.0
+  circle at  0 degrees: Mercator wide x1.00 tall x1.00; equal-area (45 degree) map wide x0.71 tall x1.41, area x1.000
+  circle at 30 degrees: Mercator wide x1.15 tall x1.15; equal-area (45 degree) map wide x0.82 tall x1.22, area x1.000
+  circle at 60 degrees: Mercator wide x2.00 tall x2.00; equal-area (45 degree) map wide x1.41 tall x0.71, area x1.000
+== 4. The ant's walk: three quarter circles with right-angle turns
+  ball: ends 1.7e-16 from the start; facing the first direction again: True; corners 90+90+90 = 270; triangle covers 1/8 of the ball, excess = area/radius^2 = 90.0 degrees
+  flat paper: three equal legs with two right-angle turns end one leg length from home (square with a missing side)
+== 5. Three light beams round the Sun (exact paths in the Schwarzschild field)
+  closest distance 1.00 Sun radii (corners at 2.00): sum - 180 = 4.550 arcsec = 0.00126 degrees; weak-field formula 4.550 arcsec
+  closest distance 1.75 Sun radii (corners at 3.50): sum - 180 = 2.600 arcsec = 0.00072 degrees; weak-field formula 2.600 arcsec
+  one beam grazing the Sun, full deflection: 1.751 arcsec
+  same method, triangle round the Sun: +2.600 arcsec
+  a triangle beside the Sun (Sun outside it): -0.322 arcsec, so less than 180 degrees

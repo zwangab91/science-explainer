@@ -133,6 +133,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [Divergence](physics/divergence/opus5.6-medium) | 3:59 | [corrected](physics/divergence/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/divergence/opus5.6-medium/divergence.mp4) | [package](physics/divergence/opus5.6-medium/utils/README.md) |
 | [Maxwell's Equations](physics/maxwells-equations/opus5.6-medium) | 4:12 | [corrected](physics/maxwells-equations/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/maxwells-equations/opus5.6-medium/maxwells-equations.mp4) | [package](physics/maxwells-equations/opus5.6-medium/utils/README.md) |
 | [Euler's Formula](physics/eulers-formula/opus5.6-medium) | 3:51 | [corrected](physics/eulers-formula/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/eulers-formula/opus5.6-medium/eulers-formula.mp4) | [package](physics/eulers-formula/opus5.6-medium/utils/README.md) |
+| [Curved Surfaces](physics/curved-surfaces/opus5.6-medium) | 4:46 | [corrected](physics/curved-surfaces/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/curved-surfaces/opus5.6-medium/curved-surfaces.mp4) | code only so far |
 | [The Fourier Transform](physics/fourier-transform/opus5.6-medium) | 4:14 | [corrected](physics/fourier-transform/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/fourier-transform/opus5.6-medium/fourier-transform.mp4) | [package](physics/fourier-transform/opus5.6-medium/utils/README.md) |
 | [False Positives](physics/false-positives/opus5.6-medium) | 3:50 | [corrected](physics/false-positives/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/false-positives/opus5.6-medium/false-positives.mp4) | [package](physics/false-positives/opus5.6-medium/utils/README.md) |
 | [What Is a Bit?](physics/what-is-a-bit/opus5.6-medium) | 3:35 | [corrected](physics/what-is-a-bit/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/what-is-a-bit/opus5.6-medium/what-is-a-bit.mp4) | [package](physics/what-is-a-bit/opus5.6-medium/utils/README.md) |
@@ -165,6 +166,6 @@ Also here:
 
 ## Numbers
 
-- 92 films are published here. 60 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $893 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 93 films are published here. 61 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $904 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026 and 1 January 2027.

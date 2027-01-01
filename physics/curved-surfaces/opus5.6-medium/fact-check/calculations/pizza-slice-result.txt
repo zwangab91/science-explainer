@@ -1,0 +1,22 @@
+polynomial degree 7 unknowns 56
+slice mass 70.6 g  edges lifted by the curl at the crust: 3.12 cm
+flat slice, 1.1 MPa                  tip -13.88 cm   largest stretch 1.28 %   stretching energy 0.40 mJ, bending 7.63 mJ
+curled 8 per metre                   tip  -4.51 cm   largest stretch 2.04 %   stretching energy 1.70 mJ, bending 4.36 mJ
+curled and pushed down with 0.13 N   tip -10.34 cm   largest stretch 3.56 %   stretching energy 4.13 mJ, bending 9.28 mJ
+  strain along the slice, 10 to 19 cm from the tip, before the push: edges +0.98 %, middle -0.52 %
+  strain along the slice, 10 to 19 cm from the tip, with the push: edges +1.49 %, middle -0.51 %
+== Flat slice against the tapered beam formula (the plate should be a little stiffer, because the clamp is curved)
+  1.1 MPa: this model -13.88 cm, beam -15.50 cm
+  17.6 MPa: this model -1.54 cm, beam -1.68 cm
+== Same slice, but bending with a Poisson ratio of -1/3, which is how a mesh of equal triangles with hinges behaves (film_mesh_test.py)
+  flat -13.4 cm, curled -2.5 cm, curled and pushed -9.3 cm
+== Which slice of the same weight has the shapes seen in the film (flat -12.3, curled -1.3, pushed -5.9)?
+  base 5.0 mm thick, stiffness  1.4 MPa: flat -12.3, curled -3.4, pushed -8.5 cm
+  base 4.0 mm thick, stiffness  2.8 MPa: flat -12.2, curled -2.6, pushed -7.6 cm
+  base 3.0 mm thick, stiffness  6.6 MPa: flat -12.1, curled -1.7, pushed -6.4 cm
+  base 2.5 mm thick, stiffness 11.4 MPa: flat -12.0, curled -1.2, pushed -5.5 cm
+== More curl holds the 5 mm, 1.1 MPa slice higher
+  edges lifted 2.0 cm: tip -8.1 cm
+  edges lifted 3.1 cm: tip -4.5 cm
+  edges lifted 4.1 cm: tip -2.8 cm
+  edges lifted 5.0 cm: tip -1.8 cm

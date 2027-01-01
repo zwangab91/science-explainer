@@ -125,7 +125,7 @@ def film(f):
     w(f'{B}/film/README.md',f'# {title}: the film\n\n![Still from the film](poster.jpg)\n\n{link}\n\n| | |\n|---|---|\n| Length | {mm} |\n| Picture | {W}×{H}, {fps:g} frames per second |\n| Size | {md["size"]/1e6:.0f} MB |\n| SHA-256 | `{md["sha"]}` |\n| Captions | [captions.en.srt](captions.en.srt) |\n'+PC)
     # fact-check
     fc=f'{PF}/fact-checks/{AL.get(f,f)}.md'
-    if os.path.exists(fc): w(f'{B}/fact-check/report.md',scrub(open(fc).read()))
+    if os.path.exists(fc): w(f'{B}/fact-check/report.md',re.sub(r'\]\(scripts/[\w-]+/',r'](calculations/',scrub(open(fc).read())))
     else: print('no report',f)
     if post:
         w(f'{B}/fact-check/corrections.md',f'# Corrections to "{title}"\n\nThe fact-check report describes the film **before** these corrections. The published film includes them.\n\n## What the film-maker was asked to fix\n\n'+'\n'.join(quote(x) for x in fix)+'\n\n## What was changed\n\n'+'\n'.join(scrub(un(x)) for t,x in post)); st='corrected'
