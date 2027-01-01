@@ -1,0 +1,8 @@
+# Fact-check calculations: Turbulence
+
+Written by the fact-checker (Claude, Opus 5.6), separate from the film's own code. Needs Python 3 with `numpy`; `taylor_green.py` also needs `scipy`, and `two_pours.py` needs `pillow`. The flows come from the film's own solver, `lbm.cpp`, built and run as its `BUILD.md` says.
+
+- `film_numbers.py`: recomputes the numbers in the film (grid points for a glass and an airliner, cube sizes, swirl speeds, the pour, spreading times, pipe speeds). Run `python3 film_numbers.py`. Result: all agree, except that milk's white particles need years, not weeks, to spread through still tea. Output in `film_numbers_result.txt`.
+- `taylor_green.py`: a second solver for the same equation, by a different method (Fourier waves), run on the standard test of swirls that break up by themselves. Run `python3 taylor_green.py 96 400 10 .025 1`. Output in `taylor_green_spectral_96_Re400.txt`. The film's solver on the same test (`./lbm tgv 64 400`) is in `lbm_tgv_64_Re400.txt`, and on a finer grid (`./lbm tgv 96 400`) in `lbm_tgv_96_Re400.txt`. Result: the film's solver agrees with the independent one to within 5.5% in energy on the 64 grid and 1.5% on the 96 grid, up to time 10.
+- `pipe_dye.py`: measures how wide the dye thread is along the slow and the fast pipe. Result: 0.02 pipe widths everywhere in the slow pipe; 0.02 growing to about 0.2 in the fast one. Output in `pipe_dye_result.txt`.
+- `two_pours.py`: compares the milk clouds of the two pours that start 0.22 mm apart. Result: after 0.85 seconds, 58% of the milk is in different places, while the mean depth is nearly equal, and both clouds match the film's picture at 2:26. Output in `two_pours_result.txt`.

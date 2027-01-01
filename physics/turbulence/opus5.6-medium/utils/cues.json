@@ -1,0 +1,645 @@
+{
+"dur": 260.06129166666665,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 2.2,
+"t1": 3.923,
+"text": "Pour milk into a glass of tea.",
+"ph": "p\u02c8\u0254\u02d0\u0279 m\u02c8\u026alk \u02cc\u026ant\u028a \u0250 \u0261l\u02c8\u00e6s \u028cv t\u02c8i\u02d0."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 4.223,
+"t1": 6.106,
+"text": "It goes in as one smooth stream.",
+"ph": "\u026at \u0261o\u028az \u026an \u00e6z w\u02c8\u028cn sm\u02c8u\u02d0\u00f0 st\u0279\u02c8i\u02d0m."
+},
+{
+"id": "a1",
+"i": 2,
+"t0": 6.406,
+"t1": 7.734,
+"text": "And then, it does this.",
+"ph": "\u00e6nd \u00f0\u02c8\u025bn, \u026at d\u02c8\u028cz \u00f0\u02c8\u026as."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 10.934,
+"t1": 18.23,
+"text": "Nobody on Earth can start from the laws of flowing water, and work out on paper what this cloud will do, even on average.",
+"ph": "n\u02c8o\u028ab\u0251\u02d0di \u02cc\u0254n \u02c8\u025c\u02d0\u03b8 k\u00e6n st\u02c8\u0251\u02d0\u0279t f\u0279\u028cm\u00f0\u0259 l\u02c8\u0254\u02d0z \u028cv fl\u02c8o\u028a\u026a\u014b w\u02c8\u0254\u02d0\u027e\u025a, \u00e6nd w\u02c8\u025c\u02d0k \u02c8a\u028at \u02cc\u0254n p\u02c8e\u026ap\u025a w\u028ct \u00f0\u026as kl\u02c8a\u028ad w\u026al d\u02c8u\u02d0, \u02c8i\u02d0v\u0259n \u02cc\u0254n \u02c8\u00e6v\u0279\u026ad\u0292."
+},
+{
+"id": "a2",
+"i": 1,
+"t0": 18.53,
+"t1": 22.636,
+"text": "Richard Feynman called it a very old problem that has not been solved.",
+"ph": "\u0279\u02c8\u026at\u0283\u025ad f\u02c8e\u026anm\u0259n k\u02c8\u0254\u02d0ld \u026a\u027e \u0250 v\u02c8\u025b\u0279i \u02c8o\u028ald p\u0279\u02c8\u0251\u02d0bl\u0259m \u00f0\u00e6t h\u0259zn\u0251\u02d0t b\u02cc\u026an s\u02c8\u0251\u02d0lvd."
+},
+{
+"id": "a2",
+"i": 2,
+"t0": 22.936,
+"t1": 26.184,
+"text": "A century and a half of trying, and we are still stuck on milk.",
+"ph": "\u0250 s\u02c8\u025bnt\u0283\u025a\u0279i \u00e6nd \u0250 h\u02c8\u00e6f \u028cv t\u0279\u02c8a\u026a\u026a\u014b, \u00e6nd wi\u02d0 \u0251\u02d0\u0279 st\u02c8\u026al st\u02c8\u028ck \u02cc\u0254n m\u02c8\u026alk."
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 27.484,
+"t1": 30.875,
+"text": "The strange thing is, water can be perfectly well behaved.",
+"ph": "\u00f0\u0259 st\u0279\u02c8e\u026and\u0292 \u03b8\u02c8\u026a\u014b \u026az, w\u02c8\u0254\u02d0\u027e\u025a k\u00e6n bi\u02d0 p\u02c8\u025c\u02d0f\u025bktli w\u02c8\u025bl b\u1d7bh\u02c8e\u026avd."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 31.175,
+"t1": 37.055,
+"text": "In eighteen eighty-three, Osborne Reynolds let a thread of dye into water moving through a glass pipe.",
+"ph": "\u026an \u02c8e\u026ati\u02d0n \u02c8e\u026a\u027ei\u03b8\u0279\u02c8i\u02d0, \u02c8\u0251\u02d0sb\u0254\u02d0\u0279n \u0279\u02c8\u025bn\u0259ldz l\u02c8\u025bt \u0250 \u03b8\u0279\u02c8\u025bd \u028cv d\u02c8a\u026a \u02cc\u026ant\u028a w\u02c8\u0254\u02d0\u027e\u025a m\u02c8u\u02d0v\u026a\u014b \u03b8\u0279u\u02d0 \u0250 \u0261l\u02c8\u00e6s p\u02c8a\u026ap."
+},
+{
+"id": "b1",
+"i": 2,
+"t0": 37.355,
+"t1": 41.058,
+"text": "When the water moved slowly, the thread stayed as straight as a ruler.",
+"ph": "w\u02cc\u025bn \u00f0\u0259 w\u02c8\u0254\u02d0\u027e\u025a m\u02c8u\u02d0vd sl\u02c8o\u028ali, \u00f0\u0259 \u03b8\u0279\u02c8\u025bd st\u02c8e\u026ad \u00e6z st\u0279\u02c8e\u026at \u00e6z \u0250 \u0279\u02c8u\u02d0l\u025a."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 41.758,
+"t1": 43.216,
+"text": "Then he let it run faster.",
+"ph": "\u00f0\u02c8\u025bn hi\u02d0 l\u02c8\u025bt \u026at \u0279\u02c8\u028cn f\u02c8\u00e6st\u025a."
+},
+{
+"id": "b3",
+"i": 0,
+"t0": 46.816,
+"t1": 47.629,
+"text": "Same water.",
+"ph": "s\u02c8e\u026am w\u02c8\u0254\u02d0\u027e\u025a."
+},
+{
+"id": "b3",
+"i": 1,
+"t0": 47.929,
+"t1": 48.788,
+"text": "Same pipe.",
+"ph": "s\u02c8e\u026am p\u02c8a\u026ap."
+},
+{
+"id": "b3",
+"i": 2,
+"t0": 49.088,
+"t1": 50.503,
+"text": "Only the speed changed.",
+"ph": "\u02c8o\u028anli \u00f0\u0259 sp\u02c8i\u02d0d t\u0283\u02c8e\u026and\u0292d."
+},
+{
+"id": "b4",
+"i": 0,
+"t0": 51.203,
+"t1": 52.35,
+"text": "It's a tug of war.",
+"ph": "\u026ats \u0250 t\u02c8\u028c\u0261 \u028cv w\u02c8\u0254\u02d0\u0279."
+},
+{
+"id": "b4",
+"i": 1,
+"t0": 52.65,
+"t1": 54.487,
+"text": "Moving water wants to keep going.",
+"ph": "m\u02c8u\u02d0v\u026a\u014b w\u02c8\u0254\u02d0\u027e\u025a w\u02c8\u0254nts t\u0259 k\u02c8i\u02d0p \u0261\u02c8o\u028a\u026a\u014b."
+},
+{
+"id": "b4",
+"i": 2,
+"t0": 54.787,
+"t1": 55.946,
+"text": "That is momentum.",
+"ph": "\u00f0\u00e6t \u026az mo\u028am\u02c8\u025bnt\u0259m."
+},
+{
+"id": "b4",
+"i": 3,
+"t0": 56.246,
+"t1": 59.412,
+"text": "Stickiness holds neighbors together, and smooths things out.",
+"ph": "st\u02c8\u026akin\u0259s h\u02c8o\u028aldz n\u02c8e\u026ab\u025az t\u0259\u0261\u02c8\u025b\u00f0\u025a, \u00e6nd sm\u02c8u\u02d0\u00f0s \u03b8\u02c8\u026a\u014bz \u02c8a\u028at."
+},
+{
+"id": "b4",
+"i": 4,
+"t0": 59.712,
+"t1": 61.658,
+"text": "Go slowly, and stickiness wins.",
+"ph": "\u0261\u02cco\u028a sl\u02c8o\u028ali, \u00e6nd st\u02c8\u026akin\u0259s w\u02c8\u026anz."
+},
+{
+"id": "b4",
+"i": 5,
+"t0": 61.958,
+"t1": 63.228,
+"text": "Every wobble dies.",
+"ph": "\u02c8\u025bv\u0279i w\u02c8\u0251\u02d0b\u0259l d\u02c8a\u026az."
+},
+{
+"id": "b4",
+"i": 6,
+"t0": 63.528,
+"t1": 65.404,
+"text": "Go fast, and momentum wins.",
+"ph": "\u0261\u02cco\u028a f\u02c8\u00e6st, \u00e6nd mo\u028am\u02c8\u025bnt\u0259m w\u02c8\u026anz."
+},
+{
+"id": "b4",
+"i": 7,
+"t0": 65.704,
+"t1": 66.923,
+"text": "A wobble can grow.",
+"ph": "\u0250 w\u02c8\u0251\u02d0b\u0259l k\u00e6n \u0261\u0279\u02c8o\u028a."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 67.823,
+"t1": 69.103,
+"text": "And what does it grow into?",
+"ph": "\u00e6nd w\u028ct d\u02c8\u028cz \u026at \u0261\u0279\u02c8o\u028a \u02cc\u026ant\u028a?"
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 69.403,
+"t1": 73.84,
+"text": "Here are two spinning rings of water, like smoke rings, about to crash head-on.",
+"ph": "h\u02c8\u026a\u0279 \u0251\u02d0\u0279 t\u02c8u\u02d0 sp\u02c8\u026an\u026a\u014b \u0279\u02c8\u026a\u014bz \u028cv w\u02c8\u0254\u02d0\u027e\u025a, l\u02c8a\u026ak sm\u02c8o\u028ak \u0279\u02c8\u026a\u014bz, \u0250b\u02cca\u028at t\u0259 k\u0279\u02c8\u00e6\u0283 h\u02c8\u025bd\u02c8\u0254n."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 77.24,
+"t1": 78.06,
+"text": "They spread.",
+"ph": "\u00f0e\u026a sp\u0279\u02c8\u025bd."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 78.36,
+"t1": 79.13,
+"text": "They ripple.",
+"ph": "\u00f0e\u026a \u0279\u02c8\u026ap\u0259l."
+},
+{
+"id": "c2",
+"i": 2,
+"t0": 79.43,
+"t1": 81.411,
+"text": "The ripples curl into smaller swirls.",
+"ph": "\u00f0\u0259 \u0279\u02c8\u026ap\u0259lz k\u02c8\u025c\u02d0l \u02cc\u026ant\u028a sm\u02c8\u0254\u02d0l\u025a sw\u02c8\u025c\u02d0lz."
+},
+{
+"id": "c2",
+"i": 3,
+"t0": 81.711,
+"t1": 83.572,
+"text": "And those tear into smaller ones still.",
+"ph": "\u00e6nd \u00f0o\u028az t\u02c8\u026a\u0279 \u02cc\u026ant\u028a sm\u02c8\u0254\u02d0l\u025a w\u02c8\u028cnz st\u02c8\u026al."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 84.472,
+"t1": 87.378,
+"text": "The physicist Lewis Fry Richardson put it in a rhyme.",
+"ph": "\u00f0\u0259 f\u02c8\u026az\u026as\u02cc\u026ast l\u02c8u\u02d0\u026as f\u0279\u02c8a\u026a \u0279\u02c8\u026at\u0283\u025ads\u0259n p\u02cc\u028at \u026a\u027e \u026an \u0250 \u0279\u02c8a\u026am."
+},
+{
+"id": "c3",
+"i": 1,
+"t0": 87.678,
+"t1": 90.873,
+"text": "Big whirls have little whirls, that feed on their velocity.",
+"ph": "b\u02c8\u026a\u0261 w\u02c8\u025c\u02d0lz h\u00e6v l\u02c8\u026a\u027e\u0259l w\u02c8\u025c\u02d0lz, \u00f0\u00e6t f\u02c8i\u02d0d \u02cc\u0254n \u00f0\u025b\u0279 v\u0259l\u02c8\u0251\u02d0s\u1d7b\u027ei."
+},
+{
+"id": "c3",
+"i": 2,
+"t0": 91.173,
+"t1": 94.702,
+"text": "And little whirls have lesser whirls, and so on, to viscosity.",
+"ph": "\u00e6nd l\u02c8\u026a\u027e\u0259l w\u02c8\u025c\u02d0lz h\u00e6v l\u02c8\u025bs\u025a w\u02c8\u025c\u02d0lz, \u00e6nd s\u02cco\u028a \u02c8\u0254n, t\u0259 v\u026ask\u02c8\u0254s\u1d7b\u027ei."
+},
+{
+"id": "c4",
+"i": 0,
+"t0": 95.402,
+"t1": 97.105,
+"text": "Viscosity is the stickiness.",
+"ph": "v\u026ask\u02c8\u0254s\u1d7b\u027ei \u026az \u00f0\u0259 st\u02c8\u026akin\u0259s."
+},
+{
+"id": "c4",
+"i": 1,
+"t0": 97.405,
+"t1": 104.094,
+"text": "At the very bottom, the swirls are so small that it wins after all, and the motion fades into a trace of heat.",
+"ph": "\u00e6t \u00f0\u0259 v\u02c8\u025b\u0279i b\u02c8\u0251\u02d0\u027e\u0259m, \u00f0\u0259 sw\u02c8\u025c\u02d0lz \u0251\u02d0\u0279 s\u02cco\u028a sm\u02c8\u0254\u02d0l \u00f0\u02cc\u0250\u027e\u026at w\u02c8\u026anz \u02c8\u00e6ft\u025a\u0279 \u02c8\u0254\u02d0l, \u00e6nd \u00f0\u0259 m\u02c8o\u028a\u0283\u0259n f\u02c8e\u026adz \u02cc\u026ant\u028a \u0250 t\u0279\u02c8e\u026as \u028cv h\u02c8i\u02d0t."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 104.994,
+"t1": 106.328,
+"text": "So why can't we solve it?",
+"ph": "s\u02cco\u028a w\u02cca\u026a k\u02c8\u00e6nt wi\u02d0 s\u02c8\u0251\u02d0lv \u026at?"
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 106.628,
+"t1": 107.813,
+"text": "We do know the rule.",
+"ph": "wi\u02d0 d\u02c8u\u02d0 n\u02c8o\u028a \u00f0\u0259 \u0279\u02c8u\u02d0l."
+},
+{
+"id": "d1",
+"i": 2,
+"t0": 108.113,
+"t1": 110.148,
+"text": "We have had it since the eighteen forties.",
+"ph": "wi\u02d0 h\u00e6v h\u02cc\u00e6d\u026at s\u02c8\u026ans \u00f0\u026a \u02c8e\u026ati\u02d0n f\u02c8\u0254\u02d0\u0279\u027eiz."
+},
+{
+"id": "d1",
+"i": 3,
+"t0": 110.448,
+"t1": 113.678,
+"text": "It says how every bit of water pushes on the bits beside it.",
+"ph": "\u026at s\u02c8\u025bz h\u02cca\u028a \u02c8\u025bv\u0279i b\u02c8\u026at \u028cv w\u02c8\u0254\u02d0\u027e\u025a p\u02c8\u028a\u0283\u1d7bz \u0254n\u00f0\u0259 b\u02c8\u026ats b\u1d7bs\u02c8a\u026ad \u026at."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 114.178,
+"t1": 119.556,
+"text": "The trouble is, every swirl is swept along by bigger ones, and churned up by smaller ones.",
+"ph": "\u00f0\u0259 t\u0279\u02c8\u028cb\u0259l \u026az, \u02c8\u025bv\u0279i sw\u02c8\u025c\u02d0l \u026az sw\u02c8\u025bpt \u0250l\u02c8\u0254\u014b ba\u026a b\u02c8\u026a\u0261\u025a w\u02cc\u028cnz, \u00e6nd t\u0283\u02c8\u025c\u02d0nd \u02cc\u028cp ba\u026a sm\u02c8\u0254\u02d0l\u025a w\u02cc\u028cnz."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 119.856,
+"t1": 121.864,
+"text": "You can't solve one, and then the next.",
+"ph": "ju\u02d0 k\u02c8\u00e6nt s\u02c8\u0251\u02d0lv w\u02cc\u028cn, \u00e6nd \u00f0\u02c8\u025bn \u00f0\u0259 n\u02c8\u025bkst."
+},
+{
+"id": "d2",
+"i": 2,
+"t0": 122.164,
+"t1": 123.74,
+"text": "You need all of them, at once.",
+"ph": "ju\u02d0 n\u02c8i\u02d0d \u02c8\u0254\u02d0l \u028cv \u00f0\u02cc\u025bm, \u0250tw\u02c8\u028cns."
+},
+{
+"id": "d3",
+"i": 0,
+"t0": 124.44,
+"t1": 126.027,
+"text": "So, give it to a computer?",
+"ph": "s\u02c8o\u028a, \u0261\u02c8\u026av \u026at t\u028a \u0250 k\u0259mpj\u02c8u\u02d0\u027e\u025a?"
+},
+{
+"id": "d3",
+"i": 1,
+"t0": 126.327,
+"t1": 130.804,
+"text": "To catch every swirl in one stirred glass, you would track about a billion points.",
+"ph": "t\u0259 k\u02c8\u00e6t\u0283 \u02c8\u025bv\u0279i sw\u02c8\u025c\u02d0l \u026an w\u02c8\u028cn st\u02c8\u025c\u02d0d \u0261l\u02c8\u00e6s, ju\u02d0 w\u028ad t\u0279\u02c8\u00e6k \u0250b\u02cca\u028at \u0250 b\u02c8\u026ali\u0259n p\u02c8\u0254\u026ants."
+},
+{
+"id": "d3",
+"i": 2,
+"t0": 131.105,
+"t1": 134.425,
+"text": "For the air around an airliner, roughly ten million billion.",
+"ph": "f\u025a\u00f0\u026a \u02c8\u025b\u0279 \u025a\u0279\u02c8a\u028and \u0250n \u02c8\u025b\u0279la\u026an\u025a, \u0279\u02c8\u028cfli t\u02c8\u025bn m\u02c8\u026ali\u0259n b\u02c8\u026ali\u0259n."
+},
+{
+"id": "d3",
+"i": 3,
+"t0": 134.725,
+"t1": 139.791,
+"text": "The biggest turbulence simulation ever run is still about three hundred times too small.",
+"ph": "\u00f0\u0259 b\u02c8\u026a\u0261\u026ast t\u02c8\u025c\u02d0bj\u028al\u0259ns s\u02cc\u026amj\u028al\u02c8e\u026a\u0283\u0259n \u02c8\u025bv\u025a \u0279\u02c8\u028cn \u026az st\u02c8\u026al \u0250b\u02cca\u028at \u03b8\u0279\u02c8i\u02d0 h\u02c8\u028cnd\u0279\u026ad t\u02c8a\u026amz t\u02c8u\u02d0 sm\u02c8\u0254\u02d0l."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 140.691,
+"t1": 142.494,
+"text": "And that would only give you one glass.",
+"ph": "\u00e6nd \u00f0\u00e6t w\u028ad \u02c8o\u028anli \u0261\u02c8\u026av ju\u02d0 w\u02c8\u028cn \u0261l\u02c8\u00e6s."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 142.794,
+"t1": 147.616,
+"text": "Pour again, with the stream moved by a fifth of a millimeter, and you get a different cloud.",
+"ph": "p\u02c8\u0254\u02d0\u0279 \u0250\u0261\u02c8\u025bn, w\u026a\u00f0\u00f0\u0259 st\u0279\u02c8i\u02d0m m\u02c8u\u02d0vd ba\u026a \u0250 f\u02c8\u026af\u03b8 \u0259v\u0259 m\u02c8\u026al\u026am\u02cci\u02d0\u027e\u025a, \u00e6nd ju\u02d0 \u0261\u025bt \u0250 d\u02c8\u026af\u0279\u0259nt kl\u02c8a\u028ad."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 150.216,
+"t1": 151.848,
+"text": "So physicists ask for less.",
+"ph": "s\u02cco\u028a f\u02c8\u026az\u026as\u02cc\u026asts \u02c8\u00e6sk f\u0254\u02d0\u0279 l\u02c8\u025bs."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 152.148,
+"t1": 153.183,
+"text": "Forget each swirl.",
+"ph": "f\u025a\u0261\u02c8\u025bt \u02c8i\u02d0t\u0283 sw\u02c8\u025c\u02d0l."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 153.483,
+"t1": 154.802,
+"text": "Just tell me the average.",
+"ph": "d\u0292\u02c8\u028cst t\u02c8\u025bl m\u02cci\u02d0 \u00f0\u026a \u02c8\u00e6v\u0279\u026ad\u0292."
+},
+{
+"id": "e2",
+"i": 3,
+"t0": 155.102,
+"t1": 156.516,
+"text": "How fast does it mix?",
+"ph": "h\u02cca\u028a f\u02c8\u00e6st d\u02c8\u028cz \u026at m\u02c8\u026aks?"
+},
+{
+"id": "e2",
+"i": 4,
+"t0": 156.816,
+"t1": 158.975,
+"text": "How hard does the air drag on the plane?",
+"ph": "h\u02cca\u028a h\u02c8\u0251\u02d0\u0279d d\u02c8\u028cz \u00f0\u026a \u02c8\u025b\u0279 d\u0279\u02c8\u00e6\u0261 \u0254n\u00f0\u0259 pl\u02c8e\u026an?"
+},
+{
+"id": "e3",
+"i": 0,
+"t0": 159.475,
+"t1": 160.67,
+"text": "And here is the trap.",
+"ph": "\u00e6nd h\u02c8\u026a\u0279 \u026az \u00f0\u0259 t\u0279\u02c8\u00e6p."
+},
+{
+"id": "e3",
+"i": 1,
+"t0": 160.97,
+"t1": 163.989,
+"text": "When you average the rule, the swirls don't cancel out.",
+"ph": "w\u02cc\u025bn ju\u02d0 \u02c8\u00e6v\u0279\u026ad\u0292 \u00f0\u0259 \u0279\u02c8u\u02d0l, \u00f0\u0259 sw\u02c8\u025c\u02d0lz d\u02c8o\u028ant k\u02c8\u00e6ns\u0259l \u02c8a\u028at."
+},
+{
+"id": "e3",
+"i": 2,
+"t0": 164.289,
+"t1": 166.064,
+"text": "They leave behind a new unknown.",
+"ph": "\u00f0e\u026a l\u02c8i\u02d0v b\u1d7bh\u02cca\u026and \u0250 n\u02c8u\u02d0 \u028cnn\u02c8o\u028an."
+},
+{
+"id": "e3",
+"i": 3,
+"t0": 166.364,
+"t1": 169.774,
+"text": "Find a rule for that one, and it contains another unknown.",
+"ph": "f\u02c8a\u026and \u0250 \u0279\u02c8u\u02d0l f\u0254\u02d0\u0279 \u00f0\u02c8\u00e6tw\u02cc\u028cn, \u00e6nd \u026at k\u0259nt\u02c8e\u026anz \u0250n\u02c8\u028c\u00f0\u025a\u0279 \u028cnn\u02c8o\u028an."
+},
+{
+"id": "e3",
+"i": 4,
+"t0": 170.074,
+"t1": 172.25,
+"text": "Find a rule for that, and there is another.",
+"ph": "f\u02c8a\u026and \u0250 \u0279\u02c8u\u02d0l f\u0254\u02d0\u0279 \u00f0\u02c8\u00e6t, \u00e6nd \u00f0\u025b\u0279 \u026az \u0250n\u02c8\u028c\u00f0\u025a."
+},
+{
+"id": "e3",
+"i": 5,
+"t0": 172.55,
+"t1": 174.242,
+"text": "You are always one answer short.",
+"ph": "ju\u02d0 \u0251\u02d0\u0279 \u02c8\u0254\u02d0lwe\u026az w\u02c8\u028cn \u02c8\u00e6ns\u025a \u0283\u02c8\u0254\u02d0\u0279t."
+},
+{
+"id": "e4",
+"i": 0,
+"t0": 175.042,
+"t1": 176.758,
+"text": "That is the heart of the problem.",
+"ph": "\u00f0\u00e6t \u026az \u00f0\u0259 h\u02c8\u0251\u02d0\u0279t \u028cv\u00f0\u0259 p\u0279\u02c8\u0251\u02d0bl\u0259m."
+},
+{
+"id": "e4",
+"i": 1,
+"t0": 177.058,
+"t1": 180.969,
+"text": "Engineers fill the gap with clever guesses, tuned to experiments.",
+"ph": "\u02cc\u025bnd\u0292\u026an\u02c8\u026a\u0279z f\u02c8\u026al \u00f0\u0259 \u0261\u02c8\u00e6p w\u026a\u00f0 kl\u02c8\u025bv\u025a \u0261\u02c8\u025bs\u1d7bz, t\u02c8u\u02d0nd t\u028a \u025bksp\u02c8\u025b\u0279\u026am\u0259nts."
+},
+{
+"id": "e4",
+"i": 2,
+"t0": 181.269,
+"t1": 182.963,
+"text": "Good enough to design airplanes.",
+"ph": "\u0261\u02c8\u028ad \u026an\u02c8\u028cf t\u0259 d\u026az\u02c8a\u026an \u02c8\u025b\u0279ple\u026anz."
+},
+{
+"id": "e4",
+"i": 3,
+"t0": 183.263,
+"t1": 185.29,
+"text": "But it's a patch, not an explanation.",
+"ph": "b\u02cc\u028ct \u026ats \u0250 p\u02c8\u00e6t\u0283, n\u02cc\u0251\u02d0t \u0250n \u025bkspl\u0250n\u02c8e\u026a\u0283\u0259n."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 186.19,
+"t1": 188.401,
+"text": "Yet inside the mess, there is a pattern.",
+"ph": "j\u02c8\u025bt \u026ans\u02c8a\u026ad \u00f0\u0259 m\u02c8\u025bs, \u00f0\u025b\u0279 \u026az \u0250 p\u02c8\u00e6t\u025an."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 188.701,
+"t1": 193.049,
+"text": "In nineteen forty-one, Andrey Kolmogorov argued that size sets speed.",
+"ph": "\u026an n\u02c8a\u026anti\u02d0n f\u02c8\u0254\u02d0\u0279\u027eiw\u02cc\u028cn, \u02c8\u00e6nd\u0279i k\u02cco\u028alm\u0259\u0261\u02c8\u0254\u02d0\u0279\u0259f \u02c8\u0251\u02d0\u0279\u0261ju\u02d0d \u00f0\u00e6t s\u02c8a\u026az s\u02c8\u025bts sp\u02c8i\u02d0d."
+},
+{
+"id": "f1",
+"i": 2,
+"t0": 193.349,
+"t1": 197.019,
+"text": "Look at swirls eight times smaller, and they move about half as fast.",
+"ph": "l\u02c8\u028ak \u00e6t sw\u02c8\u025c\u02d0lz \u02c8e\u026at t\u02c8a\u026amz sm\u02c8\u0254\u02d0l\u025a, \u00e6nd \u00f0e\u026a m\u02c8u\u02d0v \u0250b\u02cca\u028at h\u02c8\u00e6f \u00e6z f\u02c8\u00e6st."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 197.519,
+"t1": 200.099,
+"text": "It holds in tides, in wind, and in the lab.",
+"ph": "\u026at h\u02c8o\u028aldz \u026an t\u02c8a\u026adz, \u026an w\u02c8\u026and, \u00e6nd \u026an\u00f0\u0259 l\u02c8\u00e6b."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 200.399,
+"t1": 201.396,
+"text": "Well, almost.",
+"ph": "w\u02c8\u025bl, \u02c8\u0254\u02d0lmo\u028ast."
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 201.696,
+"t1": 205.916,
+"text": "Real turbulence also has rare, violent bursts that his rule misses.",
+"ph": "\u0279\u02c8i\u02d0\u0259l t\u02c8\u025c\u02d0bj\u028al\u0259ns \u02c8\u0254\u02d0lso\u028a h\u0250z \u0279\u02c8\u025b\u0279, v\u02c8a\u026a\u0259l\u0259nt b\u02c8\u025c\u02d0sts \u00f0\u00e6t h\u026az \u0279\u02c8u\u02d0l m\u02c8\u026as\u026az."
+},
+{
+"id": "f2",
+"i": 3,
+"t0": 206.216,
+"t1": 210.545,
+"text": "And nobody has managed to derive the pattern from the laws of water alone.",
+"ph": "\u00e6nd n\u02c8o\u028ab\u0251\u02d0di h\u0250z m\u02c8\u00e6n\u026ad\u0292d t\u0259 d\u1d7b\u0279\u02c8a\u026av \u00f0\u0259 p\u02c8\u00e6t\u025an f\u0279\u028cm\u00f0\u0259 l\u02c8\u0254\u02d0z \u028cv w\u02c8\u0254\u02d0\u027e\u025a\u0279 \u0250l\u02c8o\u028an."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 211.445,
+"t1": 213.701,
+"text": "You may have heard of a million-dollar prize.",
+"ph": "ju\u02d0 m\u02cce\u026ah\u0250v h\u02c8\u025c\u02d0d \u0259v\u0259 m\u02c8\u026ali\u0259nd\u02c8\u0251\u02d0l\u025a p\u0279\u02c8a\u026az."
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 214.001,
+"t1": 215.532,
+"text": "That one asks something else.",
+"ph": "\u00f0\u02c8\u00e6tw\u02cc\u028cn \u02c8\u00e6sks s\u02c8\u028cm\u03b8\u026a\u014b \u02c8\u025bls."
+},
+{
+"id": "g1",
+"i": 2,
+"t0": 215.832,
+"t1": 219.901,
+"text": "Can the equation itself break, with a speed that runs off to infinity?",
+"ph": "k\u00e6n \u00f0\u026a \u1d7bkw\u02c8e\u026a\u0292\u0259n \u026ats\u02c8\u025blf b\u0279\u02c8e\u026ak, w\u026a\u00f0 \u0250 sp\u02c8i\u02d0d \u00f0\u00e6t \u0279\u02c8\u028cnz \u02c8\u0254f t\u028a \u026anf\u02c8\u026an\u1d7b\u027ei?"
+},
+{
+"id": "g1",
+"i": 3,
+"t0": 220.201,
+"t1": 224.686,
+"text": "In twenty twenty-six, several proofs, built with A.I., claimed that it can.",
+"ph": "\u026an tw\u02c8\u025bnti tw\u02c8\u025bntis\u02c8\u026aks, s\u02c8\u025bv\u0279\u0259l p\u0279\u02c8u\u02d0fs, b\u02c8\u026alt w\u026a\u00f0 \u02c8e\u026a.\u02c8a\u026a., kl\u02c8e\u026amd \u00f0\u02cc\u0250\u027e\u026at k\u02c8\u00e6n."
+},
+{
+"id": "g1",
+"i": 4,
+"t0": 225.35,
+"t1": 227.495,
+"text": "But they are about flows designed to break.",
+"ph": "b\u02cc\u028ct \u00f0e\u026a \u0251\u02d0\u0279 \u0250b\u02cca\u028at fl\u02c8o\u028az d\u026az\u02c8a\u026and t\u0259 b\u0279\u02c8e\u026ak."
+},
+{
+"id": "g1",
+"i": 5,
+"t0": 228.35,
+"t1": 230.154,
+"text": "They don't tell you what the milk will do.",
+"ph": "\u00f0e\u026a d\u02c8o\u028ant t\u02c8\u025bl ju\u02d0 w\u028ct \u00f0\u0259 m\u02c8\u026alk w\u026al d\u02c8u\u02d0."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 231.29,
+"t1": 233.446,
+"text": "So, why is stirred milk still unsolved?",
+"ph": "s\u02c8o\u028a, w\u02cca\u026a \u026az st\u02c8\u025c\u02d0d m\u02c8\u026alk st\u02c8\u026al \u028cns\u02c8\u0251\u02d0lvd?"
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 233.746,
+"t1": 239.578,
+"text": "Because big swirls make smaller swirls, and smaller, and smaller, all pushing on each other at once.",
+"ph": "b\u026ak\u02c8\u028cz b\u02c8\u026a\u0261 sw\u02c8\u025c\u02d0lz m\u02cce\u026ak sm\u02c8\u0254\u02d0l\u025a sw\u02c8\u025c\u02d0lz, \u00e6nd sm\u02c8\u0254\u02d0l\u025a, \u00e6nd sm\u02c8\u0254\u02d0l\u025a, \u02c8\u0254\u02d0l p\u02c8\u028a\u0283\u026a\u014b \u02cc\u0254n \u02c8i\u02d0t\u0283 \u02c8\u028c\u00f0\u025a\u0279 \u0250tw\u02c8\u028cns."
+},
+{
+"id": "h1",
+"i": 2,
+"t0": 239.878,
+"t1": 241.7,
+"text": "We know the rule for every drop.",
+"ph": "wi\u02d0 n\u02c8o\u028a \u00f0\u0259 \u0279\u02c8u\u02d0l f\u0254\u02d0\u0279 \u02c8\u025bv\u0279i d\u0279\u02c8\u0251\u02d0p."
+},
+{
+"id": "h1",
+"i": 3,
+"t0": 242.0,
+"t1": 243.694,
+"text": "We don't know the rule for the crowd.",
+"ph": "wi\u02d0 d\u02c8o\u028ant n\u02c8o\u028a \u00f0\u0259 \u0279\u02c8u\u02d0l f\u025a\u00f0\u0259 k\u0279\u02c8a\u028ad."
+},
+{
+"id": "h2",
+"i": 0,
+"t0": 244.694,
+"t1": 245.998,
+"text": "But be glad of the mess.",
+"ph": "b\u02cc\u028ct bi\u02d0 \u0261l\u02c8\u00e6d \u028cv\u00f0\u0259 m\u02c8\u025bs."
+},
+{
+"id": "h2",
+"i": 1,
+"t0": 246.298,
+"t1": 250.176,
+"text": "In perfectly still tea, milk would need years to spread through the glass.",
+"ph": "\u026an p\u02c8\u025c\u02d0f\u025bktli st\u02c8\u026al t\u02c8i\u02d0, m\u02c8\u026alk w\u028ad n\u02c8i\u02d0d j\u02c8\u026a\u0279z t\u0259 sp\u0279\u02c8\u025bd \u03b8\u0279u\u02d0 \u00f0\u0259 \u0261l\u02c8\u00e6s."
+},
+{
+"id": "h2",
+"i": 2,
+"t0": 250.435,
+"t1": 252.461,
+"text": "With turbulence, it takes one stir.",
+"ph": "w\u026a\u00f0 t\u02c8\u025c\u02d0bj\u028al\u0259ns, \u026at t\u02c8e\u026aks w\u02c8\u028cn st\u02c8\u025c\u02d0."
+}
+]
+}

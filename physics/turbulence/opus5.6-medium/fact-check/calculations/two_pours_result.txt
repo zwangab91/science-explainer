@@ -1,0 +1,4 @@
+frame 60 (0.21 s): share of milk in different places 0.27; milk in pour 2 / pour 1 1.001; mean depth 0.142 and 0.142 of the tea
+frame 120 (0.42 s): share of milk in different places 0.52; milk in pour 2 / pour 1 0.998; mean depth 0.264 and 0.264 of the tea
+frame 180 (0.62 s): share of milk in different places 0.55; milk in pour 2 / pour 1 1.000; mean depth 0.373 and 0.373 of the tea
+frame 244 (0.85 s): share of milk in different places 0.58; milk in pour 2 / pour 1 1.004; mean depth 0.473 and 0.465 of the tea

@@ -124,6 +124,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [Brownian Motion](physics/brownian-motion/opus5.6-medium) | 3:59 | [corrected](physics/brownian-motion/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/brownian-motion/opus5.6-medium/brownian-motion.mp4) | [package](physics/brownian-motion/opus5.6-medium/utils/README.md) |
 | [Chaos](physics/chaos/opus5.6-medium) | 4:29 | [corrected](physics/chaos/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/chaos/opus5.6-medium/chaos.mp4) | [package](physics/chaos/opus5.6-medium/utils/README.md) |
 | [Foucault's Pendulum](physics/foucaults-pendulum/opus5.6-medium) | 3:42 | [corrected](physics/foucaults-pendulum/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/foucaults-pendulum/opus5.6-medium/foucaults-pendulum.mp4) | [package](physics/foucaults-pendulum/opus5.6-medium/utils/README.md) |
+| [Turbulence](physics/turbulence/opus5.6-medium) | 4:20 | [corrected](physics/turbulence/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/turbulence/opus5.6-medium/turbulence.mp4) | [package](physics/turbulence/opus5.6-medium/utils/README.md) |
 | [Synchronization](physics/synchronization/opus5.6-medium) | 4:05 | [corrected](physics/synchronization/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/synchronization/opus5.6-medium/synchronization.mp4) | [package](physics/synchronization/opus5.6-medium/utils/README.md) |
 | [Resonance](physics/resonance/opus5.6-medium) | 4:02 | [corrected](physics/resonance/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/resonance/opus5.6-medium/resonance.mp4) | [package](physics/resonance/opus5.6-medium/utils/README.md) |
 | [Least Action](physics/least-action/opus5.6-medium) | 3:52 | [corrected](physics/least-action/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/least-action/opus5.6-medium/least-action.mp4) | [package](physics/least-action/opus5.6-medium/utils/README.md) |
@@ -167,6 +168,6 @@ Also here:
 
 ## Numbers
 
-- 94 films are published here. 62 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $922 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 95 films are published here. 63 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $940 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026 and 1 January 2027.

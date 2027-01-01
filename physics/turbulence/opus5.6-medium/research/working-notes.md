@@ -1,0 +1,12 @@
+# Working notes for "Turbulence"
+
+What the film-maker noted for later films: the story, reusable code, and traps in the physics and the pictures.
+
+
+- Made 2026-12-31 (4:20, 1080p24), all pictures computed. No paid video or voice service was used. The flows (7 GB) are remade by `sims.sh`.
+- Story: milk poured into tea bursts into swirls -> Feynman's quote -> Reynolds's dye pipe, slow and fast -> stickiness against momentum -> two rings crash into smaller and smaller swirls -> Richardson's rhyme -> we know the rule (Navier-Stokes), but every swirl depends on all the others -> a billion points for a glass, 10^16 for an airliner -> pour twice, two different clouds -> averaging always leaves one unknown too many -> Kolmogorov 1941 (8 times smaller, half as fast) and its rare violent exceptions -> the million-dollar prize is a different question -> we know the rule for the drop, not for the crowd -> one stir mixes what would take years.
+- Reusable: lbm.cpp + gen.py = 3-D water solver (glass with pour and stirring rod, pipe, crashing rings, turbulence box, benchmark) with millions of dye tracers; vr.cpp = tea glass on a wooden table with milk clouds, lit dye, glowing vortex threads (2.5 to 5 s a frame per core); boxes() in film.py = lit cubes for comparing huge numbers.
+- Goes out of date: the caption about the AI-built proofs claimed for the Navier-Stokes prize (none had passed peer review on 2027-01-01; do not count them, more keep coming) and "biggest turbulence simulation so far" (35 trillion points, Oak Ridge 2026). Check both before reuse.
+- Physics traps: water in a pipe breaks up within 9 pipe widths only if the bump at the start is big enough (0.3 of the width; 0.13 was too small); below about Re 2,000 the same bump does nothing. The milk grid is coarser than the smallest swirls, and the film says why that is unavoidable. Milk's white specks (protein clusters, D = 2.2e-12 m2/s) need years to spread by themselves; only its dissolved sugar and salts need weeks.
+- Code traps: ring crash blew up until a small-swirl correction (Smagorinsky 0.1) was added; run the solver on 3 threads if anything else uses the 4th core, or it gets 5 times slower; a script that lists which recorded frame each film second uses found five frozen stretches before rendering.
+- Corrected cut 2027-01-01 after the fact-check: the prize lines, the record label and weeks to years. Lesson: work out a time for the thing the viewer sees (the white), not for an easier ingredient; keep "how many" and "still" out of the voice and put them in a dated caption.

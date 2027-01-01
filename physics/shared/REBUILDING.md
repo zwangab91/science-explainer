@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-All 94 films have a complete rebuild package.
+All 95 films have a complete rebuild package.
 
 ## How to do it
 
@@ -45,7 +45,7 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 |---|---|---|
 | [Moving at the Speed of Light](../light-speed/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Why Fast Objects Look Rotated](../rotated-objects/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [The Twin Paradox](../twin-paradox/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
+| [The Twin Paradox](../twin-paradox/opus5.6-medium/utils/README.md) | yes | not finished yet |
 | [Time Dilation](../muon-time-dilation/opus5.6-medium/utils/README.md) | yes | 16 drawn, as expected |
 | [The Relativity of Simultaneity](../simultaneity/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [The Michelson–Morley Experiment](../michelson-morley/opus5.6-medium/utils/README.md) | yes | rebuilt in full, see above |
@@ -120,6 +120,7 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Brownian Motion](../brownian-motion/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Chaos](../chaos/opus5.6-medium/utils/README.md) | yes | 9 drawn, as expected |
 | [Foucault's Pendulum](../foucaults-pendulum/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
+| [Turbulence](../turbulence/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Synchronization](../synchronization/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Resonance](../resonance/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Least Action](../least-action/opus5.6-medium/utils/README.md) | yes | rebuilt in full, see above |

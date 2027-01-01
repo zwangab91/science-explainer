@@ -1,0 +1,385 @@
+1
+00:00:02,200 --> 00:00:03,923
+Pour milk into a glass of tea.
+
+2
+00:00:04,223 --> 00:00:06,106
+It goes in as one smooth stream.
+
+3
+00:00:06,406 --> 00:00:07,734
+And then, it does this.
+
+4
+00:00:10,934 --> 00:00:14,400
+Nobody on Earth can start from
+the laws of flowing water,
+
+5
+00:00:14,400 --> 00:00:18,230
+and work out on paper what this
+cloud will do, even on average.
+
+6
+00:00:18,530 --> 00:00:22,636
+Richard Feynman called it a very old
+problem that has not been solved.
+
+7
+00:00:22,936 --> 00:00:26,184
+A century and a half of trying,
+and we are still stuck on milk.
+
+8
+00:00:27,484 --> 00:00:30,875
+The strange thing is, water
+can be perfectly well behaved.
+
+9
+00:00:31,175 --> 00:00:32,630
+In eighteen eighty-three,
+
+10
+00:00:32,630 --> 00:00:37,055
+Osborne Reynolds let a thread of dye
+into water moving through a glass pipe.
+
+11
+00:00:37,355 --> 00:00:41,058
+When the water moved slowly, the
+thread stayed as straight as a ruler.
+
+12
+00:00:41,758 --> 00:00:43,216
+Then he let it run faster.
+
+13
+00:00:46,816 --> 00:00:47,629
+Same water.
+
+14
+00:00:47,929 --> 00:00:48,788
+Same pipe.
+
+15
+00:00:49,088 --> 00:00:50,503
+Only the speed changed.
+
+16
+00:00:51,203 --> 00:00:52,350
+It's a tug of war.
+
+17
+00:00:52,650 --> 00:00:54,487
+Moving water wants to keep going.
+
+18
+00:00:54,787 --> 00:00:55,946
+That is momentum.
+
+19
+00:00:56,246 --> 00:00:59,412
+Stickiness holds neighbors
+together, and smooths things out.
+
+20
+00:00:59,712 --> 00:01:01,658
+Go slowly, and stickiness wins.
+
+21
+00:01:01,958 --> 00:01:03,228
+Every wobble dies.
+
+22
+00:01:03,528 --> 00:01:05,404
+Go fast, and momentum wins.
+
+23
+00:01:05,704 --> 00:01:06,923
+A wobble can grow.
+
+24
+00:01:07,823 --> 00:01:09,103
+And what does it grow into?
+
+25
+00:01:09,403 --> 00:01:13,840
+Here are two spinning rings of water,
+like smoke rings, about to crash head-on.
+
+26
+00:01:17,240 --> 00:01:18,060
+They spread.
+
+27
+00:01:18,360 --> 00:01:19,130
+They ripple.
+
+28
+00:01:19,430 --> 00:01:21,411
+The ripples curl into smaller swirls.
+
+29
+00:01:21,711 --> 00:01:23,572
+And those tear into smaller ones still.
+
+30
+00:01:24,472 --> 00:01:27,378
+The physicist Lewis Fry
+Richardson put it in a rhyme.
+
+31
+00:01:27,678 --> 00:01:30,873
+Big whirls have little whirls,
+that feed on their velocity.
+
+32
+00:01:31,173 --> 00:01:34,702
+And little whirls have lesser
+whirls, and so on, to viscosity.
+
+33
+00:01:35,402 --> 00:01:37,105
+Viscosity is the stickiness.
+
+34
+00:01:37,405 --> 00:01:41,517
+At the very bottom, the swirls are
+so small that it wins after all,
+
+35
+00:01:41,517 --> 00:01:44,094
+and the motion fades into a trace of heat.
+
+36
+00:01:44,994 --> 00:01:46,328
+So why can't we solve it?
+
+37
+00:01:46,628 --> 00:01:47,813
+We do know the rule.
+
+38
+00:01:48,113 --> 00:01:50,148
+We have had it since the eighteen forties.
+
+39
+00:01:50,448 --> 00:01:53,678
+It says how every bit of water
+pushes on the bits beside it.
+
+40
+00:01:54,178 --> 00:01:57,683
+The trouble is, every swirl is
+swept along by bigger ones,
+
+41
+00:01:57,683 --> 00:01:59,556
+and churned up by smaller ones.
+
+42
+00:01:59,856 --> 00:02:01,864
+You can't solve one, and then the next.
+
+43
+00:02:02,164 --> 00:02:03,740
+You need all of them, at once.
+
+44
+00:02:04,440 --> 00:02:06,027
+So, give it to a computer?
+
+45
+00:02:06,327 --> 00:02:08,648
+To catch every swirl in one stirred glass,
+
+46
+00:02:08,648 --> 00:02:10,804
+you would track about a billion points.
+
+47
+00:02:11,105 --> 00:02:14,425
+For the air around an airliner,
+roughly ten million billion.
+
+48
+00:02:14,725 --> 00:02:17,171
+The biggest turbulence simulation ever run
+
+49
+00:02:17,171 --> 00:02:19,791
+is still about three
+hundred times too small.
+
+50
+00:02:20,691 --> 00:02:22,494
+And that would only give you one glass.
+
+51
+00:02:22,794 --> 00:02:26,026
+Pour again, with the stream
+moved by a fifth of a millimeter,
+
+52
+00:02:26,026 --> 00:02:27,616
+and you get a different cloud.
+
+53
+00:02:30,216 --> 00:02:31,848
+So physicists ask for less.
+
+54
+00:02:32,148 --> 00:02:33,183
+Forget each swirl.
+
+55
+00:02:33,483 --> 00:02:34,802
+Just tell me the average.
+
+56
+00:02:35,102 --> 00:02:36,516
+How fast does it mix?
+
+57
+00:02:36,816 --> 00:02:38,975
+How hard does the air drag on the plane?
+
+58
+00:02:39,475 --> 00:02:40,670
+And here is the trap.
+
+59
+00:02:40,970 --> 00:02:43,989
+When you average the rule,
+the swirls don't cancel out.
+
+60
+00:02:44,289 --> 00:02:46,064
+They leave behind a new unknown.
+
+61
+00:02:46,364 --> 00:02:49,774
+Find a rule for that one, and
+it contains another unknown.
+
+62
+00:02:50,074 --> 00:02:52,250
+Find a rule for that,
+and there is another.
+
+63
+00:02:52,550 --> 00:02:54,242
+You are always one answer short.
+
+64
+00:02:55,042 --> 00:02:56,758
+That is the heart of the problem.
+
+65
+00:02:57,058 --> 00:03:00,969
+Engineers fill the gap with clever
+guesses, tuned to experiments.
+
+66
+00:03:01,269 --> 00:03:02,963
+Good enough to design airplanes.
+
+67
+00:03:03,263 --> 00:03:05,290
+But it's a patch, not an explanation.
+
+68
+00:03:06,190 --> 00:03:08,401
+Yet inside the mess, there is a pattern.
+
+69
+00:03:08,701 --> 00:03:13,049
+In nineteen forty-one, Andrey
+Kolmogorov argued that size sets speed.
+
+70
+00:03:13,349 --> 00:03:17,019
+Look at swirls eight times smaller,
+and they move about half as fast.
+
+71
+00:03:17,519 --> 00:03:20,099
+It holds in tides, in
+wind, and in the lab.
+
+72
+00:03:20,399 --> 00:03:21,396
+Well, almost.
+
+73
+00:03:21,696 --> 00:03:25,916
+Real turbulence also has rare,
+violent bursts that his rule misses.
+
+74
+00:03:26,216 --> 00:03:30,545
+And nobody has managed to derive the
+pattern from the laws of water alone.
+
+75
+00:03:31,445 --> 00:03:33,701
+You may have heard of
+a million-dollar prize.
+
+76
+00:03:34,001 --> 00:03:35,532
+That one asks something else.
+
+77
+00:03:35,832 --> 00:03:39,901
+Can the equation itself break, with
+a speed that runs off to infinity?
+
+78
+00:03:40,201 --> 00:03:44,686
+In twenty twenty-six, several proofs,
+built with A.I., claimed that it can.
+
+79
+00:03:45,350 --> 00:03:47,495
+But they are about
+flows designed to break.
+
+80
+00:03:48,350 --> 00:03:50,154
+They don't tell you what the milk will do.
+
+81
+00:03:51,290 --> 00:03:53,446
+So, why is stirred milk still unsolved?
+
+82
+00:03:53,746 --> 00:03:56,809
+Because big swirls make
+smaller swirls, and smaller,
+
+83
+00:03:56,809 --> 00:03:59,578
+and smaller, all pushing
+on each other at once.
+
+84
+00:03:59,878 --> 00:04:01,700
+We know the rule for every drop.
+
+85
+00:04:02,000 --> 00:04:03,694
+We don't know the rule for the crowd.
+
+86
+00:04:04,694 --> 00:04:05,998
+But be glad of the mess.
+
+87
+00:04:06,298 --> 00:04:10,176
+In perfectly still tea, milk would need
+years to spread through the glass.
+
+88
+00:04:10,435 --> 00:04:12,461
+With turbulence, it takes one stir.
