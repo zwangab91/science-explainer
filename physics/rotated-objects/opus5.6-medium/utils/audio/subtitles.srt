@@ -1,0 +1,397 @@
+1
+00:00:01,600 --> 00:00:06,487
+This giant die is about to fly past you,
+at eighty percent of the speed of light.
+
+2
+00:00:07,037 --> 00:00:10,017
+Einstein says that at this
+speed, it gets squashed.
+
+3
+00:00:10,207 --> 00:00:12,655
+Just sixty percent as long as before.
+
+4
+00:00:13,205 --> 00:00:15,249
+So take a photo as it goes by.
+
+5
+00:00:15,439 --> 00:00:17,331
+You'd expect to see a squashed die.
+
+6
+00:00:19,781 --> 00:00:21,694
+But this is what the camera gets.
+
+7
+00:00:23,044 --> 00:00:24,444
+It doesn't look squashed.
+
+8
+00:00:24,634 --> 00:00:25,688
+It looks turned.
+
+9
+00:00:25,878 --> 00:00:29,846
+You can see the five on its tail,
+a side that never pointed at you.
+
+10
+00:00:30,397 --> 00:00:32,159
+And yet, the die never turned.
+
+11
+00:00:32,348 --> 00:00:33,469
+So what happened?
+
+12
+00:00:38,519 --> 00:00:40,238
+Start with what a photo is.
+
+13
+00:00:40,428 --> 00:00:42,365
+It isn't a picture of one moment.
+
+14
+00:00:42,555 --> 00:00:45,067
+It is a catch of light
+that arrives together.
+
+15
+00:00:45,517 --> 00:00:48,804
+And light that arrives together
+did not all leave together.
+
+16
+00:00:49,554 --> 00:00:50,995
+Look down from above.
+
+17
+00:00:51,185 --> 00:00:52,864
+Here is the die, squashed.
+
+18
+00:00:53,054 --> 00:00:54,573
+And far below, your camera.
+
+19
+00:00:54,763 --> 00:00:57,268
+Light from the far corner
+has one meter more
+
+20
+00:00:57,268 --> 00:00:59,812
+to travel than light from the near corner.
+
+21
+00:01:00,002 --> 00:01:01,544
+So it has to leave first.
+
+22
+00:01:03,594 --> 00:01:06,481
+And while that light covers
+its extra meter, the
+
+23
+00:01:06,481 --> 00:01:09,461
+die flies on, at eighty
+percent of light speed.
+
+24
+00:01:09,651 --> 00:01:11,455
+So it moves eighty centimeters.
+
+25
+00:01:12,105 --> 00:01:15,895
+Now the near side sends its light,
+and it all travels on together.
+
+26
+00:01:17,345 --> 00:01:18,543
+Look at what lands.
+
+27
+00:01:18,733 --> 00:01:22,815
+The far corner shows up eighty
+centimeters behind, where it used to be.
+
+28
+00:01:23,005 --> 00:01:25,276
+And the whole tail is
+spread out in between.
+
+29
+00:01:26,226 --> 00:01:27,805
+But isn't the die in the way?
+
+30
+00:01:27,995 --> 00:01:28,666
+No.
+
+31
+00:01:28,856 --> 00:01:30,446
+It keeps moving out of the way.
+
+32
+00:01:30,636 --> 00:01:34,485
+Light leaves the tail, and the die
+slides off, before it can block it.
+
+33
+00:01:35,335 --> 00:01:37,265
+At the front, it's the opposite.
+
+34
+00:01:37,455 --> 00:01:39,399
+The die runs into its own light.
+
+35
+00:01:39,589 --> 00:01:42,123
+So in this photo, you never see that side.
+
+36
+00:01:42,398 --> 00:01:44,212
+So the photo has two parts.
+
+37
+00:01:44,402 --> 00:01:47,141
+The near side, squashed
+to sixty centimeters.
+
+38
+00:01:47,331 --> 00:01:48,688
+And the tail, eighty.
+
+39
+00:01:49,338 --> 00:01:51,196
+Now take an ordinary die.
+
+40
+00:01:51,386 --> 00:01:52,503
+Not squashed.
+
+41
+00:01:52,693 --> 00:01:53,668
+Not moving.
+
+42
+00:01:53,858 --> 00:01:56,090
+Just turn it, by fifty-three degrees.
+
+43
+00:01:57,540 --> 00:01:59,411
+The near side looks sixty wide.
+
+44
+00:01:59,601 --> 00:02:00,834
+The tail, eighty.
+
+45
+00:02:01,024 --> 00:02:02,481
+It's the same picture.
+
+46
+00:02:04,131 --> 00:02:05,621
+And that's no accident.
+
+47
+00:02:05,811 --> 00:02:09,094
+Square the two numbers, and
+they add up to exactly one.
+
+48
+00:02:09,283 --> 00:02:10,667
+That is Pythagoras:
+
+49
+00:02:10,857 --> 00:02:13,426
+the rule for a side one
+meter long, turned.
+
+50
+00:02:13,616 --> 00:02:18,495
+And Einstein's squash is exactly the
+size that makes it work, at every speed.
+
+51
+00:02:19,545 --> 00:02:22,380
+So the faster it goes, the
+more it seems to turn.
+
+52
+00:02:24,830 --> 00:02:28,388
+Close to the speed of light, you'd
+see almost nothing but the tail.
+
+53
+00:02:28,578 --> 00:02:32,880
+It flies past you sideways, and looks as
+if it's heading straight away from you.
+
+54
+00:02:33,930 --> 00:02:35,633
+A ball is even stranger.
+
+55
+00:02:35,823 --> 00:02:40,258
+Squash it, add the delay, and the
+outline comes out as a perfect circle.
+
+56
+00:02:40,448 --> 00:02:42,971
+It just looks as if it
+has rolled to one side.
+
+57
+00:02:43,821 --> 00:02:47,267
+For fifty years, most physicists
+thought you would see the squash.
+
+58
+00:02:47,457 --> 00:02:50,218
+Then, in nineteen fifty-nine,
+Roger Penrose and
+
+59
+00:02:50,218 --> 00:02:52,957
+James Terrell each showed
+that you wouldn't.
+
+60
+00:02:53,807 --> 00:02:56,266
+But no one had ever made
+it happen in a lab.
+
+61
+00:02:56,456 --> 00:03:01,941
+Getting one kilogram to this speed takes
+as much energy as a large hydrogen bomb.
+
+62
+00:03:02,591 --> 00:03:04,686
+So a team in Vienna found a trick.
+
+63
+00:03:04,876 --> 00:03:06,869
+Nothing in their lab moved fast.
+
+64
+00:03:07,059 --> 00:03:08,559
+They made light look slow.
+
+65
+00:03:09,309 --> 00:03:12,303
+They built a cube out of thin
+tubes, already squashed.
+
+66
+00:03:12,493 --> 00:03:14,382
+They lit it with laser flashes.
+
+67
+00:03:14,572 --> 00:03:18,076
+And their camera opened for less
+than a billionth of a second.
+
+68
+00:03:18,266 --> 00:03:21,568
+So each shot caught light from
+just one thin slice of depth.
+
+69
+00:03:22,418 --> 00:03:24,578
+They took every slice, near to far.
+
+70
+00:03:24,768 --> 00:03:28,465
+Then they moved the cube five
+centimeters, and took them all again.
+
+71
+00:03:28,655 --> 00:03:29,509
+And again.
+
+72
+00:03:29,699 --> 00:03:30,921
+Thirty-two times.
+
+73
+00:03:31,671 --> 00:03:33,296
+Then they built one picture.
+
+74
+00:03:33,486 --> 00:03:36,211
+The far slices, from where
+the cube was earlier.
+
+75
+00:03:36,401 --> 00:03:38,747
+The near slices, from where it was later.
+
+76
+00:03:38,937 --> 00:03:41,437
+Exactly what the delay of light would do.
+
+77
+00:03:42,287 --> 00:03:45,165
+It's a world where light
+crawls at two meters a second.
+
+78
+00:03:45,355 --> 00:03:47,254
+And here is their real picture.
+
+79
+00:03:48,704 --> 00:03:51,331
+A cube that was never
+turned, looking turned.
+
+80
+00:03:52,481 --> 00:03:56,072
+They put the squash in by hand,
+so this doesn't test Einstein.
+
+81
+00:03:56,262 --> 00:03:58,328
+It shows what his world would look like.
+
+82
+00:03:58,518 --> 00:04:01,373
+And the edges bend, because
+the camera was close.
+
+83
+00:04:01,563 --> 00:04:03,449
+The perfect turn needs distance.
+
+84
+00:04:04,499 --> 00:04:05,946
+So if a friend asks:
+
+85
+00:04:06,136 --> 00:04:09,158
+a photo catches light that
+left at different times.
+
+86
+00:04:09,348 --> 00:04:12,667
+The far parts of a fast thing
+show up where they used to be.
+
+87
+00:04:12,857 --> 00:04:15,753
+Add the squash, and it
+looks exactly like a turn.
+
+88
+00:04:16,702 --> 00:04:19,073
+The squash is real, but you don't see it.
+
+89
+00:04:19,264 --> 00:04:20,798
+The turn is what you see.
+
+90
+00:04:20,988 --> 00:04:22,387
+And it never happened.

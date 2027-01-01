@@ -8,7 +8,7 @@ d=json.load(open("/tmp/up/u.json"))
 # usage: put.py [--fetch] film ...  (each session works once)
 d={n:d[n] for n in sys.argv[1:] if n!="--fetch"}
 def src(n):
-    n={"why-there-is-something":"why-something"}.get(n,n)
+    n={"why-there-is-something":"why-something","rotated-objects":"why-fast-objects-look-rotated"}.get(n,n)
     g=[x for x in glob.glob(f"PROJECT_FILES/{n}/*.mp4")]
     if n=="twin-paradox": g=[f"PROJECT_FILES/{n}/twin-paradox.mp4"]
     assert len(g)==1,(n,g); return g[0]

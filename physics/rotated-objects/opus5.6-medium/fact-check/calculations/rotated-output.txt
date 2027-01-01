@@ -1,0 +1,32 @@
+1. Tail and near side in the photo, from far away (1000 km)
+   v = 0.500: tail 0.500, near side 0.866, squares add to 1.0000, turn 30.0 degrees
+   v = 0.800: tail 0.800, near side 0.600, squares add to 1.0000, turn 53.1 degrees
+   v = 0.900: tail 0.900, near side 0.436, squares add to 1.0000, turn 64.2 degrees
+   v = 0.990: tail 0.990, near side 0.141, squares add to 1.0000, turn 81.9 degrees
+   v = 0.999: tail 0.999, near side 0.045, squares add to 1.0000, turn 87.4 degrees
+   no squash, v = 0.8: tail 0.80, near side 1.00 (no turned cube can do that)
+   an ordinary cube turned 53.13 degrees: 0.800, 0.600
+   from the film's 42 m: fast 0.797, 0.603
+2. Delay: 1 m takes 3.34 billionths of a second, in which the die moves 0.80 m
+3. Can light from the tail get past the die? Slowest escape, straight at the camera from the far corner:
+   after 1 m of travel the tail plane has moved 0.8 m ahead, so nothing is in the way: True
+   The front face sends light to the camera only if it moves forward faster than the die: cos(angle) > v,
+   that is within 36.9 degrees of the line of flight. Side-on (90 degrees) it is hidden.
+   Check with the corners: does the front face turn toward the camera? D = 42 m, die seen at angle A from its line of flight
+      A = 20 degrees: front seen (slow die: seen)
+      A = 30 degrees: front seen (slow die: seen)
+      A = 36 degrees: front seen (slow die: seen)
+      A = 38 degrees: front hidden (slow die: seen)
+      A = 45 degrees: front hidden (slow die: seen)
+      A = 60 degrees: front hidden (slow die: seen)
+      A = 89 degrees: front hidden (slow die: seen)
+4. The ball's outline: the rim of the photo lies on one circular cone if n.d is the same for every rim direction d
+   v = 0.800 from 42.0 m: smallest and largest radius of the outline 0.68211 and 0.68211 degrees
+   v = 0.999 from 42.0 m: smallest and largest radius of the outline 0.68211 and 0.68211 degrees
+   v = 0.800 from  1.2 m: smallest and largest radius of the outline 24.55920 and 24.55920 degrees
+   v = 0.999 from  1.2 m: smallest and largest radius of the outline 24.52615 and 24.52615 degrees
+5. Energy of 1 kg at 0.8: 5.99e+16 J = 14.3 million tons of TNT
+6. Vienna: 300 ps gate = 4.5 cm of depth, 400 ps steps = 6.0 cm, cube moves 4.8 cm a step, light at 30 pictures a second 1.8 m/s
+   slow-down in the first pass: 0.8 of light speed shown as 5 m a second = 48 million times
+7. Color if seen side-on at 0.8: light arrives at 0.60 of its frequency
+8. Vertical edges up close, 2.3 m, die 1 m: bend of the tail's far edge 4.4 cm, near edge 5.3 cm

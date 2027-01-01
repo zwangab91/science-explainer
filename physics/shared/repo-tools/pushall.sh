@@ -8,4 +8,4 @@ git commit -qm "$1
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://PRIVATE_LINK && git push -q origin main; git status -sb | head -1; git log --stat -1 --format=%h | tail -1
-cp -r /tmp/w/{th.json,prompts.json,meta.py,notes.py,res.json,host.json,rbhost.json,rbextra.json,tested.json,tools} PROJECT_FILES/github-repo/
+cp -r /tmp/w/{th.json,prompts.json,meta.py,notes.py,res.json,host.json,rbhost.json,rbextra.json,tested.json,clean.json,prepare-ubuntu.sh,tools} PROJECT_FILES/github-repo/

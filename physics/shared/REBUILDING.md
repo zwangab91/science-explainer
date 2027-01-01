@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-89 of 89 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+90 of 90 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -44,6 +44,7 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | Film | Installs | Test frames |
 |---|---|---|
 | [Moving at the Speed of Light](../light-speed/opus5.6-medium/utils/README.md) | yes | not finished yet |
+| [Why Fast Objects Look Rotated](../rotated-objects/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [The Twin Paradox](../twin-paradox/opus5.6-medium/utils/README.md) | yes | rebuilt in full, see above |
 | [Time Dilation](../muon-time-dilation/opus5.6-medium/utils/README.md) | yes | 16 drawn, as expected |
 | [The Relativity of Simultaneity](../simultaneity/opus5.6-medium/utils/README.md) | not tried yet |  |
@@ -65,7 +66,7 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Entanglement and Bell's Theorem](../entanglement/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Quantum Eraser](../quantum-eraser/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Quantum Teleportation](../quantum-teleportation/opus5.6-medium/utils/README.md) | not tried yet |  |
-| [Quantum Computing](../quantum-computing/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [Quantum Computing](../quantum-computing/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [The Aharonov–Bohm Effect](../aharonov-bohm/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Quantum Spin](../stern-gerlach/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
 | [The Pauli Exclusion Principle](../pauli-exclusion/opus5.6-medium/utils/README.md) | not tried yet |  |
@@ -73,7 +74,7 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Laser Cooling](../laser-cooling/opus5.6-medium/utils/README.md) | not yet |  |
 | [Superconductivity](../superconductivity/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
 | [Superfluid Helium](../superfluid-helium/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
-| [The Photoelectric Effect](../photoelectric-effect/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [The Photoelectric Effect](../photoelectric-effect/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Blackbody Radiation](../blackbody-radiation/opus5.6-medium/utils/README.md) | yes | 10 drawn, as expected |
 | [Atomic Spectra](../atomic-spectra/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Lasers](../lasers/opus5.6-medium/utils/README.md) | not tried yet |  |
@@ -117,8 +118,8 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Maxwell's Demon](../maxwells-demon/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
 | [Brownian Motion](../brownian-motion/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Chaos](../chaos/opus5.6-medium/utils/README.md) | yes | 9 drawn, as expected |
-| [Foucault's Pendulum](../foucaults-pendulum/opus5.6-medium/utils/README.md) | not tried yet |  |
-| [Synchronization](../synchronization/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [Foucault's Pendulum](../foucaults-pendulum/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
+| [Synchronization](../synchronization/opus5.6-medium/utils/README.md) | yes | not finished yet |
 | [Resonance](../resonance/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Least Action](../least-action/opus5.6-medium/utils/README.md) | yes | rebuilt in full, see above |
 | [The Hammer and the Feather](../hammer-and-feather/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
@@ -129,6 +130,6 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Euler's Formula](../eulers-formula/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [The Fourier Transform](../fourier-transform/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [False Positives](../false-positives/opus5.6-medium/utils/README.md) | not tried yet |  |
-| [What Is a Bit?](../what-is-a-bit/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [What Is a Bit?](../what-is-a-bit/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Nash Equilibrium](../nash-equilibrium/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Repeated Prisoner's Dilemma](../repeated-prisoners-dilemma/opus5.6-medium/utils/README.md) | not tried yet |  |

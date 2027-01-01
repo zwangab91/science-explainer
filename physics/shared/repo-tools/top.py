@@ -1,6 +1,6 @@
 import sys,json; sys.path.insert(0,'/tmp/w/tools'); from build import *
 A='/home/user/science-explainer'; res=json.load(open('/tmp/w/res.json'))
-G=[('Relativity',['light-speed','twin-paradox','muon-time-dilation','simultaneity','michelson-morley','emc2']),
+G=[('Relativity',['light-speed','rotated-objects','twin-paradox','muon-time-dilation','simultaneity','michelson-morley','emc2']),
 ('Gravity and black holes',['general-relativity','weighing-the-earth','equivalence-principle','eclipse-1919','gps-and-einstein','gravitational-waves','black-hole-horizon','photographing-black-hole','hawking-radiation']),
 ('Quantum physics',['double-slit','uncertainty-principle','quantum-tunnelling','schrodingers-cat','entanglement','quantum-eraser','quantum-teleportation','quantum-computing','aharonov-bohm','stern-gerlach','pauli-exclusion','bose-einstein-condensate','laser-cooling','superconductivity','superfluid-helium']),
 ('Atoms and light',['photoelectric-effect','blackbody-radiation','atomic-spectra','lasers','rutherford-gold-foil']),
@@ -95,6 +95,7 @@ Data, images and tools by other people that were used to make the films. Each fi
 | Weather in Chaos | ERA5 reanalysis (contains modified Copernicus Climate Change Service information 2026), run forward with [NeuralGCM](https://github.com/neuralgcm/neuralgcm) (model weights CC BY-SA 4.0) |
 | World population, buildings and water in What Is a Bit? | [Kontur Population](https://data.humdata.org/dataset/kontur-population-dataset), CC BY 4.0; [Overture Maps](https://overturemaps.org) and © OpenStreetMap contributors, ODbL |
 | Positions of the IceCube sensors in Ghost Particles in Antarctic Ice | [Prometheus](https://github.com/Harvard-Neutrino/prometheus), LGPL 2.1 |
+| Real pictures of the Terrell–Penrose effect in Why Fast Objects Look Rotated | D. Hornof, V. Helm, E. de Dios Rodriguez, T. Juffmann, P. Haslinger and P. Schattschneider, "A snapshot of relativistic motion: visualizing the Terrell-Penrose effect", [Communications Physics 8, 161 (2025)](https://doi.org/10.1038/s42005-025-02003-6), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The photo of the cube is cropped. |
 | The 63 programs of the 1980 tournament in The Repeated Prisoner's Dilemma | [TourExec](https://github.com/Axelrod-Python/TourExec), MIT licence |
 | Coastlines | Natural Earth, through the `world-atlas` package |
 
