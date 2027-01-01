@@ -1,0 +1,47 @@
+1. Three friends. P pizza, S sushi, T tacos
+   P over S (2, 1) by ['Ana', 'Cleo']
+   S over T (2, 1) by ['Ana', 'Ben']
+   T over P (2, 1) by ['Ben', 'Cleo']
+   first vote P v S -> P | it meets T -> dinner is T | the dish that waited: T
+   first vote S v T -> S | it meets P -> dinner is P | the dish that waited: P
+   first vote T v P -> T | it meets S -> dinner is S | the dish that waited: S
+   three random voters: 12 of 216 combinations loop = 1/18
+2. The 55 ballots. P pizza, B burger, S sushi, T tacos, N noodles
+   ballots: 55
+   rule 1, first choices: {'P': 18, 'B': 12, 'S': 10, 'T': 9, 'N': 6} -> P
+   rule 2, top two ['B', 'P'] {'B': 37, 'P': 18} -> B
+   rule 3, knock out last place:
+     {'P': 18, 'B': 12, 'S': 10, 'T': 9, 'N': 6} no ranked name left: 0
+     {'P': 18, 'B': 16, 'S': 12, 'T': 9} no ranked name left: 0
+     {'P': 18, 'B': 16, 'S': 21} no ranked name left: 0
+     {'P': 18, 'S': 37} no ranked name left: 0
+     -> S
+   rule 4, points: {'P': 127, 'B': 156, 'S': 162, 'T': 191, 'N': 189} -> T | sum 825 = 55 x 15 = 825
+   rule 5, one on one: {'P': (37, 18), 'B': (33, 22), 'S': (36, 19), 'T': (28, 27)} -> ['N']
+3. Minneapolis Ward 2, 2021 (original tabulation)
+   ballots: 9527
+   first choices: {'Y': 2719, 'W': 2763, 'G': 2508, 'T': 982, 'K': 546, 'U': 9}
+   Y over G 4324 to 4099 | margin 225
+   G over W 3708 to 3635 | margin 73
+   W over Y 4056 to 4037 | margin 19
+   beats everyone: nobody
+   favorites among the top three: {'Y': 3236, 'W': 2879, 'G': 2800} ranked none of them: 612
+   the city's rule:
+     {'Y': 2719, 'W': 2763, 'G': 2508, 'T': 982, 'K': 546, 'U': 9} no ranked name left: 0
+     {'Y': 2719, 'W': 2764, 'G': 2508, 'T': 983, 'K': 547} no ranked name left: 6
+     {'Y': 2762, 'W': 2772, 'G': 2599, 'T': 1086} no ranked name left: 308
+     {'Y': 3236, 'W': 2879, 'G': 2800} no ranked name left: 612
+     {'Y': 4037, 'W': 4056} no ranked name left: 1434
+     -> W
+   after the official recount of this one pair: W 4055, Y 4042, margin 13
+   the other two margins are 225 and 73 ; the recount moved no total in its pair by more than 5
+4. Oakland School Director, District 4, 2022
+   ballots: 26432
+   H over R 12421 to 12165 | margin 256
+   R over M 12352 to 11753 | margin 599
+   M over H 11370 to 11322 | margin 48
+   beats everyone: nobody
+   knock-out:
+     {'H': 8227, 'M': 8190, 'R': 10015} no ranked name left: 0
+     {'H': 12421, 'R': 12165} no ranked name left: 1846
+     -> H

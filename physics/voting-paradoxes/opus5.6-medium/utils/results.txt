@@ -1,0 +1,35 @@
+== three friends
+P S (2, 1)
+S T (2, 1)
+T P (2, 1)
+agenda P v S, then T: first P, dinner T
+agenda S v T, then P: first S, dinner P
+agenda T v P, then S: first T, dinner S
+== 55 ballots, 5 rules  A pizza B burger C sushi D taco E noodles
+plurality {'A': 18, 'B': 12, 'C': 10, 'D': 9, 'E': 6}
+runoff {'B': 37, 'A': 18}
+knock-out round {'A': 18, 'B': 12, 'C': 10, 'D': 9, 'E': 6}
+knock-out round {'A': 18, 'B': 16, 'C': 12, 'D': 9}
+knock-out round {'A': 18, 'B': 16, 'C': 21}
+knock-out round {'A': 18, 'C': 37}
+knock-out winner ['C']
+points 5-4-3-2-1 {'A': 127, 'B': 156, 'C': 162, 'D': 191, 'E': 189}
+duels of E {'A': (37, 18), 'B': (33, 22), 'C': (36, 19), 'D': (28, 27)}
+== Minneapolis Ward 2, 2021 (McCune & McCune, arXiv 2111.09846, table 2)
+ballots 8915
+W A 4056 4037 margin 19
+A G 4324 4099 margin 225
+G W 3708 3635 margin 73
+final certified result after the recount of these two finalists (City of Minneapolis): W 4055, A 4042, margin 13
+== Oakland School Director District 4, 2022 (McCune, arXiv 2303.05985), head to head
+Hutchinson over Resnick 12421 12165 margin 256
+Resnick over Manigo 12352 11753 margin 599
+Manigo over Hutchinson 11370 11322 margin 48
+loop: True
+== how often do 3 random voters loop?
+1/18
+== Arrow: drop one demand, keep the other three (3 voters, 3 dishes, all 216 ballot sets)
+head to head {'no loops': False, 'all agree': True, 'just the two': True, 'no dictator': True}
+points {'no loops': True, 'all agree': True, 'just the two': False, 'no dictator': True}
+one person decides {'no loops': True, 'all agree': True, 'just the two': True, 'no dictator': False}
+fixed answer {'no loops': True, 'all agree': False, 'just the two': True, 'no dictator': True}

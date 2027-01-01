@@ -1,0 +1,11 @@
+# Minneapolis City Council Ward 2, 2 November 2021: number of ballots, then the ranking (first choice first).
+# Y Yusra Arab, W Robin Wonsley Worlobah, G Cam Gordon, T Tom Anderson, K Guy T Gaskin, U undeclared write-in
+# Copied from the public ballot records as listed at abif.electorama.com (original tabulation, before the recount).
+787 Y;630 WG;585 GW;479 G;447 WGY;402 W;355 WYT;351 YT;338 WYG;334 GWY;290 K;257 YTG;256 WY;254 YG;225 T
+208 GY;205 GYW;200 YWT;199 TY;196 YTW;188 GYT;164 YWG;133 YGW;130 GWT;130 WGT;129 YGT;120 GTY;107 YW;106 TYG
+86 WTY;78 TYW;78 GT;78 GTW;63 TGY;56 TG;45 WTG;43 KGT;40 TWY;39 KG;37 YTK;36 KTY;33 TK;31 KT;30 TYK;30 YK;30 TGW
+26 WT;26 GTK;23 TW;22 KTG;22 TWG;19 TKG;19 YKT;18 KY;17 GKT;16 KYT;15 GK;13 TKY;11 KU;10 KTW;9 GWU;9 WGU;9 YGK
+8 GYK;8 TGK;7 KYG;6 TY;6 TYU;6 U;6 TWK;5 WGK;5 Y;5 YWK;5 Y;5 GKU;5 YU;4 T;4 GKY;4 YGU;4 YTU;4 YG;4 YKG;4 WYK
+4 TKW;4 WKG;4 GKW;3 WT;3 G;3 TG;3 WTK;3 YW;3 KGU;3 KTU;3 TU;3 KWG;3 GWK;2 WK;2 GYU;2 YT;2 KGW;2 KWT;2 W;2 WYU
+2 KGY;2 GT;2 WG;2 WY;2 TKU;2 YKU;2 WKY;2 KYW;2 WKT;2 KWY;1 WKU;1 K;1 GY;1 GUW;1 KW;1 G;1 TW;1 UKG;1 WK;1 KG;1 W
+1 KUT;1 YT;1 UT;1 WTU;1 UWY;1 GU;1 WUG;1 GW;1 WG;1 YG;1 TW;1 YWU;1 TK

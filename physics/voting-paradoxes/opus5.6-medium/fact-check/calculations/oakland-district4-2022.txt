@@ -1,0 +1,3 @@
+# Oakland School Director, District 4, 8 November 2022 (write-ins left out): number of ballots, then the ranking.
+# H Mike Hutchinson, M Pecolia Manigo, R Nick Resnick. Copied from Table 1 of D. McCune, arXiv 2303.05985.
+2283 HMR;1280 HM;1807 HRM;530 HR;2327 H;1734 MHR;2460 MH;1421 MRH;729 MR;1846 M;2171 RHM;924 RH;2246 RMH;934 RM;3740 R

@@ -1,0 +1,13 @@
+# Working notes for "Voting Paradoxes"
+
+What the film-maker noted for later films: the story, reusable code, and traps in the physics and the pictures.
+
+- Made 2027-01-01 (4:01, 1080p24).
+- Story: three friends vote on dinner, pizza beats sushi beats tacos beats pizza, each 2 to 1; an impossible staircase that is a real 3D model, seen from the one angle where it closes; three tidy lists; whoever sets the order picks dinner; 55 ballots and five fair rules give five winners; Arrow's theorem as four tiles for three slots; 2 loops in more than 400 US ranked-choice elections (Minneapolis Ward 2, 2021, and Oakland school board, 2022); "agree on the rule before you see the votes."
+- Reusable: rt.cpp + engine.py (path tracer on Embree, motion blur, depth of field, perspective or orthographic view, Intel denoiser), about 1.2 s a 1440x810 frame at 4 rays per pixel on 4 cores. meshes.py sculpts wooden peg people and food (pizza, sushi, tacos, burger, noodles), ballot boxes, tiles, all from code. Crowd of 9,527 dolls.
+- Numbers (check_votes.py): 55 ballots: pizza 18 first choices, burger wins the runoff 37 to 18, sushi the knock-out 37 to 18, tacos the points 191, noodles every duel. Three random voters with three choices loop 1 time in 18. Minneapolis: Worlobah over Arab 4,055 to 4,042 (final, after a recount; 4,056 to 4,037 was the first count), Arab over Gordon 4,324 to 4,099, Gordon over Worlobah 3,708 to 3,635.
+- Corrected after a fact-check: the closest margin is 13 votes, not 19, because papers and public ballot files use the count from before the official recount; and "exactly one loop in 182 elections" was overtaken by a second one in Oakland. For any election number, check the city's final certified page, and for any "only one known", search for newer cases.
+- Accuracy traps: one paper prints 4,098 in its text, but its table and the ballot records give 4,099. Arrow's theorem is about ranking rules with three or more choices, not every kind of vote. Real loops are rare: say so next to the paradox.
+- Motion traps: a crowd list that grows while figures arrive shifts everyone's place in it, and motion blur then smears one figure into another; give each figure a fixed slot. A forced stop in the middle of a lap makes figures jump. On the staircase a figure on the joined step must use the near copy, or it hides behind it. A one-frame glitch detector did find the smears, and they were first waved off as fast motion: open the frames at full size before dismissing a hit. Also scan object positions for jumps.
+- Flicker of the denoiser: ffmpeg hqdn3d=0:0:4.5:4.5 plus light grain cut it about three times.
+- ffmpeg -ss picks the next frame unless the time is slightly BEFORE the wanted one: use (n-0.25)/fps.

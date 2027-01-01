@@ -139,6 +139,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [What Is a Bit?](physics/what-is-a-bit/opus5.6-medium) | 3:35 | [corrected](physics/what-is-a-bit/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/what-is-a-bit/opus5.6-medium/what-is-a-bit.mp4) | [package](physics/what-is-a-bit/opus5.6-medium/utils/README.md) |
 | [Random Walks and the Bell Curve](physics/random-walks-bell-curve/opus5.6-medium) | 4:29 | [corrected](physics/random-walks-bell-curve/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/random-walks-bell-curve/opus5.6-medium/random-walks-bell-curve.mp4) | [package](physics/random-walks-bell-curve/opus5.6-medium/utils/README.md) |
 | [Nash Equilibrium](physics/nash-equilibrium/opus5.6-medium) | 4:01 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/nash-equilibrium/opus5.6-medium/nash-equilibrium.mp4) | [package](physics/nash-equilibrium/opus5.6-medium/utils/README.md) |
+| [Voting Paradoxes](physics/voting-paradoxes/opus5.6-medium) | 4:01 | [corrected](physics/voting-paradoxes/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/voting-paradoxes/opus5.6-medium/voting-paradoxes.mp4) | [package](physics/voting-paradoxes/opus5.6-medium/utils/README.md) |
 | [The Repeated Prisoner's Dilemma](physics/repeated-prisoners-dilemma/opus5.6-medium) | 3:59 | [corrected](physics/repeated-prisoners-dilemma/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/repeated-prisoners-dilemma/opus5.6-medium/repeated-prisoners-dilemma.mp4) | [package](physics/repeated-prisoners-dilemma/opus5.6-medium/utils/README.md) |
 
 ## How the folders work
@@ -166,6 +167,6 @@ Also here:
 
 ## Numbers
 
-- 93 films are published here. 61 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $904 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 94 films are published here. 62 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $916 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026 and 1 January 2027.

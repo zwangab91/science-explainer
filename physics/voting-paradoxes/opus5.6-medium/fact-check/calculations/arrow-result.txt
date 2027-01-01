@@ -1,0 +1,19 @@
+A. Every rule for 2 voters and 3 options that looks only at the two dishes in question
+   rules that never loop: 485 of 531441
+   of these, rules that also follow a unanimous group: 2
+      second voter decides
+      first voter decides
+B. The same question for more voters and options, handed to a logic solver
+   2 voters, 3 options: all four demands impossible | dropping one: {'loops': 'possible', 'agree': 'possible', 'dictator': 'possible'}
+   3 voters, 3 options: all four demands impossible | dropping one: {'loops': 'possible', 'agree': 'possible', 'dictator': 'possible'}
+   4 voters, 3 options: all four demands impossible | dropping one: {'loops': 'possible', 'agree': 'possible', 'dictator': 'possible'}
+   5 voters, 3 options: all four demands impossible | dropping one: {'loops': 'possible', 'agree': 'possible', 'dictator': 'possible'}
+   2 voters, 4 options: all four demands impossible | dropping one: {'loops': 'possible', 'agree': 'possible', 'dictator': 'possible'}
+   3 voters, 4 options: all four demands impossible | dropping one: {'loops': 'possible', 'agree': 'possible', 'dictator': 'possible'}
+   2 options: {2: 'possible', 3: 'possible', 4: 'possible'}
+C. The film's four rules, 3 voters and 3 options, all 216 sets of lists
+   head-to-head majority: no loops False (12 of 216 loop) | if all agree True | only those two count True | no dictator True
+   points: no loops True (0 of 216 loop) | if all agree True | only those two count False | no dictator True
+      the same votes on dishes (0, 1) give 1 with lists ((0, 1, 2), (0, 1, 2), (1, 0, 2)) and 0 with lists ((0, 1, 2), (0, 1, 2), (1, 2, 0))
+   one person's list: no loops True (0 of 216 loop) | if all agree True | only those two count True | no dictator False
+   the same fixed answer: no loops True (0 of 216 loop) | if all agree False | only those two count True | no dictator True
