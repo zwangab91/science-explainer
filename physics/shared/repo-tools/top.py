@@ -161,7 +161,7 @@ w(f'{A}/physics/shared/REBUILDING.md',f"""# Rebuilding a film
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-{len(R)} of {n} films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+{f'All {n}' if len(R)==n else f'{len(R)} of {n}'} films have a complete rebuild package.
 
 ## How to do it
 

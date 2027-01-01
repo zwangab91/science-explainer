@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-94 of 94 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+All 94 films have a complete rebuild package.
 
 ## How to do it
 
@@ -135,5 +135,5 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [What Is a Bit?](../what-is-a-bit/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Random Walks and the Bell Curve](../random-walks-bell-curve/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Nash Equilibrium](../nash-equilibrium/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [Voting Paradoxes](../voting-paradoxes/opus5.6-medium/utils/README.md) | yes | not finished yet |
+| [Voting Paradoxes](../voting-paradoxes/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Repeated Prisoner's Dilemma](../repeated-prisoners-dilemma/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
