@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [shrinking-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/shrinking/opus5.6-medium/shrinking-rebuild.tar.gz) (76 MB, SHA-256 `cf76700e6e72d2cb3da2dcbba4933686cefa4c64e1f79a5c7083482d7d781714`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [shrinking-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/shrinking/opus5.6-medium/shrinking-rebuild.tar.gz) (76 MB, SHA-256 `1c474a01c5cb4e4a7619650626cdd98b33f79c33c039cb8ea163a486757d6158`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 
