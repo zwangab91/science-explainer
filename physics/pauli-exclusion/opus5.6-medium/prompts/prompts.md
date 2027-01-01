@@ -2,7 +2,7 @@
 
 Every instruction given to the Claude that made this film, in order, word for word. **Project owner** is the person who commissioned the films. **Coordinator** is a second Claude that split the work up and passed messages on.
 
-Removed: internal message ids, private links and storage paths, and lines about private file copies. The built-in system prompt of the product is not included. Times are UTC on 31 December 2026.
+Removed: internal message ids, private links and storage paths, and lines about private file copies. The built-in system prompt of the product is not included. Times are UTC, 31 December 2026.
 
 - Model: Claude Opus 5.6 (`claude-opus-5-6`)
 - Effort: medium

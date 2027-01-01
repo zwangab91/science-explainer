@@ -1,4 +1,5 @@
 from gfx import *
+import gfx
 from vo import C,END
 import math
 A=lambda k:C[k][0]
@@ -476,7 +477,7 @@ def s_star(t,W,H,spp):
     w=ease(t,tw+.3,tw+1.4)*(1-ease(t,te-.45,te))
     if w>.01:
         if _E is None:
-            e=cv2.imread('npm/node_modules/three-globe/example/img/earth-blue-marble.jpg')[...,::-1];_E=(cv2.resize(e,(2048,1024),interpolation=cv2.INTER_AREA)/255.).astype(np.float64)**2.2
+            e=cv2.imread('textures/earth-blue-marble.jpg')[...,::-1];_E=(cv2.resize(e,(2048,1024),interpolation=cv2.INTER_AREA)/255.).astype(np.float64)**2.2
         z=1+.10*ease(t,tw,te);RE=205*z;star(im,(960-330)*s,520*s,RE*1.29*s,t*.3,np.array((.95,1.2,1.7)),w,3.,.10)
         globe(im,(960+390)*s,520*s,RE*s,_E,-1.6+(t-tw)*.03,w,np.array([-.80,.12,.58]))
     def ov(h):
@@ -517,7 +518,9 @@ def balls(im,X,Y,R,a,fog):
                 z=np.sqrt(1-r);d=max(0.,-.5*p+.62*q+.6*z);sp=max(0.,-.29*p+.36*q+.89*z)**70;e=min(1.,(1-r)*R[i]*.5)*a;f=fog[i]*2.1;v=.06+.75*d
                 im[y,x,0]=im[y,x,0]*(1-e)+e*f*(v*.80+sp*.8);im[y,x,1]=im[y,x,1]*(1-e)+e*f*(v*.40+sp*.6);im[y,x,2]=im[y,x,2]*(1-e)+e*f*(v*.07+sp*.35)
 CUT=[(TT,s_ring),(A('a1')-.15,s_title),(A('a2')-.1,s_dive),(A('b1')-.4+.05,s_gold),(A('c1')-.15,s_build),(A('d1')-.3,s_off),(Z_('d6')+.45,s_wave),(A('e1')-.15,s_light),(A('f1')-.35,s_metal),(A('g1')-.3,s_star),(1e9,s_end)]
+LATER=set(range(10,18))|set(range(135,139))   # two-second pieces drawn with the later splat, see gfx.py
 def frame(t,W=1920,H=1080,spp=5):
+    gfx.EARLY=int(t*24+.5)//48 not in LATER
     for b,f in CUT:
         if t<b: im,ov=f(t,W,H,spp);break
     im=im.astype(np.float32)

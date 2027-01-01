@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-86 of 88 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+87 of 88 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -64,6 +64,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 - [Quantum Computing](../quantum-computing/opus5.6-medium/utils/README.md)
 - [The Aharonov–Bohm Effect](../aharonov-bohm/opus5.6-medium/utils/README.md)
 - [Quantum Spin](../stern-gerlach/opus5.6-medium/utils/README.md)
+- [The Pauli Exclusion Principle](../pauli-exclusion/opus5.6-medium/utils/README.md)
 - [Bose–Einstein Condensate](../bose-einstein-condensate/opus5.6-medium/utils/README.md)
 - [Laser Cooling](../laser-cooling/opus5.6-medium/utils/README.md)
 - [Superconductivity](../superconductivity/opus5.6-medium/utils/README.md)

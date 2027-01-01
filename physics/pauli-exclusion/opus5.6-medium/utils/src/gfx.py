@@ -56,7 +56,7 @@ def radial(im,cx,cy,k,B0,dl,T,col,amp):
                 v=(T[m,i]*(1-f)+T[m,i+1]*f)*amp
                 im[y,x,0]+=v*col[m,0];im[y,x,1]+=v*col[m,1];im[y,x,2]+=v*col[m,2]
 @njit(cache=True,fastmath=True)
-def splat(im,X,Y,R,C):
+def splat_b(im,X,Y,R,C):
     H,W,_=im.shape
     for i in range(len(X)):
         r=max(R[i],.6);q=int(r*(3.7 if r>8 else 2.5))+1;x0=int(X[i]);y0=int(Y[i]);g=1/(2*r*r)
@@ -65,6 +65,21 @@ def splat(im,X,Y,R,C):
             for x in range(max(0,x0-q),min(W,x0+q+1)):
                 w=max(0.,np.exp(-((x+.5-X[i])**2+(y+.5-Y[i])**2)*g)-(.0011 if r>8 else 0.))
                 im[y,x,0]+=w*C[i,0];im[y,x,1]+=w*C[i,1];im[y,x,2]+=w*C[i,2]
+@njit(cache=True,fastmath=True)
+def splat_a(im,X,Y,R,C):
+    H,W,_=im.shape
+    for i in range(len(X)):
+        r=max(R[i],.6);q=int(r*2.5)+1;x0=int(X[i]);y0=int(Y[i]);g=1/(2*r*r)
+        if x0<-q or y0<-q or x0>W+q or y0>H+q: continue
+        for y in range(max(0,y0-q),min(H,y0+q+1)):
+            for x in range(max(0,x0-q),min(W,x0+q+1)):
+                w=np.exp(-((x+.5-X[i])**2+(y+.5-Y[i])**2)*g)
+                im[y,x,0]+=w*C[i,0];im[y,x,1]+=w*C[i,1];im[y,x,2]+=w*C[i,2]
+EARLY=False   # set by scenes.frame
+def splat(im,X,Y,R,C):
+    """soft round dots. The glow's outer edge was improved while the film was being drawn; pieces finished before
+    that were kept, so the film contains both versions (splat_a = earlier, splat_b = later)"""
+    (splat_a if EARLY else splat_b)(im,X,Y,R,C)
 @njit(cache=True,fastmath=True)
 def sprites(im,X,Y,K,A,B0,dl,T,col,bmax):
     H,W,_=im.shape;n=T.shape[1]
