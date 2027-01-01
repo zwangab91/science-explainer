@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [maxwells-equations-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/maxwells-equations/opus5.6-medium/maxwells-equations-rebuild.tar.gz) (217 MB, SHA-256 `b70fa14d7d93bdd6a5a90e56cbc69a13440f2f70005dcf8bce0df92c9d9fe450`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [maxwells-equations-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/maxwells-equations/opus5.6-medium/maxwells-equations-rebuild.tar.gz) (217 MB, SHA-256 `d59079549c471c178137297fc369bcd8d1371fabf1e6de07220acd5101962225`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

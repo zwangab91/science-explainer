@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [hammer-and-feather-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/hammer-and-feather/opus5.6-medium/hammer-and-feather-rebuild.tar.gz) (36 MB, SHA-256 `be1ae5c4865d6a1e7b4cf0959aee1f78e9329a034a4b66e64456abee4b3e7fab`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [hammer-and-feather-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/hammer-and-feather/opus5.6-medium/hammer-and-feather-rebuild.tar.gz) (36 MB, SHA-256 `bbc2f76b20fcfcf26077bbc0b59753c135f01522f411736b1db5acb91f09c47b`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

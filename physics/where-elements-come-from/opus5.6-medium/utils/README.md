@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [where-elements-come-from-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/where-elements-come-from/opus5.6-medium/where-elements-come-from-rebuild.tar.gz) (46 MB, SHA-256 `d9a2ae88a8c71e6e13ee63f9cda11ac6329e24aa578c9f5a03256b52ca247c6f`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [where-elements-come-from-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/where-elements-come-from/opus5.6-medium/where-elements-come-from-rebuild.tar.gz) (46 MB, SHA-256 `4672f63d7b40f5d7ed0796bcb4efd7497e9592eca7e9568c748f0eca113aac17`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

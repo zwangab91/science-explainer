@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [emc2-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/emc2/opus5.6-medium/emc2-rebuild.tar.gz) (34 MB, SHA-256 `91dcda4ac3f67831838d1246e72097e6f6c2bfafcca196834495d4693eb73fbf`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [emc2-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/emc2/opus5.6-medium/emc2-rebuild.tar.gz) (34 MB, SHA-256 `c78cc60ae9ba3754d7de55393cc42dbf4be5ad5cba00cbf946b56291b7a86065`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

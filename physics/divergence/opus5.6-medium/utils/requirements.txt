@@ -1,6 +1,6 @@
 numpy==2.5.3
 scipy==1.18.1
-pillow==13.0.0.post1
+pillow==13.0.0
 contourpy==1.4.0
 matplotlib==3.11.2
 moderngl==5.13.0

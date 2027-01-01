@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [laser-cooling-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/laser-cooling/opus5.6-medium/laser-cooling-rebuild.tar.gz) (47 MB, SHA-256 `d32ca28e590a96df89b9fddce5ea15995ecfc13b31272101251482756fc68d0e`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [laser-cooling-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/laser-cooling/opus5.6-medium/laser-cooling-rebuild.tar.gz) (47 MB, SHA-256 `ca17214e0ff6b6781ee93284678d756467725805b1f21bf8a9d8e94e9a42d00f`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

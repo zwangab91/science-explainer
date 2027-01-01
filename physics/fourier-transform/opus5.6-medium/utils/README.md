@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [fourier-transform-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/fourier-transform/opus5.6-medium/fourier-transform-rebuild.tar.gz) (191 MB, SHA-256 `4db23529de9554dd71febe7e3b29a866d8a075602bb7f7a10d0f2b160ac7ecc8`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [fourier-transform-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/fourier-transform/opus5.6-medium/fourier-transform-rebuild.tar.gz) (191 MB, SHA-256 `1cda215e4914795146150ecab912497fb2ec09735502e3d242326d93d99ac5c8`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

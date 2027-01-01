@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [dead-stars-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/dead-stars/opus5.6-medium/dead-stars-rebuild.tar.gz) (101 MB, SHA-256 `29cd5aeb630b5dbb60a8198b5d524e079ac05f17334b26e6f5c7d522598c1b56`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [dead-stars-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/dead-stars/opus5.6-medium/dead-stars-rebuild.tar.gz) (101 MB, SHA-256 `f347ba1c781c886a340d90fe78ac7c464faf593522b1f7626809f6238ef84bd7`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

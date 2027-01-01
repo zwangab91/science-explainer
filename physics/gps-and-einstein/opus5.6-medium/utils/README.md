@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [gps-and-einstein-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/gps-and-einstein/opus5.6-medium/gps-and-einstein-rebuild.tar.gz) (33 MB, SHA-256 `643a4be0bfe54079dda73d3ea7c04c4c66a8d0ee355476ba5902d0ccad3ef843`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [gps-and-einstein-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/gps-and-einstein/opus5.6-medium/gps-and-einstein-rebuild.tar.gz) (33 MB, SHA-256 `d72e8f308d5abd3aa7d77dae8f9300be8b84d9247aba8e67a83e34f39c6bd9d8`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 
@@ -12,7 +12,7 @@ Everything needed to make this film again, frame by frame. The film is drawn by 
 
 | File | Kind | Size | SHA-256 (first 16) |
 |---|---|---|---|
-| `inputs.sha256` | other | 2 kB | `d76022b3c4d02662` |
+| `inputs.sha256` | other | 2 kB | `eabb3f9b23b3921e` |
 | `audio/final-mix.flac` | other | 18,271 kB | `7afbb91c8c2495f0` |
 | `audio/final-mix.m4a` | other | 7,933 kB | `0ca6f951b3aef404` |
 | `audio/narration.flac` | other | 5,862 kB | `0dec0d1c2ce4beae` |

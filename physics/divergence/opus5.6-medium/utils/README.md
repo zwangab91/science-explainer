@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [divergence-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/divergence/opus5.6-medium/divergence-rebuild.tar.gz) (97 MB, SHA-256 `419c455ece6c3614a7d8fb7e7089a21b7bcd3b8a6b13155250948c3a9e69aba9`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [divergence-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/divergence/opus5.6-medium/divergence-rebuild.tar.gz) (97 MB, SHA-256 `2de31b9bbdd26b3e6cc1c38e70610db47bcb34b7ce404c582bed712d5d6c830d`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 
