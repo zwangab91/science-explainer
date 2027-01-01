@@ -23,13 +23,14 @@ export function candle(c,x,y,s,col,lit,seed,t){ // base x,y
  c.strokeStyle='#222';c.lineWidth=2;c.beginPath();c.moveTo(x,y-s);c.lineTo(x,y-s*1.12);c.stroke();c.restore();if(lit>0){c.save();c.globalAlpha*=cl(lit);flame(c,x,y-s*1.08,s*.75*out(cl(lit)),seed,t);c.restore()}}
 export function dial(c,x,y,r,turn,col,a=1){c.save();c.globalAlpha*=a;c.fillStyle='rgba(8,13,26,.85)';c.beginPath();c.arc(x,y,r,0,7);c.fill();ring(c,x,y,r,col,r*.05);for(let i=0;i<12;i++){const A=i*Math.PI/6;line(c,[[x+Math.sin(A)*r*.8,y-Math.cos(A)*r*.8],[x+Math.sin(A)*r*.9,y-Math.cos(A)*r*.9]],col,r*.03,.7)}
  const A=turn*2*Math.PI;c.save();c.fillStyle=rgba(col,.16);c.beginPath();c.moveTo(x,y);c.arc(x,y,r*.76,-Math.PI/2,-Math.PI/2+(A%(2*Math.PI)));c.fill();c.restore();line(c,[[x,y],[x+Math.sin(A)*r*.74,y-Math.cos(A)*r*.74]],'#fff',r*.055);dot(c,x,y,r*.06,col,1,3);c.restore()}
-// --- people: 1000x1000 box, head centre (500,420)
+const mix=(a,b,k)=>{const p=parseInt(a.slice(1),16),q=parseInt(b.slice(1),16);return'#'+[16,8,0].map(s=>Math.round(lerp(p>>s&255,q>>s&255,k)).toString(16).padStart(2,'0')).join('')};
+// --- people (age = years since the goodbye; it grows Ben's beard and Ada's hair): 1000x1000 box, head centre (500,420)
 export function bust(c,who,cx,cy,S,o={}){
- const{old=0,smile=1,flip=1,blink=0,look=0}=o,A=who=='ada',k=S/1000;c.save();c.translate(cx,cy);c.scale(k*flip,k);c.translate(-500,-500);
+ const{age=0,smile=1,flip=1,blink=0,look=0}=o,A=who=='ada',old=cl(age/10),hl=A?age*17:0,k=S/1000;c.save();c.translate(cx,cy);c.scale(k*flip,k);c.translate(-500,-500);
  const skin='#d99a6c',skD='#9c5d3d',hair=A?'#4a2419':'#33201a',hairL=A?'#7c4029':'#573a2c',top=A?'#c9702a':'#2f659f',topD=A?'#7a3d14':'#173a63';
  const lg=(x0,y0,x1,y1,a,b)=>{const g=c.createLinearGradient(x0,y0,x1,y1);g.addColorStop(0,a);g.addColorStop(1,b);return g};
  const path=(f,st)=>{c.beginPath();f();c.fillStyle=st;c.fill()};
- if(A){path(()=>{c.moveTo(330,330);c.bezierCurveTo(230,470,270,640,250,760);c.bezierCurveTo(330,830,430,800,500,790);c.bezierCurveTo(580,800,680,830,750,760);c.bezierCurveTo(730,640,770,470,670,330)},lg(0,300,0,820,hair,'#2a130d'))}
+ if(A){path(()=>{c.moveTo(330,330);c.bezierCurveTo(230,470,270,640,250-hl*.12,760+hl);c.bezierCurveTo(330,830+hl,430,800+hl*.4,500,790);c.bezierCurveTo(580,800+hl*.4,680,830+hl,750+hl*.12,760+hl);c.bezierCurveTo(730,640,770,470,670,330)},lg(0,300,0,820,hair,'#2a130d'))}
  path(()=>{c.moveTo(120,1000);c.bezierCurveTo(130,820,250,780,400,745);c.lineTo(600,745);c.bezierCurveTo(750,780,870,820,880,1000)},lg(200,740,800,1000,top,topD));
  path(()=>{c.moveTo(425,600);c.lineTo(420,735);c.bezierCurveTo(450,800,550,800,580,735);c.lineTo(575,600)},lg(0,600,0,790,skD,skin));
  path(()=>{c.moveTo(385,735);c.bezierCurveTo(430,835,570,835,615,735);c.lineTo(640,755);c.bezierCurveTo(580,880,420,880,360,755)},A?'#e58b3c':'#4682bf');
@@ -37,13 +38,13 @@ export function bust(c,who,cx,cy,S,o={}){
  path(()=>{c.moveTo(325,400);c.bezierCurveTo(320,220,680,220,675,400);c.bezierCurveTo(680,540,610,665,500,668);c.bezierCurveTo(390,665,320,540,325,400)},lg(330,300,690,640,'#e9b083',skin));
  path(()=>{c.moveTo(675,400);c.bezierCurveTo(680,540,610,665,500,668);c.bezierCurveTo(590,620,630,520,640,330)},'rgba(120,55,30,.28)');
  for(const x of[395,605]){const g=c.createRadialGradient(x,520,0,x,520,60);g.addColorStop(0,'rgba(225,95,70,.35)');g.addColorStop(1,'rgba(225,95,70,0)');c.fillStyle=g;c.fillRect(x-60,460,120,120)}
- if(old&&!A)path(()=>{c.moveTo(326,440);c.bezierCurveTo(330,570,390,692,500,694);c.bezierCurveTo(610,692,670,570,674,440);c.bezierCurveTo(655,520,625,548,580,540);c.bezierCurveTo(540,522,460,522,420,540);c.bezierCurveTo(375,548,345,520,326,440)},'rgba(62,40,30,.93)');
+ if(old&&!A)path(()=>{c.moveTo(326,440);c.bezierCurveTo(330,570,390,692,500,694);c.bezierCurveTo(610,692,670,570,674,440);c.bezierCurveTo(655,520,625,548,580,540);c.bezierCurveTo(540,522,460,522,420,540);c.bezierCurveTo(375,548,345,520,326,440)},`rgba(62,40,30,${.93*old**.75})`);
  if(A){path(()=>{c.moveTo(500,232);c.bezierCurveTo(330,200,280,340,300,520);c.bezierCurveTo(335,470,350,400,420,345);c.bezierCurveTo(500,320,570,318,588,304);c.bezierCurveTo(640,370,670,430,700,520);c.bezierCurveTo(730,330,670,190,500,232)},lg(300,200,700,520,hairL,hair))}
- else path(()=>{c.moveTo(318,420);c.bezierCurveTo(290,250,380,175,520,185);c.bezierCurveTo(660,180,715,290,684,420);c.bezierCurveTo(668,370,655,335,620,318);c.bezierCurveTo(530,345,430,330,385,305);c.bezierCurveTo(350,340,335,370,318,420)},lg(300,180,700,420,old?'#6a5348':hairL,hair));
+ else path(()=>{c.moveTo(318,420);c.bezierCurveTo(290,250,380,175,520,185);c.bezierCurveTo(660,180,715,290,684,420);c.bezierCurveTo(668,370,655,335,620,318);c.bezierCurveTo(530,345,430,330,385,305);c.bezierCurveTo(350,340,335,370,318,420)},lg(300,180,700,420,mix('#573a2c','#6a5348',old),hair));
  c.strokeStyle='#2b1712';c.lineCap='round';
  for(const x of[425,575]){c.lineWidth=11;c.beginPath();c.moveTo(x-34,392);c.quadraticCurveTo(x,374-6*smile,x+34,392);c.stroke();
   if(blink>.5){c.lineWidth=9;c.beginPath();c.moveTo(x-22,440);c.quadraticCurveTo(x,454,x+22,440);c.stroke()}else{path(()=>c.ellipse(x+look*8,438,14,18,0,0,7),'#23140f');path(()=>c.arc(x+look*8+5,431,5,0,7),'#fff')}}
  c.lineWidth=7;c.strokeStyle='rgba(130,65,40,.7)';c.beginPath();c.moveTo(503,460);c.quadraticCurveTo(524,508,492,510);c.stroke();
- c.lineWidth=10;c.strokeStyle=old&&!A?'#d98672':'#8a3a2c';c.beginPath();c.moveTo(450,574);c.quadraticCurveTo(500,574+38*smile,550,574);c.stroke();
- if(old&&!A){c.lineWidth=4;c.strokeStyle='rgba(110,60,40,.55)';for(const s of[-1,1]){c.beginPath();c.moveTo(500+s*118,430);c.lineTo(500+s*138,422);c.moveTo(500+s*118,442);c.lineTo(500+s*139,444);c.stroke()}}
+ c.lineWidth=10;c.strokeStyle=A?'#8a3a2c':mix('#8a3a2c','#d98672',old);c.beginPath();c.moveTo(450,574);c.quadraticCurveTo(500,574+38*smile,550,574);c.stroke();
+ if(old>0){c.lineWidth=4;c.strokeStyle=`rgba(110,60,40,${.55*old})`;for(const s of[-1,1]){c.beginPath();c.moveTo(500+s*118,430);c.lineTo(500+s*138,422);c.moveTo(500+s*118,442);c.lineTo(500+s*139,444);c.stroke()}}
  c.restore()}

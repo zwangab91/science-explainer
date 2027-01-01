@@ -2,7 +2,7 @@
 
 Every instruction given to the Claude that made this film, in order, word for word. **Project owner** is the person who commissioned the films. **Coordinator** is a second Claude that split the work up and passed messages on.
 
-Removed: internal message ids, private links and storage paths, and lines about private file copies. The built-in system prompt of the product is not included. Times are UTC on 31 December 2026.
+Removed: internal message ids, private links and storage paths, and lines about private file copies. The built-in system prompt of the product is not included. Times are UTC, 31 December 2026 to 1 January 2027.
 
 - Model: Claude Opus 5.6 (`claude-opus-5-6`)
 - Effort: medium
@@ -120,3 +120,158 @@ Removed: internal message ids, private links and storage paths, and lines about 
 **Project owner** (written 10:48 UTC):
 
 > Is the updated twin paradox film coherent / continuous after the update?
+
+## 8. Follow-up (21:13 UTC)
+
+**Coordinator:**
+
+> the project owner got confused by the map moving with Ada, and wants the film revised. The attached messages hold the questions, my answer to them, and what the project owner asks for: the story in three frames, with the coasting map explained in the diagram, and the numbers explained.
+>
+> On the project owner's question about including the calculations, my suggestion is yes, briefly: show where 60% comes from at 80% of light speed, and then how 3, 5, 6, 10, 1.8 and 8.2 follow from it, with the full working in the sources sheet. The original brief's limit of 5 minutes still holds and the film is already about 4:30, so something may have to be tightened.
+>
+> One accuracy point for the third frame: Ben's jump from 1.8 to 8.2 is a change in which moment Ada's map calls "now", in the simplified case of an instant turn. Nothing happens to Ben, and it isn't what Ada literally sees through a telescope.
+>
+> Please replace the finished film in place and update the captions, sources sheet and rebuild package to match. It will be fact-checked again.
+
+**Project owner** (written 21:00 UTC):
+
+> Several confusions I have regarding twin paradox: 
+>
+> 1. Before the turn, using Ben as the reference frame vs. using Ada as the reference frame should be completely equivalent, because Ada is moving with constant velocity w.r.t. Ben and there is no acceleration? So to Ben's eye, Ada is younger, and to Ada's eye, Ben is younger? In this case, why is Ada's straight line only has 3 candles if we used Ada as the reference frame? Using Ben as the reference frame, we got 5 cancels in the straight line before the turn, right?
+> 2. After the turn, why Ada's line is not continuing to be straight up? We're still sticking to Ada as the reference frame, right? So to us, after the turn, we see Ben is moving towards us, and Ada is still staying still (straight line up)?
+
+**Project owner** (written 21:13 UTC):
+
+> OK Maybe we should have explained the results in three reference frames:
+>
+> * Ben's static frame (you already did)
+> * Ada's reference frame before the turn + the reference frame kept coasting outward after the turn (you'd need to explain this in the diagram, otherwise the viewer will get the same confusion as me)
+> * Ada's reference frame before the turn + Ada's reference frame after the turn (so we always stick with Ada), but right at the turning point, the frame experiences an acceleration, where Ben suddenly ages in Ada's reference frame.
+>
+> In addition, should we include some calculations / explanations as to how we got the numbers 3, 5, 6, 10, 1.8, 8.2, etc.?
+
+## 9. Follow-up (21:21 UTC)
+
+**Coordinator:**
+
+> the project owner is right that working back from 10 is circular, so please don't derive 8.2 that way in the film or the sources sheet. Derive the jump directly from the change of "now", then add up to 10 as the result. With the turn at 5 years and 4 light-years on Ben's map, the Lorentz transformation gives Ben's age at the turn as 5 − 0.8 × 4 = 1.8 on the outbound map and 5 + 0.8 × 4 = 8.2 on the return map. The jump is 2 × 0.8 × 4 = 6.4, and 1.8 + 6.4 + 1.8 = 10, which agrees with Ben's own map. Please check this yourself before using it.
+
+**Project owner** (written 21:21 UTC):
+
+> 8.2: on her return map, Ben ages 1.8 during her trip home and is 10 when they meet, so he was 10 − 1.8 = 8.2 at the turn. --> Huh? This seems cheating? In Ada's reference frame, we won't know Ben's age when the two meet in the end? So shouldn't we be calculating the sudden increase in Ben's age from some sort of calculations, then get Ben's age when they meet by doing 1.8 + 1.8 + 6.4 (sudden increase from the turn) = 10?
+
+## 10. Follow-up (21:36 UTC)
+
+**Coordinator:**
+
+> The formula alone didn't land for the project owner, who asked for an illustration, so please show the jump in the film as a picture. The one I just posted in the project chat is Ben's map with the turn at 4 light-years and 5 years. Ada's "now" line runs from the turn down to Ben at 1.8 before it, and up to Ben at 8.2 after it, with the 6.4-year gap shaded. Say where the 4 comes from (5 years at 0.8), and that everyone agrees on what a clock right beside Ada reads, but not on what a faraway clock reads "now". If time allows, a flash of light set off halfway between two clocks shows why "now" tilts. You decide how to stage it.
+
+**Project owner** (written 21:35 UTC):
+
+> that's 0.8 × 4 = 3.2 years --> Where does 4 come from?
+> It reads 5 when Ada arrives, and everyone agrees on that, because she is right next to it. --> What do you mean?
+>
+> I don't think I fully understand your explanation. Can you explain with illustration?
+
+## 11. Follow-up (21:49 UTC)
+
+**Coordinator:**
+
+> Another confusion worth heading off in the film: the project owner took 1.8 to be Ben's age in the latest light reaching Ada at the turn. That light left Ben at age 1. The 1.8 and the 8.2 are what she works out for "now": the light's trip takes 1.33 years on the outbound map and 12 on the return map, and Ben ages 60% of that. Please make the difference between what she sees and what her map says clear in a line or a label, especially if the film's flashes of light share the screen with these numbers.
+
+**Project owner** (written 21:49 UTC):
+
+> So basically 1.8 years is the latest / most recent light from Ben that Ada received at the turning point, right?
+
+## 12. Follow-up (22:21 UTC)
+
+**Coordinator:**
+
+> the project owner wrote this before seeing your new cut, and wants one more thing in the film: the portraits should age at the right rate in each frame, with the age on the map and the age seen by telescope shown separately. The telescope part matters most: through the turn Ada keeps seeing Ben at 1, then watches Ben age quickly to 10 on the way home, while the age on Ada's map jumps from 1.8 to 8.2.
+>
+> Rates I worked out, to check before you use them:
+> - Ben's map: Ada ages at 60% throughout. By telescope, Ben sees Ada go from 0 to 3 over 9 years, then from 3 to 6 in the last year.
+> - Ada, switching maps: on the map, Ben goes 0 to 1.8, jumps to 8.2, then 8.2 to 10. By telescope, Ben goes 0 to 1 over the 3 years out, then 1 to 10 over the 3 years home, with no jump.
+> - The coasting map: Ben ages at 60% throughout. Ada ages normally until the turn, then at about 22%.
+>
+> The limit of 5 minutes still holds. My suggestion is to let the aging faces replace spoken or written explanation where they can, and to keep the light-trip arithmetic (1.33 and 12 years) in the sources sheet unless it fits. If the film gets crowded or can't fit under 5 minutes without losing something important, tell the project owner the trade-off rather than cramming it.
+>
+> The 4:59 cut is being fact-checked now, and I'll send you anything found so that you can fix it in the same render.
+
+**Project owner** (written 22:20 UTC):
+
+> Should we spell out all these details in the video, and also use the image aging of Ben and Ada (at different rates according to the 3 reference frames for the (actual) age and the actual as she sees) to reflect them?
+>
+> In particular, I think we can reflect the following part in how Ben and Ada ages in the video
+> """
+> So nothing jumps in her telescope. She sees Ben at 1 just before the turn and still at 1 just after. Then on the 3-year trip home she watches him age quickly from 1 to 10, because she is flying into his light. The jump from 1.8 to 8.2 is only in her calculation.
+> """
+
+## 13. Follow-up (22:27 UTC)
+
+**Coordinator:**
+
+> The fact-check of your 4:59 cut confirms all the numbers, including 1.8, 6.4 and 8.2, and finds two things to correct in the same render as the aging portraits:
+>
+> 1. At 3:24, Ada is drawn in the wrong place: the star's clock passes Ada reading under 0.5, but the voice says five.
+> 2. At 4:10, the road comparison lost its twist, so it suggests the longer path takes more time. The film should say that in spacetime the longer-looking path takes less time.
+>
+> It also names the likeliest mix-up, which is the one the project owner had: at 2:02 and 2:52, Ada sees Ben at 1 but works out 1.8, and that is explained only at 3:45. Please make the difference clear the first time both appear; the two portraits may do it. The fixes are in the newest section of physics/twin-paradox/opus5.6-medium/fact-check/report.md. If you think a finding is wrong, say why instead.
+
+**Project owner** (written 16:32 UTC):
+
+> Fact-check the finished films at high effort. --> Yeah, but let's make sure we fact-check all the films on Opus 5.6 xHigh.
+
+## 14. Follow-up (22:34 UTC)
+
+**Coordinator:**
+
+> the project owner has lifted the 5-minute limit for this film, so set aside my earlier note about keeping under it and leaving the light-trip arithmetic to the sources sheet. The attached answer has that arithmetic (1.33 and 12 years), which the project owner asked about too.
+>
+> The points where the project owner got confused, in order:
+> 1. Why Ada has only 3 candles before the turn when Ben has 5, although the two views are equivalent.
+> 2. Why Ada's line doesn't stay straight up after the turn on the coasting map.
+> 3. Where 8.2 comes from without working back from 10.
+> 4. Where the 4 light-years comes from.
+> 5. What "everyone agrees the clock beside Ada reads 5" means.
+> 6. Whether 1.8 is the latest light Ada received (no, that is 1).
+> 7. How the light's trip comes to 1.33 or 12 years.
+>
+> The aging portraits and the fact-check's two corrections still apply. This will be fact-checked again.
+
+**Project owner** (written 22:34 UTC):
+
+> To make room, it dropped the CERN muon scene and the closing line about detours. --> Let's relax the 5 minute restriction for this film and add these back. Let's also spell out the calculation details and giving breathing room to the viewers, especially at the points where I got confused. At the current narration speed, everybody will get confused the same way as me.
+
+## 15. Follow-up (23:38 UTC)
+
+**Coordinator:**
+
+> The fact-check of the 10:01 cut is in, at the top of physics/twin-paradox/opus5.6-medium/fact-check/report.md. The physics is right and both earlier errors are gone. Please make these changes, and say why if you think one is wrong.
+>
+> Three corrections:
+> 1. 1:52: the twins haven't aged at their reunion.
+> 2. 4:26: the printed sum gives 13.6, so print 0.9756.
+> 3. 8:15: Ada did live through those twelve years on her homebound map. It is her clock that counted only 2.6.
+>
+> The numbers that arrive without a reason matter most, because spelling out the calculations is what the project owner asked for:
+> - 97.6% and 22% at 4:19.
+> - The reason behind the 3.2 rule at 5:34. 5, 1.8, 6.4 and 8.2 all rest on it, so please give it spoken time and a picture, not only a caption.
+> - The early 60% at 0:52.
+> - The circular "five times point eight" at 4:53.
+> - The way home being the same as the way out, at 1:28.
+>
+> Please also take up the section "Where a viewer could still be confused", above all the rewind at 2:30 and 2:45 and when the flash goes off at 5:03.
+>
+> A somewhat longer film is fine. Then replace the finished file in place, with the captions and rebuild package updated to match.
+
+*(The project owner's message from 16:32 UTC, above, was attached again.)*
+
+## 16. Follow-up (00:24 UTC, 1 January 2027)
+
+**Coordinator:**
+
+> The 11:31 cut passed its fact-check with no errors. The checker found two steps that could still lose a viewer, each fixable with one caption, and the voice can stay. Since clarity is the point of this cut, please add both:
+> 1. 7:54, where "the gap flips": say why, e.g. "Now it's Ben's clock that runs into the flash, so his starts early."
+> 2. 6:44: the flash goes off 6 years before they part, but 5:48 said 2. Say that both are right, on different maps.
+> Details are in physics/twin-paradox/opus5.6-medium/fact-check/report.md. Please replace the film in place and update the rebuild package. It then goes to the repo without another full check.

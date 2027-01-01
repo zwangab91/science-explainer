@@ -14,7 +14,7 @@ want(){ [ "$STEP" = all ] || [ "$STEP" = "$1" ]; }
 if want sound; then
   if [ -n "$REMAKE" ]; then
     $PY tts.py af_heart                    # narration: a/vo.wav, and the line timings cues.json
-    node shot.mjs new events               # effect times, read out of the animation: events.json
+    node shot.mjs events              # effect times, read out of the animation: events.json
     $PY music.py                           # music, effects and voice: a/mix.wav
     ffmpeg -y -nostats -loglevel error -i a/mix.wav -af "volume=2.8dB,aresample=192000,alimiter=limit=0.84:attack=4:release=80:level=0,aresample=48000,ebur128=peak=true:framelog=quiet" a/final.wav
   else
@@ -24,13 +24,14 @@ if want sound; then
 fi
 
 if want render; then
-  # Two timelines (see BUILD.md), each drawn in four parts at once. The part boundaries are those of the original.
-  p=(); for i in 0 1 2 3; do node shot.mjs v2 video $((6944*i/4)) $((6944*(i+1)/4)) r/p$i.mp4 & p+=($!); done; for q in "${p[@]}"; do wait $q; done
-  p=(); for i in 0 1 2 3; do node shot.mjs new video $((4362+1485*i/4)) $((4362+1485*(i+1)/4)) r/n$i.mp4 & p+=($!); done; for q in "${p[@]}"; do wait $q; done
-  for k in p n; do printf "file '%s'\n" ${k}{0,1,2,3}.mp4 > r/$k.txt; ffmpeg -y -loglevel error -f concat -safe 0 -i r/$k.txt -c copy r/$k.mp4; done
+  # The film is drawn in four parts at once, then joined. The part boundaries are those of the original.
+  n=$(python3 -c "import json;print(int(json.load(open('events.json'))['dur']*30))")
+  p=(); for i in 0 1 2 3; do node shot.mjs video $((n*i/4)) $((n*(i+1)/4)) r/p$i.mp4 & p+=($!); done; for q in "${p[@]}"; do wait $q; done
+  printf "file '%s'\n" p{0,1,2,3}.mp4 > r/p.txt; ffmpeg -y -loglevel error -f concat -safe 0 -i r/p.txt -c copy r/p.mp4
 fi
 
 if want encode; then
-  # Title card first, then the birthday scene, then the rest with the new section put in place.
-  ffmpeg -y -loglevel error -i r/p.mp4 -i r/n.mp4 -i a/final.wav -i sub.srt -filter_complex "[0:v]split=4[a][b][c][d];[a]trim=start_frame=521:end_frame=615,setpts=PTS-STARTPTS[a1];[b]trim=end_frame=521,setpts=PTS-STARTPTS[b1];[c]trim=start_frame=615:end_frame=4362,setpts=PTS-STARTPTS[c1];[d]trim=start_frame=4674,setpts=PTS-STARTPTS[d1];[a1][b1][c1][1:v][d1]concat=n=5:v=1[v]" -map "[v]" -map 2:a -map 3 -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -r 30 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 256k -c:s mov_text -metadata:s:a:0 language=eng -metadata:s:s:0 language=eng -disposition:s:0 0 -metadata title="The Twin Paradox" -movflags +faststart ../twin-paradox.mp4
+  # The published film's own compressed sound is reused, because another build of ffmpeg can compress it a hair differently.
+  snd=../audio/film-sound.m4a; ac="-c:a copy"; if [ -n "$REMAKE" ] || [ ! -f $snd ]; then snd=a/final.wav; ac="-c:a aac -b:a 256k"; fi
+  ffmpeg -y -loglevel error -i r/p.mp4 -i $snd -i sub.srt -map 0:v -map 1:a -map 2 -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -r 30 -colorspace bt709 -color_primaries bt709 -color_trc bt709 $ac -c:s mov_text -metadata:s:a:0 language=eng -metadata:s:s:0 language=eng -disposition:s:0 0 -metadata title="The Twin Paradox" -movflags +faststart ../twin-paradox.mp4
 fi

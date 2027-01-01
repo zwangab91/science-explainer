@@ -32,7 +32,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 
 ## Films rebuilt from start to finish on a second machine
 
-- **The Twin Paradox:** rebuilt in full on another machine of a similar type, from the public package, on 31 December 2026. The sound is identical. Of 8,117 frames, 7,772 are identical pixel for pixel. The other 345 follow the one place where some old, unused frames could not be kept, so they are compressed slightly differently (lowest SSIM 0.992, which the eye can't see).
+- **The Twin Paradox:** an earlier, 4-minute cut of this film was rebuilt in full on another machine, from its public package, on 31 December 2026: the sound was identical, and so were 7,772 of its 8,117 frames, pixel for pixel. The present, longer cut (11:31) comes from the same code, extended. From its package, the sound, the last encoding step and a 120-frame sample came out identical; the whole film has not been redrawn yet.
 - **The Michelson–Morley Experiment:** rebuilt in full on an empty Ubuntu 24.04 system, from the public package, on 31 December 2026. The sound was made again from the text and came out identical, and so did all 6,154 frames of the compressed picture, bit for bit. The last step, compressing the sound, came out very slightly different, because Ubuntu's build of ffmpeg differs a little from the one used for the film. The package now includes the published compressed sound, and with it the picture and sound are both identical.
 - **Falling Into a Black Hole:** rebuilt in full on an empty Ubuntu 24.04 system, from the public package, on 31 December 2026. All 5,976 frames, the compressed picture, the narration and the sound mix are identical, bit for bit. The last step, compressing the sound, came out very slightly different, because the published films used a slightly different build of the same ffmpeg version. The package now includes the published compressed sound, and with it the picture and sound are both identical.
 - **Least Action:** rebuilt in full on an empty Ubuntu 24.04 system, from the public package, on 31 December 2026, in 27 minutes. The Blender backgrounds, narration and music were made again too, not taken from the package. The sound mix came out identical. The final compression of this film's picture doesn't repeat exactly from run to run, so 2,951 of the 5,572 finished frames are identical pixel for pixel and the others differ only as two compressions of the same picture do (PSNR 41.4 dB or more, which the eye can't see).
@@ -43,7 +43,7 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 
 | Film | Installs | Test frames |
 |---|---|---|
-| [Moving at the Speed of Light](../light-speed/opus5.6-medium/utils/README.md) | yes | not finished yet |
+| [Moving at the Speed of Light](../light-speed/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Why Fast Objects Look Rotated](../rotated-objects/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [The Twin Paradox](../twin-paradox/opus5.6-medium/utils/README.md) | yes | rebuilt in full, see above |
 | [Time Dilation](../muon-time-dilation/opus5.6-medium/utils/README.md) | yes | 16 drawn, as expected |
@@ -55,14 +55,14 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [The Equivalence Principle](../equivalence-principle/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The 1919 Eclipse](../eclipse-1919/opus5.6-medium/utils/README.md) | not yet |  |
 | [GPS and Einstein](../gps-and-einstein/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [Gravitational Waves](../gravitational-waves/opus5.6-medium/utils/README.md) | yes | not finished yet |
+| [Gravitational Waves](../gravitational-waves/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Falling Into a Black Hole](../black-hole-horizon/opus5.6-medium/utils/README.md) | yes | rebuilt in full, see above |
 | [Photographing a Black Hole](../photographing-black-hole/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Hawking Radiation](../hawking-radiation/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [The Double Slit](../double-slit/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Uncertainty Principle](../uncertainty-principle/opus5.6-medium/utils/README.md) | yes | 9 drawn, as expected |
 | [Quantum Tunnelling](../quantum-tunnelling/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [Schrödinger's Cat](../schrodingers-cat/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [Schrödinger's Cat](../schrodingers-cat/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Entanglement and Bell's Theorem](../entanglement/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Quantum Eraser](../quantum-eraser/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Quantum Teleportation](../quantum-teleportation/opus5.6-medium/utils/README.md) | not tried yet |  |
@@ -71,7 +71,7 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Quantum Spin](../stern-gerlach/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
 | [The Pauli Exclusion Principle](../pauli-exclusion/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Bose–Einstein Condensate](../bose-einstein-condensate/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
-| [Laser Cooling](../laser-cooling/opus5.6-medium/utils/README.md) | not yet |  |
+| [Laser Cooling](../laser-cooling/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
 | [Superconductivity](../superconductivity/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
 | [Superfluid Helium](../superfluid-helium/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
 | [The Photoelectric Effect](../photoelectric-effect/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
@@ -96,21 +96,21 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Cosmic Inflation](../cosmic-inflation/opus5.6-medium/utils/README.md) | yes | not finished yet |
 | [The Big Bang's Afterglow](../cmb-afterglow/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [Where Elements Come From](../where-elements-come-from/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [What Holds Up a Dead Star?](../dead-stars/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [What Holds Up a Dead Star?](../dead-stars/opus5.6-medium/utils/README.md) | not yet |  |
 | [The Expanding Universe](../expanding-universe/opus5.6-medium/utils/README.md) | yes | not finished yet |
 | [Olbers' Paradox](../olbers-paradox/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Dark Energy](../dark-energy/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Dark Matter](../dark-matter/opus5.6-medium/utils/README.md) | not tried yet |  |
-| [Quantum Fluctuations](../quantum-fluctuations/opus5.6-medium/utils/README.md) | yes | not finished yet |
+| [Quantum Fluctuations](../quantum-fluctuations/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Casimir Effect](../casimir-effect/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
-| [What If You Were an Atom?](../atom-film/opus5.6-medium/utils/README.md) | yes | not finished yet |
+| [What If You Were an Atom?](../atom-film/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [What If You Were an Electron?](../electron-film/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [What If You Were a Molecule?](../molecule/opus5.6-medium/utils/README.md) | yes | not finished yet |
 | [What If You Were a Neutrino?](../neutrino/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [What If You Were a Proton in a Collider?](../collider-proton/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Standing on a Neutron Star](../neutron-star-surface/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [What If You Fell Into the Sun?](../falling-into-the-sun/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [What If I Kept Shrinking?](../shrinking/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [What If I Kept Shrinking?](../shrinking/opus5.6-medium/utils/README.md) | yes | not finished yet |
 | [Magnets and Phase Transitions](../magnets/opus5.6-medium/utils/README.md) | yes | not finished yet |
 | [Renormalization](../renormalization/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [The Quantum Hall Effect](../quantum-hall-effect/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
@@ -123,7 +123,7 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Synchronization](../synchronization/opus5.6-medium/utils/README.md) | yes | not finished yet |
 | [Resonance](../resonance/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Least Action](../least-action/opus5.6-medium/utils/README.md) | yes | rebuilt in full, see above |
-| [The Hammer and the Feather](../hammer-and-feather/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
+| [The Hammer and the Feather](../hammer-and-feather/opus5.6-medium/utils/README.md) | yes | not finished yet |
 | [Symmetry and Generalized Symmetries](../symmetry/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [Gradient and Curl](../gradient-and-curl/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [Divergence](../divergence/opus5.6-medium/utils/README.md) | yes | 10 drawn, as expected |

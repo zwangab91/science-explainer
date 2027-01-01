@@ -7,23 +7,26 @@ t=0;out=[];sr=24000;V=sys.argv[1]
 def trim(x):
     e=np.where(np.abs(x)>0.008)[0];return x[max(0,e[0]-300):e[-1]+1800]
 import hashlib
+SLOW={'c4','x2','x3','n1','n2','n3','n4','x4','v1','v2','v3'}   # the working is read more slowly, with longer breaths
 os.makedirs('tc',exist_ok=True)
-def say(q):
-    p='tc/'+hashlib.md5((V+q).encode()).hexdigest()+'.npy'
+def say(q,v):
+    p='tc/'+hashlib.md5((V+q+str(v)).encode()).hexdigest()+'.npy'
     if not os.path.exists(p):
-        x,_=k.create(q,voice=V,speed=0.94,lang='en-us');np.save(p,trim(x))
+        x,_=k.create(q,voice=V,speed=v,lang='en-us');np.save(p,trim(x))
     return np.load(p)
 full=[]
+MK={}
 for l in open('script.txt'):
-    i,g,s=l.strip().split('|');sents=re.split(r'(?<=[.?])\s+',s)
-    t+=float(g);full.append(np.zeros(int(float(g)*sr)));st=t;S=[]
-    for n,q in enumerate(sents):
-        x=say(q)
-        x=np.concatenate([x*np.minimum(1,np.arange(len(x))[::-1]/900)])
-        S.append(round(t,3));full.append(x);t+=len(x)/sr
-        if n<len(sents)-1: full.append(np.zeros(int(.26*sr)));t+=int(.26*sr)/sr
-    out.append(dict(id=i,t=round(st,3),e=round(t,3),s=S,text=sents))
+    i,g,s=l.strip().split('|');v,gap=(.89,.38) if i in SLOW else (.91,.32)
+    t+=float(g);full.append(np.zeros(int(float(g)*sr)));st=t;S=[];tx=[];raw=re.split(r'(?<=[.?}])\s+(?!\{[0-9.]+\})',s)
+    for n,r in enumerate(raw):
+        q=re.sub(r'\{[^}]*\}','',r).strip();ex=.85*sum(float(z) for z in re.findall(r'\{([0-9.]+)\}',r))
+        for z in re.findall(r'\{#(\w+)\}',r):MK[z]=round(t,3)
+        x=say(q,v);x=x*np.minimum(1,np.arange(len(x))[::-1]/900)
+        S.append(round(t,3));tx.append(q);full.append(x);t+=len(x)/sr
+        w=int((ex+(gap if n<len(raw)-1 else 0))*sr);full.append(np.zeros(w));t+=w/sr
+    out.append(dict(id=i,t=round(st,3),e=round(t-ex,3),s=S,text=tx))
 full.append(np.zeros(5*sr));sf.write('a/vo.wav',np.concatenate(full),sr)
-json.dump(dict(lines=out,dur=round(t+5,2)),open('cues.json','w'),indent=0)
+json.dump(dict(lines=out,marks=MK,dur=round(t+5,2)),open('cues.json','w'),indent=0)
 for o in out:print(o['id'],o['t'],o['e'],o['s'])
 print(t+5)

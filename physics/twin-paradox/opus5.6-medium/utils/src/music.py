@@ -31,9 +31,12 @@ def pad(ms,d):
 D=E['dur'];C={'Dadd':[38,57,62,64,69],'Bm':[35,54,59,62,66],'G':[31,55,59,62,66],'A':[33,57,61,64,69],'Em':[40,55,59,64,67],'F#m':[42,54,57,61,66],'Gm':[31,55,58,62,69]}
 S=[(0,20.5,['Dadd','Bm','G'],.5,0),(20.5,38.5,['Dadd','A','Bm','G'],1,1),(38.5,66.8,['G','Dadd','Em','A','G'],.7,2),(66.8,88.3,['Bm','F#m','G','Em'],.65,0),(88.3,143.5,['Dadd','A','Bm','G','Dadd','F#m','G','A'],.8,2),(143.5,152.9,['Bm','G'],.6,0),(152.9,174.9,['G','A','F#m','Bm'],.85,1),(174.9,198.8,['Em','G','Dadd','A'],.9,2),(198.8,213,['G','A','Bm'],1,1),(213,D,['G','Dadd'],.8,1)]
 KN=np.array(E['KN']);O=lambda t:t if t>=KN[-1,0] and t==D else float(np.interp(t,KN[:,0],KN[:,1]))
+CL={l['id']:l for l in json.load(open('cues.json'))['lines']};X1,X4,G3=CL['x1']['t']-.3,CL['n1']['t']-.35,CL['g3']['t']-.35
+S=[(O(a),D if b==D else O(b),c,g,r) for a,b,c,g,r in S]
+i=[k for k,q in enumerate(S) if q[2]==['Bm','G']][0]  # the three maps get their own sections
+S[i:i+2]=[(S[i][0],X1,['Bm','G'],.6,0),(X1,X4,['Em','G','Dadd','A','Bm'],.7,2),(X4,G3,['G','A','F#m','Bm','G','A'],.8,1),(G3,S[i+1][1])+S[i+1][2:]]
 for a,b,ch,g,arp in S:
-    a,b=O(a),(D if b==D else O(b))
-    if 1:pass
+    ch=ch*max(1,round((b-a)/len(ch)/6.5))   # chords stay about six seconds long, however long the section
     d=(b-a)/len(ch)
     for i,c in enumerate(ch):
         t0=a+i*d;V=C[c];p=pad(V[1:],d);p=lp(p,700+900*g);j=int(t0*SR);n=min(len(p),N-j);wet[j:j+n]+=p[:n]*.05*g;dry[j:j+n]+=p[:n]*.04*g

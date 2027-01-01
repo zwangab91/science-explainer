@@ -1,0 +1,25 @@
+The chain, in the film's order. Only 4 and 0.8 go in; 10 only comes out.
+  Ben, one leg: 4 / 0.8 = 5.00
+  Ada, one leg: root(5^2 - 4^2) = 3.00
+  clock rate: 0.60
+  star's distance on Ada's map: 2.40, reached after 3.00
+  Ben at the turn, outbound map: 1.80
+  Ada's speed on Map 2: (0.8+0.8)/(1+0.8*0.8) = 0.9756, rate 0.2195, chase 13.667
+  as printed on screen, 2.4 / (0.976 - 0.8) = 13.64, not 13.7; with 0.9756 it is 13.67
+  Ben during the chase 8.20, Ada 3.00; totals 10.00 and 6.00
+  head start of the star's clock: light needs 0.667 and 6.000 years, so (5.333) x 0.6 = 3.20; speed x distance = 3.20
+  star's clock at the turn: 5.00; Ben 1.80 before, 8.20 after, jump 6.40
+  on the way home Ben ages 1.80; sum 10.00
+
+The telescope
+  light reaching Ada at the turn left Ben in year 1.00
+  outbound  map: gap opens at 1.8 a year, light under way 1.333 years, Ben ages 0.80, so he is now 1.80
+  homebound map: gap opens at 0.2 a year, light under way 12.000 years, Ben ages 7.20, so he is now 8.20
+  of those 12 homebound-map years, Ada's own clock counts 2.63
+
+Ages read off the screen (rounded to one decimal)
+  Map 1: 11 readings, 0 wrong 
+  Map 2: 13 readings, 0 wrong 
+  Map 3: 6 readings, 0 wrong 
+  just after the turn: Ben 8.2, seen 1.0
+  light trip rows: 0.55 years -> 1.33, 1.1 -> 1.66, 9.3 -> 6.58 (screen: 1.3, 1.7, 6.6)

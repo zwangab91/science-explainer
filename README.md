@@ -14,7 +14,7 @@ This repository holds everything behind each film: the research, the exact promp
 |---|---|---|---|---|
 | [Moving at the Speed of Light](physics/light-speed/opus5.6-medium) | 4:42 | [corrected](physics/light-speed/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/light-speed/opus5.6-medium/light-speed.mp4) | [package](physics/light-speed/opus5.6-medium/utils/README.md) |
 | [Why Fast Objects Look Rotated](physics/rotated-objects/opus5.6-medium) | 4:27 | [corrected](physics/rotated-objects/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/rotated-objects/opus5.6-medium/rotated-objects.mp4) | [package](physics/rotated-objects/opus5.6-medium/utils/README.md) |
-| [The Twin Paradox](physics/twin-paradox/opus5.6-medium) | 4:30 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/twin-paradox/opus5.6-medium/twin-paradox.mp4) | [package](physics/twin-paradox/opus5.6-medium/utils/README.md) |
+| [The Twin Paradox](physics/twin-paradox/opus5.6-medium) | 11:30 | [corrected](physics/twin-paradox/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/twin-paradox/opus5.6-medium/twin-paradox.mp4) | [package](physics/twin-paradox/opus5.6-medium/utils/README.md) |
 | [Time Dilation](physics/muon-time-dilation/opus5.6-medium) | 3:57 | [corrected](physics/muon-time-dilation/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/muon-time-dilation/opus5.6-medium/muon-time-dilation.mp4) | [package](physics/muon-time-dilation/opus5.6-medium/utils/README.md) |
 | [The Relativity of Simultaneity](physics/simultaneity/opus5.6-medium) | 3:40 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/simultaneity/opus5.6-medium/simultaneity.mp4) | [package](physics/simultaneity/opus5.6-medium/utils/README.md) |
 | [The Michelson–Morley Experiment](physics/michelson-morley/opus5.6-medium) | 4:16 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/michelson-morley/opus5.6-medium/michelson-morley.mp4) | [package](physics/michelson-morley/opus5.6-medium/utils/README.md) |
@@ -165,6 +165,6 @@ Also here:
 
 ## Numbers
 
-- 92 films are published here. 59 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $873 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 92 films are published here. 60 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $893 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026 and 1 January 2027.
