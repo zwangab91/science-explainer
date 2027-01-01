@@ -171,3 +171,7 @@ Also here:
 - 95 films are published here. 63 of them were corrected after the fact-check, and the corrections are listed film by film.
 - The model cost of making them was about $940 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026 and 1 January 2027.
+
+## Versions
+
+- **1 January 2027:** the first complete version, with all 95 films ([files as of then](https://github.com/zwangab91/science-explainer/tree/742bfe5491b5106b5fed7c990de0814560bdb80b)). The film and package checksums listed there say which files on Google Cloud Storage belong to it.
