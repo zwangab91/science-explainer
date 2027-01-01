@@ -78,6 +78,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [The Glueball](physics/glueball/opus5.6-medium) | 4:14 | [corrected](physics/glueball/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/glueball/opus5.6-medium/glueball.mp4) | [package](physics/glueball/opus5.6-medium/utils/README.md) |
 | [Parity Violation](physics/parity/opus5.6-medium) | 4:06 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/parity/opus5.6-medium/parity.mp4) | [package](physics/parity/opus5.6-medium/utils/README.md) |
 | [Radioactive Half-Life](physics/half-life/opus5.6-medium) | 3:55 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/half-life/opus5.6-medium/half-life.mp4) | [package](physics/half-life/opus5.6-medium/utils/README.md) |
+| [Nuclear Clocks](physics/nuclear-clocks/opus5.6-medium) | 4:31 | [corrected](physics/nuclear-clocks/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/nuclear-clocks/opus5.6-medium/nuclear-clocks.mp4) | [package](physics/nuclear-clocks/opus5.6-medium/utils/README.md) |
 | [Neutrino Oscillation](physics/neutrino-oscillation/opus5.6-medium) | 3:38 | [corrected](physics/neutrino-oscillation/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/neutrino-oscillation/opus5.6-medium/neutrino-oscillation.mp4) | [package](physics/neutrino-oscillation/opus5.6-medium/utils/README.md) |
 | [Ghost Particles in Antarctic Ice](physics/ghost-particles-ice/opus5.6-medium) | 4:20 | [corrected](physics/ghost-particles-ice/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/ghost-particles-ice/opus5.6-medium/ghost-particles-ice.mp4) | [package](physics/ghost-particles-ice/opus5.6-medium/utils/README.md) |
 
@@ -164,6 +165,6 @@ Also here:
 
 ## Numbers
 
-- 91 films are published here. 58 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $863 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 92 films are published here. 59 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $873 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026 and 1 January 2027.

@@ -1,0 +1,685 @@
+{
+"dur": 271.2125,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 1.6,
+"t1": 4.864,
+"text": "This speck of crystal is the heart of a new kind of clock.",
+"ph": "\u00f0\u026as sp\u02c8\u025bk \u028cv k\u0279\u02c8\u026ast\u0259l \u026az \u00f0\u0259 h\u02c8\u0251\u02d0\u0279t \u0259v\u0259 n\u02c8u\u02d0 k\u02c8a\u026and \u028cv kl\u02c8\u0251\u02d0k."
+},
+{
+"id": "a1",
+"i": 1,
+"t0": 5.164,
+"t1": 6.581,
+"text": "It is thinner than a matchstick.",
+"ph": "\u026a\u027e \u026az \u03b8\u02c8\u026an\u025a \u00f0\u02cc\u00e6n\u0259 m\u02c8\u00e6t\u0283st\u026ak."
+},
+{
+"id": "a1",
+"i": 2,
+"t0": 6.881,
+"t1": 12.147,
+"text": "And what keeps the time inside it is not a spring, or a pendulum, or even a whole atom.",
+"ph": "\u00e6nd w\u028ct k\u02c8i\u02d0ps \u00f0\u0259 t\u02c8a\u026am \u026ans\u02c8a\u026ad \u026a\u027e \u026az n\u02cc\u0251\u02d0\u027e\u0259 sp\u0279\u02c8\u026a\u014b, \u0254\u02d0\u0279 \u0250 p\u02c8\u025bnd\u0292u\u02d0l\u0259m, \u0254\u02d0\u0279 \u02c8i\u02d0v\u0259n \u0250 h\u02c8o\u028al \u02c8\u00e6\u027e\u0259m."
+},
+{
+"id": "a1",
+"i": 3,
+"t0": 12.447,
+"t1": 14.976,
+"text": "It is the tiny core at the center of the atom.",
+"ph": "\u026a\u027e \u026az \u00f0\u0259 t\u02c8a\u026ani k\u02c8\u0254\u02d0\u0279 \u00e6t \u00f0\u0259 s\u02c8\u025bnt\u025a\u0279 \u028cv\u00f0\u026a \u02c8\u00e6\u027e\u0259m."
+},
+{
+"id": "a1",
+"i": 4,
+"t0": 15.276,
+"t1": 16.118,
+"text": "The nucleus.",
+"ph": "\u00f0\u0259 n\u02c8u\u02d0kl\u026a\u0259s."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 16.718,
+"t1": 19.313,
+"text": "For more than twenty years, that was only an idea.",
+"ph": "f\u0254\u02d0\u0279 m\u02c8\u0254\u02d0\u0279 \u00f0\u0250n tw\u02c8\u025bnti j\u02c8\u026a\u0279z, \u00f0\u00e6t w\u028cz \u02c8o\u028anli \u0250n a\u026ad\u02c8i\u0259."
+},
+{
+"id": "a2",
+"i": 1,
+"t0": 19.613,
+"t1": 21.841,
+"text": "In twenty twenty-six, it started ticking.",
+"ph": "\u026an tw\u02c8\u025bnti tw\u02c8\u025bntis\u02c8\u026aks, \u026at st\u02c8\u0251\u02d0\u0279\u027e\u1d7bd t\u02c8\u026ak\u026a\u014b."
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 25.441,
+"t1": 27.002,
+"text": "Every clock has two parts.",
+"ph": "\u02c8\u025bv\u0279i kl\u02c8\u0251\u02d0k h\u0250z t\u02c8u\u02d0 p\u02c8\u0251\u02d0\u0279ts."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 27.302,
+"t1": 30.185,
+"text": "Something that swings, and something that counts the swings.",
+"ph": "s\u02c8\u028cm\u03b8\u026a\u014b \u00f0\u00e6t sw\u02c8\u026a\u014bz, \u00e6nd s\u02c8\u028cm\u03b8\u026a\u014b \u00f0\u00e6t k\u02c8a\u028ants \u00f0\u0259 sw\u02c8\u026a\u014bz."
+},
+{
+"id": "b1",
+"i": 2,
+"t0": 30.485,
+"t1": 32.654,
+"text": "The steadier the swing, the better the clock.",
+"ph": "\u00f0\u0259 st\u02c8\u025bdi\u025a \u00f0\u0259 sw\u02c8\u026a\u014b, \u00f0\u0259 b\u02c8\u025b\u027e\u025a \u00f0\u0259 kl\u02c8\u0251\u02d0k."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 33.154,
+"t1": 34.78,
+"text": "A pendulum is pretty good.",
+"ph": "\u0250 p\u02c8\u025bnd\u0292u\u02d0l\u0259m \u026az p\u0279\u02c8\u026a\u027ei \u0261\u02c8\u028ad."
+},
+{
+"id": "b2",
+"i": 1,
+"t0": 35.08,
+"t1": 39.298,
+"text": "But on a hot day the rod gets a tiny bit longer, and the swing gets slower.",
+"ph": "b\u02cc\u028ct \u02cc\u0254n \u0250 h\u02c8\u0251\u02d0t d\u02c8e\u026a \u00f0\u0259 \u0279\u02c8\u0251\u02d0d \u0261\u02c8\u025bts \u0250 t\u02c8a\u026ani b\u02c8\u026at l\u02c8\u0254\u014b\u0261\u025a, \u00e6nd \u00f0\u0259 sw\u02c8\u026a\u014b \u0261\u02c8\u025bts sl\u02c8o\u028a\u025a."
+},
+{
+"id": "b2",
+"i": 2,
+"t0": 39.598,
+"t1": 41.13,
+"text": "The outside world gets in.",
+"ph": "\u00f0\u026a a\u028ats\u02c8a\u026ad w\u02c8\u025c\u02d0ld \u0261\u02c8\u025bts \u02c8\u026an."
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 41.93,
+"t1": 44.29,
+"text": "So the best clocks count something much faster.",
+"ph": "s\u02cco\u028a \u00f0\u0259 b\u02c8\u025bst kl\u02c8\u0251\u02d0ks k\u02c8a\u028ant s\u02c8\u028cm\u03b8\u026a\u014b m\u02c8\u028ct\u0283 f\u02c8\u00e6st\u025a."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 44.59,
+"t1": 45.167,
+"text": "Light.",
+"ph": "l\u02c8a\u026at."
+},
+{
+"id": "c1",
+"i": 2,
+"t0": 45.467,
+"t1": 49.151,
+"text": "It is a wave, and it swings hundreds of trillions of times a second.",
+"ph": "\u026a\u027e \u026az \u0250 w\u02c8e\u026av, \u00e6nd \u026at sw\u02c8\u026a\u014bz h\u02c8\u028cnd\u0279\u026adz \u028cv t\u0279\u02c8\u026ali\u0259nz \u028cv t\u02c8a\u026amz \u0250 s\u02c8\u025bk\u0259nd."
+},
+{
+"id": "c1",
+"i": 3,
+"t0": 49.45,
+"t1": 51.361,
+"text": "The trouble is, a laser drifts.",
+"ph": "\u00f0\u0259 t\u0279\u02c8\u028cb\u0259l \u026az, \u0250 l\u02c8e\u026az\u025a d\u0279\u02c8\u026afts."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 51.861,
+"t1": 53.062,
+"text": "But atoms are picky.",
+"ph": "b\u02cc\u028ct \u02c8\u00e6\u027e\u0259mz \u0251\u02d0\u0279 p\u02c8\u026aki."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 53.362,
+"t1": 57.892,
+"text": "Their electrons only respond to light that swings at exactly the right rate.",
+"ph": "\u00f0\u025b\u0279 \u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0nz \u02c8o\u028anli \u0279\u1d7bsp\u02c8\u0251\u02d0nd t\u0259 l\u02c8a\u026at \u00f0\u00e6t sw\u02c8\u026a\u014bz \u00e6\u027e \u025b\u0261z\u02c8\u00e6ktli \u00f0\u0259 \u0279\u02c8a\u026at \u0279\u02c8e\u026at."
+},
+{
+"id": "c2",
+"i": 2,
+"t0": 58.192,
+"t1": 62.989,
+"text": "So you tune the laser until the atoms respond, hold it there, and count the waves.",
+"ph": "s\u02cco\u028a ju\u02d0 t\u02c8u\u02d0n \u00f0\u0259 l\u02c8e\u026az\u025a\u0279 \u028cnt\u02c8\u026al \u00f0\u026a \u02c8\u00e6\u027e\u0259mz \u0279\u1d7bsp\u02c8\u0251\u02d0nd, h\u02c8o\u028ald \u026at \u00f0\u02c8\u025b\u0279, \u00e6nd k\u02c8a\u028ant \u00f0\u0259 w\u02c8e\u026avz."
+},
+{
+"id": "c2",
+"i": 3,
+"t0": 63.289,
+"t1": 64.689,
+"text": "That is an atomic clock.",
+"ph": "\u00f0\u00e6t \u026az \u0250n \u0250t\u02c8\u0251\u02d0m\u026ak kl\u02c8\u0251\u02d0k."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 65.689,
+"t1": 66.994,
+"text": "It has one weak spot.",
+"ph": "\u026at h\u0250z w\u02c8\u028cn w\u02c8i\u02d0k sp\u02c8\u0251\u02d0t."
+},
+{
+"id": "c3",
+"i": 1,
+"t0": 67.294,
+"t1": 69.623,
+"text": "Electrons live on the outside of the atom.",
+"ph": "\u1d7bl\u02c8\u025bkt\u0279\u0251\u02d0nz l\u02c8a\u026av \u0254n\u00f0\u026a a\u028ats\u02c8a\u026ad \u028cv\u00f0\u026a \u02c8\u00e6\u027e\u0259m."
+},
+{
+"id": "c3",
+"i": 2,
+"t0": 69.923,
+"t1": 74.213,
+"text": "Stray fields push them around, and even the warmth of the room shifts their beat.",
+"ph": "st\u0279\u02c8e\u026a f\u02c8i\u02d0ldz p\u02c8\u028a\u0283 \u00f0\u02cc\u025bm \u025a\u0279\u02c8a\u028and, \u00e6nd \u02c8i\u02d0v\u0259n \u00f0\u0259 w\u02c8\u0254\u02d0\u0279m\u03b8 \u028cv\u00f0\u0259 \u0279\u02c8u\u02d0m \u0283\u02c8\u026afts \u00f0\u025b\u0279 b\u02c8i\u02d0t."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 74.813,
+"t1": 77.585,
+"text": "But deep inside, there is something better protected.",
+"ph": "b\u02cc\u028ct d\u02c8i\u02d0p \u026ans\u02c8a\u026ad, \u00f0\u025b\u0279 \u026az s\u02c8\u028cm\u03b8\u026a\u014b b\u02c8\u025b\u027e\u025a p\u0279\u0259t\u02c8\u025bkt\u1d7bd."
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 77.885,
+"t1": 81.889,
+"text": "If the atom were a stadium, the nucleus would be a pea on the center spot.",
+"ph": "\u026af \u00f0\u026a \u02c8\u00e6\u027e\u0259m w\u025c\u02d0\u0279 \u0250 st\u02c8e\u026adi\u0259m, \u00f0\u0259 n\u02c8u\u02d0kl\u026a\u0259s w\u028ad bi\u02d0 \u0250 p\u02c8i\u02d0 \u0254n\u00f0\u0259 s\u02c8\u025bnt\u025a sp\u02c8\u0251\u02d0t."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 82.689,
+"t1": 84.816,
+"text": "Outside fields barely get a grip on it.",
+"ph": "a\u028ats\u02c8a\u026ad f\u02c8i\u02d0ldz b\u02c8\u025b\u0279li \u0261\u025bt \u0250 \u0261\u0279\u02c8\u026ap \u02c8\u0254n \u026at."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 85.116,
+"t1": 88.844,
+"text": "And a nucleus can step up in energy too, with its own exact beat.",
+"ph": "\u00e6nd \u0250 n\u02c8u\u02d0kl\u026a\u0259s k\u00e6n st\u02c8\u025bp \u02cc\u028cp \u026an \u02c8\u025bn\u025ad\u0292i t\u02c8u\u02d0, w\u026a\u00f0 \u026ats \u02c8o\u028an \u025b\u0261z\u02c8\u00e6kt b\u02c8i\u02d0t."
+},
+{
+"id": "d2",
+"i": 2,
+"t0": 89.144,
+"t1": 90.345,
+"text": "So why not use that?",
+"ph": "s\u02cco\u028a w\u02cca\u026a n\u02cc\u0251\u02d0t j\u02c8u\u02d0s \u00f0\u02c8\u00e6t?"
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 91.045,
+"t1": 93.273,
+"text": "Because nuclear steps are usually huge.",
+"ph": "b\u026ak\u02c8\u028cz n\u02c8u\u02d0kl\u026a\u0279 st\u02c8\u025bps \u0251\u02d0\u0279 j\u02c8u\u02d0\u0292u\u02d0\u0259li hj\u02c8u\u02d0d\u0292."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 93.573,
+"t1": 94.988,
+"text": "Take one kind of thorium.",
+"ph": "t\u02c8e\u026ak w\u02c8\u028cn k\u02c8a\u026and \u028cv \u03b8\u02c8\u0254\u02d0\u0279i\u0259m."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 95.288,
+"t1": 102.222,
+"text": "If one stair is all a laser can lift you, this nuclear step is a tower, almost twice as tall as the Eiffel Tower.",
+"ph": "\u026af w\u02c8\u028cn st\u02c8\u025b\u0279 \u026az \u02c8\u0254\u02d0l \u0250 l\u02c8e\u026az\u025a k\u00e6n l\u02c8\u026aft ju\u02d0, \u00f0\u026as n\u02c8u\u02d0kl\u026a\u0279 st\u02c8\u025bp \u026az \u0250 t\u02c8a\u028a\u025a, \u02c8\u0254\u02d0lmo\u028ast tw\u02c8a\u026as \u00e6z t\u02c8\u0254\u02d0l \u00e6z \u00f0\u026a \u02c8a\u026af\u0259l t\u02c8a\u028a\u025a."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 103.122,
+"t1": 104.444,
+"text": "But look down at the bottom.",
+"ph": "b\u02cc\u028ct l\u02c8\u028ak d\u02cca\u028an \u00e6t \u00f0\u0259 b\u02c8\u0251\u02d0\u027e\u0259m."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 104.744,
+"t1": 106.723,
+"text": "This same nucleus has another step.",
+"ph": "\u00f0\u026as s\u02c8e\u026am n\u02c8u\u02d0kl\u026a\u0259s h\u0250z \u0250n\u02c8\u028c\u00f0\u025a st\u02c8\u025bp."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 107.023,
+"t1": 108.673,
+"text": "And it is just one stair high.",
+"ph": "\u00e6nd \u026a\u027e \u026az d\u0292\u02c8\u028cst w\u02c8\u028cn st\u02c8\u025b\u0279 h\u02c8a\u026a."
+},
+{
+"id": "e2",
+"i": 3,
+"t0": 108.973,
+"t1": 113.958,
+"text": "Of the thousands of nuclei we know, it is the only one a tabletop laser can reach.",
+"ph": "\u028cv\u00f0\u0259 \u03b8\u02c8a\u028az\u0259ndz \u028cv n\u02c8u\u02d0kl\u026ai wi\u02d0 n\u02c8o\u028a, \u026a\u027e \u026az \u00f0\u026a \u02c8o\u028anli w\u02c8\u028cn \u0250 t\u02c8e\u026ab\u0259lt\u02cc\u0251\u02d0p l\u02c8e\u026az\u025a k\u00e6n \u0279\u02c8i\u02d0t\u0283."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 114.758,
+"t1": 116.007,
+"text": "The catch was finding it.",
+"ph": "\u00f0\u0259 k\u02c8\u00e6t\u0283 w\u028cz f\u02c8a\u026and\u026a\u014b \u026at."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 116.307,
+"t1": 121.678,
+"text": "Even in twenty nineteen, the search range was almost a billion times wider than the target.",
+"ph": "\u02c8i\u02d0v\u0259n \u026an tw\u02c8\u025bnti n\u02c8a\u026anti\u02d0n, \u00f0\u0259 s\u02c8\u025c\u02d0t\u0283 \u0279\u02c8e\u026and\u0292 w\u028cz \u02c8\u0254\u02d0lmo\u028ast \u0250 b\u02c8\u026ali\u0259n t\u02c8a\u026amz w\u02c8a\u026ad\u025a \u00f0\u0250n \u00f0\u0259 t\u02c8\u0251\u02d0\u0279\u0261\u026at."
+},
+{
+"id": "f1",
+"i": 2,
+"t0": 121.978,
+"t1": 125.223,
+"text": "Like searching twenty-six years, for one particular second.",
+"ph": "l\u02c8a\u026ak s\u02c8\u025c\u02d0t\u0283\u026a\u014b tw\u02c8\u025bntis\u02c8\u026aks j\u02c8\u026a\u0279z, f\u0254\u02d0\u0279 w\u02c8\u028cn p\u025at\u02c8\u026akj\u028al\u025a s\u02c8\u025bk\u0259nd."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 126.123,
+"t1": 128.893,
+"text": "In twenty twenty-four, a laser finally hit it.",
+"ph": "\u026an tw\u02c8\u025bnti tw\u02c8\u025bntif\u02c8\u0254\u02d0\u0279, \u0250 l\u02c8e\u026az\u025a f\u02c8a\u026an\u0259li h\u02c8\u026at \u026at."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 129.193,
+"t1": 132.698,
+"text": "And when the laser switched off, the crystal kept glowing, for minutes.",
+"ph": "\u00e6nd w\u025bn \u00f0\u0259 l\u02c8e\u026az\u025a sw\u02c8\u026at\u0283t \u02c8\u0254f, \u00f0\u0259 k\u0279\u02c8\u026ast\u0259l k\u02c8\u025bpt \u0261l\u02c8o\u028a\u026a\u014b, f\u0254\u02d0\u0279 m\u02c8\u026an\u026ats."
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 132.998,
+"t1": 135.165,
+"text": "That was the nuclei, giving the light back.",
+"ph": "\u00f0\u00e6t w\u028cz\u00f0\u0259 n\u02c8u\u02d0kl\u026ai, \u0261\u02c8\u026av\u026a\u014b \u00f0\u0259 l\u02c8a\u026at b\u02c8\u00e6k."
+},
+{
+"id": "f3",
+"i": 0,
+"t0": 135.765,
+"t1": 137.797,
+"text": "And no, this is not nuclear power.",
+"ph": "\u00e6nd n\u02c8o\u028a, \u00f0\u026as \u026az n\u02cc\u0251\u02d0t n\u02c8u\u02d0kl\u026a\u0279 p\u02c8a\u028a\u025a."
+},
+{
+"id": "f3",
+"i": 1,
+"t0": 138.097,
+"t1": 139.144,
+"text": "Nothing splits.",
+"ph": "n\u02c8\u028c\u03b8\u026a\u014b spl\u02c8\u026ats."
+},
+{
+"id": "f3",
+"i": 2,
+"t0": 139.444,
+"t1": 143.357,
+"text": "The thorium is slightly radioactive, but the clock doesn't use that.",
+"ph": "\u00f0\u0259 \u03b8\u02c8\u0254\u02d0\u0279i\u0259m \u026az sl\u02c8a\u026atli \u0279\u02cce\u026ad\u026ao\u028a\u02c8\u00e6kt\u026av, b\u02cc\u028ct \u00f0\u0259 kl\u02c8\u0251\u02d0k d\u02c8\u028cz\u0259nt j\u02c8u\u02d0z \u00f0\u02c8\u00e6t."
+},
+{
+"id": "f3",
+"i": 3,
+"t0": 143.657,
+"t1": 145.906,
+"text": "The nucleus just steps up, and back down.",
+"ph": "\u00f0\u0259 n\u02c8u\u02d0kl\u026a\u0259s d\u0292\u02c8\u028cst st\u02c8\u025bps \u02c8\u028cp, \u00e6nd b\u02c8\u00e6k d\u02c8a\u028an."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 146.606,
+"t1": 147.847,
+"text": "Now, make it a clock.",
+"ph": "n\u02c8a\u028a, m\u02cce\u026ak \u026a\u027e \u0250 kl\u02c8\u0251\u02d0k."
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 148.147,
+"t1": 149.911,
+"text": "Shine the laser through the crystal.",
+"ph": "\u0283\u02c8a\u026an \u00f0\u0259 l\u02c8e\u026az\u025a \u03b8\u0279u\u02d0 \u00f0\u0259 k\u0279\u02c8\u026ast\u0259l."
+},
+{
+"id": "g1",
+"i": 2,
+"t0": 150.211,
+"t1": 153.693,
+"text": "At exactly the right beat, the nuclei swallow a little of the light.",
+"ph": "\u00e6\u027e \u025b\u0261z\u02c8\u00e6ktli \u00f0\u0259 \u0279\u02c8a\u026at b\u02c8i\u02d0t, \u00f0\u0259 n\u02c8u\u02d0kl\u026ai sw\u02c8\u0254lo\u028a \u0250 l\u02c8\u026a\u027e\u0259l \u028cv\u00f0\u0259 l\u02c8a\u026at."
+},
+{
+"id": "g1",
+"i": 3,
+"t0": 153.993,
+"t1": 156.477,
+"text": "So check just below that beat, and just above.",
+"ph": "s\u02cco\u028a t\u0283\u02c8\u025bk d\u0292\u02c8\u028cst b\u1d7bl\u02cco\u028a \u00f0\u00e6t b\u02c8i\u02d0t, \u00e6nd d\u0292\u02c8\u028cst \u0259b\u02c8\u028cv."
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 156.877,
+"t1": 159.925,
+"text": "If one side comes out darker, the laser has drifted.",
+"ph": "\u026af w\u02c8\u028cn s\u02c8a\u026ad k\u02c8\u028cmz \u02c8a\u028at d\u02c8\u0251\u02d0\u0279k\u025a, \u00f0\u0259 l\u02c8e\u026az\u025a h\u0250z d\u0279\u02c8\u026aft\u1d7bd."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 160.225,
+"t1": 161.094,
+"text": "Nudge it back.",
+"ph": "n\u02c8\u028cd\u0292 \u026at b\u02c8\u00e6k."
+},
+{
+"id": "g2",
+"i": 2,
+"t0": 161.394,
+"t1": 162.881,
+"text": "Then check again, and again.",
+"ph": "\u00f0\u02c8\u025bn t\u0283\u02c8\u025bk \u0250\u0261\u02c8\u025bn, \u00e6nd \u0250\u0261\u02c8\u025bn."
+},
+{
+"id": "g3",
+"i": 0,
+"t0": 163.481,
+"t1": 165.731,
+"text": "Left alone, this laser would drift away.",
+"ph": "l\u02c8\u025bft \u0250l\u02c8o\u028an, \u00f0\u026as l\u02c8e\u026az\u025a w\u028ad d\u0279\u02c8\u026aft \u0250w\u02c8e\u026a."
+},
+{
+"id": "g3",
+"i": 1,
+"t0": 166.031,
+"t1": 168.089,
+"text": "Steered by the nuclei, it stays put.",
+"ph": "st\u02c8\u026a\u0279d ba\u026a \u00f0\u0259 n\u02c8u\u02d0kl\u026ai, \u026at st\u02c8e\u026az p\u02c8\u028at."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 168.989,
+"t1": 174.318,
+"text": "In June twenty twenty-six, two teams reported doing exactly this, only days apart.",
+"ph": "\u026an d\u0292\u02c8u\u02d0n tw\u02c8\u025bnti tw\u02c8\u025bntis\u02c8\u026aks, t\u02c8u\u02d0 t\u02c8i\u02d0mz \u0279\u1d7bp\u02c8\u0254\u02d0\u0279\u027e\u1d7bd d\u02ccu\u02d0\u026a\u014b \u025b\u0261z\u02c8\u00e6ktli \u00f0\u02c8\u026as, \u02c8o\u028anli d\u02c8e\u026az \u0250p\u02c8\u0251\u02d0\u0279t."
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 174.618,
+"t1": 176.65,
+"text": "One in Vienna, one in Beijing.",
+"ph": "w\u02c8\u028cn \u026an v\u026a\u02c8\u025bn\u0259, w\u02c8\u028cn \u026an be\u026ad\u0292\u02c8\u026a\u014b."
+},
+{
+"id": "h1",
+"i": 2,
+"t0": 176.95,
+"t1": 181.365,
+"text": "Both results have since been reviewed by other scientists, and published in Nature.",
+"ph": "b\u02c8o\u028a\u03b8 \u0279\u026az\u02c8\u028clts h\u00e6v s\u02c8\u026ans b\u02cc\u026an \u0279\u1d7bvj\u02c8u\u02d0d ba\u026a \u02c8\u028c\u00f0\u025a s\u02c8a\u026a\u0259nt\u026asts, \u00e6nd p\u02c8\u028cbl\u026a\u0283t \u026an n\u02c8e\u026at\u0283\u025a."
+},
+{
+"id": "h1",
+"i": 3,
+"t0": 181.665,
+"t1": 184.763,
+"text": "And in October, a third lab said it had one running too.",
+"ph": "\u00e6nd \u026an \u0251\u02d0kt\u02c8o\u028ab\u025a, \u0250 \u03b8\u02c8\u025c\u02d0d l\u02c8\u00e6b s\u02c8\u025bd \u026at h\u00e6d w\u02c8\u028cn \u0279\u02c8\u028cn\u026a\u014b t\u02c8u\u02d0."
+},
+{
+"id": "i1",
+"i": 0,
+"t0": 185.463,
+"t1": 187.229,
+"text": "So is it the best clock in the world?",
+"ph": "s\u02cco\u028a \u026az \u026at \u00f0\u0259 b\u02c8\u025bst kl\u02c8\u0251\u02d0k \u026an\u00f0\u0259 w\u02c8\u025c\u02d0ld?"
+},
+{
+"id": "i1",
+"i": 1,
+"t0": 187.529,
+"t1": 188.035,
+"text": "No.",
+"ph": "n\u02c8o\u028a."
+},
+{
+"id": "i1",
+"i": 2,
+"t0": 188.335,
+"t1": 189.068,
+"text": "Not yet.",
+"ph": "n\u02cc\u0251\u02d0t j\u02c8\u025bt."
+},
+{
+"id": "i1",
+"i": 3,
+"t0": 189.368,
+"t1": 195.748,
+"text": "Run the Vienna clock on different days, and it disagrees with itself by about one second in sixty thousand years.",
+"ph": "\u0279\u02c8\u028cn \u00f0\u0259 v\u026a\u02c8\u025bn\u0259 kl\u02c8\u0251\u02d0k \u02cc\u0254n d\u02c8\u026af\u0279\u0259nt d\u02c8e\u026az, \u00e6nd \u026at d\u02cc\u026as\u0250\u0261\u0279\u02c8i\u02d0z w\u026a\u00f0 \u026ats\u02c8\u025blf ba\u026a \u0250b\u02cca\u028at w\u02c8\u028cn s\u02c8\u025bk\u0259nd \u026an s\u02c8\u026aksti \u03b8\u02c8a\u028az\u0259nd j\u02c8\u026a\u0279z."
+},
+{
+"id": "i1",
+"i": 4,
+"t0": 196.048,
+"t1": 198.664,
+"text": "The best atomic clocks would take tens of billions.",
+"ph": "\u00f0\u0259 b\u02c8\u025bst \u0250t\u02c8\u0251\u02d0m\u026ak kl\u02c8\u0251\u02d0ks w\u028ad t\u02c8e\u026ak t\u02c8\u025bnz \u028cv b\u02c8\u026ali\u0259nz."
+},
+{
+"id": "i2",
+"i": 0,
+"t0": 199.364,
+"t1": 201.155,
+"text": "The likely reason is the crystal.",
+"ph": "\u00f0\u0259 l\u02c8a\u026akli \u0279\u02c8i\u02d0z\u0259n \u026az \u00f0\u0259 k\u0279\u02c8\u026ast\u0259l."
+},
+{
+"id": "i2",
+"i": 1,
+"t0": 201.455,
+"t1": 204.702,
+"text": "Move the laser to a different spot, and the beat shifts slightly.",
+"ph": "m\u02c8u\u02d0v \u00f0\u0259 l\u02c8e\u026az\u025a t\u028a \u0250 d\u02c8\u026af\u0279\u0259nt sp\u02c8\u0251\u02d0t, \u00e6nd \u00f0\u0259 b\u02c8i\u02d0t \u0283\u02c8\u026afts sl\u02c8a\u026atli."
+},
+{
+"id": "i2",
+"i": 2,
+"t0": 205.002,
+"t1": 207.98,
+"text": "The nucleus is well protected, but not perfectly.",
+"ph": "\u00f0\u0259 n\u02c8u\u02d0kl\u026a\u0259s \u026az w\u02c8\u025bl p\u0279\u0259t\u02c8\u025bkt\u1d7bd, b\u02cc\u028ct n\u02cc\u0251\u02d0t p\u02c8\u025c\u02d0f\u025bktli."
+},
+{
+"id": "j1",
+"i": 0,
+"t0": 208.68,
+"t1": 209.932,
+"text": "So why the excitement?",
+"ph": "s\u02cco\u028a w\u02cca\u026a \u00f0\u026a \u025bks\u02c8a\u026atm\u0259nt?"
+},
+{
+"id": "j1",
+"i": 1,
+"t0": 210.232,
+"t1": 215.224,
+"text": "First, it is a solid lump at room temperature, not a cloud of ultracold atoms.",
+"ph": "f\u02c8\u025c\u02d0st, \u026a\u027e \u026az \u0250 s\u02c8\u0251\u02d0l\u026ad l\u02c8\u028cmp \u00e6t \u0279\u02c8u\u02d0m t\u02c8\u025bmp\u0279\u026at\u0283\u025a, n\u02cc\u0251\u02d0\u027e\u0259 kl\u02c8a\u028ad \u028cv \u02cc\u028alt\u0279\u0250k\u02c8o\u028ald \u02c8\u00e6\u027e\u0259mz."
+},
+{
+"id": "j1",
+"i": 2,
+"t0": 215.524,
+"t1": 218.585,
+"text": "One day, that could make a superb clock small, and tough.",
+"ph": "w\u02c8\u028cn d\u02c8e\u026a, \u00f0\u00e6t k\u028ad m\u02cce\u026ak \u0250 su\u02d0p\u02c8\u025c\u02d0b kl\u02c8\u0251\u02d0k sm\u02c8\u0254\u02d0l, \u00e6nd t\u02c8\u028cf."
+},
+{
+"id": "j2",
+"i": 0,
+"t0": 219.085,
+"t1": 221.617,
+"text": "And second, it may feel things other clocks can't.",
+"ph": "\u00e6nd s\u02c8\u025bk\u0259nd, \u026at m\u02c8e\u026a f\u02c8i\u02d0l \u03b8\u02c8\u026a\u014bz \u02c8\u028c\u00f0\u025a kl\u02c8\u0251\u02d0ks k\u02c8\u00e6nt."
+},
+{
+"id": "j2",
+"i": 1,
+"t0": 221.917,
+"t1": 226.181,
+"text": "That one stair is what is left when two huge energies almost cancel.",
+"ph": "\u00f0\u02c8\u00e6tw\u02cc\u028cn st\u02c8\u025b\u0279 \u026az w\u028ct \u026az l\u02c8\u025bft w\u025bn t\u02c8u\u02d0 hj\u02c8u\u02d0d\u0292 \u02c8\u025bn\u025ad\u0292iz \u02c8\u0254\u02d0lmo\u028ast k\u02c8\u00e6ns\u0259l."
+},
+{
+"id": "j2",
+"i": 2,
+"t0": 226.481,
+"t1": 230.165,
+"text": "Like two towers, a kilometer tall, that differ by a single step.",
+"ph": "l\u02c8a\u026ak t\u02c8u\u02d0 t\u02c8a\u028a\u025az, \u0250 k\u026al\u02c8\u0251\u02d0m\u026a\u027e\u025a t\u02c8\u0254\u02d0l, \u00f0\u00e6t d\u02c8\u026af\u025a ba\u026a \u0250 s\u02c8\u026a\u014b\u0261\u0259l st\u02c8\u025bp."
+},
+{
+"id": "j2",
+"i": 3,
+"t0": 230.465,
+"t1": 233.682,
+"text": "Change one tower by a hair, and the step changes a lot.",
+"ph": "t\u0283\u02c8e\u026and\u0292 w\u02c8\u028cn t\u02c8a\u028a\u025a ba\u026a \u0250 h\u02c8\u025b\u0279, \u00e6nd \u00f0\u0259 st\u02c8\u025bp t\u0283\u02c8e\u026and\u0292\u1d7bz \u0250 l\u02c8\u0251\u02d0t."
+},
+{
+"id": "j3",
+"i": 0,
+"t0": 234.182,
+"t1": 237.737,
+"text": "So if the forces of nature ever wobble, this clock should notice.",
+"ph": "s\u02cco\u028a \u026af \u00f0\u0259 f\u02c8\u0254\u02d0\u0279s\u1d7bz \u028cv n\u02c8e\u026at\u0283\u025a\u0279 \u02c8\u025bv\u025a w\u02c8\u0251\u02d0b\u0259l, \u00f0\u026as kl\u02c8\u0251\u02d0k \u0283\u02cc\u028ad n\u02c8o\u028a\u027e\u026as."
+},
+{
+"id": "j3",
+"i": 1,
+"t0": 238.037,
+"t1": 240.405,
+"text": "Some theories of dark matter predict just that.",
+"ph": "s\u02cc\u028cm \u03b8\u02c8i\u0259\u0279iz \u028cv d\u02c8\u0251\u02d0\u0279k m\u02c8\u00e6\u027e\u025a p\u0279\u026ad\u02c8\u026akt d\u0292\u02c8\u028cst \u00f0\u02c8\u00e6t."
+},
+{
+"id": "j3",
+"i": 2,
+"t0": 240.705,
+"t1": 243.809,
+"text": "Vienna's clock has already looked, for twenty-three hours.",
+"ph": "v\u026a\u02c8\u025bn\u0259z kl\u02c8\u0251\u02d0k h\u0250z \u0254\u02d0l\u0279\u02cc\u025bdi l\u02c8\u028akt, f\u0254\u02d0\u0279 tw\u02c8\u025bnti\u03b8\u0279\u02c8i\u02d0 \u02c8a\u028a\u025az."
+},
+{
+"id": "j3",
+"i": 3,
+"t0": 244.109,
+"t1": 244.955,
+"text": "No wobble.",
+"ph": "n\u02c8o\u028a w\u02c8\u0251\u02d0b\u0259l."
+},
+{
+"id": "j3",
+"i": 4,
+"t0": 245.255,
+"t1": 246.481,
+"text": "That narrows the search.",
+"ph": "\u00f0\u00e6t n\u02c8\u00e6\u0279o\u028az \u00f0\u0259 s\u02c8\u025c\u02d0t\u0283."
+},
+{
+"id": "k1",
+"i": 0,
+"t0": 247.281,
+"t1": 252.763,
+"text": "The first cesium clock, in nineteen fifty-five, was good to one second in three hundred years.",
+"ph": "\u00f0\u0259 f\u02c8\u025c\u02d0st s\u02c8i\u02d0zi\u0259m kl\u02c8\u0251\u02d0k, \u026an n\u02c8a\u026anti\u02d0n f\u02c8\u026aftif\u02c8a\u026av, w\u028cz \u0261\u02c8\u028ad t\u0259 w\u02c8\u028cn s\u02c8\u025bk\u0259nd \u026an \u03b8\u0279\u02c8i\u02d0 h\u02c8\u028cnd\u0279\u026ad j\u02c8\u026a\u0279z."
+},
+{
+"id": "k1",
+"i": 1,
+"t0": 253.063,
+"t1": 256.652,
+"text": "Today's best atomic clocks are a hundred million times better.",
+"ph": "t\u0259d\u02c8e\u026az b\u02c8\u025bst \u0250t\u02c8\u0251\u02d0m\u026ak kl\u02c8\u0251\u02d0ks \u0251\u02d0\u0279 \u0250 h\u02c8\u028cnd\u0279\u026ad m\u02c8\u026ali\u0259n t\u02c8a\u026amz b\u02c8\u025b\u027e\u025a."
+},
+{
+"id": "k1",
+"i": 2,
+"t0": 256.952,
+"t1": 259.221,
+"text": "The nuclear clock is just getting started.",
+"ph": "\u00f0\u0259 n\u02c8u\u02d0kl\u026a\u0279 kl\u02c8\u0251\u02d0k \u026az d\u0292\u02c8\u028cst \u0261\u02cc\u025b\u027e\u026a\u014b st\u02c8\u0251\u02d0\u0279\u027e\u1d7bd."
+},
+{
+"id": "k2",
+"i": 0,
+"t0": 260.021,
+"t1": 261.315,
+"text": "So, if a friend asks.",
+"ph": "s\u02c8o\u028a, \u026af \u0250 f\u0279\u02c8\u025bnd \u02c8\u00e6sks."
+},
+{
+"id": "k2",
+"i": 1,
+"t0": 261.615,
+"t1": 264.327,
+"text": "An atomic clock listens to the outside of an atom.",
+"ph": "\u0250n \u0250t\u02c8\u0251\u02d0m\u026ak kl\u02c8\u0251\u02d0k l\u02c8\u026as\u0259nz t\u0259 \u00f0\u026a a\u028ats\u02c8a\u026ad \u0259v\u0259n \u02c8\u00e6\u027e\u0259m."
+},
+{
+"id": "k2",
+"i": 2,
+"t0": 264.627,
+"t1": 266.613,
+"text": "A nuclear clock listens to its heart.",
+"ph": "\u0250 n\u02c8u\u02d0kl\u026a\u0279 kl\u02c8\u0251\u02d0k l\u02c8\u026as\u0259nz t\u028a \u026ats h\u02c8\u0251\u02d0\u0279t."
+}
+]
+}

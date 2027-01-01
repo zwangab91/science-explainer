@@ -1,0 +1,425 @@
+1
+00:00:01,600 --> 00:00:04,864
+This speck of crystal is the
+heart of a new kind of clock.
+
+2
+00:00:05,164 --> 00:00:06,581
+It is thinner than a matchstick.
+
+3
+00:00:06,881 --> 00:00:09,943
+And what keeps the time
+inside it is not a spring,
+
+4
+00:00:09,943 --> 00:00:12,147
+or a pendulum, or even a whole atom.
+
+5
+00:00:12,447 --> 00:00:14,976
+It is the tiny core at
+the center of the atom.
+
+6
+00:00:15,276 --> 00:00:16,118
+The nucleus.
+
+7
+00:00:16,718 --> 00:00:19,313
+For more than twenty years,
+that was only an idea.
+
+8
+00:00:19,613 --> 00:00:21,841
+In twenty twenty-six, it started ticking.
+
+9
+00:00:25,441 --> 00:00:27,002
+Every clock has two parts.
+
+10
+00:00:27,302 --> 00:00:30,185
+Something that swings, and
+something that counts the swings.
+
+11
+00:00:30,485 --> 00:00:32,654
+The steadier the swing,
+the better the clock.
+
+12
+00:00:33,154 --> 00:00:34,780
+A pendulum is pretty good.
+
+13
+00:00:35,080 --> 00:00:39,298
+But on a hot day the rod gets a tiny
+bit longer, and the swing gets slower.
+
+14
+00:00:39,598 --> 00:00:41,130
+The outside world gets in.
+
+15
+00:00:41,930 --> 00:00:44,290
+So the best clocks count
+something much faster.
+
+16
+00:00:44,590 --> 00:00:45,167
+Light.
+
+17
+00:00:45,467 --> 00:00:49,151
+It is a wave, and it swings hundreds
+of trillions of times a second.
+
+18
+00:00:49,450 --> 00:00:51,361
+The trouble is, a laser drifts.
+
+19
+00:00:51,861 --> 00:00:53,062
+But atoms are picky.
+
+20
+00:00:53,362 --> 00:00:57,892
+Their electrons only respond to light
+that swings at exactly the right rate.
+
+21
+00:00:58,192 --> 00:01:00,916
+So you tune the laser
+until the atoms respond,
+
+22
+00:01:00,916 --> 00:01:02,989
+hold it there, and count the waves.
+
+23
+00:01:03,289 --> 00:01:04,689
+That is an atomic clock.
+
+24
+00:01:05,689 --> 00:01:06,994
+It has one weak spot.
+
+25
+00:01:07,294 --> 00:01:09,623
+Electrons live on the outside of the atom.
+
+26
+00:01:09,923 --> 00:01:11,532
+Stray fields push them around,
+
+27
+00:01:11,532 --> 00:01:14,213
+and even the warmth of the
+room shifts their beat.
+
+28
+00:01:14,813 --> 00:01:17,585
+But deep inside, there is
+something better protected.
+
+29
+00:01:17,885 --> 00:01:21,889
+If the atom were a stadium, the nucleus
+would be a pea on the center spot.
+
+30
+00:01:22,689 --> 00:01:24,816
+Outside fields barely get a grip on it.
+
+31
+00:01:25,116 --> 00:01:28,844
+And a nucleus can step up in energy
+too, with its own exact beat.
+
+32
+00:01:29,144 --> 00:01:30,345
+So why not use that?
+
+33
+00:01:31,045 --> 00:01:33,273
+Because nuclear steps are usually huge.
+
+34
+00:01:33,573 --> 00:01:34,988
+Take one kind of thorium.
+
+35
+00:01:35,288 --> 00:01:37,826
+If one stair is all a laser can lift you,
+
+36
+00:01:37,826 --> 00:01:42,222
+this nuclear step is a tower, almost
+twice as tall as the Eiffel Tower.
+
+37
+00:01:43,122 --> 00:01:44,444
+But look down at the bottom.
+
+38
+00:01:44,744 --> 00:01:46,723
+This same nucleus has another step.
+
+39
+00:01:47,023 --> 00:01:48,673
+And it is just one stair high.
+
+40
+00:01:48,973 --> 00:01:51,127
+Of the thousands of nuclei we know,
+
+41
+00:01:51,127 --> 00:01:53,958
+it is the only one a
+tabletop laser can reach.
+
+42
+00:01:54,758 --> 00:01:56,007
+The catch was finding it.
+
+43
+00:01:56,307 --> 00:01:57,739
+Even in twenty nineteen,
+
+44
+00:01:57,739 --> 00:02:01,678
+the search range was almost a
+billion times wider than the target.
+
+45
+00:02:01,978 --> 00:02:05,223
+Like searching twenty-six years,
+for one particular second.
+
+46
+00:02:06,123 --> 00:02:08,893
+In twenty twenty-four,
+a laser finally hit it.
+
+47
+00:02:09,193 --> 00:02:12,698
+And when the laser switched off, the
+crystal kept glowing, for minutes.
+
+48
+00:02:12,998 --> 00:02:15,165
+That was the nuclei,
+giving the light back.
+
+49
+00:02:15,765 --> 00:02:17,797
+And no, this is not nuclear power.
+
+50
+00:02:18,097 --> 00:02:19,144
+Nothing splits.
+
+51
+00:02:19,444 --> 00:02:23,357
+The thorium is slightly radioactive,
+but the clock doesn't use that.
+
+52
+00:02:23,657 --> 00:02:25,906
+The nucleus just steps up, and back down.
+
+53
+00:02:26,606 --> 00:02:27,847
+Now, make it a clock.
+
+54
+00:02:28,147 --> 00:02:29,911
+Shine the laser through the crystal.
+
+55
+00:02:30,211 --> 00:02:33,693
+At exactly the right beat, the nuclei
+swallow a little of the light.
+
+56
+00:02:33,993 --> 00:02:36,477
+So check just below that
+beat, and just above.
+
+57
+00:02:36,877 --> 00:02:39,925
+If one side comes out darker,
+the laser has drifted.
+
+58
+00:02:40,225 --> 00:02:41,094
+Nudge it back.
+
+59
+00:02:41,394 --> 00:02:42,881
+Then check again, and again.
+
+60
+00:02:43,481 --> 00:02:45,731
+Left alone, this laser would drift away.
+
+61
+00:02:46,031 --> 00:02:48,089
+Steered by the nuclei, it stays put.
+
+62
+00:02:48,989 --> 00:02:50,700
+In June twenty twenty-six,
+
+63
+00:02:50,700 --> 00:02:54,318
+two teams reported doing
+exactly this, only days apart.
+
+64
+00:02:54,618 --> 00:02:56,650
+One in Vienna, one in Beijing.
+
+65
+00:02:56,950 --> 00:03:00,073
+Both results have since been
+reviewed by other scientists,
+
+66
+00:03:00,073 --> 00:03:01,365
+and published in Nature.
+
+67
+00:03:01,665 --> 00:03:04,763
+And in October, a third lab
+said it had one running too.
+
+68
+00:03:05,463 --> 00:03:07,229
+So is it the best clock in the world?
+
+69
+00:03:07,529 --> 00:03:08,035
+No.
+
+70
+00:03:08,335 --> 00:03:09,068
+Not yet.
+
+71
+00:03:09,368 --> 00:03:11,590
+Run the Vienna clock on different days,
+
+72
+00:03:11,590 --> 00:03:15,748
+and it disagrees with itself by about
+one second in sixty thousand years.
+
+73
+00:03:16,048 --> 00:03:18,664
+The best atomic clocks
+would take tens of billions.
+
+74
+00:03:19,364 --> 00:03:21,155
+The likely reason is the crystal.
+
+75
+00:03:21,455 --> 00:03:24,702
+Move the laser to a different
+spot, and the beat shifts slightly.
+
+76
+00:03:25,002 --> 00:03:27,980
+The nucleus is well
+protected, but not perfectly.
+
+77
+00:03:28,680 --> 00:03:29,932
+So why the excitement?
+
+78
+00:03:30,232 --> 00:03:35,224
+First, it is a solid lump at room
+temperature, not a cloud of ultracold atoms.
+
+79
+00:03:35,524 --> 00:03:38,585
+One day, that could make a
+superb clock small, and tough.
+
+80
+00:03:39,085 --> 00:03:41,617
+And second, it may feel
+things other clocks can't.
+
+81
+00:03:41,917 --> 00:03:46,181
+That one stair is what is left when
+two huge energies almost cancel.
+
+82
+00:03:46,481 --> 00:03:50,165
+Like two towers, a kilometer tall,
+that differ by a single step.
+
+83
+00:03:50,465 --> 00:03:53,682
+Change one tower by a hair,
+and the step changes a lot.
+
+84
+00:03:54,182 --> 00:03:57,737
+So if the forces of nature ever
+wobble, this clock should notice.
+
+85
+00:03:58,037 --> 00:04:00,405
+Some theories of dark
+matter predict just that.
+
+86
+00:04:00,705 --> 00:04:03,809
+Vienna's clock has already
+looked, for twenty-three hours.
+
+87
+00:04:04,109 --> 00:04:04,955
+No wobble.
+
+88
+00:04:05,255 --> 00:04:06,481
+That narrows the search.
+
+89
+00:04:07,281 --> 00:04:10,051
+The first cesium clock,
+in nineteen fifty-five,
+
+90
+00:04:10,051 --> 00:04:12,763
+was good to one second
+in three hundred years.
+
+91
+00:04:13,063 --> 00:04:16,652
+Today's best atomic clocks are
+a hundred million times better.
+
+92
+00:04:16,952 --> 00:04:19,221
+The nuclear clock is just getting started.
+
+93
+00:04:20,021 --> 00:04:21,315
+So, if a friend asks.
+
+94
+00:04:21,615 --> 00:04:24,327
+An atomic clock listens to
+the outside of an atom.
+
+95
+00:04:24,627 --> 00:04:26,613
+A nuclear clock listens to its heart.

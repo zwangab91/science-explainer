@@ -1,0 +1,28 @@
+1. THE STEP
+   2,020,407,384,335 kHz = 8.3557 eV = 148.38 nm
+   29,189.93 eV on a scale of 18 cm per step: 629 m = 1.91 Eiffel Towers of 330 m
+   electric energy change, K=5900+-2300: 49 +- 19 keV (Beeks: 49 +- 19); tower 1062 m; 0.0099 % more tower gives 58 % more step
+2. THE SEARCH
+   2019 range 8.28 +- 0.17 eV: 82 THz wide = 822 million lines of 100 kHz = 26.1 years for one second
+   true value sits +18.3 THz from the 2019 centre, inside +-41; and +0.018 eV from the 2023 centre, inside +-0.024
+3. STADIUM AND PEA
+   atom 0.360 nm across, nucleus 14.9 fm across: 250 m stadium gives 10.3 mm
+4. PENDULUM, steel rod, 10 degrees warmer: 5.0 s a day slow
+5. AFTERGLOW, 630 s: 0.9 min 92%, 8 min 47%, 8.9 min 43%
+6. CLOCKS: years until one second of error
+   first caesium clock 1955, 1e-10: 317
+   Hefei, 1.24e-13 after 10,000 s: 2.56e+05
+   Beijing, two crystals 2.8e-13: 1.13e+05
+   Vienna, different days 5e-13: 6.34e+04
+   strontium USTC 2026, 9.2e-19: 3.44e+10
+   aluminium NIST 2025, 5.5e-19: 5.76e+10
+   calcium 2026, 4.4e-19: 7.2e+10
+   lutetium 2026, two clocks agree to 5.7e-19: 5.56e+10
+   lutetium 2026, estimated total error 1.2e-19: 2.64e+11
+   Vienna day to day / lutetium pair agreement: 877,193; / lutetium estimated error: 4,166,667; / aluminium: 909,091
+   short-term steadiness, same averaging time: Vienna 3e-12 / lutetium pair 4.8e-16 = 6,250
+   better than 300 years: lutetium pair 1.9e+08 times, aluminium 1.9e+08, lutetium estimated 8.8e+08
+7. VIENNA CRYSTAL
+   spread of the five spots 1.74 kHz (paper: up to 1.7); average +0.26; 1 kHz = 1 part in 2.02 trillion; 294.7 K = 21.6 C
+   photon noise limit from 65 pW, 10 % detection, 0.75 % dip, 100 kHz line: 2.3e-12 at 1 s (paper: 3e-12)
+   free cavity drift 0.2 Hz/s x 8 = 138 kHz a day
