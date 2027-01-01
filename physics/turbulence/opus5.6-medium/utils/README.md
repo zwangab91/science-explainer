@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [turbulence-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/turbulence/opus5.6-medium/turbulence-rebuild.tar.gz) (51 MB, SHA-256 `0fb5c87406605b78e95159e2de1bca265ca3d083e3c83d71dfa88bbf81d6f476`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [turbulence-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/turbulence/opus5.6-medium/turbulence-rebuild.tar.gz) (51 MB, SHA-256 `e3aa4d15a4da86cb62e7dbd7b586531b8550eea6943f8878e0473355d02706b0`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

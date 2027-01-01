@@ -44,6 +44,8 @@ The package was unpacked into a new folder with a space in its path, on the same
 - Frames at 6, 78, 98, 136, 156 and 249 s, drawn from the unpacked copy using the original flow files for the glass, the rings and the turbulence box, against the published mp4 (compressed), SSIM: 0.966, 0.968, 0.947, 0.973, 0.971, 0.965. The lowest is the scene full of fine threads and grain, where compression costs most.
 - Joining and encoding was run with encode.sh as shipped.
 
+- On an empty Ubuntu 24.04 system, 1 January 2027: setup.sh ran to the end with all its downloads, the programs compiled, the slow pipe flow came out identical to the bit, and the frames at 36, 38 and 40 s drawn from it gave SSIM 0.975, 0.976 and 0.976 against the published film.
+
 Nothing needed to make the film is missing from this package, apart from the public downloads that `setup.sh` fetches.
 
 ## What can differ, and notes
@@ -51,6 +53,5 @@ Nothing needed to make the film is missing from this package, apart from the pub
 - Nothing is missing. The fonts were converted from npm web fonts in an earlier project, so the exact npm version is not recorded. The converted files are included.
 
 ## Not yet tested
-- setup.sh on a clean machine.
 - Computing the other five flows (rings, both pours, stirring, turbulence box) a second time. They took too long to repeat.
 - The whole build from start to finish in one go.

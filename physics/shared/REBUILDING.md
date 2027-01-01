@@ -39,7 +39,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 
 ## Films with a package, and quick tests on an empty system
 
-Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`, then the film's own `setup.sh` with all its downloads, then `test.sh`, which draws a few frames and compares them with the published film. "As expected" means every frame matches as closely as it did for the film-maker, whose figures are in each `BUILD.md`. Thirteen older packages had no such test, so one was written for them in this round: their figures in `BUILD.md` come from it, and what differs is no more than video compression explains.
+Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`, then the film's own `setup.sh` with all its downloads, then `test.sh`, which draws a few frames and compares them with the published film. "As expected" means every frame matches as closely as it did for the film-maker, whose figures are in each `BUILD.md`. Thirteen older packages had no such test, so one was written for them in this round: their figures in `BUILD.md` come from it, and what differs is no more than video compression explains. Turbulence was tested on its slow-pipe scene only, because its other water flows take about four hours to compute.
 
 | Film | Installs | Test frames |
 |---|---|---|
@@ -120,7 +120,7 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Brownian Motion](../brownian-motion/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Chaos](../chaos/opus5.6-medium/utils/README.md) | yes | 9 drawn, as expected |
 | [Foucault's Pendulum](../foucaults-pendulum/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
-| [Turbulence](../turbulence/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [Turbulence](../turbulence/opus5.6-medium/utils/README.md) | yes | 3 drawn, as expected |
 | [Synchronization](../synchronization/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Resonance](../resonance/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Least Action](../least-action/opus5.6-medium/utils/README.md) | yes | rebuilt in full, see above |

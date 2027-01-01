@@ -195,7 +195,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 
 ## Films with a package, and quick tests on an empty system
 
-Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`, then the film's own `setup.sh` with all its downloads, then `test.sh`, which draws a few frames and compares them with the published film. "As expected" means every frame matches as closely as it did for the film-maker, whose figures are in each `BUILD.md`. Thirteen older packages had no such test, so one was written for them in this round: their figures in `BUILD.md` come from it, and what differs is no more than video compression explains.
+Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`, then the film's own `setup.sh` with all its downloads, then `test.sh`, which draws a few frames and compares them with the published film. "As expected" means every frame matches as closely as it did for the film-maker, whose figures are in each `BUILD.md`. Thirteen older packages had no such test, so one was written for them in this round: their figures in `BUILD.md` come from it, and what differs is no more than video compression explains. Turbulence was tested on its slow-pipe scene only, because its other water flows take about four hours to compute.
 
 | Film | Installs | Test frames |
 |---|---|---|
