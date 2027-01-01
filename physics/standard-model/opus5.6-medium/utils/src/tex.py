@@ -18,7 +18,7 @@ def wood(n=2048,warp=30,seed=1):
     return np.dstack([im,np.clip(.35+.25*g-.3*pores+f*.03,0,1)]).astype('f4')
 np.save('cache/wood.npy',np.maximum(wood(),.001).astype('f2'))
 S=100;W,H=int(27.6*S),int(18.6*S)
-fnt=lambda f,s:ImageFont.truetype(f'fonts/{f}.ttf',s)
+fnt=lambda f,s:ImageFont.truetype(f'../fonts/{f}.ttf',s)
 CX=[-10.4,-6.2,-2.0,3.6,9.7];RZ=[-6.7,-2.72,1.26,5.24]
 N=[['up','charm','top'],['down','strange','bottom'],['electron','muon','tau'],['electron neutrino','muon neutrino','tau neutrino']]
 F=['gluon','photon','W','Z']

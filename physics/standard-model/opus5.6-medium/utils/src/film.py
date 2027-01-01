@@ -2,7 +2,7 @@ from space import *
 FPS=24
 Q=q
 def E_(id,i): return q(id,i,1)
-EB=ctx.texture(Image.open('cache/earth-blue-marble.jpg').convert('RGB').size,3,Image.open('cache/earth-blue-marble.jpg').convert('RGB').tobytes());EB.build_mipmaps();EB.filter=(moderngl.LINEAR_MIPMAP_LINEAR,moderngl.LINEAR)
+EB=ctx.texture(Image.open('../textures/earth-blue-marble.jpg').convert('RGB').size,3,Image.open('../textures/earth-blue-marble.jpg').convert('RGB').tobytes());EB.build_mipmaps();EB.filter=(moderngl.LINEAR_MIPMAP_LINEAR,moderngl.LINEAR)
 EAR=Pass('''uniform sampler2D s;uniform float r,a;uniform vec2 c0;void main(){vec2 q=((uv-.5)*vec2(1.7778,1)-c0)/r;float d=length(q);vec3 L=normalize(vec3(-.7,.45,.55));vec3 c=vec3(0);
 if(d<1.){vec3 n=vec3(q,sqrt(1.-d*d));float ti=.35;vec3 m=n;m.yz=mat2(cos(ti),sin(ti),-sin(ti),cos(ti))*m.yz;float lo=atan(m.x,m.z)+a,la=asin(clamp(m.y,-1.,1.));vec3 t=pow(textureLod(s,vec2(fract(lo/6.28318+.5),.5-la/3.14159),1.).rgb,vec3(2.2));float w=max(dot(n,L),0.);c=t*w*2.6+vec3(.25,.5,1.)*pow(1.-n.z,3.)*(w+.05)*.9;c+=vec3(1.,.9,.7)*pow(max(dot(reflect(-L,n),vec3(0,0,1)),0.),14.)*.05*smoothstep(.10,.03,t.r);}
 float e=max(d-1.,0.);c+=step(1.,d)*vec3(.25,.5,1.)*exp(-e*28.)*.5*max(dot(normalize(vec3(q,.3)),L)+.25,0.);o=vec4(c,1);}''')
@@ -11,6 +11,8 @@ WH=(1,1,1)
 LAND=dict(e=Q('b2',1)+.75,up=Q('b2',4)+.35,down=Q('b2',4)+1.25,g=E_('c1',1)-.35,ph=Q('c1',4)+.35,W=Q('d3',0)-.25,nue=Q('d3',0)+.45,Z=Q('d3',0)+1.75,mu=E_('e2',2)+.55,
  charm=Q('e3',1)+.7,strange=Q('e3',1)+1.25,num=Q('e3',1)+1.8,top=Q('e3',2)+.75,bottom=Q('e3',2)+1.4,tau=Q('e3',2)+2.05,nut=Q('e3',2)+2.7,H=E_('f3',1)+.55)
 HEAVY=dict(top=1.,bottom=.7,tau=.6,charm=.5,mu=.4,strange=.3)
+# when the apple lands each marble hops with its own timing. The film drew these numbers by chance (Python's hash()); they were recovered from its frames
+HOP=dict(e=4,up=5,down=6,g=3,ph=0,W=6,nue=0,Z=1,mu=3,charm=3,strange=5,num=6,top=6,bottom=1,tau=5,nut=4,H=0)
 def marbles(t,glow=None,shake=0.):
     o=[]
     for k,tl in LAND.items():
@@ -20,7 +22,7 @@ def marbles(t,glow=None,shake=0.):
         else:
             u=t-tl;b=.16
             if u<2*b: p=p+[0,.38*(1-((u-b)/b)**2)*(1-.6*HEAVY.get(k,0)),0]
-        if shake: p=p+[0,abs(shake*np.sin(t*40+hash(k)%7)),0]
+        if shake: p=p+[0,abs(shake*np.sin(t*40+HOP[k])),0]
         g=glow(k) if glow else 1.
         o.append((k,p,MR,g))
     return o

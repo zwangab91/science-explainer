@@ -70,7 +70,7 @@ Each topic has a folder, and inside it one folder per way of making the film. `o
 
 | Film | Length | Independent fact-check | Watch | Rebuild |
 |---|---|---|---|---|
-| [The Standard Model](standard-model/opus5.6-medium) | 4:09 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/standard-model/opus5.6-medium/standard-model.mp4) | code only so far |
+| [The Standard Model](standard-model/opus5.6-medium) | 4:09 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/standard-model/opus5.6-medium/standard-model.mp4) | [package](standard-model/opus5.6-medium/utils/README.md) |
 | [Feynman Diagrams](feynman-diagrams/opus5.6-medium) | 4:09 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/feynman-diagrams/opus5.6-medium/feynman-diagrams.mp4) | [package](feynman-diagrams/opus5.6-medium/utils/README.md) |
 | [The Higgs Field](higgs-field/opus5.6-medium) | 3:37 | [corrected](higgs-field/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/higgs-field/opus5.6-medium/higgs-field.mp4) | [package](higgs-field/opus5.6-medium/utils/README.md) |
 | [Antimatter](antimatter/opus5.6-medium) | 4:36 | [corrected](antimatter/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/antimatter/opus5.6-medium/antimatter.mp4) | [package](antimatter/opus5.6-medium/utils/README.md) |

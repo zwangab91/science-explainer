@@ -9,6 +9,14 @@ G=[('Relativity',['light-speed','twin-paradox','muon-time-dilation','simultaneit
 ('What would I see?',['atom-film','electron-film','molecule','neutrino','collider-proton','neutron-star-surface','falling-into-the-sun','shrinking']),
 ('Matter, symmetry and mathematics',['magnets','renormalization','quantum-hall-effect','transistor','entropy','maxwells-demon','brownian-motion','chaos','foucaults-pendulum','synchronization','resonance','least-action','hammer-and-feather','symmetry','gradient-and-curl','divergence','maxwells-equations','eulers-formula','fourier-transform','false-positives','what-is-a-bit','nash-equilibrium','repeated-prisoners-dilemma'])]
 assert sorted(sum([b for a,b in G],[]))==sorted(M)
+CLN=json.load(open('/tmp/w/clean.json')) if os.path.exists('/tmp/w/clean.json') else {}
+def CL(f):
+    if f in TST: return 'yes | rebuilt in full, see above'
+    c=CLN.get(f)
+    if not c: return 'not tried yet | '
+    if not c['setup']: return 'not yet | '
+    if c['test'] is None: return 'yes | no quick test in this package'
+    return 'yes | '+(f"{c['n']} drawn, as expected" if c['test'] else 'not finished yet')
 RBH=json.load(open('/tmp/w/rbhost.json')); TST=json.load(open('/tmp/w/tested.json')) if os.path.exists('/tmp/w/tested.json') else {}
 def table(pre):
     o=''
@@ -183,7 +191,11 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 
 {chr(10).join(f"- **{res[f]['title']}:** {TST[f]}" for f in R if f in TST) or "None yet. This test is under way."}
 
-## Films with a package
+## Films with a package, and quick tests on an empty system
 
-{chr(10).join(f"- [{res[f]['title']}](../{f}/opus5.6-medium/utils/README.md)" for f in R)}
+Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`, then the film's own `setup.sh` with all its downloads, then `test.sh`, which draws a few frames and compares them with the published film. "As expected" means every frame scored the same as it did for the film-maker (the figures are in each `BUILD.md`).
+
+| Film | Installs | Test frames |
+|---|---|---|
+{chr(10).join(f"| [{res[f]['title']}](../{f}/opus5.6-medium/utils/README.md) | {CL(f)} |" for f in R)}
 """)

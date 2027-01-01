@@ -67,7 +67,7 @@ This repository holds everything behind each film: the research, the exact promp
 
 | Film | Length | Independent fact-check | Watch | Rebuild |
 |---|---|---|---|---|
-| [The Standard Model](physics/standard-model/opus5.6-medium) | 4:09 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/standard-model/opus5.6-medium/standard-model.mp4) | code only so far |
+| [The Standard Model](physics/standard-model/opus5.6-medium) | 4:09 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/standard-model/opus5.6-medium/standard-model.mp4) | [package](physics/standard-model/opus5.6-medium/utils/README.md) |
 | [Feynman Diagrams](physics/feynman-diagrams/opus5.6-medium) | 4:09 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/feynman-diagrams/opus5.6-medium/feynman-diagrams.mp4) | [package](physics/feynman-diagrams/opus5.6-medium/utils/README.md) |
 | [The Higgs Field](physics/higgs-field/opus5.6-medium) | 3:37 | [corrected](physics/higgs-field/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/higgs-field/opus5.6-medium/higgs-field.mp4) | [package](physics/higgs-field/opus5.6-medium/utils/README.md) |
 | [Antimatter](physics/antimatter/opus5.6-medium) | 4:36 | [corrected](physics/antimatter/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/antimatter/opus5.6-medium/antimatter.mp4) | [package](physics/antimatter/opus5.6-medium/utils/README.md) |
