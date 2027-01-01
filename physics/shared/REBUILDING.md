@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-92 of 93 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+93 of 93 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -129,6 +129,7 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Divergence](../divergence/opus5.6-medium/utils/README.md) | yes | 10 drawn, as expected |
 | [Maxwell's Equations](../maxwells-equations/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
 | [Euler's Formula](../eulers-formula/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
+| [Curved Surfaces](../curved-surfaces/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [The Fourier Transform](../fourier-transform/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [False Positives](../false-positives/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [What Is a Bit?](../what-is-a-bit/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |

@@ -1,10 +1,14 @@
-# Utility scripts for "Curved Surfaces"
+# Rebuild "Curved Surfaces"
 
-The code used for the calculations, narration, pictures, sound and final edit. It is published as it was used, as a record: it expects the folders and tools of the cloud machine it ran on, so paths need changing before it runs elsewhere. `PROJECT_FILES` stands for the shared storage folder.
+Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-## Files left out
+1. Download [curved-surfaces-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/curved-surfaces/opus5.6-medium/curved-surfaces-rebuild.tar.gz) (60 MB, SHA-256 `f96e1cededcea45ece1a064fa12a2c20422b1e238f8e34060d92c6ac0e34fc14`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
+3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 
-Fonts, 3D models, textures, caches and rendered images are not included, either because they belong to other people or because the scripts make them. See [CREDITS](../../../../CREDITS.md).
+[INPUTS.md](INPUTS.md) lists every outside file with its source and licence, including those that are fetched rather than shared. The exact tool versions are in [versions.txt](versions.txt). General notes are in [Rebuilding a film](../../../shared/REBUILDING.md).
+
+## Files that are only in the download
 
 | File | Kind | Size | SHA-256 (first 16) |
 |---|---|---|---|
