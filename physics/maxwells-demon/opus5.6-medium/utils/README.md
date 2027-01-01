@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [maxwells-demon-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/maxwells-demon/opus5.6-medium/maxwells-demon-rebuild.tar.gz) (37 MB, SHA-256 `5088ae3435623f2e581a6df3504f772a15f3f6447a34933e9b0d05630e450e66`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [maxwells-demon-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/maxwells-demon/opus5.6-medium/maxwells-demon-rebuild.tar.gz) (37 MB, SHA-256 `b9c39e722e954c4b76ac74ee02ebc8cf8bee7c12edd644ba0337409d56de6be3`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

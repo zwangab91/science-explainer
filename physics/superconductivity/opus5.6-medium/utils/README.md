@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [superconductivity-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/superconductivity/opus5.6-medium/superconductivity-rebuild.tar.gz) (48 MB, SHA-256 `79f943772a82636d57932b53dd03b5b2f50564cea05318867b2fc1921fa45a28`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [superconductivity-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/superconductivity/opus5.6-medium/superconductivity-rebuild.tar.gz) (48 MB, SHA-256 `88295e9ec4d6f439f795dd41adf81eba617661a424cd529c0ae8f65a798f4bc8`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

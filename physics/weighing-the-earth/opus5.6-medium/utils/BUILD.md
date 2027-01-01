@@ -53,3 +53,16 @@ Nothing needed to make the film is missing from this package, apart from the pub
 Nothing is missing here. These points simply have not been tried yet:
 
 - The Blender models and light maps were not rebuilt in the test folder, so whether they come out bit for bit the same is unproven; the saved ones are included. The narration and mix in recorded/ are the ones used in the film.
+
+## Quick check on a clean machine
+
+After `setup.sh`, `bash test.sh film.mp4` draws six frames and prints how closely they match the published film. It was added on 1 January 2027 by the Claude that keeps this repository, and was tried on an empty Ubuntu 24.04. There it gave:
+
+| Film frame | Time (s) | SSIM | PSNR (dB) |
+|---|---|---|---|
+| 374 | 15.58 | 0.991538 | 45.573518 |
+| 1372 | 57.17 | 0.991177 | 45.061346 |
+| 2495 | 103.96 | 0.991450 | 44.150728 |
+| 3555 | 148.12 | 0.981139 | 43.381012 |
+| 4616 | 192.33 | 0.990961 | 44.651481 |
+| 5677 | 236.54 | 0.989456 | 44.920137 |

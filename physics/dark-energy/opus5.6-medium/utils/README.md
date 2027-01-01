@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [dark-energy-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/dark-energy/opus5.6-medium/dark-energy-rebuild.tar.gz) (70 MB, SHA-256 `fe6e7410b4e98ccbabd2df16c31de94544de2450876817c15b275def56e890b3`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [dark-energy-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/dark-energy/opus5.6-medium/dark-energy-rebuild.tar.gz) (70 MB, SHA-256 `f45109be3119cb591303e7ae23cbebdd53ac4f81a66d7f7000dfa2b1dd22b1be`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

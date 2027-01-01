@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [fission-and-fusion-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/fission-and-fusion/opus5.6-medium/fission-and-fusion-rebuild.tar.gz) (77 MB, SHA-256 `6a3ea512129fbaa7bcf0643ce90eafd233aef33117e0b16079367b2a7c18fca9`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [fission-and-fusion-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/fission-and-fusion/opus5.6-medium/fission-and-fusion-rebuild.tar.gz) (77 MB, SHA-256 `76e93b27eb59c8bb00898cb0ab2fbbd38bcba5a5782b0a6ab8f413992cd99b72`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

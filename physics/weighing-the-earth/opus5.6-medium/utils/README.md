@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [weighing-the-earth-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/weighing-the-earth/opus5.6-medium/weighing-the-earth-rebuild.tar.gz) (95 MB, SHA-256 `1c377bee62d80c90799377c4145031e9fac3ff2071d5ec28f3d430dc04605f8d`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [weighing-the-earth-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/weighing-the-earth/opus5.6-medium/weighing-the-earth-rebuild.tar.gz) (95 MB, SHA-256 `baad1b3d7486d42df45729abf398b32fcd25be5dfdb842a023b277196d82927f`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

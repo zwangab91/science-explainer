@@ -75,3 +75,16 @@ What is really missing:
 ## What can differ, and notes
 
 - The seed searches are included, but the film's shots were timed by eye to the chosen runs. Another seed would need new timing in `shots.js`.
+
+## Quick check on a clean machine
+
+After `setup.sh`, `bash test.sh film.mp4` draws six frames and prints how closely they match the published film. It was added on 1 January 2027 by the Claude that keeps this repository, and was tried on an empty Ubuntu 24.04. There it gave:
+
+| Film frame | Time (s) | SSIM | PSNR (dB) |
+|---|---|---|---|
+| 372 | 15.50 | 0.987260 | 44.083030 |
+| 1365 | 56.88 | 0.985876 | 42.932253 |
+| 2482 | 103.42 | 0.984931 | 40.075416 |
+| 3537 | 147.38 | 0.979971 | 43.496051 |
+| 4592 | 191.33 | 0.981185 | 41.919763 |
+| 5647 | 235.29 | 0.985049 | 43.415740 |

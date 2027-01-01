@@ -33,3 +33,16 @@ The final ffmpeg command is the last one in `build.sh`. Copying the film into so
 On 31 December 2026 this archive was unpacked into an empty folder and run in a new Python environment holding only the packages listed above, on the machine that made the film. Four of the 54 pieces (003, 019, 022, 041) have been redrawn from the archive and came out identical byte for byte (019 with the original installation, the others with the new one). For all 54 pieces, two frames each were redrawn and matched the film within compression noise. A full rebuild on a different computer has not been tested; another processor type or driver version may change the last digit of some pixels. All random numbers have fixed seeds.
 
 `verify.py K` repeats the frame comparison for piece K. `sheet.py`, `still.py`, `asr.py`, `audchk.py`, `pick.py` and `simv.py` are checking tools, not needed for the build.
+
+## Quick check on a clean machine
+
+`bash setup.sh` installs what is needed (give the folder a path without spaces). `bash test.sh film.mp4` then draws six frames and prints how closely they match the published film. Both were added on 1 January 2027 by the Claude that keeps this repository, and were tried on an empty Ubuntu 24.04. There it gave:
+
+| Film frame | Time (s) | SSIM | PSNR (dB) |
+|---|---|---|---|
+| 385 | 16.04 | 0.973341 | 44.966746 |
+| 1412 | 58.83 | 0.980319 | 47.031670 |
+| 2568 | 107.00 | 0.979502 | 46.039071 |
+| 3659 | 152.46 | 0.973178 | 43.642271 |
+| 4751 | 197.96 | 0.978403 | 45.796632 |
+| 5842 | 243.42 | 0.968389 | 42.906249 |
