@@ -42,7 +42,7 @@ ph=f'''Each topic has a folder, and inside it one folder per way of making the f
 '''
 w(f'{A}/README.md',f'''# Science Explainer
 
-Short films, each under five minutes, about the ideas and experiments that modern physics rests on. Each one aims to be clear enough that you could explain the topic to a friend afterwards.
+Short films about the ideas and experiments that modern physics rests on, each under five minutes except The Twin Paradox. Each one aims to be clear enough that you could explain the topic to a friend afterwards.
 
 **The films were made by an AI.** Claude Opus 5.6 did the research, derivations, scripts, animation code, music and edits, from a short brief written by a person. The voice is synthetic. A separate Claude then fact-checked every film against the literature. No human expert has reviewed them, so please [open an issue](../../issues) if you find a mistake.
 
