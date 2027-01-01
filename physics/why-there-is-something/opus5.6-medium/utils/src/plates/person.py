@@ -1,6 +1,6 @@
 import bpy,math,sys
 from mathutils import Vector
-out,W,H,spp,TH=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]),int(sys.argv[4]),int(sys.argv[5]);A='/tmp/ref/sim/web/a/'
+out,W,H,spp,TH=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]),int(sys.argv[4]),int(sys.argv[5]);A='people/'
 bpy.ops.wm.read_factory_settings(use_empty=True);S=bpy.context.scene
 S.render.engine='CYCLES';c=S.cycles;c.device='CPU';c.samples=spp;c.use_denoising=True;c.max_bounces=10;c.transmission_bounces=10;c.transparent_max_bounces=12;c.caustics_refractive=False;c.caustics_reflective=False;c.sample_clamp_indirect=4;c.use_adaptive_sampling=True;c.adaptive_threshold=.03
 S.render.resolution_x=W;S.render.resolution_y=H;S.render.threads_mode='FIXED';S.render.threads=TH;S.render.image_settings.file_format='OPEN_EXR';S.render.image_settings.color_depth='16'

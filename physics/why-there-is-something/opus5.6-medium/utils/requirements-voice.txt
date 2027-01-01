@@ -1,0 +1,3 @@
+# only for REMAKE=1: the voice
+kokoro-onnx
+onnxruntime

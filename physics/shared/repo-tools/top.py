@@ -59,7 +59,7 @@ Also here:
 
 - {n-len([h for h in HOLD if h in res])} films are published here. {c} of them were corrected after the fact-check, and the corrections are listed film by film.
 - The model cost of making them was about ${cost:,.0f} at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
-- All of it was made on 31 December 2026.
+- All of it was made on 31 December 2026 and 1 January 2027.
 ''')
 w(f'{A}/physics/README.md',f'# Physics\n\n{ph}{table("")}')
 w(f'{A}/LICENSE.md','''# Licence

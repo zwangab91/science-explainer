@@ -1,0 +1,7 @@
+# draws the film and mixes the sound
+numpy
+scipy
+pillow
+moderngl
+glcontext
+soundfile

@@ -31,7 +31,7 @@ def human(i):
     if i.endswith('waa8m2'): x+=''
     return t,scrub(x)
 quote=lambda x:'\n'.join('> '+l if l else '>' for l in x.strip().split('\n'))
-hm=lambda t:t[11:16]+' UTC'
+hm=lambda t:t[11:16]+' UTC'+(', 1 January 2027' if t>'2027' else '')
 COORD={'RKaZ6XCqaQvQfGWtukmFRy':None}
 coord_ans=open('/tmp/w/coordans.md').read()
 DOCS={}
@@ -68,6 +68,7 @@ def film(f):
     if not os.path.exists(f'/tmp/w/media/{f}.json'): print('no media',f); return
     md=json.load(open(f'/tmp/w/media/{f}.json'))
     tid=[k for k,v in T.items() if v['title']==th][0]; v=T[tid]
+    dt='31 December 2026' if max([x[0] for x in D['rep'].get(tid,{}).values()],default='2026')<'2027' else '31 December 2026 to 1 January 2027'  # from the last reply
     # research
     if f in DOCS: w(f'{B}/research/science-notes.md',scrub(DOCS[f]))
     for n in ['sources-and-accuracy.md','physics-and-sources.md','sources-and-derivations.md','sources.md']:
@@ -79,7 +80,7 @@ def film(f):
         x=re.sub(r'^---\n.*?\n---\n','',open(nt).read(),flags=re.S); x=re.sub(r'^# .*\n','',x.lstrip())
         w(f'{B}/research/working-notes.md',scrub(f'# Working notes for "{title}"\n\nWhat the film-maker noted for later films: the story, reusable code, and traps in the physics and the pictures.\n\n'+x))
     # prompts
-    o=[f'# Prompts for "{title}"\n','Every instruction given to the Claude that made this film, in order, word for word. **Project owner** is the person who commissioned the films. **Coordinator** is a second Claude that split the work up and passed messages on.\n','Removed: internal message ids, private links and storage paths, and lines about private file copies. The built-in system prompt of the product is not included. Times are UTC on 31 December 2026.\n',f'- Model: Claude Opus 5.6 (`claude-opus-5-6`)\n- Effort: medium\n']
+    o=[f'# Prompts for "{title}"\n','Every instruction given to the Claude that made this film, in order, word for word. **Project owner** is the person who commissioned the films. **Coordinator** is a second Claude that split the work up and passed messages on.\n','Removed: internal message ids, private links and storage paths, and lines about private file copies. The built-in system prompt of the product is not included. Times are UTC, '+dt+'.\n',f'- Model: Claude Opus 5.6 (`claude-opus-5-6`)\n- Effort: medium\n']
     n=1; o.append(f'## {n}. Start ({hm(v["t"])})\n')
     seen=set()
     def att(ids):
@@ -102,7 +103,7 @@ def film(f):
     w(f'{B}/prompts/prompts.md','\n'.join(o))
     # replies
     rep=sorted([tuple(x) for x in D['rep'].get(tid,{}).values()]+[tuple(x) for x in X.get(th,[])])
-    pre=[r for r in rep if r[0][11:16]<'16:45']; post=[r for r in rep if r[0][11:16]>='16:45' and 'limit of sessions' not in r[1] and "haven't been able to make" not in r[1]]
+    pre=[r for r in rep if r[0]<'2026-12-31T16:45']; post=[r for r in rep if r[0]>='2026-12-31T16:45' and 'limit of sessions' not in r[1] and "haven't been able to make" not in r[1]]
     if v['t']>'2026-12-31T17:05' or f=='bose-einstein-condensate':  # made after the first fact-check round
         ft=min([t for t,nm,i,_ in P['out'] if nm=='message_thread' and i['thread_id']==tid and 'fact-check' in (i.get('text') or '')],default='9'); pre=[r for r in rep if r[0]<ft]; post=[r for r in rep if r[0]>=ft]
     d=[f'# Director\'s notes: "{title}"\n','What the Claude that made the film wrote when it delivered each version, word for word apart from removed private links. Lengths and times refer to the version delivered at that moment.\n']
@@ -175,7 +176,7 @@ Everything needed to make this film again, frame by frame. The film is drawn by 
     w(f'{B}/utils/README.md' if not os.path.exists(f'{B}/utils/README.md') else f'{B}/utils/ABOUT.md',u)
     first=[x for t,x in srt(ss[0])][:3]
     rs=sorted(os.listdir(f'{B}/research'))
-    w(f'{B}/README.md',f'# {title}\n\n![Still from the film](film/poster.jpg)\n\n> {" ".join(first)}\n\n**{link if url else "[Film details and link](film/README.md)"}** · {mm}\n\nThis film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.\n\n| Folder | What is in it |\n|---|---|\n| [research](research) | {", ".join(f"[{x}](research/{x})" for x in rs)}: sources, derivations and known simplifications |\n| [prompts](prompts/prompts.md) | Every instruction the film-maker was given |\n| [script](script) | Timed narration, director\'s notes, script files and a contact sheet of the finished film |\n| [film](film) | The film, captions and a still |\n| [fact-check](fact-check) | Independent report'+(', [calculations](fact-check/calculations) behind it' if os.path.isdir(cs) else '')+(', and what was corrected because of it' if post else ' (no correction was needed)')+f' |\n| [utils](utils) | The code that made it |\n\n## How it was made\n\n| | |\n|---|---|\n| Model | Claude Opus 5.6 (`claude-opus-5-6`) |\n| Effort | medium |\n| Date | 31 December 2026 |\n| Estimated model cost | about ${cost:.2f} at list prices, including corrections, excluding the fact-check |\n')
+    w(f'{B}/README.md',f'# {title}\n\n![Still from the film](film/poster.jpg)\n\n> {" ".join(first)}\n\n**{link if url else "[Film details and link](film/README.md)"}** · {mm}\n\nThis film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.\n\n| Folder | What is in it |\n|---|---|\n| [research](research) | {", ".join(f"[{x}](research/{x})" for x in rs)}: sources, derivations and known simplifications |\n| [prompts](prompts/prompts.md) | Every instruction the film-maker was given |\n| [script](script) | Timed narration, director\'s notes, script files and a contact sheet of the finished film |\n| [film](film) | The film, captions and a still |\n| [fact-check](fact-check) | Independent report'+(', [calculations](fact-check/calculations) behind it' if os.path.isdir(cs) else '')+(', and what was corrected because of it' if post else ' (no correction was needed)')+f' |\n| [utils](utils) | The code that made it |\n\n## How it was made\n\n| | |\n|---|---|\n| Model | Claude Opus 5.6 (`claude-opus-5-6`) |\n| Effort | medium |\n| Date | {dt} |\n| Estimated model cost | about ${cost:.2f} at list prices, including corrections, excluding the fact-check |\n')
     return dict(title=title,dur=mm,st=st,cost=cost)
 if __name__=='__main__':
     want=sys.argv[1:] or list(M)

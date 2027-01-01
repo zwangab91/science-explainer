@@ -2,7 +2,8 @@ import json,numpy as np,soundfile as sf,re,hashlib,os
 from kokoro_onnx import Kokoro
 from kokoro_onnx.tokenizer import Tokenizer
 from lines import L
-T=Tokenizer();k=Kokoro("/tmp/kok/kokoro-v1.0.onnx","/tmp/kok/voices-v1.0.bin");sr=24000;t=1.6;out=[np.zeros(int(t*sr))];cues=[]
+M=os.environ.get("MODELS","../models")
+T=Tokenizer();k=Kokoro(M+"/kokoro-v1.0.onnx",M+"/voices-v1.0.bin");sr=24000;t=1.6;out=[np.zeros(int(t*sr))];cues=[]
 for id,tx,gap in L:
     S=re.split(r'(?<=[.?!]) ',tx)
     for i,p in enumerate(S):

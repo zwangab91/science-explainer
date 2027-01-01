@@ -8,7 +8,7 @@ PL=Pass('uniform sampler2D s;uniform float k,z,a;uniform vec2 c;uniform vec3 tin
 _pl={}
 def ptex(n):
     if n not in _pl:
-        f=f'pl/np/{n}.npy'
+        f=f'plates/np/{n}.npy'
         if len(_pl)>60: _pl.pop(next(iter(_pl))).release()
         a=np.load(f).astype('f2');h,w=a.shape[:2];t=ctx.texture((w,h),3,a[::-1].tobytes(),dtype='f2');t.filter=(moderngl.LINEAR,)*2;t.repeat_x=t.repeat_y=False;_pl[n]=t
     return _pl[n]
