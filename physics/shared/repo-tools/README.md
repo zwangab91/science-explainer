@@ -10,6 +10,7 @@ Published as a record. They ran on the cloud machine where the films' files were
 | reword.py | sorts the untested and the missing items in BUILD.md under separate headings |
 | add.py | registers a new film: its title, instructions and the maker's replies |
 | build.py | writes a film's folder: research, prompts, script, film page, fact-check, code |
+| reviews.py | adds the reviews and planning papers of the two Twin Paradox films |
 | top.py, shared.py | write the front page and the shared pages |
 | publish.sh, pushall.sh | check for private details and broken links, commit and push |
 | put.py | uploads films through one-time addresses opened by [open_film_uploads.py](../utils/open_film_uploads.py), and compares checksums |

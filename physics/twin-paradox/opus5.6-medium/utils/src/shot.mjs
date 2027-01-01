@@ -12,5 +12,6 @@ const get=n=>p.evaluate(t=>{draw(t);return document.getElementById('F').toDataUR
 if(m=='frames'){fs.mkdirSync('s',{recursive:true});for(const n of a)fs.writeFileSync(`s/${n}.jpg`,await get(+n))}
 else if(m=='events'){fs.writeFileSync('events.json',JSON.stringify(await p.evaluate('({...events(),KN})')))}
 else{const f=spawn('ffmpeg',['-y','-loglevel','error','-f','image2pipe','-framerate','30','-c:v','mjpeg','-i','-','-c:v','libx264','-preset','medium','-crf','15','-pix_fmt','yuv420p','-vf','scale=in_range=full:out_range=tv:out_color_matrix=bt709','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-threads','1',a[2]]);f.stderr.on('data',d=>console.log(''+d));
+ await get(Math.max(0,a[0]-1));   // one frame of run-up: the very first picture after a start can differ by a hair
  for(let i=+a[0];i<+a[1];i++){const d=await get(i);if(!f.stdin.write(d))await new Promise(r=>f.stdin.once('drain',r))}f.stdin.end();await new Promise(r=>f.on('close',r));console.log('done',a[2])}
 await b.close();s.close();

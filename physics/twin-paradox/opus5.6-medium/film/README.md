@@ -6,8 +6,8 @@
 
 | | |
 |---|---|
-| Length | 12:16 |
+| Length | 11:33 |
 | Picture | 1920×1080, 30 frames per second |
-| Size | 451 MB |
-| SHA-256 | `af69cfdd74316ce3dcfca552a6b10d6f56d08ade721bd877c4c7e228c4c2d6f2` |
+| Size | 438 MB |
+| SHA-256 | `e7aeffea811b36a9f3a0edc37ae6711626411be058b2777c4e17bf5ab1c08ff0` |
 | Captions | [captions.en.srt](captions.en.srt) |

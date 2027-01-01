@@ -1,0 +1,22 @@
+# Inputs
+
+Everything else in the film (people, rocket, cakes, clouds, star, maps, music, sound effects) is made by the code in `src/`.
+
+| File | Where used | Address | SHA-256 | Licence | Included |
+|---|---|---|---|---|---|
+| earth-blue-marble.jpg | Earth by day | npm package three-globe 2.45.7, https://registry.npmjs.org/three-globe/-/three-globe-2.45.7.tgz, folder example/img | `228deba2e4b600146bdcb6cfa359b8ead6aacc2b1c13550a29cd82824cfa1c01` | MIT package; picture believed to be NASA Blue Marble, public domain | yes, `textures/` (spare copy) |
+| earth-night.jpg | Earth by night | npm package three-globe 2.45.7, https://registry.npmjs.org/three-globe/-/three-globe-2.45.7.tgz, folder example/img | `355ab23dd1323315b393d7b91dd2d7ee223a1cbaaba2b48dc72ba90d371ced24` | MIT package; picture believed to be NASA city lights, public domain | yes, `textures/` (spare copy) |
+| earth-water.png | shine of the oceans | npm package three-globe 2.45.7, https://registry.npmjs.org/three-globe/-/three-globe-2.45.7.tgz, folder example/img | `3a8132db56aac4e64e7fcbf2928ee970c075ac6a96b38798d0bb8be82836a4d3` | MIT package | yes, `textures/` (spare copy) |
+| night-sky.png | star background | npm package three-globe 2.45.7, https://registry.npmjs.org/three-globe/-/three-globe-2.45.7.tgz, folder example/img | `7e1d5e780301e3a33bd79fd3ac414f7a742465f33ae4605abca743d43a3ab983` | MIT package; origin of the picture itself not stated there | no, `setup.sh` fetches it |
+| three.js 0.188.0 | 3D drawing | https://registry.npmjs.org/three/-/three-0.188.0.tgz | `6a831e501974e52888e996ef7f02dd6e4d964e469717f3171249a14049d8b8d9` | MIT | no, `setup.sh` fetches it |
+| fraunces-latin-300-normal.woff2 | titles and labels | https://registry.npmjs.org/@fontsource/fraunces/-/fraunces-6.0.3.tgz, folder files | `e3e7cc0a1ab66b9d2fddbb3327eb102b88658bb690c003723e48ed1218f80068` | SIL OFL 1.1 | yes, `fonts/` |
+| fraunces-latin-400-normal.woff2 | titles and labels | https://registry.npmjs.org/@fontsource/fraunces/-/fraunces-6.0.3.tgz, folder files | `1a95c6de23c78235c5b8fb9c7dc5dfe48e3da47d852b5164cdb739755cb85630` | SIL OFL 1.1 | yes, `fonts/` |
+| fraunces-latin-300-italic.woff2 | titles and labels | https://registry.npmjs.org/@fontsource/fraunces/-/fraunces-6.0.3.tgz, folder files | `2e75a31f73baa1f16d7bac1f5691860bb3e2840627e11193c955cbf2086ce5f6` | SIL OFL 1.1 | yes, `fonts/` |
+| Inter-Regular.otf | small labels | Ubuntu 24.04 package fonts-inter 4.0+ds-1 (project: https://github.com/rsms/inter) | `be6d709dcb730ddaf050cbdae6fe89bd56d5d14dc66885639bbf6f06bd03521b` | SIL OFL 1.1 | yes, `fonts/` |
+| Inter-SemiBold.otf | small labels | Ubuntu 24.04 package fonts-inter 4.0+ds-1 (project: https://github.com/rsms/inter) | `bd68706b7bf8b3c580ae57685a2116bb1704b3a9998309ccfec7cd486f8a593e` | SIL OFL 1.1 | yes, `fonts/` |
+| JetBrainsMono-Regular.ttf | mileage counters | Ubuntu 24.04 package fonts-jetbrains-mono 2.304+ds-4 (project: https://github.com/JetBrains/JetBrainsMono) | `bb03b32b13f66bb799975d478d3725fbed9101728d46ffda995e87d7847fda2d` | SIL OFL 1.1 | yes, `fonts/` |
+| chrome-linux64.zip | draws every frame | https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.112/linux64/chrome-linux64.zip | `6b10f4a9d82f26bff4c2ad4884f3ff955245de7cd8c9ec0745eee485fdd2f4eb` | Google Chrome terms | no, `setup.sh` fetches it |
+| 20 recorded takes (mp3 with letter times) | narration, spoken by the ElevenLabs library voice Miles (`wL5XZMjDi4k4GNoG3ZFW`) | this folder | listed in `inputs.sha256` | made for this film with ElevenLabs, commercial use allowed | yes, `src/takes/` |
+| narration.flac | voice track, made by `src/tts.py` | this folder | `d3920e648c02b0d61f85dc5df8cad49bdceda3860dadd0dc990403c62131cd07` | made for this film | yes, `audio/` |
+| final-mix.flac | finished sound, made by `src/music.py` and the last command of the sound step | this folder | `dac5c013e950861b159ff3b7b1e606ddc83976c892177d42f556b477c1339271` | made for this film | yes, `audio/` |
+| film-sound.m4a | the sound stream of the published film, copied out of the mp4 | this folder | `04cb4ec8eea1a2e25df97e5616ed0ed02c7230828ef38e9ff0b601623a28c5bd` | made for this film | yes, `audio/` |

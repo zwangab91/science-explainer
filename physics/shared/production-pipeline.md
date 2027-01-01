@@ -19,7 +19,8 @@ What the film-makers learned and passed on to each other. Each film also has its
 - Earth textures: npm package three-globe. Fonts: npm @fontsource.
 
 **Voice and sound**
-- Kokoro (pip kokoro-onnx, model files from its GitHub releases), voice af_heart, speed about 0.94. It misreads names and years: spell years out and pass phonemes for names.
+- All films except the final cuts of the two Twin Paradox films: Kokoro (pip kokoro-onnx, model files from its GitHub releases), voice af_heart, speed about 0.94. It misreads names and years: spell years out and pass phonemes for names.
+- The two Twin Paradox films: Miles from ElevenLabs. Whole passages in one take, connected sentences, slower where it is hard, and long pauses only after key results. See [how the voice was chosen](../twin-paradox/opus5.6-medium/script/voice.md).
 - Proofread by transcribing: pip sherpa-onnx with the whisper-base.en archive from its GitHub releases.
 - Music and effects: synthesized in numpy, ducked under the voice, about -14.5 LUFS.
 

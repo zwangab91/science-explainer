@@ -2,7 +2,20 @@
 
 31 December 2026
 
-Ada ages 6 years while Ben ages 10. That follows from special relativity alone, and two independent routes (path length and counted light signals) give the same answer. Every number in the film was recomputed from the equations below.
+Ada ages 6 years while Ben ages 10. That follows from special relativity alone, and two independent routes (path length and counted light signals) give the same answer. Every number in both films was recomputed from the equations below.
+
+## The two films
+
+These notes cover both. Where a section says “the film”, this table shows which one.
+
+| Topic | The Twin Paradox (11:33) | The Numbers (15:38) |
+| --- | --- | --- |
+| Light clock and the triangle | Yes | Yes, with the sum 5² − 4² = 3² |
+| Counting the flashes | The counts | The counts, and why the slow rate is one in three years and the fast rate three a year |
+| Map 2, which never turns | No | Yes, with 0.976c, 22% and almost 14 years |
+| Two clocks and one flash | The idea, with 1.8 and 8.2 | Every step to 3.2, including 2/3, 6 and 5⅓ years |
+| What she sees in the telescope | Yes | Yes, with the 1⅓ and 12 years |
+| Airliner clocks and CERN muons | Yes | No |
 
 ## The trip
 
@@ -67,9 +80,9 @@ No inertial frame makes Ada’s whole path straight, because she uses two of the
 | Ada’s outbound | 0, then 0.976c | 6 | 0.8c throughout | 10 |
 | Ada’s homebound | 0.976c, then 0 | 6 | 0.8c throughout | 10 |
 
-Ben’s path is straight in every row and Ada’s always has a corner. The flash counts are arrivals, so every frame agrees on them too. The film draws Map 2, which coasts with Ada’s outbound motion and never turns, with this exact transformation.
+Ben’s path is straight in every row and Ada’s always has a corner. The flash counts are arrivals, so every frame agrees on them too. The film draws one that coasts with Ada’s outbound motion and never turns (Map 2 in these notes), with this exact transformation.
 
-Drawing Ada as one straight line means gluing her two frames together at the turn. They disagree about what Ben is doing at that moment: 1.8 years into the trip in one, 8.2 in the other. The film’s Map 3 shows this join and the 6.4 years between the two values. Leaving them out would give only 1.8 + 1.8 = 3.6 years for Ben, which is the usual mistake.
+Drawing Ada as one straight line means gluing her two frames together at the turn. They disagree about what Ben is doing at that moment: 1.8 years into the trip in one, 8.2 in the other. The film calls these Ada’s map going out and Ada’s map coming home (together, Map 3 in these notes), and it shows the 6.4 years between the two values. Leaving them out would give only 1.8 + 1.8 = 3.6 years for Ben, which is the usual mistake.
 
 A single accelerating coordinate system can also keep Ada at the center. In those coordinates a straight-looking line is no longer the one with the most time, and most of Ben’s aging is assigned to her turn.
 
@@ -92,7 +105,7 @@ Ada can work out both “now” values at the turn itself, before she knows how 
 t_{Ben}=5\mp 0.8\times 4=1.8\ \text{(outbound)},\quad 8.2\ \text{(homebound)}
 ```
 
-**Why “now” is off by 0.8 × 4.** The film puts one clock with Ben and one at the star, 4 light-years apart on Ben’s map, and starts both with a flash from halfway. On Ben’s map the flash goes off 2 years before Ada leaves, both clocks start at 0 as she leaves, and both read 5 when she arrives. On Ada’s outbound map both clocks move at 0.8c, 4 × 0.6 = 2.4 light-years apart, so the flash starts 1.2 light-years from each:
+**Why “now” is off by 0.8 × 4.** The film puts one clock with Ben and one at the star, 4 light-years apart on Ben’s map, and starts both with a flash from halfway. On Ben’s map the flash goes off 2 years before Ada leaves, both clocks start at 0 as she leaves, and both read 5 when she arrives. On Ada’s outbound map both clocks move at 0.8c, 4 × 0.6 = 2.4 light-years apart, so the flash starts 1.2 light-years from each. That is only the starting distance: the clocks move while the light travels, so the light itself covers 0.67 light-years to the star’s clock and 6 light-years to Ben’s.
 
 - The star’s clock runs into the light and starts after 1.2 ÷ (1 + 0.8) = 0.67 years.
 - Ben’s clock runs away from the light and starts after 1.2 ÷ (1 − 0.8) = 6 years.
@@ -100,7 +113,7 @@ t_{Ben}=5\mp 0.8\times 4=1.8\ \text{(outbound)},\quad 8.2\ \text{(homebound)}
 
 The gap then stays at 3.2. When Ada reaches the star, the clock there reads 5. She is right beside it, so every map agrees on that reading. Ben’s clock is 3.2 behind it on her outbound map. On her homebound map both clocks move the other way, so Ben’s is the one that runs into the flash and starts early, and it is 3.2 ahead. The flash goes off 2 years before the goodbye on Ben’s map and 6 years before it on her outbound map. Both are right, because each map keeps its own time.
 
-**Why Ada’s 3 years look the same from her side.** On her outbound map she stands still and the star comes to her. Moving distances shrink to 60%, so the star starts 4 × 0.6 = 2.4 light-years away, and at 0.8c it arrives after 2.4 ÷ 0.8 = 3 years. Ben is the one moving on this map, so his clock is the slow one: 3 × 0.6 = 1.8. Before the turn the two maps treat the twins alike.
+**Why Ada’s 3 years look the same from her side.** On her outbound map she stands still and the star comes to her at 0.8c. It arrives when her clock reads 3, which every map agrees on because the star and her clock are side by side. So the star has come only 3 × 0.8 = 2.4 light-years, and the whole distance has shrunk to 2.4 ÷ 4 = 60%. Ben is the one moving on this map, so his clock is the slow one: 3 × 0.6 = 1.8. Before the turn the two maps treat the twins alike.
 
 **Map 2 keeps coasting.** When Ada turns, Ben is 0.8 × 3 = 2.4 light-years away on this map and still leaving at 0.8c. Adding velocities gives Ada’s new speed, and the gap gives the length of the chase:
 
@@ -110,7 +123,7 @@ w=\frac{0.8+0.8}{1+0.8^2}=0.9756,\qquad \Delta t=\frac{2.4}{w-0.8}=13.67
 
 During the chase Ben’s clock runs at 0.6 and Ada’s at √(1 − w²) = 0.2195. Ben ages 13.67 × 0.6 = 8.2 and Ada ages 13.67 × 0.2195 = 3. The totals are again 1.8 + 8.2 = 10 and 3 + 3 = 6.
 
-Her speed has to be 0.9756 here and not 0.976, because the difference from 0.8 is small: 2.4 ÷ 0.1756 = 13.67, while the rounded speed would give 13.6. The rule for adding speeds is explained in the [Physics FAQ](https://www.desy.de/user/projects/Physics/Relativity/SR/velocity.html).
+Her speed has to be 0.9756 here and not 0.976, because the difference from 0.8 is small: 2.4 ÷ 0.1756 = 13.67, while the rounded speed would give 13.6. The film borrows Einstein’s rule for combining speeds and says so. It then tests the rule: light still comes out at speed 1, and the ages come out as 10 and 6 again. The rule is explained in the [Physics FAQ](https://www.desy.de/user/projects/Physics/Relativity/SR/velocity.html).
 
 **Map 3 turns with Ada.** The jump at the turn is 2 × 0.8 × 4 = 6.4 years, from 1.8 to 8.2. On the way home Ben is moving on her map again, so he ages 3 × 0.6 = 1.8 more. The sum is 1.8 + 6.4 + 1.8 = 10, which is a result and not an assumption, and it agrees with Ben’s map. The jump is a change in which moment on Earth her map calls “now”. Nothing happens to Ben, and she does not see it happen: at the turn, the light reaching her left Earth in Ben’s year 1. If the turn takes time, the “now” line sweeps through those years smoothly.
 
@@ -133,7 +146,7 @@ A gap that grows by 1.8 light-years a year does not break the light-speed limit.
 
 In Ben’s telescope, Ada goes from 0 to 3 over his first 9 years, then from 3 to 6 in his last year.
 
-## Evidence shown in the film
+## Evidence shown in the main film
 
 | Experiment | Measured | Predicted | Source |
 | --- | --- | --- | --- |

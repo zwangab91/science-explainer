@@ -1,0 +1,90 @@
+1. Where 5 and 3 come from
+  1:40  Ben's years, one way: 4 / 0.8                                    5.000  film 5       ok
+  2:35  height of the clock = Ada's years: root(5^2 - 4^2)               3.000  film 3       ok
+  3:02  her clock's rate: 3 / 5                                          0.600  film 0.6     ok
+           check: root(1 - v^2)                                          0.600  film 0.6     ok
+  3:25  Ben, both ways                                                  10.000  film 10      ok
+  3:27  Ada, both ways                                                   6.000  film 6       ok
+
+2. Counting flashes, followed one by one on Ben's map
+  4:18  years between Ben's flashes on the way out: 1 / 0.2              5.000  film 5       ok
+  4:19  his first birthday flash reaches her in Ben's year               5.000  film 5       ok
+           how long that flash was on its way                            4.000  film 4       ok
+  4:31  years between her birthdays, for Ben: 5/3                        1.667  film 1.66667 ok
+  4:38  extra distance each time: 0.8 x 5/3 = 4/3                        1.333  film 1.33333 ok
+  4:47  so he sees one flash every                                       3.000  film 3       ok
+  5:08  flashes she meets going home: 5 x 1.8                            9.000  film 9       ok
+  5:12     per year of her own                                           3.000  film 3       ok
+  5:26  news of the turn reaches Ben in year                             9.000  film 9       ok
+  5:34  years between her flashes after that: 5/3 - 4/3                  0.333  film 0.333333 ok
+           so flashes in his last year (no reason given in the film)     3.000  film 3       ok
+  5:54  Ben's flashes counted by Ada: 1 + 9                             10.000  film 10      ok
+           of those, by the turn                                         1.000  film 1       ok
+  6:00  Ada's flashes counted by Ben: 3 + 3                              6.000  film 6       ok
+           of those, by year 9                                           3.000  film 3       ok
+
+3. Her map going out
+  6:26  Ben's years while hers counts 3: 3 x 0.6                         1.800  film 1.8     ok
+  6:32  twice that                                                       3.600  film 3.6     ok
+  7:14  distance the star comes: 3 x 0.8                                 2.400  film 2.4     ok
+  7:20     as a share of 4 light-years                                   0.600  film 0.6     ok
+           check: the star's place on her map at the start               2.400  film 2.4     ok
+
+4. The map that never turns
+  8:13  her speed on it: (0.8 + 0.8) / (1 + 0.8 x 0.8)                   0.976  film 0.9756  ok
+  8:16     the same rule for light: (1 + 0.8) / (1 + 0.8)                1.000  film 1       ok
+           check: from the turn and the reunion themselves               0.976  film 0.9756  ok
+  8:20  her clock on it: root(1 - 0.9756^2)                              0.220  film 0.22    ok
+  8:29  the chase: 2.4 / (0.9756 - 0.8)                                 13.667  film 13.7    ok
+           with the rounded digits on screen                            13.667  film 13.7    ok
+  8:33  Ben meanwhile: 13.7 x 0.6                                        8.200  film 8.2     ok
+  8:35  Ada meanwhile: 13.7 x 0.22                                       3.000  film 3       ok
+  8:37  Ben in all: 1.8 + 8.2                                           10.000  film 10      ok
+
+5. Two clocks, one flash from the middle
+  9:15  on Ben's map the light needs, each way                           2.000  film 2       ok
+ 10:05  start of each clock from the flash, on her map                   1.200  film 1.2     ok
+ 10:18  to the star's clock: 1.2 / 1.8                                   0.667  film 0.666667 ok
+ 10:27  to Ben's clock: 1.2 / 0.2                                        6.000  film 6       ok
+ 10:34  head start                                                       5.333  film 5.33333 ok
+ 10:38  on the clock: x 0.6                                              3.200  film 3.2     ok
+ 10:49  the shortcut: 0.8 x 4                                            3.200  film 3.2     ok
+ 10:45     'works for any trip': largest error over 18 trips             0.000  film 0       ok
+ 11:06  the star's clock as it reaches her: 3.2 + 1.8                    5.000  film 5       ok
+ 11:22  Ben's clock then: 5 - 3.2                                        1.800  film 1.8     ok
+           check: Ben's year at her 'now', Lorentz                       1.800  film 1.8     ok
+
+6. The turn
+ 12:03  after it: 5 + 3.2                                                8.200  film 8.2     ok
+           check: Ben's event of year 8.2 is at time zero on her map home  -0.000  film 0       ok
+ 12:12  her 'now' sweeps                                                 6.400  film 6.4     ok
+
+7. What she sees
+ 12:45  Ben in the telescope at the turn: 5 - 4                          1.000  film 1       ok
+ 13:31  light on its way, map going out: 2.4 / 1.8                       1.333  film 1.33333 ok
+ 13:35     Ben since then, and his age                                   1.800  film 1.8     ok
+ 13:47  light on its way, map coming home: 2.4 / 0.2                    12.000  film 12      ok
+ 13:52     Ben since then, and his age                                   8.200  film 8.2     ok
+           check: Ben's event of year 1, age on map going out            1.333  film 1.33333 ok
+           check: the same on the map coming home                       12.000  film 12      ok
+ 14:16  1.8 + 6.4 + 1.8                                                 10.000  film 10      ok
+ 14:18  telescope: 1 + 0 + 9                                            10.000  film 10      ok
+ 14:55  'Your turn', 3 light-years at 0.6: Ben                          10.000  film 10      ok
+ 14:55     Ada                                                           8.000  film 8       ok
+
+8. Ages read off the screen (one decimal)
+  4:53  Ben's year 5: Ada in his telescope                               1.667  film 1.7     ok
+  5:36  Ben 9.2: Ada, same moment on his map                             5.520  film 5.5     ok
+  5:36     Ada in his telescope (9.15 to 9.25 gives 3.45 to 3.75)        3.510  film 3.5     ok
+  5:40  Ben 9.8: Ada, same moment on his map                             5.880  film 5.9     ok
+  7:52  map that never turns, Ben 2.0: Ada                               3.073  film 3.1     ok
+  8:20  map that never turns, Ben 2.8: Ada                               3.366  film 3.4     ok
+ 14:06  her map home, Ada 4.2: Ben                                       8.938  film 8.9     ok
+ 14:06     Ben in her telescope                                          4.690  film 4.7     ok
+
+9. Drawing scales in the recap, 14:40 (pixels for one year, from the film's source)
+        Ben's map                  10.0 years at    46 pixels =  460 pixels tall
+        the map that never turns   16.7 years at  27.6 pixels =  460 pixels tall
+        Ada's own two maps          6.0 years at    70 pixels =  420 pixels tall
+
+Every number agrees with the film.

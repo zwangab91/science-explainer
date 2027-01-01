@@ -1,8 +1,197 @@
 # Fact-check: Twin Paradox
 
-**Film:** `twin-paradox/twin-paradox.mp4` (12:17, the current cut). Checked 1 January 2027 by a fresh Claude that did not make the film. The checks of the earlier 11:31, 10:01, 4:59 and 4:30 cuts are kept below. Their timestamps belong to those cuts.
+**Film:** `twin-paradox/twin-paradox.mp4` (11:33, the current cut). Checked 1 January 2027 by a fresh Claude that did not make the film. The checks of the earlier 11:08, 12:17, 11:31, 10:01, 4:59 and 4:30 cuts are kept below. Their timestamps belong to those cuts.
 
-# Current cut (12:17), 1 January 2027
+# Current cut (11:33), 1 January 2027
+
+## Verdict
+
+**Ready to publish.** All six findings of the check of the 11:08 cut are fixed. I found no wrong number, no wrong sentence and no new fault. The changes that are not on the maker's list do no harm.
+
+## Each finding, checked in the new film
+
+| # | Finding in the 11:08 cut | In the new film | Result |
+|---|---|---|---|
+| 1 | The title jumps in size. | 0:02 to 0:03.7: the letters spread by at most one pixel a frame (at 960 pixels wide), and their size stays the same. | Fixed |
+| 2 | The detour shrinks under "Bigger detour, less time". | The path opens to its widest at 6:28.7, holds on 2 years until 6:31.3, and the scene ends there. | Fixed |
+| 3 | The poles' arrows point the wrong way. | 2:20 to 2:29: each arrow points the way its pole moves. | Fixed |
+| 4 | 2.4 light-years, and "measures shorter", have no reason. | Ben's map carries "4 light-years" (7:20 to 7:43). Ada's map says "The star reaches her in 3 years, at 0.8: 3 × 0.8 = 2.4 light-years away" (7:44 to 7:50). At 0:58 the caption points to "The Numbers". | Fixed |
+| 5 | The recap maps have different scales. | 10:14: one year has the same height on all of them. | Fixed |
+| 6 | The light clock is spoken fast. | See the pace table. | Better |
+
+Smaller points, also fixed:
+
+- The ship and the flash fly on.
+- The same flash crosses Ben's map and Ada's map at one speed: 132.5 and 132.3 pixels a second at 1920 wide, with a light-year drawn equally long.
+- The two clocks on her map move from the first frame of that map, at 7:43.5, while the voice says "where it's the clocks that are moving".
+- The small clock picture at 1:44 comes with the voice, and labels no longer lie on lines.
+
+## The new sentences
+
+| Time | Said or shown | Check |
+|---|---|---|
+| 6:10 | "It's the triangle again: whatever you spend on distance, comes out of your time." | Right. The small triangle beside it has the sides Ben's time, distance and her time, so 10² = 8² + 6² for the whole trip. The sentence gives the direction, not a plain subtraction. That is acceptable, because the triangle is on screen. |
+| 7:26 and 7:44 (captions, nothing new is spoken) | "4 light-years", then "3 × 0.8 = 2.4 light-years away" | Right: 2.4 is also 60% of 4. |
+| 8:56 | "The way home is just the mirror image of the way out, so now, he must be exactly as far ahead." | Right. Ben is 3.2 years behind on one map and 3.2 years ahead on the other. |
+| 10:14 | "Ada turns, so to stand still on her own map, she needs two." | Right, and no longer too strong. Any single map can describe the whole trip. She just does not stand still on it. |
+
+All other lines are the same recordings as before. Speech recognition hears the new lines correctly, and the subtitles match them.
+
+## Pace, measured
+
+Words a minute, pauses included.
+
+| Part | 11:08 cut | 11:33 cut |
+|---|---|---|
+| Light clock, first lines (0:45) | 179 | 167 |
+| Light clock, the moving ship (0:54) | 228 | 198 |
+| Light clock, the longer path (1:10) | 187 | 167 |
+| Giant clock (1:28) | 170 | 160 |
+| Triangle (2:43) | 177 | 169 |
+| Roads and detour (6:10) | 181 | 158 |
+| Whole film | 151 | 149 |
+
+The passage at 0:54 is still the fastest of these. It now has a pause of 1.3 s at 1:02.8, and it can be followed.
+
+## What else changed
+
+I lined up all 20,776 frames with the old cut and looked at every stretch that differs.
+
+- **First seconds:** three black frames, then Earth, the ship and the title. No frame of another scene.
+- **Joins:** the picture dips to black for 2 to 7 frames, and only at scene changes. No one-frame flash and no word cut off.
+- **Not on the maker's list, harmless:** at 3:50 to 3:57 Ben no longer has a light beard, so the twins look equally young, which suits the question asked there. "Ben sees" is now hidden while the years run back (4:36 and 5:00), which is better. Blinks and a few moving dots differ by a frame or two.
+
+## Left as it is
+
+One optional point: the "3 years" in the caption at 7:44 count from the goodbye, while the two clocks are still on their way in the picture. The caption is right, and very few viewers will stumble over it.
+
+# Earlier cut (11:08), 1 January 2027
+
+The timestamps in this section belong to the 11:08 cut. Everything under "To fix" has been fixed in the 11:33 cut.
+
+## Verdict
+
+**The science is right: no wrong number and no wrong sentence.** Removing the derivations left one number without a reason (2.4 light-years, 7:22). Most of what the four reviews asked for is really in the film. Some of it is not, or only partly. Three visible faults should be fixed before release: the title jumps in size at 0:02.5, two arrows point the wrong way at 2:12, and the detour at 6:12 shrinks under the heading "Bigger detour, less time" and is cut off.
+
+## To fix
+
+| # | Time | What is said or shown | Why it is a problem | Suggested fix |
+|---|---|---|---|---|
+| 1 | 0:02.5 | The title "The Twin Paradox" grows by a third from one frame to the next. | A visible jolt in the third second. The text routine enlarges any text whose letter spacing is above 3, and the title's spacing grows from 0 to 5. | Keep the title's size fixed while the letters spread. No other text in the film has animated spacing. |
+| 2 | 6:12.2 to 6:12.7 | The path stops on the widest detour (2 years). It then starts back toward Ada's path, and the counter climbs from 2 to about 4 as the scene fades out. The heading still says "Bigger detour, less time". | The detour gets smaller and the time grows, the opposite of the heading. Two reviews asked for this to be fixed. The maker's checklist says the scene "ends on 6", but it is cut off on the way. | Hold the scene about 1.5 s longer and remove the heading before the path returns, or end on the widest detour and do not return. |
+| 3 | 2:12.5 to 2:22.4 | Two equal poles fly past each other. Each has an arrow for its direction. | Both arrows point the wrong way: Ada's pole moves right with an arrow to the left, Ben's moves left with an arrow to the right. | Turn both arrows around. The same scene is in the companion film at 2:19. |
+| 4 | 7:22, also 0:57 | Captions "2.4 light-years, drawn to the same scale" and "the moving ship also measures shorter". | The star is 4 light-years away everywhere else. Nothing says why it is 2.4 here, or that the reason is in the other film. Two reviews had asked for it. | 7:22: "3 years × 0.8 = 2.4 light-years, to the same scale", with "4 light-years" on the bar of Ben's map just before. 0:57: drop the caption, or add "(why: see The Numbers)". |
+| 5 | 9:52 | Ben's ten-year map and Ada's six-year maps stand side by side at the same height. | One year is drawn 46 pixels tall on the left and 70 on the right, without a note, so 6 years look as long as 10. The checklist says "one scale wherever two things are compared". | Draw both at one scale, or add "not to the same scale". |
+| 6 | 0:53 to 1:21, and 1:24 to 3:13 | The light clock and the triangle. | This is the basis of everything, and it is the one part that did not get slower (see the pace table). | Give the first passage the "hard" pace too, and a pause of about a second at 1:01.5, now 0.3 s. |
+
+## Pace and pauses, measured
+
+Words a minute include the pauses. The earlier values are from the reviews of the 12:17 cut.
+
+| Part | Before | Now | Longest pauses inside or after it |
+|---|---|---|---|
+| Light clock, 0:44 | 180 | **187** (228 at 0:53 to 1:05) | 1.3 s, 1.5 s, 1.9 s |
+| Giant clock and triangle, 1:24 | 160 | **168** | 2.6 s after "three light years", 2.2 s after "less time goes by for her" |
+| Both right, the tie, 3:15 | 170 | 173 | 1.7 s, 2.1 s after "what breaks the tie?" |
+| Counting flashes, 3:47 | 165 | 155 | 2.0 s at each change of viewpoint, 3.3 s before the sum |
+| The turn, 5:25 | 182 | 147 | 1.6 s, 1.3 s, 2.7 s after the corner |
+| Roads and detour, 5:42 | 183 | 170 | 1.8 s after "the most time", 4.1 s at the end |
+| The missing years, 6:13 | (new) | 148 | 2.2 s after the question |
+| "Now", 6:46 to 8:03 | 173 to 180 | 148 to 161 | 2.6 s, 2.7 s |
+| The swing, 8:05 | 162 | **134** | 7.2 s without a word while the line swings |
+| Telescope, 9:07 | 182 | 154 | 2.5 s, 2.0 s after "ten" |
+| One map, two maps, 9:47 | 188 | 186 | 2.1 s |
+| **Whole film** | **160 to 163** | **151** | 49 pauses of 1.5 s or more inside the narration; before, none. 82 of a second or more; before, 37 |
+
+The voice does not speak more slowly than before (about 225 words a minute without the pauses). The extra time is in the pauses, and they now sit after the key lines.
+
+| Rhythm | 12:17 cut | This cut | Human reference in the reviews |
+|---|---|---|---|
+| Stops of 0.45 s or more, per minute | 18.1 | 11.6 | 6.5 |
+| Typical unbroken stretch of speech | 1.35 s | 1.83 s | 2.52 s |
+| Pitch range | 9.8 semitones | 14.5 | 13.4 |
+| Change of pitch from phrase to phrase | 1.38 | 2.1 | 2.05 |
+
+So the voice is much closer to a person on every measure. It still stops more often than the reference, partly on purpose.
+
+## Review findings, checked in the film
+
+| Finding | Reviews | In the film now | Dealt with? |
+|---|---|---|---|
+| Pace ignores difficulty, no time to think | all four | Second half yes, light clock and triangle no (tables above) | Mostly |
+| Mechanical voice | all four | See the rhythm table | Yes, as far as it can be measured |
+| Too many spoken numbers | all four | About 30 quantities are spoken, against 127 before | Yes |
+| The real question is missing | all four | "So what breaks the tie?" 3:44, "So where did the rest of his years go?" 6:42, answered at 8:49 | Yes |
+| The key moment lasts a second, before the voice | all four | The line swings from 8:40.5 to 8:45.2 in silence. "Eight point two" comes at 8:46.5, and the sum appears on those words | Yes |
+| The answer "the turn" is too brief | Fable max | 13.8 s, before 9.9 s | Yes |
+| The change of map is too quick | Opus xhigh, both Fable | In this film Ben's map becomes Ada's at 7:21 in a 0.7 s dissolve. I did not find the checklist's "5 s map change" in this film | No, but less needed: both maps show the same two clocks |
+| Roads and detour: rushed, and against the heading | Opus max, both Fable | 31 s, with stops at 10, 8, 6 and 2, and the heading appears only once the detour grows. The end is wrong (no. 2 above) | Partly |
+| Reasons only in small captions | all four | Poles 2:12, heartbeat 2:59, why the gap flips 8:24, gentler turn 9:00: all spoken | Yes |
+| Shrinking to 60% taken on trust | all four | Gone from the argument, but 2.4 is still shown (no. 4 above) | Partly |
+| One number with several meanings | Opus max, Fable xhigh | 1.8 is spoken only as Ben's age at the turn | Yes |
+| Map names, an empty card, a defensive line | Opus max | "Ben's map", "Ada's map going out", "on her map coming home". Card and line are gone | Yes |
+| Light at three speeds in the giant clock | both Fable | Measured at 118 pixels a second in all three flights | Yes |
+| Scales and screen speeds that disagree | Opus max, both Fable | The two clock maps share one scale, but the same light crosses it at 64 pixels a second at 7:08 and 132 at 7:27. The recap has two scales (no. 5 above) | Partly |
+| Ada seems to get home early | all four | A level line sweeps both paths, and both arrive together at 5:58 | Yes |
+| The count stops before its punchline | Opus xhigh | "She's counted ten ... he's counted six ... they both agree", 5:12 to 5:23 | Yes |
+| The westbound clocks gain time | Opus xhigh, Fable max | The reason is spoken at 10:08, and it is right | Yes |
+| The recap leaves out the turn and the gap | both Fable | "6.4 years, where the maps join" at 9:55, "Ada turned" at 10:46 | Yes |
+| Blue flash, bright top edge, flickering shoulder, plane inside the Earth, ship flying tail first | several | All gone. No one-frame flash in any of the 20,045 frames | Yes |
+| Small type, colliding labels, dark text on orange | several | Smallest captions are about a third larger. Left: "6.4 years" touches its line at 9:55, and "her now" crosses Ada's path from 8:50 | Mostly |
+| Hook without a beat, title too short | both Fable | 2.1 s after the hook, title 3.9 s. The title now jumps (no. 1 above) | Yes, with a new fault |
+| A beard before the answer | Fable max | No beard. A faint shadow remains on Ben's chin at 3:41, next to "younger?" | Nearly |
+| Force at launch and landing | Fable max | Caption "Launch and landing are left out" | Yes |
+| Music close to the voice | both Fable | 16 to 20 decibels below it, depending on the measure | Yes |
+| Subtitles spelled out | Fable max | "80%", "1.8", "8.2", "1971". One line each, no overlaps | Yes |
+
+Left on purpose by the maker, and harmless: candle flames in front of faces, no progress strip, no westbound plane. The findings given to the companion film (the sentence "1.2 each way", the speed rule, the twelve years, the third derivation) are checked with that film.
+
+## Steps that could still lose a viewer
+
+1. **5:59, "it's the straight path that takes the most time".** Right, but no reason is given, and it is the message of the film. It is the triangle again: distance takes away from time. One more sentence would do: "Remember the triangle: the more of it you spend on distance, the less is left for time."
+2. **9:52, "Ada turns, so she needs two".** With the old third map gone, this is a little too strong. One map that never turns gives the same ages. She needs two only if she is to stand still on her own map. Suggested caption: "Ada turns, so to stand still on her own map she needs two".
+3. **8:36, "So now, he must be exactly as far ahead".** Right, because the way home is the mirror image of the way out: same speed, same distance. The word "mirror image" would make the "must" clear.
+4. **7:21 to 7:27.** The caption says both clocks move left, and the voice says "it's the clocks that are moving", while they stand still. They set off at 7:27.2. Start them at 7:24.7.
+5. **1:03.9 to 1:06.8.** The ship and the flash freeze in mid-flight, in a scene about light that never changes speed.
+6. **6:13 to 6:16 and 6:46 to 6:49.** Nothing but background while the voice speaks.
+
+## Acceptable simplifications (no change needed)
+
+- The turn is instant. A gentler turn sweeps through nearly the same years, as the film says at 9:00.
+- "Every experiment finds the same speed of light ... for Ada on her ship" (1:10): no ship has flown at this speed, but the statement is what all experiments support.
+- "In the telescope, nothing happens" (9:24) is about Ben's age. His color and size would change, and the color is mentioned in a caption.
+- The muons turn all the time, not once. The point, a clock that leaves and comes back, holds.
+
+## First seconds and joins
+
+- **First frames:** four black frames, then Earth and the ship. No frame from another scene.
+- **Joins:** all 17 that dip to black are clean, and no word is cut off. There is no brightness jump anywhere in the film.
+
+## Could not verify
+
+How the voice sounds. I measured it and compared it with the script by speech recognition (1,650 words, none missing or wrong), but I cannot hear it. I did not measure how many phrases fall in pitch, so the maker's figure for that (56%) is unchecked.
+
+## What I checked and recalculated
+
+I looked at all 20,045 frames, in order, as small pictures (128 pixels wide), once more at one frame a second at 480 pixels, and at doubtful spots at 640 to 960 pixels. A program also compared every frame with its neighbors.
+
+| Claim | Result |
+|---|---|
+| 5 years, clock 3 light-years tall, 3 years, 60%, 10 and 6 | Right, from 4 light-years and 80% alone |
+| One flash, two clocks: the star's starts early, Ben's late | Right. Worked out from light alone: 0.67 and 6 years, a head start of 3.2 on the clock |
+| Star's clock 5 beside Ada, Ben 1.8, behind by 3.2 | Right |
+| After the turn 8.2, a step of 6.4, then 10 | Right, and the same with the Lorentz transformation. 10 is never put in |
+| Flashes: Ada sees 1 at the turn and 10 in all, Ben sees slow ones until year 9 | Right |
+| Telescope: 1 at the turn, no jump, 10 at the end | Right |
+| Detour counter 10, 8, 6, 2 | Right |
+| Ten ages read off the screen | All right |
+| 1971 flights: lost 59 ± 10 (predicted 40 ± 23), gained 273 ± 7 (275 ± 21), and why westbound clocks gain | Right ([HyperPhysics](https://hyperphysics.gsu.edu/hbase/Relativ/airtim.html)) |
+| Muons: 2.2 and 64 millionths of a second, "nearly thirty times" | Right, 29.3 ([CERN experiments](https://arxiv.org/pdf/1807.07188)) |
+| The poles, and the heartbeat that must keep step | Right, the standard arguments ([Feynman Lectures, chapter 15](https://www.feynmanlectures.caltech.edu/I_15.html)) |
+
+Calculation: [restructured_cut.py](calculations/restructured_cut.py).
+
+# Earlier cut (12:17), 1 January 2027
 
 ## Verdict
 

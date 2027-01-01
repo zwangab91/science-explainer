@@ -1,6 +1,6 @@
 import sys,json; sys.path.insert(0,'/tmp/w/tools'); from build import *
 A='/home/user/science-explainer'; res=json.load(open('/tmp/w/res.json'))
-G=[('Relativity',['light-speed','rotated-objects','twin-paradox','muon-time-dilation','simultaneity','michelson-morley','emc2']),
+G=[('Relativity',['light-speed','rotated-objects','twin-paradox','twin-paradox-the-numbers','muon-time-dilation','simultaneity','michelson-morley','emc2']),
 ('Gravity and black holes',['general-relativity','weighing-the-earth','equivalence-principle','eclipse-1919','gps-and-einstein','gravitational-waves','black-hole-horizon','photographing-black-hole','hawking-radiation']),
 ('Quantum physics',['double-slit','uncertainty-principle','quantum-tunnelling','schrodingers-cat','entanglement','quantum-eraser','quantum-teleportation','quantum-computing','aharonov-bohm','stern-gerlach','pauli-exclusion','bose-einstein-condensate','laser-cooling','superconductivity','superfluid-helium']),
 ('Atoms and light',['photoelectric-effect','blackbody-radiation','atomic-spectra','lasers','rutherford-gold-foil']),
@@ -42,9 +42,9 @@ ph=f'''Each topic has a folder, and inside it one folder per way of making the f
 '''
 w(f'{A}/README.md',f'''# Science Explainer
 
-Short films about the ideas and experiments that modern physics rests on, each under five minutes except The Twin Paradox. Each one aims to be clear enough that you could explain the topic to a friend afterwards.
+Short films about the ideas and experiments that modern physics rests on, each under five minutes except The Twin Paradox and its companion, The Numbers. Each one aims to be clear enough that you could explain the topic to a friend afterwards.
 
-**The films were made by an AI.** Claude Opus 5.6 did the research, derivations, scripts, animation code, music and edits, from a short brief written by a person. The voice is synthetic. A separate Claude then fact-checked every film against the literature. No human expert has reviewed them, so please [open an issue](../../issues) if you find a mistake.
+**The films were made by an AI.** Claude Opus 5.6 did the research, derivations, scripts, animation code, music and edits, from a short brief written by a person. The voices are synthetic: Miles from ElevenLabs in the two Twin Paradox films, and the free Kokoro voice in all others. A separate Claude then fact-checked every film against the literature. No human expert has reviewed them, so please [open an issue](../../issues) if you find a mistake.
 
 This repository holds everything behind each film: the research, the exact prompts, the scripts, the fact-check evidence and the code.
 
@@ -66,7 +66,7 @@ Also here:
 ## Numbers
 
 - {n-len([h for h in HOLD if h in res])} films are published here. {c} of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about ${cost:,.0f} at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- The model cost of making them was about ${cost:,.0f} at list prices, an estimate that leaves out the fact-checks, the reviews of The Twin Paradox and the coordinating Claude.
 - All of it was made on 31 December 2026 and 1 January 2027.
 
 ## Versions
@@ -117,7 +117,7 @@ Data, images and tools by other people that were used to make the films. Each fi
 
 ## Tools
 
-three.js, Blender, headless Chromium, FFmpeg, NumPy, SciPy, Pillow, OpenCV, Astropy, healpy, Pythia 8, and the Kokoro synthetic voice. Fonts come from the Fontsource packages (Inter, Fraunces, Cormorant Garamond, Jost, Spectral, Old Standard TT, Instrument Serif) and DejaVu.
+three.js, Blender, headless Chromium, FFmpeg, NumPy, SciPy, Pillow, OpenCV, Astropy, healpy, Pythia 8, and the Kokoro synthetic voice. The two Twin Paradox films are narrated by Miles, a voice from the [ElevenLabs](https://elevenlabs.io) library. Fonts come from the Fontsource packages (Inter, Fraunces, Cormorant Garamond, Jost, Spectral, Old Standard TT, Instrument Serif) and DejaVu.
 
 Music and sound effects were synthesised for the films, except that the opening of Gravitational Waves is made from the published LIGO signal.
 
@@ -148,7 +148,7 @@ These messages from the project owner applied to all films. Times are UTC on 31 
 - When a viewer would raise an obvious objection, answer it in the film. Prefer the most telling picture to a terse metaphor.
 - Pictures: three.js in headless Chromium, or Python renderers, drawing fixed frames that go straight to FFmpeg. 1080p at 30 frames a second takes about 10 to 30 minutes for a four-minute film with four workers.
 - Preview the whole film at low resolution first, to catch motion and timing problems.
-- Voice: Kokoro, a free synthetic voice. Check it by transcribing it again. Words with two pronunciations, such as "close", may need the sounds spelled out.
+- Voice: Kokoro, a free synthetic voice, for all films except the final cuts of the two Twin Paradox films, which use Miles from ElevenLabs ([how it was chosen](../twin-paradox/opus5.6-medium/script/voice.md)). Check it by transcribing it again. Words with two pronunciations, such as "close", may need the sounds spelled out.
 - Music and effects: made in NumPy and lowered under the voice, at about -14.5 LUFS.
 ''')
 import re as _r
@@ -163,7 +163,7 @@ R=[f for g,fs in G for f in fs if f in RBH]
 import shutil; shutil.copy('/tmp/w/prepare-ubuntu.sh',f'{A}/physics/shared/prepare-ubuntu.sh')
 w(f'{A}/physics/shared/REBUILDING.md',f"""# Rebuilding a film
 
-The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
+The films are made by programs. The programs work out the physics, draw every frame, make the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
 {f'All {n}' if len(R)==n else f'{len(R)} of {n}'} films have a complete rebuild package.
 
@@ -189,7 +189,7 @@ Each `BUILD.md` lists what was tested, what has not been tested yet, and, under 
 
 `setup.sh` downloads these from their own homes and checks each file:
 
-- the Kokoro voice model, and the Whisper model used only to check the narration
+- the Kokoro voice model (the two Twin Paradox films contain their recorded ElevenLabs takes instead, so no account is needed), and the Whisper model used only to check the narration
 - Chrome for Testing, three.js, and the Python packages
 - any picture or data whose licence does not allow sharing, or whose origin is not stated
 

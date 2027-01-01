@@ -1,0 +1,27 @@
+1. Ben, one leg: 5.00; clock height 3.00 light-years, so Ada 3.00 years; rate 0.60; whole trip 10 and 6
+2. On her maps Ben ages 1.80 each way, 3.60 together: 6.40 years are missing
+3. Distance on Ada's map: 3 years x 0.8 = 2.40; 4 x 0.6 = 2.40
+   light meets one clock after 0.667 years and catches the other after 6.000; head start on the clock 3.20
+   going out: star's clock beside Ada 5.00, Ben 1.80, behind by 3.20
+   coming home, mirror image: Ben ahead by 3.20, so 8.20; step 6.40; then 1.80 more: 10.00
+   Lorentz check: just before the turn 1.80, just after 8.20
+4. Telescope at the turn: 1.00; on the way home 3.0 years of Ben for each of hers
+5. Counter on the detour: 10 x root(1 - speed^2)
+   speed 0.00: 10.00, shown 10 ok
+   speed 0.60: 8.00, shown 8 ok
+   speed 0.80: 6.00, shown 6 ok
+   speed 0.98: 1.99, shown 2 ok
+6. Ages read off the screen
+   4:25 Ada when Ben's clock says 4.3  shown 2.6, calculated 2.58 ok
+   4:37 Ben sees Ada, his year 5       shown 1.7, calculated 1.67 ok
+   5:04 Ada when Ben's clock says 9.8  shown 5.9, calculated 5.88 ok
+   5:04 Ben sees Ada, his year 9.8     shown 5.4, calculated 5.40 ok
+   9:25 map, just after the turn       shown 8.2, calculated 8.20 ok
+   9:25 telescope, at the turn         shown 1, calculated 1.00 ok
+   9:33 map, Ada 4.6                   shown 9.2, calculated 9.16 ok
+   9:33 telescope, Ada 4.6             shown 5.8, calculated 5.80 ok
+   9:44 map, Ada 6                     shown 10, calculated 10.00 ok
+   9:44 telescope, Ada 6               shown 10, calculated 10.00 ok
+7. Muons: 64.4 / 2.197 = 29.3 times longer
+8. Scales. Recap 9:52: Ben 46 pixels a year, Ada 70, so her 6 years look as long as his 10: 460 against 420 (+40 for the break)
+   Flash on Ben's map 7:08 to 7:14: 2 light-years in 6.2 s; on Ada's map 7:27 to 7:36: 6 light-years in 9.1 s, same scale. Screen speeds 64 and 132 pixels a second

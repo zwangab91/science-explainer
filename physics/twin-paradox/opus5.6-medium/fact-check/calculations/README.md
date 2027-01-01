@@ -12,3 +12,5 @@ Written for the fact-check. The six relativity films were first checked by one s
 - `head_start-output.txt`: the output.
 - `triangle.py`: the 12:17 cut, the new scene at 1:13 to 2:17. The film's chain of steps from 4 light-years and 80% of light speed to 3 years, a separate check that the same flash goes straight up on the ship, many small ticks adding up to one big triangle, and why motion cannot change heights. Run: `python3 triangle.py` (no extra packages). Result: every step agrees with the film.
 - `triangle-output.txt`: the output.
+- `restructured_cut.py`: the 11:08 cut. The film's numbers in its own order, "now" worked out from one flash of light and checked against the Lorentz transformation, the detour counter, ten ages read off the screen, and the two drawings that are not to one scale. Run: `python3 restructured_cut.py` (no extra packages). Result: every number agrees with the film.
+- `restructured_cut-output.txt`: the output.

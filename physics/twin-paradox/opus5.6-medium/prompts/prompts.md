@@ -125,7 +125,7 @@ Removed: internal message ids, private links and storage paths, and lines about 
 
 **Coordinator:**
 
-> the project owner got confused by the map moving with Ada, and wants the film revised. The attached messages hold the questions, my answer to them, and what the project owner asks for: the story in three frames, with the coasting map explained in the diagram, and the numbers explained.
+> The project owner got confused by the map moving with Ada, and wants the film revised. The attached messages hold the questions, my answer to them, and what the project owner asks for: the story in three frames, with the coasting map explained in the diagram, and the numbers explained.
 >
 > On the project owner's question about including the calculations, my suggestion is yes, briefly: show where 60% comes from at 80% of light speed, and then how 3, 5, 6, 10, 1.8 and 8.2 follow from it, with the full working in the sources sheet. The original brief's limit of 5 minutes still holds and the film is already about 4:30, so something may have to be tightened.
 >
@@ -154,7 +154,7 @@ Removed: internal message ids, private links and storage paths, and lines about 
 
 **Coordinator:**
 
-> the project owner is right that working back from 10 is circular, so please don't derive 8.2 that way in the film or the sources sheet. Derive the jump directly from the change of "now", then add up to 10 as the result. With the turn at 5 years and 4 light-years on Ben's map, the Lorentz transformation gives Ben's age at the turn as 5 − 0.8 × 4 = 1.8 on the outbound map and 5 + 0.8 × 4 = 8.2 on the return map. The jump is 2 × 0.8 × 4 = 6.4, and 1.8 + 6.4 + 1.8 = 10, which agrees with Ben's own map. Please check this yourself before using it.
+> The project owner is right that working back from 10 is circular, so please don't derive 8.2 that way in the film or the sources sheet. Derive the jump directly from the change of "now", then add up to 10 as the result. With the turn at 5 years and 4 light-years on Ben's map, the Lorentz transformation gives Ben's age at the turn as 5 − 0.8 × 4 = 1.8 on the outbound map and 5 + 0.8 × 4 = 8.2 on the return map. The jump is 2 × 0.8 × 4 = 6.4, and 1.8 + 6.4 + 1.8 = 10, which agrees with Ben's own map. Please check this yourself before using it.
 
 **Project owner** (written 21:21 UTC):
 
@@ -187,7 +187,7 @@ Removed: internal message ids, private links and storage paths, and lines about 
 
 **Coordinator:**
 
-> the project owner wrote this before seeing your new cut, and wants one more thing in the film: the portraits should age at the right rate in each frame, with the age on the map and the age seen by telescope shown separately. The telescope part matters most: through the turn Ada keeps seeing Ben at 1, then watches Ben age quickly to 10 on the way home, while the age on Ada's map jumps from 1.8 to 8.2.
+> The project owner wrote this before seeing your new cut, and wants one more thing in the film: the portraits should age at the right rate in each frame, with the age on the map and the age seen by telescope shown separately. The telescope part matters most: through the turn Ada keeps seeing Ben at 1, then watches Ben age quickly to 10 on the way home, while the age on Ada's map jumps from 1.8 to 8.2.
 >
 > Rates I worked out, to check before you use them:
 > - Ben's map: Ada ages at 60% throughout. By telescope, Ben sees Ada go from 0 to 3 over 9 years, then from 3 to 6 in the last year.
@@ -226,7 +226,7 @@ Removed: internal message ids, private links and storage paths, and lines about 
 
 **Coordinator:**
 
-> the project owner has lifted the 5-minute limit for this film, so set aside my earlier note about keeping under it and leaving the light-trip arithmetic to the sources sheet. The attached answer has that arithmetic (1.33 and 12 years), which the project owner asked about too.
+> The project owner has lifted the 5-minute limit for this film, so set aside my earlier note about keeping under it and leaving the light-trip arithmetic to the sources sheet. The attached answer has that arithmetic (1.33 and 12 years), which the project owner asked about too.
 >
 > The points where the project owner got confused, in order:
 > 1. Why Ada has only 3 candles before the turn when Ben has 5, although the two views are equivalent.
@@ -280,7 +280,7 @@ Removed: internal message ids, private links and storage paths, and lines about 
 
 **Coordinator:**
 
-> the project owner is right, and I can see why in the files. To play the title card first, music.py moves the block from 521/30 to 615/30 s to the front. But line h5, "And all she did was take a trip.", runs from 16.071 to 17.864 s in cues.json, so the cut at 17.367 s lands inside it. The word "trip" plays at 0:00 to 0:00.3, before the title, and is missing from the sentence at about 0:20.5. The picture has the same slip: the first frame is the candle scene.
+> The project owner is right, and I can see why in the files. To play the title card first, music.py moves the block from 521/30 to 615/30 s to the front. But line h5, "And all she did was take a trip.", runs from 16.071 to 17.864 s in cues.json, so the cut at 17.367 s lands inside it. The word "trip" plays at 0:00 to 0:00.3, before the title, and is missing from the sentence at about 0:20.5. The picture has the same slip: the first frame is the candle scene.
 >
 > Please move the cut to after the line has ended (picture, voice, music and subtitles together), so the film opens cleanly on the title and the sentence is whole. Then listen to or transcribe the first 30 seconds of the finished MP4, look at its first few frames, and check the other joins for a clipped word.
 
@@ -294,7 +294,7 @@ Removed: internal message ids, private links and storage paths, and lines about 
 
 **Coordinator:**
 
-> the project owner asks why the triangle at about 1:11 to 1:31 obeys Pythagoras (message attached). The film says the side that's left "belongs to Ada's own clock" without giving the reason. Please add that step, in voice and picture, at the same slow pace:
+> The project owner asks why the triangle at about 1:11 to 1:31 obeys Pythagoras (message attached). The film says the side that's left "belongs to Ada's own clock" without giving the reason. Please add that step, in voice and picture, at the same slow pace:
 > - The triangle is made of distances, the path of the light in Ada's clock. Picture a clock so tall that the light crosses it once on the way out.
 > - Slanted side: the light's path as Ben sees it, 5 light-years in 5 years. Bottom: the ship moves 5 x 0.8 = 4. Upright: the distance between the mirrors.
 > - On Ada's ship the clock stands still, so the same flash goes straight up that upright side. Light has the same speed for her, 1 light-year a year, so its length is her time: 3.
@@ -316,3 +316,146 @@ Removed: internal message ids, private links and storage paths, and lines about 
 > 1. 2:05, on why Ada herself ages at the clock's rate: "Ada's heartbeat and every clock aboard keep step with this one. If they didn't, she could tell that she was moving."
 > 2. 1:09: "for Ben, to travel 4 light-years" sounds as if Ben travels. Use "Ben's time, while the ship goes 4 light-years".
 > Shorten the first if it's too long to read comfortably. Details are in physics/twin-paradox/opus5.6-medium/fact-check/report.md. Replace the film in place, update the rebuild package, and message me.
+
+## 20. Follow-up (16:20 UTC, 1 January 2027)
+
+**Coordinator:**
+
+> The project owner's follow-up on the voice choice is attached (the reference films are five by Quanta Magazine and six by 3Blue1Brown).
+>
+> Two things are needed. First, a recommendation for one voice, based on the narration in those reference films. Since you can't judge by ear, compare what can be measured, such as words a minute, pause lengths and pitch variation, across the references and the samples, and say how far that evidence goes. Second, current research on whether another voice service would sound more natural for long narration than the ElevenLabs voices we get through vidIQ. Include what using ElevenLabs directly would add, such as newer models, finer pause control or a wider voice library, and what each option costs.
+>
+> I've already told the project owner that the samples are ElevenLabs voices reached through vidIQ. If the findings change your recommendation or add a voice worth hearing, withdraw the current card and post a new one with its samples.
+
+**Project owner** (written 16:20 UTC, 1 January 2027):
+
+> Can you take a look at the reference films [link to a private list of films by other channels] and make a suggestion on which voice to use? Also, why did we use vidIQ's voices, instead of ElevenLabs? Are there better voice APIs to use?
+>
+> [A screenshot was attached.]
+
+## 21. Follow-up (17:49 UTC, 1 January 2027)
+
+**Coordinator:**
+
+> All four independent reviews of the 12:17 cut are in, in <project files>/reviews/twin-paradox/: opus-max.md, opus-xhigh.md, fable-max.md and fable-xhigh.md. The project owner's request for them is attached. The film files are free to change now.
+>
+> Where the reviews agree:
+> - The narration is 244 short sentences recorded one at a time, at one pace whatever the difficulty. A new voice alone won't fix it, so the script needs longer, connected, spoken sentences and real pauses after key results.
+> - The middle has no question pulling viewers through it. Opus max suggests: if Ben's clock is the slow one on Ada's maps, where do his other 6.4 years come from?
+> - The swing from 1.8 to 8.2 at 8:40 lasts about a second.
+> - One frame flashes at 11:40.4, and the light pulses from 1:22 to 1:29 run at different speeds.
+>
+> Where they disagree: Opus max calls the sentence at 7:12 wrong ("one point two light years to go, each way"), while both Fable reviews found no error in the science. By my own arithmetic Opus max is right: on Ada's map the clocks move while the light travels, so it covers about 0.67 light-years to the star's clock and 6 to Ben's, and 1.2 is only the starting distance. Please check it from first principles and settle it.
+>
+> Use your judgment on the remaining findings, and keep a short list of any you decide against, with the reason.
+
+**Project owner** (written 16:07 UTC, 1 January 2027):
+
+> Can you ask Fable Max, xHigh and Opus 5.6 Max, xHigh as independent reviewers to review the most updated twin paradox film for scientific correctness/rigor, simplicity and clarify of explanation, narrative structure, quality of narration (pace: I felt the pace is still a bit too fast, especially in segments that requires some time to think through, may be we can adjust the pace of narration based on difficulty of the material per each segment; naturalness: I think the current narration voice is too mechanic at even pace and one can directly tell it is by AI, I want more natural voices with natural pauses, like a real human, e.g., https://www.youtube.com/watch?v=j2OwxOGwadU. You're allowed to use external APIs like ElevenLabs or other APIs that you deemed necessary.)
+
+## 22. Follow-up (19:01 UTC, 1 January 2027)
+
+**Project owner** (written 19:01 UTC, 1 January 2027):
+
+> Can you walk me through the reason behind the recommendation? Does it adhere to the convention of science explainer films made by the top-notch channels like Quanta or 3Blue1Brown?
+
+## 23. Follow-up (19:04 UTC, 1 January 2027)
+
+**Project owner** (written 19:04 UTC, 1 January 2027):
+
+> Can you first pick 15 voices out of all voices then send them for me to choose from?
+
+## 24. Follow-up (19:14 UTC, 1 January 2027)
+
+**Project owner** (written 19:14 UTC, 1 January 2027):
+
+> What's your recommendation?
+
+## 25. Follow-up (19:17 UTC, 1 January 2027)
+
+**Project owner** (written 19:17 UTC, 1 January 2027):
+
+> Let's go with Miles
+
+## 26. Follow-up (19:18 UTC, 1 January 2027)
+
+**Project owner** (written 19:18 UTC, 1 January 2027):
+
+> Where is Miles on this table?
+>
+> [A screenshot was attached.]
+
+## 27. Follow-up (19:41 UTC, 1 January 2027)
+
+**Coordinator:**
+
+> The project owner asks whether every reviewer issue gets addressed, and points to finding 9 in opus-max.md (too many numbers in the third derivation). The screenshot is attached.
+>
+> I compared that finding with your new script and src/main.js. The spoken numbers are already cut to about seven, and the sums stay on screen. Two parts look unfinished: the 2.4 bracket fades in only once the light has arrived (main.js line 342) instead of growing with the gap, and the voice never says that the gap between Ben and his light is what reaches 2.4 as the light reaches Ada. Please add both before the full render, unless they're already in a newer version than the one in next-cut.
+>
+> Before the full render, please also go through all four reports finding by finding, including the smaller points, and save a checklist at <project files>/twin-paradox/next-cut/review-checklist.md. For each finding, give what was changed and where, or the reason it was left. Fix anything that turns out to have been missed. I told the project owner about the six items on your "decided against" list and that they can still be changed before the render.
+
+**Project owner** (written 19:40 UTC, 1 January 2027):
+
+> Do you plan to address every issue raised by the reviewer? E.g., this one, do you plan to address it?
+>
+> [A screenshot of one finding in a review was attached: number 9 in the Opus max report.]
+
+## 28. Follow-up (19:54 UTC, 1 January 2027)
+
+**Coordinator:**
+
+> The project owner is raising whether the film needs a bigger restructure because viewers get bombarded by numbers. The message is attached. Please don't start the full render yet, because the script may change. Finish the checklist and save your current state. I'm answering the project owner in the project chat and will send you what comes of it.
+
+**Project owner** (written 19:53 UTC, 1 January 2027):
+
+> I think the issue of viewers being bombarded by numbers is a general one, which requires more significant re-structure / plan of the film, do you agree?
+
+## 29. Follow-up (19:54 UTC, 1 January 2027)
+
+**Coordinator:**
+
+> I told the project owner that I agree: the number load is structural. The new script still speaks about 140 numbers, more than half of them after 6:01, and it derives the same answer several ways. This is the plan I proposed. It's my suggestion and the project owner hasn't confirmed it yet, so draft it, but don't record or render the full film.
+>
+> Each part rests on one picture, and only the story numbers are spoken (10 and 6, 5 and 3, 1.8 to 8.2):
+> 1. The mystery: 10 and 6 birthdays.
+> 2. Why her clock is slow: the light clock and its one triangle, including why Pythagoras applies.
+> 3. Who is really younger: counting the birthday flashes, mostly by eye.
+> 4. What broke the tie: the turn, and the two roads.
+> 5. The last puzzle: Ben's missing years. Her "now" line swings, with the portraits for seen against worked out.
+> 6. It really happens, then tell a friend.
+>
+> Out of the main story: the map that never turns (97.6%, 22%, 14 years), the arithmetic behind 3.2, and the 1⅓ and 12 years. I've asked the project owner on a card whether these become a companion film (my recommendation), an extra chapter after the ending, or stay in. Keep that material intact, because it will be needed under every option.
+>
+> Please write the outline and the new main script, with the count of spoken numbers per part, and say which recorded passages and scenes can be reused. If you see a better structure, propose it. The main story must still make sense without the removed parts: anything it states without deriving should say so honestly.
+
+*(The project owner's message from 19:53 UTC, 1 January 2027, above, was attached again.)*
+
+## 30. Follow-up (19:56 UTC, 1 January 2027)
+
+**Coordinator:**
+
+> The project owner chose the companion film on the attached card, so the detailed calculations move out of the main film into a second one, working title "Twin Paradox: The Numbers".
+>
+> Finish the main film first. Once its new outline and script are written, share them in this thread so the project owner can read them, and carry on with recording the changed passages and building the cut. Then make the companion film from the material you set aside, with Miles, at a pace that leaves room to think. The review checklist should cover both films, showing which one each finding now belongs to.
+
+## 31. Follow-up (21:44 UTC, 1 January 2027)
+
+**Coordinator:**
+
+> The independent check of the main Twin Paradox (11:08) is back: no wrong number and no wrong sentence. Most review findings are really dealt with. These need fixing, with details in physics/twin-paradox/opus5.6-medium/fact-check/report.md:
+> 1. 0:02.5: the title jumps in size.
+> 2. 6:12: the detour shrinks under "Bigger detour, less time", then is cut off.
+> 3. 7:22: 2.4 light-years appears without a reason.
+> 4. 9:52: the two maps have different scales.
+> 5. 0:53: the light clock is still too fast.
+>
+> Please correct them, take up anything else in the report that you agree with, and update the checklist and the rebuild package. The companion film is being checked now, and I'll send you its findings separately.
+
+*(The project owner's message from 16:32 UTC, above, was attached again.)*
+
+## 32. Follow-up (21:48 UTC, 1 January 2027)
+
+**Coordinator:**
+
+> One more fault from the independent check, for the same round of corrections. In the main film, from 2:12.5 to 2:22.4, two equal poles fly past each other and both direction arrows point the wrong way: Ada's pole moves right while its arrow points left, and the reverse for Ben's. The companion film has the same scene at 2:19 with the same fault. It's now no. 3 in the "To fix" list in fact-checks/twin-paradox.md, so the numbering there has shifted from my last message.

@@ -1,0 +1,245 @@
+sentence,script_line,start_s,start,speech_s,words,syllables_est,pause_after_s,text
+1,h1,3.93,0:03.93,1.11,4,4,0.46,These two are twins.
+2,h1,5.45,0:05.45,1.35,5,6,0.41,Born on the same morning.
+3,h2,7.19,0:07.19,2.86,9,10,0.59,"Since they last hugged, Ben has had ten birthdays."
+4,h3,10.64,0:10.64,1.15,4,5,0.69,Ada has had six.
+5,h4,12.48,0:12.48,1.24,2,6,0.50,Nobody miscounted.
+6,h4,14.13,0:14.13,1.28,4,5,0.40,No clock was broken.
+7,h4,15.83,0:15.83,2.79,10,13,0.70,Ada really is four years younger than her own twin.
+8,h5,19.20,0:19.20,1.70,8,8,0.38,And all she did was take a trip.
+9,t1,21.26,0:21.26,0.84,3,3,0.40,Here's the trip.
+10,t1,22.52,0:22.52,1.75,6,7,0.29,"A star, four light years away."
+11,t2,24.66,0:24.66,5.23,17,21,0.61,"Ada flies there at eighty percent of the speed of light, turns around, and comes straight home."
+12,t2,30.30,0:30.30,1.03,3,3,0.49,Ben stays put.
+13,t3,31.82,0:31.82,2.09,7,8,0.43,"On Earth, the journey takes ten years."
+14,t3,34.31,0:34.31,1.68,6,7,0.60,"On Ada's ship, it takes six."
+15,t4,36.59,0:36.59,2.58,10,12,0.87,How can one trip take two different amounts of time?
+16,c1,39.96,0:39.96,2.12,5,11,0.43,Picture the simplest clock imaginable.
+17,c1,42.49,0:42.49,2.65,8,11,0.48,"A flash of light, bouncing between two mirrors."
+18,c1,45.55,0:45.55,1.29,5,6,0.56,Every bounce is a tick.
+19,c2,47.32,0:47.32,3.26,12,14,0.47,"Now put that clock on Ada's ship, and follow it from Earth."
+20,c2,51.00,0:51.00,3.33,13,16,0.41,"The mirrors are moving, so the light has to travel on a slant."
+21,c2,54.73,0:54.73,1.17,4,5,0.49,That's a longer path.
+22,c3,56.39,0:56.39,1.93,9,10,0.41,And light can't hurry to make up for it.
+23,c3,58.73,0:58.73,2.59,8,12,0.41,Everyone always measures the same speed of light.
+24,c3,61.73,1:01.73,2.08,8,10,0.67,So a longer path means a slower tick.
+25,c4,64.50,1:04.50,0.92,3,4,0.50,How much slower?
+26,c4,65.89,1:05.89,4.93,14,18,0.48,"Four light years, at eighty percent of light speed: four divided by point eight."
+27,c4,71.28,1:11.28,1.37,5,5,1.12,That's five years for Ben.
+28,c4,73.72,1:13.72,5.13,18,21,0.90,"Now imagine that her clock is so tall, the light crosses it just once on the way out."
+29,c4,79.74,1:19.74,2.04,7,7,0.57,"On her ship, the clock stands still."
+30,c4,82.25,1:22.25,1.44,6,6,1.04,So the flash goes straight up.
+31,c4,84.76,1:24.76,1.78,6,7,0.47,"For Ben, that clock is moving."
+32,c4,87.00,1:27.00,1.89,8,8,0.33,So the same flash goes on a slant.
+33,c4,89.70,1:29.70,2.94,10,10,0.74,"In his five years, the light goes five light years."
+34,c4,93.36,1:33.36,1.21,5,5,0.97,And the ship goes four.
+35,c4,95.55,1:35.55,1.24,5,5,0.47,How tall is the clock?
+36,c4,97.26,1:37.26,1.38,6,6,0.61,The same for both of them.
+37,c4,99.11,1:39.11,3.85,11,16,1.06,"Motion shortens things along the way they move, never across it."
+38,c4,104.03,1:44.03,4.16,13,17,0.72,"So this is a real triangle, made of distances, with a square corner."
+39,c4,108.91,1:48.91,2.90,8,9,0.49,"Five squared, minus four squared, is three squared."
+40,c4,112.28,1:52.28,1.80,7,7,1.18,The clock is three light years tall.
+41,c4,115.15,1:55.15,1.33,6,6,0.53,Now go back to the ship.
+42,c4,116.95,1:56.95,2.85,9,9,0.73,"That same flash goes straight up, three light years."
+43,c4,120.53,2:00.53,2.04,8,8,0.48,And light has the same speed for her.
+44,c4,123.04,2:03.04,1.35,5,5,0.58,So that takes three years.
+45,c4,125.46,2:05.46,2.21,8,9,0.51,That's why their times fit in one triangle.
+46,c4,128.13,2:08.13,2.11,8,8,0.63,The slant is the light's path for Ben.
+47,c4,130.71,2:10.71,2.58,9,11,0.98,The upright is the same light's path for Ada.
+48,c4,134.27,2:14.27,1.05,4,4,0.47,Three out of five.
+49,c4,135.78,2:15.78,0.99,2,4,1.07,Sixty percent.
+50,c4,137.84,2:17.84,4.43,17,18,0.56,"The way home is just as long, at the same speed, so it adds the same again."
+51,c4,142.74,2:22.74,1.11,4,4,0.48,Ten years for Ben.
+52,c4,144.32,2:24.32,0.95,3,4,1.42,Six for Ada.
+53,p1,146.67,2:26.67,1.04,4,5,0.52,But here's the trouble.
+54,p1,148.12,2:28.12,1.34,3,6,0.39,Motion is relative.
+55,p2,149.86,2:29.86,4.87,16,21,0.40,"Out of Ada's window, her ship is standing still, and it's the Earth that's rushing away."
+56,p3,155.12,2:35.12,5.92,16,24,0.41,"So, after allowing for the light's travel time, Ben measures Ada's clock at sixty percent speed."
+57,p3,161.45,2:41.45,2.10,6,10,0.40,Ada measures Ben's at sixty percent.
+58,p3,163.97,2:43.97,2.21,8,9,0.48,"And while they coast apart, they're both right."
+59,p4,166.67,2:46.67,4.02,15,17,0.51,"But when they stand side by side again, they can't both be the younger one."
+60,p4,171.10,2:51.10,1.22,5,5,0.92,So what breaks the tie?
+61,f1,173.21,2:53.21,1.02,3,3,0.46,Let's not argue.
+62,f1,174.64,2:54.64,0.79,2,2,0.41,Let's count.
+63,f1,175.84,2:55.84,3.54,12,15,0.59,"On every birthday, each twin sends the other a flash of light."
+64,m1,179.97,2:59.97,1.95,7,8,0.50,Here's the whole journey on Ben's map.
+65,m1,182.33,3:02.33,1.19,3,5,0.42,Across is distance.
+66,m1,183.92,3:03.92,0.81,3,3,0.46,Up is time.
+67,m2,185.12,3:05.12,2.47,9,9,0.42,"Ben stays home, so his path goes straight up."
+68,m2,188.00,3:08.00,2.06,7,8,0.49,"Ada's path goes out, and comes back."
+69,m3,190.55,3:10.55,4.15,14,19,0.46,"On the way out, every flash has to chase someone who's getting farther away."
+70,m3,195.11,3:15.11,3.16,9,12,0.47,Ben's first flash doesn't catch Ada until year five.
+71,m3,198.68,3:18.68,1.99,7,7,0.42,"By then, her slow clock says three."
+72,m3,201.09,3:21.09,3.16,11,13,0.46,"So in three years, she sees only one of Ben's flashes."
+73,m3,204.66,3:24.66,5.14,15,19,0.41,"Now the same years again, from Ben's side: he sees Ada's flashes just as slowly."
+74,m3,210.22,3:30.22,1.33,4,5,0.41,One every three years.
+75,m3,211.96,3:31.96,0.92,2,4,0.65,Perfectly fair.
+76,m4,213.47,3:33.47,1.41,4,6,0.44,Then Ada turns around.
+77,m4,215.28,3:35.28,2.21,6,9,0.41,"For her, everything changes at once."
+78,m4,217.91,3:37.91,4.07,12,16,0.49,"Now she's flying into Ben's flashes, and they arrive three every year."
+79,m5,222.47,3:42.47,3.36,13,13,0.41,"Now back to the turn, from Ben's side: he can't see it yet."
+80,m5,226.24,3:46.24,2.44,10,10,0.45,The news has to cross four light years of space.
+81,m5,229.09,3:49.09,3.11,10,13,0.33,So he keeps getting the slow flashes until year nine.
+82,m5,232.61,3:52.61,1.50,7,8,0.49,Then the rest arrive in a rush.
+83,m6,234.59,3:54.59,0.74,2,2,0.40,Now count.
+84,m6,235.75,3:55.75,2.05,6,9,0.58,Ada received ten birthdays from Ben.
+85,m6,238.21,3:58.21,1.61,5,7,0.40,Ben received six from Ada.
+86,m6,240.23,4:00.23,1.29,5,6,0.61,And both of them agree.
+87,g1,242.41,4:02.41,1.16,5,5,0.41,So what broke the tie?
+88,g1,243.99,4:03.99,0.66,2,2,0.41,The turn.
+89,g1,245.06,4:05.06,0.92,3,4,0.29,Ada feels it.
+90,g1,246.39,4:06.39,1.69,6,6,0.64,Ben feels no change at all.
+91,g2,248.67,4:08.67,1.81,7,9,0.41,But the turn didn't damage her clock.
+92,g2,250.89,4:10.89,1.34,7,8,0.80,It put a corner in her path.
+93,x1,253.02,4:13.02,1.18,5,5,0.50,But that was Ben's map.
+94,x1,254.61,4:14.61,1.01,4,5,0.70,What would Ada draw?
+95,x2,256.31,4:16.31,2.10,9,10,0.52,Start with a map that coasts along with her.
+96,x2,258.89,4:18.89,4.13,13,16,0.46,"Now she stands still, and Ben moves away, at the same eighty percent."
+97,x2,263.49,4:23.49,1.30,6,6,0.76,And the star comes to her.
+98,x2,265.52,4:25.52,2.66,6,11,0.49,Moving distances shrink to sixty percent.
+99,x2,268.64,4:28.64,4.38,15,17,0.81,"So on this map, the star starts out only two point four light years away."
+100,x2,273.83,4:33.83,3.04,10,12,0.87,"At eighty percent of light speed, that takes three years."
+101,x2,277.94,4:37.94,2.38,9,10,0.56,"And this time, Ben is the one who's moving."
+102,x2,280.79,4:40.79,1.62,7,7,0.68,So his clock is the slow one.
+103,x2,282.87,4:42.87,2.48,8,10,1.16,Sixty percent of three is one point eight.
+104,x2,286.50,4:46.50,2.32,7,11,0.57,"So before the turn, it's perfectly even."
+105,x2,289.30,4:49.30,2.18,7,8,0.53,"On Ben's map, Ada's clock is slow."
+106,x2,291.94,4:51.94,2.08,7,8,1.04,"On Ada's map, Ben's clock is slow."
+107,x2,295.00,4:55.00,2.49,10,10,0.49,"And that one point eight is worked out, not seen."
+108,x2,297.97,4:57.97,2.85,9,12,1.07,"So far, Ada has only seen his first birthday."
+109,x3,301.83,5:01.83,1.11,3,4,0.51,Then Ada turns.
+110,x3,303.41,5:03.41,1.14,4,5,0.46,But this map doesn't.
+111,x3,305.02,5:05.02,3.27,11,14,0.62,"It keeps coasting, like a second ship that never turned back."
+112,x3,309.01,5:09.01,1.64,6,7,0.49,That second ship goes straight up.
+113,x3,311.13,5:11.13,3.09,11,15,0.80,"Ada's line can't, because she isn't on that ship any more."
+114,x3,315.03,5:15.03,3.58,13,15,0.81,"To get home, she has to chase Ben, and he's still moving away."
+115,x3,319.42,5:19.42,1.31,5,5,0.56,How fast does she go?
+116,x3,321.20,5:21.20,1.96,6,8,0.46,"Here, Ben moves at eighty percent."
+117,x3,323.63,5:23.63,3.19,11,14,0.46,"And on Ben's own map, she comes home at another eighty."
+118,x3,327.29,5:27.29,2.87,9,10,0.59,"But near light speed, speeds don't simply add up."
+119,x3,330.62,5:30.62,1.39,3,5,0.46,Nothing outruns light.
+120,x3,332.49,5:32.49,2.54,8,11,1.07,The rule gives ninety seven point six percent.
+121,x3,336.09,5:36.09,3.58,13,15,0.57,"So now she's the faster one, and her clock is the slower one."
+122,x3,340.14,5:40.14,3.15,9,13,1.14,The same triangle as before says twenty two percent.
+123,x3,344.36,5:44.36,4.63,17,18,0.47,"Ben has a head start of two point four light years, and she gains on him slowly."
+124,x3,349.45,5:49.45,3.21,10,12,0.82,"On this map, the chase takes thirteen point seven years."
+125,x3,353.47,5:53.47,2.50,8,9,0.55,"In that time, Ben ages eight point two."
+126,x3,356.44,5:56.44,1.13,3,5,0.98,Ada ages three.
+127,x3,358.54,5:58.54,2.19,7,7,0.53,"One point eight, plus eight point two."
+128,x3,361.20,6:01.20,0.85,3,3,0.47,Ten for Ben.
+129,x3,362.53,6:02.53,1.06,3,3,0.49,Three plus three.
+130,x3,364.06,6:04.06,0.95,3,4,1.43,Six for Ada.
+131,n1,366.38,6:06.38,2.25,9,10,0.50,"Now, can we stay with Ada the whole way?"
+132,n1,369.10,6:09.10,1.84,9,9,0.62,Then the map has to turn when she does.
+133,n1,371.40,6:11.40,1.55,8,8,1.07,And a new map means a new now.
+134,n2,373.95,6:13.95,1.88,8,9,0.46,Go back to Ben's map for a moment.
+135,n2,376.30,6:16.30,1.65,7,8,0.49,Put a second clock on the star.
+136,n2,378.43,6:18.43,1.22,5,6,0.48,How far away is it?
+137,n2,380.12,6:20.12,1.04,3,3,0.41,Four light years.
+138,n2,381.63,6:21.63,1.18,5,6,0.47,We didn't work that out.
+139,n2,383.28,6:23.28,2.04,9,10,1.03,It's simply the trip we chose at the start.
+140,n2,386.30,6:26.30,5.07,15,19,0.47,"Now start both clocks with one flash of light, set off exactly halfway between them."
+141,n2,391.84,6:31.84,3.80,12,15,0.80,"It's the same distance each way, so for Ben, they start together."
+142,n2,396.45,6:36.45,4.03,15,17,0.83,"And we time the flash so that they start at zero, just as Ada leaves."
+143,n2,401.28,6:41.28,4.07,12,14,1.13,"When she reaches the star, five years later, both clocks say five."
+144,n3,406.44,6:46.44,3.04,9,11,0.57,Now watch that same flash on Ada's outbound map.
+145,n3,409.95,6:49.95,4.61,14,17,0.47,"Here, both clocks are moving, and they're only two point four light years apart."
+146,n3,415.02,6:55.02,3.14,11,13,0.54,"The star's clock runs into the light, so it starts early."
+147,n3,418.64,6:58.64,3.11,11,12,0.80,"Ben's clock runs away from the light, so it starts late."
+148,n3,422.56,7:02.56,6.35,20,23,1.32,"By the time Ben's clock starts, just as he and Ada part, the star's clock already says three point two."
+149,n3,430.06,7:10.06,1.21,4,4,0.47,Why three point two?
+150,n3,431.74,7:11.74,4.00,15,16,0.80,"From the middle, the light has one point two light years to go, each way."
+151,n3,436.55,7:16.55,5.58,19,21,0.50,"The star's clock comes to meet it, so the gap closes by one point eight light years every year."
+152,n3,442.60,7:22.60,1.58,7,7,1.09,That takes two thirds of a year.
+153,n3,445.24,7:25.24,4.17,14,17,0.42,"Ben's clock runs away from it, so the gap closes by only point two."
+154,n3,449.88,7:29.88,1.19,4,4,1.10,That takes six years.
+155,n3,452.14,7:32.14,3.59,14,14,0.85,So the star's clock gets a head start of five and a third years.
+156,n3,456.54,7:36.54,1.57,6,8,0.48,But it ticks at sixty percent.
+157,n3,458.58,7:38.58,1.51,6,6,1.33,So it shows three point two.
+158,n3,461.33,7:41.33,2.87,10,12,0.55,"There's a shortcut for that gap, and it always works."
+159,n3,464.67,7:44.67,3.84,12,14,0.58,"It's her speed, times the distance between the clocks on Ben's map."
+160,n3,468.98,7:48.98,1.35,4,4,0.57,"Point eight, times four."
+161,n3,470.80,7:50.80,1.27,4,4,1.27,Three point two years.
+162,n4,473.24,7:53.24,1.19,5,5,0.51,Now let the trip run.
+163,n4,474.90,7:54.90,3.22,10,13,0.46,"Three years later, by Ada's clock, the star reaches her."
+164,n4,478.58,7:58.58,3.56,12,14,0.54,"Its clock ticked at sixty percent, so it gained one point eight."
+165,n4,482.61,8:02.61,2.88,9,9,1.06,"Three point two, plus one point eight, is five."
+166,n4,486.56,8:06.56,3.78,14,16,0.49,"The clock is right beside her, in the same place at the same moment."
+167,n4,490.81,8:10.81,1.67,6,8,0.47,So there's nothing to argue about.
+168,n4,492.94,8:12.94,1.87,7,8,1.05,Every map agrees that it says five.
+169,n4,495.88,8:15.88,3.91,14,16,0.49,"But Ben is far away, and his clock is still three point two behind."
+170,n4,500.26,8:20.26,1.64,5,6,0.56,Five minus three point two.
+171,n4,502.37,8:22.37,1.00,3,3,1.34,One point eight.
+172,x4,504.73,8:24.73,1.69,8,8,0.47,Here is all of that on Ben's map.
+173,x4,506.88,8:26.88,2.68,8,10,0.53,The slanted line shows what Ada calls now.
+174,x4,510.04,8:30.04,3.22,12,13,1.04,"As she reaches the star, it meets Ben at one point eight."
+175,x4,514.23,8:34.23,2.70,8,9,0.49,"Now she turns, and joins her homebound map."
+176,x4,517.41,8:37.41,2.03,7,8,0.59,The clock beside her still says five.
+177,x4,520.24,8:40.24,3.20,11,14,0.52,"But now everything moves the other way, so the gap flips."
+178,x4,523.91,8:43.91,2.06,7,8,0.86,Ben's clock is three point two ahead.
+179,x4,526.78,8:46.78,1.55,5,5,0.52,Five plus three point two.
+180,x4,528.81,8:48.81,0.97,3,3,1.23,Eight point two.
+181,x4,531.01,8:51.01,2.27,8,8,0.51,From one point eight to eight point two.
+182,x4,533.75,8:53.75,1.86,7,7,0.82,A jump of six point four years.
+183,x4,536.42,8:56.42,1.45,5,7,0.61,But nothing happened to Ben.
+184,x4,538.35,8:58.35,3.37,11,12,1.35,All that changed is which moment on Earth she calls now.
+185,v1,542.99,9:02.99,1.70,6,9,0.53,So what does Ada actually see?
+186,v1,545.16,9:05.16,2.18,8,8,0.49,Light from Ben takes time to reach her.
+187,v1,547.81,9:07.81,3.25,12,15,0.61,"When she arrives at the star, her telescope shows him at one."
+188,v1,551.53,9:11.53,4.35,16,16,0.93,"That light left him in year one, and took four years to cross four light years."
+189,v1,556.77,9:16.77,0.95,3,3,0.47,Then she turns.
+190,v1,558.18,9:18.18,2.87,10,12,0.88,"Her map jumps, but in the telescope, he's still one."
+191,v2,562.33,9:22.33,4.80,19,21,0.46,"How can the same picture mean one point eight on one map, and eight point two on the other?"
+192,v2,567.60,9:27.60,2.50,11,12,0.89,It depends on how long the light was on its way.
+193,v2,571.00,9:31.00,4.04,15,16,0.49,"At the turn, both of her maps put Ben two point four light years away."
+194,v2,575.51,9:35.51,1.98,6,8,0.98,"That's four, shrunk to sixty percent."
+195,v2,578.47,9:38.47,2.48,8,11,0.47,"On the outbound map, Ben is moving away."
+196,v2,581.42,9:41.42,2.64,10,11,0.47,"He goes one way, and his light goes the other."
+197,v2,584.53,9:44.53,4.17,14,16,0.50,"So every year, the gap between them grows by one point eight light years."
+198,v2,589.17,9:49.17,1.42,4,5,0.50,Nothing here beats light.
+199,v2,591.06,9:51.06,1.86,5,8,0.79,They're just heading opposite ways.
+200,v2,593.73,9:53.73,2.70,8,10,0.47,"Two point four, divided by one point eight."
+201,v2,596.90,9:56.90,1.97,8,8,0.89,The light took one and a third years.
+202,v2,599.76,9:59.76,2.20,7,7,0.43,"In that time, Ben aged point eight."
+203,v2,602.43,10:02.43,1.24,4,4,0.47,One plus point eight.
+204,v2,604.14,10:04.14,2.22,9,9,1.25,"So on this map, he's at one point eight."
+205,v2,607.59,10:07.59,4.40,14,18,0.47,"On the homebound map, Ben is coming toward her, right behind his own light."
+206,v2,612.45,10:12.45,3.66,13,15,0.57,"So every year, the light gains only point two light years on him."
+207,v2,616.59,10:16.59,2.35,7,9,0.55,"Two point four, divided by point two."
+208,v2,619.40,10:19.40,1.43,5,5,0.90,The light took twelve years.
+209,v2,621.73,10:21.73,2.49,8,9,0.47,"In that time, Ben aged seven point two."
+210,v2,624.69,10:24.69,1.50,5,6,0.54,One plus seven point two.
+211,v2,626.66,10:26.66,2.27,9,9,1.22,"So on this map, he's at eight point two."
+212,v2,630.09,10:30.09,2.63,7,10,0.45,Ada's own clock never counted twelve years.
+213,v2,633.19,10:33.19,2.79,10,12,1.11,Twelve belongs to a map she has only just joined.
+214,v3,637.25,10:37.25,1.20,4,4,0.62,Now she flies home.
+215,v3,638.92,10:38.92,2.57,9,10,0.46,"On her map, Ben ages one point eight more."
+216,v3,641.96,10:41.96,4.87,15,20,0.97,"In her telescope, he races from one to ten, because she's flying into his light."
+217,v3,647.73,10:47.73,3.43,11,11,0.46,"One point eight, plus six point four, plus one point eight."
+218,v3,651.62,10:51.62,0.47,1,1,0.70,Ten.
+219,v3,652.91,10:52.91,1.51,7,9,1.24,And we never had to assume it.
+220,x6,655.61,10:55.61,1.33,4,5,0.47,"Three maps, one answer."
+221,x6,657.35,10:57.35,3.14,12,13,0.45,"Ben coasts the whole way, so one map is enough for him."
+222,x6,660.90,11:00.90,1.95,7,8,0.88,"Ada turns, so she has to switch."
+223,g3,663.74,11:03.74,2.45,9,10,0.31,Think of two roads between the same two towns.
+224,g3,666.60,11:06.60,2.90,10,11,0.77,"Drive the longer one, and your car shows more miles."
+225,g4,670.08,11:10.08,1.16,5,5,0.40,A clock is like that.
+226,g4,671.65,11:11.65,3.23,12,13,0.74,It measures the length of your own path through space and time.
+227,g5,675.48,11:15.48,0.98,4,4,0.43,But with a twist.
+228,g5,676.86,11:16.86,1.82,7,7,0.50,The straight path takes the most time.
+229,g5,679.09,11:19.09,3.28,10,13,0.88,Every detour through space makes your trip through time shorter.
+230,r1,683.27,11:23.27,1.26,4,6,0.41,And this really happens.
+231,r1,684.93,11:24.93,5.35,14,26,0.46,"In nineteen seventy one, atomic clocks were flown around the world on ordinary airliners."
+232,r1,690.70,11:30.70,7.82,24,31,0.42,"They came home out of step with the clocks that stayed, by about as much as Einstein's theories predict for speed and gravity together."
+233,r2,699.21,11:39.21,6.11,19,25,0.40,"And at CERN, tiny particles called muons raced around and around a ring, at almost the speed of light."
+234,r2,705.73,11:45.73,3.12,10,14,0.99,They lived nearly thirty times longer than muons at rest.
+235,e1,709.84,11:49.84,1.67,7,7,0.57,So here's what to tell a friend.
+236,e1,711.92,11:51.92,2.50,9,12,0.40,There is no single clock for the whole universe.
+237,e1,714.83,11:54.83,1.46,4,6,0.66,Everyone carries their own.
+238,e2,716.88,11:56.88,1.46,5,5,0.41,Ben went straight through time.
+239,e2,718.75,11:58.75,1.71,6,8,0.42,Ada took a detour through space.
+240,e2,720.87,12:00.87,0.90,2,3,0.41,Same goodbye.
+241,e2,722.18,12:02.18,0.96,2,3,0.40,Same reunion.
+242,e2,723.55,12:03.55,1.03,4,4,0.40,Ten years for him.
+243,e2,724.99,12:04.99,1.05,4,4,1.15,Six years for her.
+244,e3,727.12,12:07.12,1.59,4,7,,"Welcome home, little sister."

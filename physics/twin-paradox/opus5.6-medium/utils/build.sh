@@ -13,7 +13,7 @@ want(){ [ "$STEP" = all ] || [ "$STEP" = "$1" ]; }
 
 if want sound; then
   if [ -n "$REMAKE" ]; then
-    $PY tts.py af_heart                    # narration: a/vo.wav, and the line timings cues.json
+    $PY tts.py eleven wL5XZMjDi4k4GNoG3ZFW                    # narration: a/vo.wav, and the line timings cues.json
     node shot.mjs events              # effect times, read out of the animation: events.json
     $PY music.py                           # music, effects and voice: a/mix.wav
     ffmpeg -y -nostats -loglevel error -i a/mix.wav -af "volume=2.8dB,aresample=192000,alimiter=limit=0.84:attack=4:release=80:level=0,aresample=48000,ebur128=peak=true:framelog=quiet" a/final.wav
@@ -24,10 +24,10 @@ if want sound; then
 fi
 
 if want render; then
-  # The film is drawn in four parts at once, then joined. The part boundaries are those of the original.
+  # The film is drawn in pieces of 1000 frames, four at a time, then joined. Finished pieces are kept, so an interrupted run can go on: delete src/r to start afresh.
   n=$(python3 -c "import json;print(int(json.load(open('events.json'))['dur']*30))")
-  p=(); for i in 0 1 2 3; do node shot.mjs video $((n*i/4)) $((n*(i+1)/4)) r/p$i.mp4 & p+=($!); done; for q in "${p[@]}"; do wait $q; done
-  printf "file '%s'\n" p{0,1,2,3}.mp4 > r/p.txt; ffmpeg -y -loglevel error -f concat -safe 0 -i r/p.txt -c copy r/p.mp4
+  seq 0 1000 $((n-1)) | xargs -P 4 -I{} bash -c 'i={}; e=$((i+1000)); [ $e -gt '$n' ] && e='$n'; f=r/$(printf %05d $i); [ -f $f.mp4 ] || { node shot.mjs video $i $e $f.part.mp4 && mv $f.part.mp4 $f.mp4; }'
+  ls r/[0-9]*.mp4 | grep -v part | sed "s#r/#file '#;s#\$#'#" > r/p.txt; ffmpeg -y -loglevel error -f concat -safe 0 -i r/p.txt -c copy r/p.mp4
 fi
 
 if want encode; then

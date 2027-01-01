@@ -1,10 +1,11 @@
 import sys; sys.path.insert(0,'/tmp/w/tools')
 from reword import reword
+import reviews; Y='MESSAGE_ID'
 import json,re,os,sys,shutil,hashlib,html,glob
 sys.path.insert(0,'/tmp/w'); from meta import M,HOLD
 R='/home/user/science-explainer/physics'; PF='PROJECT_FILES'; S='/tmp/w/src'
 AL={'rotated-objects':'why-fast-objects-look-rotated','why-there-is-something':'why-something'}  # published name: project folder
-P=json.load(open('/tmp/w/prompts.json')); D=json.load(open('/tmp/w/th.json')); X=json.load(open('/tmp/w/extra.json'))
+P=json.load(open('/tmp/w/prompts.json')); D=json.load(open('/tmp/w/th.json')); X=json.load(open('/tmp/w/extra.json')); TST=json.load(open('/tmp/w/tested.json'))
 T=D['th']; HOST=json.load(open('/tmp/w/host.json')) if os.path.exists('/tmp/w/host.json') else {}
 def un(x):
     x=x.replace('\\n','\n').replace('\\"','"')
@@ -18,6 +19,7 @@ def scrub(x):
     x=re.sub(r'(youtu[^\s?]*)\?si=[\w-]+',r'\1',x)
     x=re.sub(r'[^\n]*@OWNER_NAME[^\n]*\n','31 December 2026\n',x)
     x=re.sub(r"OWNER_NAME",'the project owner',x)
+    x=re.sub(r'(^|\n(?:- |> )*|[.!?] |\| )the project owner',r'\1The project owner',x)
     x=re.sub(r'`?MESSAGE_\w+`?','',x)
     x=re.sub(r'[^.\n]*\bOTHER_STORAGE\b[^.\n]*\.\s?','',x) if 'OTHER_STORAGE' in x else x
     x=x.replace('physics/why-something/','physics/why-there-is-something/'); x=x.replace('physics/why-fast-objects-look-rotated/','physics/rotated-objects/'); x=x.replace('vidIQ credits','paid credits'); return x.strip()+'\n'
@@ -60,6 +62,10 @@ def srt(p):
 def mmss(t): h,m,s=re.split('[:]',t.replace(',','.')); return f'{int(h)*60+int(m)}:{int(float(s)):02d}'
 def summary(ti):
     return ''
+TWO=('twin-paradox','twin-paradox-the-numbers')
+VO='| Voice | Miles, a synthetic voice from the ElevenLabs library (all other films use the free Kokoro voice) |\n'
+COST={'twin-paradox':'about $75.53 at list prices for this film, all its earlier cuts and The Numbers together, excluding the reviews and the fact-check','twin-paradox-the-numbers':'included in the figure for [The Twin Paradox](../../twin-paradox/opus5.6-medium)'}
+ROW={'twin-paradox':'| [reviews](reviews) | Four independent reviews of the earlier 12:17 cut, and [what was done about every finding](reviews/what-was-done.md) |\n\nThe sums behind this story are worked out step by step in the companion film, [The Twin Paradox: The Numbers](../../twin-paradox-the-numbers/opus5.6-medium).\n','twin-paradox-the-numbers':'\nThis is the companion to [The Twin Paradox](../../twin-paradox/opus5.6-medium), which tells the story. It was made because [four independent reviews](../../twin-paradox/opus5.6-medium/reviews) found too many numbers in one film.\n'}
 def film(f):
     th,title,cost=M[f]; B=f'{R}/{f}/opus5.6-medium'
     shutil.rmtree(B,ignore_errors=True)
@@ -67,10 +73,11 @@ def film(f):
         w(f'{B}/README.md',f'# {title}\n\nThe independent fact-check found errors in this film and it is being corrected. Everything will be added here once the corrected cut is ready.\n'); return
     if not os.path.exists(f'/tmp/w/media/{f}.json'): print('no media',f); return
     md=json.load(open(f'/tmp/w/media/{f}.json'))
+    if f in TWO: md['dur']=round(md['dur'])
     tid=[k for k,v in T.items() if v['title']==th][0]; v=T[tid]
-    dt='31 December 2026' if max([x[0] for x in D['rep'].get(tid,{}).values()],default='2026')<'2027' else '31 December 2026 to 1 January 2027'  # from the last reply
+    dt='1 January 2027' if v['t']>'2027' else '31 December 2026' if max([x[0] for x in D['rep'].get(tid,{}).values()],default='2026')<'2027' else '31 December 2026 to 1 January 2027'  # from the last reply
     # research
-    if f in DOCS: w(f'{B}/research/science-notes.md',scrub(DOCS[f]))
+    if f in DOCS or f=='twin-paradox-the-numbers': w(f'{B}/research/science-notes.md',scrub(DOCS['twin-paradox' if f=='twin-paradox-the-numbers' else f]))
     for n in ['sources-and-accuracy.md','physics-and-sources.md','sources-and-derivations.md','sources.md']:
         if os.path.exists(f'{PF}/{AL.get(f,f)}/{n}'): w(f'{B}/research/{n}',scrub(open(f'{PF}/{AL.get(f,f)}/{n}').read()))
     assert os.path.isdir(f'{B}/research'),f
@@ -110,7 +117,7 @@ def film(f):
     for t,x in pre: d.append(f'## Delivered {hm(t)}\n\n{scrub(un(x))}')
     if pre: w(f'{B}/script/directors-notes.md','\n'.join(d))
     # narration
-    ss=[x for x in glob.glob(f'{PF}/{AL.get(f,f)}/*.srt')]
+    ss=[x for x in glob.glob(f'{PF}/{AL.get(f,f)}/*.srt') if not re.search(r'-v\d+\.srt$',x)]
     assert len(ss)==1,(f,ss)
     w(f'{B}/script/narration.md',f'# Narration of "{title}"\n\nThe words of the finished film, with the time each sentence starts.\n\n| Time | Narration |\n|---|---|\n'+''.join(f'| {mmss(t)} | {x.replace("|","/")} |\n' for t,x in srt(ss[0])))
     shutil.copy(f'/tmp/w/media/{f}-sheet.jpg',f'{B}/script/contact-sheet.jpg')
@@ -128,7 +135,7 @@ def film(f):
     if os.path.exists(fc): w(f'{B}/fact-check/report.md',re.sub(r'\]\(scripts/[\w-]+/',r'](calculations/',scrub(open(fc).read())))
     else: print('no report',f)
     if post:
-        w(f'{B}/fact-check/corrections.md',f'# Corrections to "{title}"\n\nThe fact-check report describes the film **before** these corrections. The published film includes them.\n\n## What the film-maker was asked to fix\n\n'+'\n'.join(quote(x) for x in fix)+'\n\n## What was changed\n\n'+'\n'.join(scrub(un(x)) for t,x in post)); st='corrected'
+        w(f'{B}/fact-check/corrections.md',f'# Corrections to "{title}"\n\n'+('The checks were repeated after each round, and the newest result is at the top of the fact-check report. The published film includes all corrections.' if f in TWO else 'The fact-check report describes the film **before** these corrections. The published film includes them.')+'\n\n## What the film-maker was asked to fix\n\n'+'\n'.join(quote(x) for x in fix)+'\n\n## What was changed\n\n'+'\n'.join(scrub(un(x)) for t,x in post)); st='corrected'
     else: st='passed'; assert not fix,f
     # the checker's own calculations
     cs=f'{PF}/fact-checks/scripts/{AL.get(f,f)}'
@@ -153,6 +160,7 @@ def film(f):
             if bad: ex.append((rel,z,hashlib.sha256(open(p,'rb').read()).hexdigest())); continue
             y=x.replace('PROJECT_FILES','PROJECT_FILES').replace('PROJECT_FILES','PROJECT_FILES')
             if rel=='BUILD.md': y=reword(y)
+            if rel=='BUILD.md' and f in TST and not TST[f].startswith('an earlier'): y=y.replace('This film has not been rebuilt in full on a second machine.','This film was later '+TST[f])
             w(f'{B}/utils/{rel}',y)
             if re.match(r'(script|story)[\w-]*\.(py|json|txt|md)$',a): w(f'{B}/script/source-{a}',y)
     KIND={'.ttf':'font','.woff2':'font','.fbx':'3D model','.glb':'3D model','.npy':'cached array (regenerated by the scripts)','.npz':'cached array (regenerated by the scripts)','.wav':'sound (generated by the scripts)','.exr':'rendered picture data','.jpg':'picture','.png':'picture','.bin':'binary data','.json':'large data file','.log':'log'}
@@ -177,9 +185,10 @@ Everything needed to make this film again, frame by frame. The film is drawn by 
         if ex:
             u+='\n## Files left out\n\nFonts, 3D models, textures, caches and rendered images are not included, either because they belong to other people or because the scripts make them. See [CREDITS](../../../../CREDITS.md).\n\n| File | Kind | Size | SHA-256 (first 16) |\n|---|---|---|---|\n'+''.join(f'| `{a}` | {KIND.get(os.path.splitext(a)[1].lower(),"other")} | {z/1e3:,.0f} kB | `{h[:16]}` |\n' for a,z,h in ex)
     w(f'{B}/utils/README.md' if not os.path.exists(f'{B}/utils/README.md') else f'{B}/utils/ABOUT.md',u)
+    reviews.extra(f,B,w,scrub,quote,lambda s:(lambda t,x:f'**Project owner** ({hm(t)}):\n\n{quote(x)}\n')(*human(Y+s)))
     first=[x for t,x in srt(ss[0])][:3]
     rs=sorted(os.listdir(f'{B}/research'))
-    w(f'{B}/README.md',f'# {title}\n\n![Still from the film](film/poster.jpg)\n\n> {" ".join(first)}\n\n**{link if url else "[Film details and link](film/README.md)"}** · {mm}\n\nThis film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.\n\n| Folder | What is in it |\n|---|---|\n| [research](research) | {", ".join(f"[{x}](research/{x})" for x in rs)}: sources, derivations and known simplifications |\n| [prompts](prompts/prompts.md) | Every instruction the film-maker was given |\n| [script](script) | Timed narration, director\'s notes, script files and a contact sheet of the finished film |\n| [film](film) | The film, captions and a still |\n| [fact-check](fact-check) | Independent report'+(', [calculations](fact-check/calculations) behind it' if os.path.isdir(cs) else '')+(', and what was corrected because of it' if post else ' (no correction was needed)')+f' |\n| [utils](utils) | The code that made it |\n\n## How it was made\n\n| | |\n|---|---|\n| Model | Claude Opus 5.6 (`claude-opus-5-6`) |\n| Effort | medium |\n| Date | {dt} |\n| Estimated model cost | about ${cost:.2f} at list prices, including corrections, excluding the fact-check |\n'+PC)
+    w(f'{B}/README.md',f'# {title}\n\n![Still from the film](film/poster.jpg)\n\n> {" ".join(first)}\n\n**{link if url else "[Film details and link](film/README.md)"}** · {mm}\n\nThis film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.\n\n| Folder | What is in it |\n|---|---|\n| [research](research) | {", ".join(f"[{x}](research/{x})" for x in rs)}: sources, derivations and known simplifications |\n| [prompts](prompts/prompts.md) | Every instruction the film-maker was given |\n| [script](script) | Timed narration, director\'s notes, script files and a contact sheet of the finished film |\n| [film](film) | The film, captions and a still |\n| [fact-check](fact-check) | Independent report'+(', [calculations](fact-check/calculations) behind it' if os.path.isdir(cs) else '')+(', and what was corrected because of it' if post else ' (no correction was needed)')+f' |\n| [utils](utils) | The code that made it |\n'+ROW.get(f,'')+f'\n## How it was made\n\n| | |\n|---|---|\n| Model | Claude Opus 5.6 (`claude-opus-5-6`) |\n| Effort | medium |\n| Date | {dt} |\n'+(VO if f in TWO else '')+f'| Estimated model cost | '+COST.get(f,f'about ${cost:.2f} at list prices, including corrections, excluding the fact-check')+' |\n'+PC)
     return dict(title=title,dur=mm,st=st,cost=cost)
 if __name__=='__main__':
     want=sys.argv[1:] or list(M)

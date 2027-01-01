@@ -4,247 +4,147 @@ The words of the finished film, with the time each sentence starts.
 
 | Time | Narration |
 |---|---|
-| 0:03 | These two are twins. |
-| 0:05 | Born on the same morning. |
-| 0:07 | Since they last hugged, Ben has had ten birthdays. |
-| 0:10 | Ada has had six. |
-| 0:12 | Nobody miscounted. |
-| 0:14 | No clock was broken. |
-| 0:15 | Ada really is four years younger than her own twin. |
-| 0:19 | And all she did was take a trip. |
-| 0:21 | Here's the trip. |
-| 0:22 | A star, four light years away. |
-| 0:24 | Ada flies there at eighty percent of the speed of light, turns around, and comes straight home. |
-| 0:30 | Ben stays put. |
-| 0:31 | On Earth, the journey takes ten years. |
-| 0:34 | On Ada's ship, it takes six. |
-| 0:36 | How can one trip take two different amounts of time? |
-| 0:39 | Picture the simplest clock imaginable. |
-| 0:42 | A flash of light, bouncing between two mirrors. |
-| 0:45 | Every bounce is a tick. |
-| 0:47 | Now put that clock on Ada's ship, and follow it from Earth. |
-| 0:50 | The mirrors are moving, so the light has to travel on a slant. |
-| 0:54 | That's a longer path. |
-| 0:56 | And light can't hurry to make up for it. |
-| 0:58 | Everyone always measures the same speed of light. |
-| 1:01 | So a longer path means a slower tick. |
-| 1:04 | How much slower? |
-| 1:05 | Four light years, at eighty percent of light speed: four divided by point eight. |
-| 1:11 | That's five years for Ben. |
-| 1:13 | Now imagine that her clock is so tall, the light crosses it just once on the way out. |
-| 1:19 | On her ship, the clock stands still. |
-| 1:22 | So the flash goes straight up. |
-| 1:24 | For Ben, that clock is moving. |
-| 1:27 | So the same flash goes on a slant. |
-| 1:29 | In his five years, the light goes five light years. |
-| 1:33 | And the ship goes four. |
-| 1:35 | How tall is the clock? |
-| 1:37 | The same for both of them. |
-| 1:39 | Motion shortens things along the way they move, never across it. |
-| 1:44 | So this is a real triangle, made of distances, with a square corner. |
-| 1:48 | Five squared, minus four squared, is three squared. |
-| 1:52 | The clock is three light years tall. |
-| 1:55 | Now go back to the ship. |
-| 1:56 | That same flash goes straight up, three light years. |
-| 2:00 | And light has the same speed for her. |
-| 2:03 | So that takes three years. |
-| 2:05 | That's why their times fit in one triangle. |
-| 2:08 | The slant is the light's path for Ben. |
-| 2:10 | The upright is the same light's path for Ada. |
-| 2:14 | Three out of five. |
-| 2:15 | Sixty percent. |
-| 2:17 | The way home is just as long, at the same speed, so it adds the same again. |
-| 2:22 | Ten years for Ben. |
-| 2:24 | Six for Ada. |
-| 2:26 | But here's the trouble. |
-| 2:28 | Motion is relative. |
-| 2:29 | Out of Ada's window, her ship is standing still, and it's the Earth that's rushing away. |
-| 2:35 | So, after allowing for the light's travel time, Ben measures Ada's clock at sixty percent speed. |
-| 2:41 | Ada measures Ben's at sixty percent. |
-| 2:43 | And while they coast apart, they're both right. |
-| 2:46 | But when they stand side by side again, they can't both be the younger one. |
-| 2:51 | So what breaks the tie? |
-| 2:53 | Let's not argue. |
-| 2:54 | Let's count. |
-| 2:55 | On every birthday, each twin sends the other a flash of light. |
-| 2:59 | Here's the whole journey on Ben's map. |
-| 3:02 | Across is distance. |
-| 3:03 | Up is time. |
-| 3:05 | Ben stays home, so his path goes straight up. |
-| 3:07 | Ada's path goes out, and comes back. |
-| 3:10 | On the way out, every flash has to chase someone who's getting farther away. |
-| 3:15 | Ben's first flash doesn't catch Ada until year five. |
-| 3:18 | By then, her slow clock says three. |
-| 3:21 | So in three years, she sees only one of Ben's flashes. |
-| 3:24 | Now the same years again, from Ben's side: he sees Ada's flashes just as slowly. |
-| 3:30 | One every three years. |
-| 3:31 | Perfectly fair. |
-| 3:33 | Then Ada turns around. |
-| 3:35 | For her, everything changes at once. |
-| 3:37 | Now she's flying into Ben's flashes, and they arrive three every year. |
-| 3:42 | Now back to the turn, from Ben's side: he can't see it yet. |
-| 3:46 | The news has to cross four light years of space. |
-| 3:49 | So he keeps getting the slow flashes until year nine. |
-| 3:52 | Then the rest arrive in a rush. |
-| 3:54 | Now count. |
-| 3:55 | Ada received ten birthdays from Ben. |
-| 3:58 | Ben received six from Ada. |
-| 4:00 | And both of them agree. |
-| 4:02 | So what broke the tie? |
-| 4:03 | The turn. |
-| 4:05 | Ada feels it. |
-| 4:06 | Ben feels no change at all. |
-| 4:08 | But the turn didn't damage her clock. |
-| 4:10 | It put a corner in her path. |
-| 4:13 | But that was Ben's map. |
-| 4:14 | What would Ada draw? |
-| 4:16 | Start with a map that coasts along with her. |
-| 4:18 | Now she stands still, and Ben moves away, at the same eighty percent. |
-| 4:23 | And the star comes to her. |
-| 4:25 | Moving distances shrink to sixty percent. |
-| 4:28 | So on this map, the star starts out only two point four light years away. |
-| 4:33 | At eighty percent of light speed, that takes three years. |
-| 4:37 | And this time, Ben is the one who's moving. |
-| 4:40 | So his clock is the slow one. |
-| 4:42 | Sixty percent of three is one point eight. |
-| 4:46 | So before the turn, it's perfectly even. |
-| 4:49 | On Ben's map, Ada's clock is slow. |
-| 4:51 | On Ada's map, Ben's clock is slow. |
-| 4:55 | And that one point eight is worked out, not seen. |
-| 4:57 | So far, Ada has only seen his first birthday. |
-| 5:01 | Then Ada turns. |
-| 5:03 | But this map doesn't. |
-| 5:05 | It keeps coasting, like a second ship that never turned back. |
-| 5:09 | That second ship goes straight up. |
-| 5:11 | Ada's line can't, because she isn't on that ship any more. |
-| 5:15 | To get home, she has to chase Ben, and he's still moving away. |
-| 5:19 | How fast does she go? |
-| 5:21 | Here, Ben moves at eighty percent. |
-| 5:23 | And on Ben's own map, she comes home at another eighty. |
-| 5:27 | But near light speed, speeds don't simply add up. |
-| 5:30 | Nothing outruns light. |
-| 5:32 | The rule gives ninety seven point six percent. |
-| 5:36 | So now she's the faster one, and her clock is the slower one. |
-| 5:40 | The same triangle as before says twenty two percent. |
-| 5:44 | Ben has a head start of two point four light years, and she gains on him slowly. |
-| 5:49 | On this map, the chase takes thirteen point seven years. |
-| 5:53 | In that time, Ben ages eight point two. |
-| 5:56 | Ada ages three. |
-| 5:58 | One point eight, plus eight point two. |
-| 6:01 | Ten for Ben. |
-| 6:02 | Three plus three. |
-| 6:04 | Six for Ada. |
-| 6:06 | Now, can we stay with Ada the whole way? |
-| 6:09 | Then the map has to turn when she does. |
-| 6:11 | And a new map means a new now. |
-| 6:13 | Go back to Ben's map for a moment. |
-| 6:16 | Put a second clock on the star. |
-| 6:18 | How far away is it? |
-| 6:20 | Four light years. |
-| 6:21 | We didn't work that out. |
-| 6:23 | It's simply the trip we chose at the start. |
-| 6:26 | Now start both clocks with one flash of light, set off exactly halfway between them. |
-| 6:31 | It's the same distance each way, so for Ben, they start together. |
-| 6:36 | And we time the flash so that they start at zero, just as Ada leaves. |
-| 6:41 | When she reaches the star, five years later, both clocks say five. |
-| 6:46 | Now watch that same flash on Ada's outbound map. |
-| 6:49 | Here, both clocks are moving, and they're only two point four light years apart. |
-| 6:55 | The star's clock runs into the light, so it starts early. |
-| 6:58 | Ben's clock runs away from the light, so it starts late. |
-| 7:02 | By the time Ben's clock starts, just as he and Ada part, the star's clock already says three point two. |
-| 7:10 | Why three point two? |
-| 7:11 | From the middle, the light has one point two light years to go, each way. |
-| 7:16 | The star's clock comes to meet it, so the gap closes by one point eight light years every year. |
-| 7:22 | That takes two thirds of a year. |
-| 7:25 | Ben's clock runs away from it, so the gap closes by only point two. |
-| 7:29 | That takes six years. |
-| 7:32 | So the star's clock gets a head start of five and a third years. |
-| 7:36 | But it ticks at sixty percent. |
-| 7:38 | So it shows three point two. |
-| 7:41 | There's a shortcut for that gap, and it always works. |
-| 7:44 | It's her speed, times the distance between the clocks on Ben's map. |
-| 7:48 | Point eight, times four. |
-| 7:50 | Three point two years. |
-| 7:53 | Now let the trip run. |
-| 7:54 | Three years later, by Ada's clock, the star reaches her. |
-| 7:58 | Its clock ticked at sixty percent, so it gained one point eight. |
-| 8:02 | Three point two, plus one point eight, is five. |
-| 8:06 | The clock is right beside her, in the same place at the same moment. |
-| 8:10 | So there's nothing to argue about. |
-| 8:12 | Every map agrees that it says five. |
-| 8:15 | But Ben is far away, and his clock is still three point two behind. |
-| 8:20 | Five minus three point two. |
-| 8:22 | One point eight. |
-| 8:24 | Here is all of that on Ben's map. |
-| 8:26 | The slanted line shows what Ada calls now. |
-| 8:30 | As she reaches the star, it meets Ben at one point eight. |
-| 8:34 | Now she turns, and joins her homebound map. |
-| 8:37 | The clock beside her still says five. |
-| 8:40 | But now everything moves the other way, so the gap flips. |
-| 8:43 | Ben's clock is three point two ahead. |
-| 8:46 | Five plus three point two. |
-| 8:48 | Eight point two. |
-| 8:51 | From one point eight to eight point two. |
-| 8:53 | A jump of six point four years. |
-| 8:56 | But nothing happened to Ben. |
-| 8:58 | All that changed is which moment on Earth she calls now. |
-| 9:02 | So what does Ada actually see? |
-| 9:05 | Light from Ben takes time to reach her. |
-| 9:07 | When she arrives at the star, her telescope shows him at one. |
-| 9:11 | That light left him in year one, and took four years to cross four light years. |
-| 9:16 | Then she turns. |
-| 9:18 | Her map jumps, but in the telescope, he's still one. |
-| 9:22 | How can the same picture mean one point eight on one map, and eight point two on the other? |
-| 9:27 | It depends on how long the light was on its way. |
-| 9:30 | At the turn, both of her maps put Ben two point four light years away. |
-| 9:35 | That's four, shrunk to sixty percent. |
-| 9:38 | On the outbound map, Ben is moving away. |
-| 9:41 | He goes one way, and his light goes the other. |
-| 9:44 | So every year, the gap between them grows by one point eight light years. |
-| 9:49 | Nothing here beats light. |
-| 9:51 | They're just heading opposite ways. |
-| 9:53 | Two point four, divided by one point eight. |
-| 9:56 | The light took one and a third years. |
-| 9:59 | In that time, Ben aged point eight. |
-| 10:02 | One plus point eight. |
-| 10:04 | So on this map, he's at one point eight. |
-| 10:07 | On the homebound map, Ben is coming toward her, right behind his own light. |
-| 10:12 | So every year, the light gains only point two light years on him. |
-| 10:16 | Two point four, divided by point two. |
-| 10:19 | The light took twelve years. |
-| 10:21 | In that time, Ben aged seven point two. |
-| 10:24 | One plus seven point two. |
-| 10:26 | So on this map, he's at eight point two. |
-| 10:30 | Ada's own clock never counted twelve years. |
-| 10:33 | Twelve belongs to a map she has only just joined. |
-| 10:37 | Now she flies home. |
-| 10:38 | On her map, Ben ages one point eight more. |
-| 10:41 | In her telescope, he races from one to ten, because she's flying into his light. |
-| 10:47 | One point eight, plus six point four, plus one point eight. |
-| 10:51 | Ten. |
-| 10:52 | And we never had to assume it. |
-| 10:55 | Three maps, one answer. |
-| 10:57 | Ben coasts the whole way, so one map is enough for him. |
-| 11:00 | Ada turns, so she has to switch. |
-| 11:03 | Think of two roads between the same two towns. |
-| 11:06 | Drive the longer one, and your car shows more miles. |
-| 11:10 | A clock is like that. |
-| 11:11 | It measures the length of your own path through space and time. |
-| 11:15 | But with a twist. |
-| 11:16 | The straight path takes the most time. |
-| 11:19 | Every detour through space makes your trip through time shorter. |
-| 11:23 | And this really happens. |
-| 11:24 | In nineteen seventy one, atomic clocks were flown around the world on ordinary airliners. |
-| 11:30 | They came home out of step with the clocks that stayed, by about as much as Einstein's theories predict for speed and gravity together. |
-| 11:39 | And at CERN, tiny particles called muons raced around and around a ring, at almost the speed of light. |
-| 11:45 | They lived nearly thirty times longer than muons at rest. |
-| 11:49 | So here's what to tell a friend. |
-| 11:51 | There is no single clock for the whole universe. |
-| 11:54 | Everyone carries their own. |
-| 11:56 | Ben went straight through time. |
-| 11:58 | Ada took a detour through space. |
-| 12:00 | Same goodbye. |
-| 12:02 | Same reunion. |
-| 12:03 | Ten years for him. |
-| 12:04 | Six years for her. |
-| 12:07 | Welcome home, little sister. |
+| 0:04 | These two are twins, born on the same morning. |
+| 0:07 | But since they last hugged, Ben has had ten birthdays, and Ada has had six. |
+| 0:14 | Nobody miscounted, and no clock was broken. |
+| 0:17 | Ada really is younger than her own twin. |
+| 0:20 | And all she did was take a trip. |
+| 0:23 | Here's the trip. |
+| 0:24 | There's a star, four light years away. |
+| 0:27 | Ada flies there at 80% of the speed of light, turns around, and comes straight home, while Ben stays put. |
+| 0:33 | On Earth, that journey takes ten years. |
+| 0:36 | But on Ada's ship, it takes only six. |
+| 0:39 | So how can one trip take two different amounts of time? |
+| 0:44 | Picture the simplest clock there is: a flash of light, bouncing back and forth between two mirrors, where every bounce is a tick. |
+| 0:54 | Now put that clock on Ada's ship, and watch it from Earth. |
+| 0:57 | The mirrors keep moving while the light is on its way, so it can't just go straight up and down. |
+| 1:04 | It has to travel on a slant, and a slant is a longer path. |
+| 1:09 | You'd think the light could hurry, to make up for that. |
+| 1:12 | But it can't, because every experiment finds the same speed of light, for Ben on Earth and for Ada on her ship. |
+| 1:21 | So if the path is longer, then measured from Earth, every tick takes longer. |
+| 1:28 | But how much longer? |
+| 1:30 | The trip itself can tell us. |
+| 1:32 | By Ben's clock, the way out takes five years. |
+| 1:37 | Now imagine that Ada's clock is a giant, so tall that light crosses it just once on the way out. |
+| 1:44 | A real clock would be small, and tick many times, but all those little ticks add up to the same thing. |
+| 1:51 | On her ship, that clock is standing still, so the flash simply goes straight up. |
+| 1:58 | But for Ben, the clock is moving, so that same flash has to travel on a slant. |
+| 2:05 | The slant is how far the light goes in his five years, and along the bottom is how far the ship goes. |
+| 2:12 | The height is the clock itself, and they have to agree on that, because motion only shortens things along the way they're moving. |
+| 2:19 | If two equal poles flew past each other, and motion shortened them sideways too, then each one would have to be shorter than the other, and that's impossible. |
+| 2:30 | So this is a real triangle, made of distances, with a square corner. |
+| 2:35 | And that means Pythagoras can tell us the height: it's three light years. |
+| 2:42 | Now go back to the ship, where that same flash only went straight up. |
+| 2:47 | Light has the same speed for her too, so for her, the whole way out takes just three years. |
+| 2:55 | And that's why their two times fit into one triangle. |
+| 2:58 | The slant is the light's path for Ben, and the upright is the very same light's path for Ada. |
+| 3:04 | Hers is shorter, so less time goes by for her. |
+| 3:09 | And it isn't only this clock. |
+| 3:12 | Everything on board has to keep step with it, even her heartbeat, or else she could tell that she was moving. |
+| 3:19 | The way home is just the same again. |
+| 3:21 | So that's ten years for Ben, and six for Ada. |
+| 3:26 | But here's the trouble. |
+| 3:27 | Motion is relative. |
+| 3:29 | Out of Ada's window, her ship is standing still, and it's the Earth that's rushing away. |
+| 3:35 | So, once they've allowed for the light's travel time, Ben finds that Ada's clock is the slow one, and Ada finds that Ben's clock is the slow one, by exactly the same amount. |
+| 3:45 | And as long as they're coasting apart, they're both right. |
+| 3:49 | But when they stand side by side again, they can't both be the younger one. |
+| 3:55 | So what breaks the tie? |
+| 3:58 | Let's not argue about it. |
+| 3:59 | Let's just count. |
+| 4:01 | On every birthday, each twin sends the other one flash of light. |
+| 4:06 | Here's the whole journey on Ben's map. |
+| 4:08 | Going across is distance, and going up is time. |
+| 4:13 | Ben stays home, so his path goes straight up, while Ada's path goes out, and comes back. |
+| 4:20 | On the way out, every flash has to chase someone who's getting farther away, so Ben's very first flash only catches Ada just as she gets to the star. |
+| 4:30 | On the whole way out, she's seen just one of his birthdays. |
+| 4:35 | Now run the same years again, from Ben's side. |
+| 4:38 | Her flashes have to cross more and more space too, so by the time she turns, he's also seen just one. |
+| 4:45 | So far, it's perfectly fair. |
+| 4:48 | Then Ada turns around, and for her, everything changes at once. |
+| 4:53 | Now she's flying into Ben's flashes, and they come at her thick and fast. |
+| 5:00 | But go back to the turn, from Ben's side. |
+| 5:02 | He can't see it yet, because the news has to cross all that space, so for years, he just keeps getting the slow flashes. |
+| 5:10 | Only near the very end do the rest arrive, all in a rush. |
+| 5:17 | So let's add it up. |
+| 5:18 | Ada had slow flashes for half of her trip, and fast ones for the other half. |
+| 5:23 | She's counted ten birthdays. |
+| 5:26 | Ben had slow ones nearly the whole time, and fast ones only at the end. |
+| 5:30 | He's counted six. |
+| 5:33 | And they both agree. |
+| 5:36 | So what broke the tie? |
+| 5:39 | The turn. |
+| 5:40 | Ada feels it. |
+| 5:42 | Ben feels nothing at all. |
+| 5:44 | But the turn didn't do anything to her clock. |
+| 5:47 | What it did was put a corner in her path. |
+| 5:52 | Think of two roads between the same two towns. |
+| 5:55 | If you drive the longer one, your car shows more miles, and nobody finds that strange. |
+| 6:02 | Well, a clock is like that too. |
+| 6:04 | It measures the length of your own path, through space and time. |
+| 6:09 | But there's a twist. |
+| 6:10 | Through space and time, it's the straight path that takes the most time. |
+| 6:16 | It's the triangle again: whatever you spend on distance, comes out of your time. |
+| 6:22 | And so, the bigger your detour through space, the less time goes by on your own clock. |
+| 6:31 | So, case closed? |
+| 6:34 | Not for Ada. |
+| 6:35 | On her maps, she's the one standing still, and it's Ben's clock that runs slow, all the way out, and all the way home. |
+| 6:43 | So while her clock counts three years going out, his counts only 1.8. |
+| 6:49 | Coming home, it's just as little again. |
+| 6:52 | That doesn't even make four years. |
+| 6:55 | And yet, when she opens the door, he's ten. |
+| 7:00 | So where did the rest of his years go? |
+| 7:04 | The answer is hiding in a word that we use all the time: now. |
+| 7:10 | What does it even mean, to ask what Ben is doing right now, when he's light years away? |
+| 7:17 | Here's a fair way to settle it. |
+| 7:19 | Put a second clock on the star, and start both clocks with one flash of light, set off exactly halfway between them. |
+| 7:26 | For Ben, the light reaches both at the same moment, so they start together, just as Ada leaves. |
+| 7:34 | And when she gets to the star, both clocks say five. |
+| 7:40 | Now watch that same flash on Ada's map going out, where it's the clocks that are moving. |
+| 7:46 | The star's clock runs into the light, so it starts early. |
+| 7:50 | But Ben's clock is running away, so the light has to chase it, and it starts late. |
+| 7:57 | So for Ada, those two clocks never started together at all. |
+| 8:03 | Now let the trip run, until the star reaches her. |
+| 8:07 | The clock beside her says five, and everyone has to agree on that, because it's right there. |
+| 8:14 | But Ben's clock started late, so it's still far behind. |
+| 8:18 | In her three years, it has only counted 1.8. |
+| 8:24 | Here's that same moment on Ben's map. |
+| 8:26 | The white line is everything that Ada calls now, and it's slanted. |
+| 8:30 | It runs from her, at the star, all the way down to Ben at 1.8. |
+| 8:37 | Then she turns. |
+| 8:40 | The clock beside her still says five. |
+| 8:43 | But now she's on a new map, where everything moves the other way. |
+| 8:47 | So this time, it's Ben's clock that runs into the light, and his is the one that started early. |
+| 8:53 | He was this far behind. |
+| 8:55 | The way home is just the mirror image of the way out, so now, he must be exactly as far ahead. |
+| 9:08 | 8.2. |
+| 9:11 | And there are the missing years. |
+| 9:15 | But nothing happened to Ben. |
+| 9:17 | All that changed is which moment on Earth she calls now. |
+| 9:22 | If she turned more gently, her now would just sweep through those same years more gradually. |
+| 9:29 | So does Ada actually see him leap ahead? |
+| 9:32 | Not at all, because light from Ben takes years to reach her. |
+| 9:36 | When she arrives at the star, her telescope shows him on his very first birthday. |
+| 9:42 | Then she turns, and her map jumps, but in the telescope, nothing happens. |
+| 9:49 | On the way home, on her map, Ben ages just a little more, while in her telescope, he races through all the rest, because she's flying into his light. |
+| 9:59 | And when she opens the door, the map and the telescope both say ten. |
+| 10:05 | We never had to assume it. |
+| 10:09 | So Ben coasts from start to finish, and one map is enough for him. |
+| 10:14 | Ada turns, so to stand still on her own map, she needs two, and his missing years were in the switch. |
+| 10:22 | And this really happens. |
+| 10:24 | In 1971, atomic clocks were flown around the world on ordinary airliners. |
+| 10:30 | Flying east, they lost time. |
+| 10:32 | Flying west, they gained it, because the ground is turning too, and because clocks run a little faster higher up. |
+| 10:39 | Both times, they came home out of step by about as much as Einstein's theories predict. |
+| 10:45 | And at CERN, tiny particles called muons were sent around and around a ring, at almost the speed of light. |
+| 10:52 | They kept coming back to where they started, just like Ada, and they lived nearly thirty times longer than muons at rest. |
+| 11:00 | So here's what to tell a friend. |
+| 11:02 | There is no single clock for the whole universe. |
+| 11:05 | Everyone carries their own. |
+| 11:08 | Ben went straight through time. |
+| 11:10 | Ada turned, and took a detour through space. |
+| 11:14 | Same goodbye. |
+| 11:16 | Same reunion. |
+| 11:17 | Ten years for him. |
+| 11:19 | Six years for her. |
+| 11:22 | Welcome home, little sister. |

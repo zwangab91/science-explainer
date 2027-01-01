@@ -59,5 +59,5 @@ Project owner, 11:08 UTC:
 - When a viewer would raise an obvious objection, answer it in the film. Prefer the most telling picture to a terse metaphor.
 - Pictures: three.js in headless Chromium, or Python renderers, drawing fixed frames that go straight to FFmpeg. 1080p at 30 frames a second takes about 10 to 30 minutes for a four-minute film with four workers.
 - Preview the whole film at low resolution first, to catch motion and timing problems.
-- Voice: Kokoro, a free synthetic voice. Check it by transcribing it again. Words with two pronunciations, such as "close", may need the sounds spelled out.
+- Voice: Kokoro, a free synthetic voice, for all films except the final cuts of the two Twin Paradox films, which use Miles from ElevenLabs ([how it was chosen](../twin-paradox/opus5.6-medium/script/voice.md)). Check it by transcribing it again. Words with two pronunciations, such as "close", may need the sounds spelled out.
 - Music and effects: made in NumPy and lowered under the voice, at about -14.5 LUFS.
