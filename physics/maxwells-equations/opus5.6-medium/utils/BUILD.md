@@ -63,3 +63,16 @@ Nothing is missing here. These points simply have not been tried yet:
 - `setup.sh` was written from the installed packages but was not run on a freshly installed machine.
 - The person under the stars comes as a finished mesh and texture. The two scripts that baked it are included for reference and were not run again.
 - The other Blender pictures were not all made again; the scripts and settings are the ones used.
+
+## Quick check on a clean machine
+
+After `setup.sh`, `bash test.sh film.mp4` draws six frames and prints how closely they match the published film. It was added on 1 January 2027 by the Claude that keeps this repository, and was tried on an empty Ubuntu 24.04. There it gave:
+
+| Film frame | Time (s) | SSIM | PSNR (dB) |
+|---|---|---|---|
+| 364 | 15.17 | 0.977947 | 45.370641 |
+| 1335 | 55.62 | 0.978253 | 38.817251 |
+| 2427 | 101.12 | 0.977160 | 41.025609 |
+| 3459 | 144.12 | 0.975878 | 39.696894 |
+| 4490 | 187.08 | 0.978120 | 46.402101 |
+| 5522 | 230.08 | 0.979798 | 45.319949 |

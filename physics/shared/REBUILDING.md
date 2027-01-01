@@ -44,14 +44,14 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | Film | Installs | Test frames |
 |---|---|---|
 | [Moving at the Speed of Light](../light-speed/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [Why Fast Objects Look Rotated](../rotated-objects/opus5.6-medium/utils/README.md) | yes | not finished yet |
+| [Why Fast Objects Look Rotated](../rotated-objects/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Twin Paradox](../twin-paradox/opus5.6-medium/utils/README.md) | yes | rebuilt in full, see above |
 | [Time Dilation](../muon-time-dilation/opus5.6-medium/utils/README.md) | yes | 16 drawn, as expected |
 | [The Relativity of Simultaneity](../simultaneity/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [The Michelson–Morley Experiment](../michelson-morley/opus5.6-medium/utils/README.md) | yes | rebuilt in full, see above |
 | [E = mc²](../emc2/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [General Relativity](../general-relativity/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [Weighing the Earth](../weighing-the-earth/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
+| [Weighing the Earth](../weighing-the-earth/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Equivalence Principle](../equivalence-principle/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The 1919 Eclipse](../eclipse-1919/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [GPS and Einstein](../gps-and-einstein/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
@@ -68,12 +68,12 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Quantum Teleportation](../quantum-teleportation/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Quantum Computing](../quantum-computing/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [The Aharonov–Bohm Effect](../aharonov-bohm/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [Quantum Spin](../stern-gerlach/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
+| [Quantum Spin](../stern-gerlach/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Pauli Exclusion Principle](../pauli-exclusion/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [Bose–Einstein Condensate](../bose-einstein-condensate/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
-| [Laser Cooling](../laser-cooling/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
-| [Superconductivity](../superconductivity/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
-| [Superfluid Helium](../superfluid-helium/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
+| [Laser Cooling](../laser-cooling/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
+| [Superconductivity](../superconductivity/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
+| [Superfluid Helium](../superfluid-helium/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Photoelectric Effect](../photoelectric-effect/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Blackbody Radiation](../blackbody-radiation/opus5.6-medium/utils/README.md) | yes | 10 drawn, as expected |
 | [Atomic Spectra](../atomic-spectra/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
@@ -82,9 +82,9 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [The Standard Model](../standard-model/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Feynman Diagrams](../feynman-diagrams/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [The Higgs Field](../higgs-field/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [Antimatter](../antimatter/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
+| [Antimatter](../antimatter/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Why Is There Something?](../why-there-is-something/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
-| [Fission and Fusion](../fission-and-fusion/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [Fission and Fusion](../fission-and-fusion/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Asymptotic Freedom](../asymptotic-freedom/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Glueball](../glueball/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Parity Violation](../parity/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
@@ -96,40 +96,40 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Cosmic Inflation](../cosmic-inflation/opus5.6-medium/utils/README.md) | yes | not finished yet |
 | [The Big Bang's Afterglow](../cmb-afterglow/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [Where Elements Come From](../where-elements-come-from/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [What Holds Up a Dead Star?](../dead-stars/opus5.6-medium/utils/README.md) | not yet |  |
+| [What Holds Up a Dead Star?](../dead-stars/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Expanding Universe](../expanding-universe/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Olbers' Paradox](../olbers-paradox/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [Dark Energy](../dark-energy/opus5.6-medium/utils/README.md) | not tried yet |  |
-| [Dark Matter](../dark-matter/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [Dark Energy](../dark-energy/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
+| [Dark Matter](../dark-matter/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Quantum Fluctuations](../quantum-fluctuations/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Casimir Effect](../casimir-effect/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [What If You Were an Atom?](../atom-film/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [What If You Were an Electron?](../electron-film/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
-| [What If You Were a Molecule?](../molecule/opus5.6-medium/utils/README.md) | yes | not finished yet |
+| [What If You Were a Molecule?](../molecule/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [What If You Were a Neutrino?](../neutrino/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [What If You Were a Proton in a Collider?](../collider-proton/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Standing on a Neutron Star](../neutron-star-surface/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [What If You Fell Into the Sun?](../falling-into-the-sun/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [What If I Kept Shrinking?](../shrinking/opus5.6-medium/utils/README.md) | yes | not finished yet |
+| [What If I Kept Shrinking?](../shrinking/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Magnets and Phase Transitions](../magnets/opus5.6-medium/utils/README.md) | yes | 17 drawn, as expected |
-| [Renormalization](../renormalization/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [Renormalization](../renormalization/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Quantum Hall Effect](../quantum-hall-effect/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Transistor](../transistor/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Entropy and the Arrow of Time](../entropy/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [Maxwell's Demon](../maxwells-demon/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
+| [Maxwell's Demon](../maxwells-demon/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Brownian Motion](../brownian-motion/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Chaos](../chaos/opus5.6-medium/utils/README.md) | yes | 9 drawn, as expected |
 | [Foucault's Pendulum](../foucaults-pendulum/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Synchronization](../synchronization/opus5.6-medium/utils/README.md) | yes | not finished yet |
-| [Resonance](../resonance/opus5.6-medium/utils/README.md) | not yet |  |
+| [Resonance](../resonance/opus5.6-medium/utils/README.md) | yes | not finished yet |
 | [Least Action](../least-action/opus5.6-medium/utils/README.md) | yes | rebuilt in full, see above |
 | [The Hammer and the Feather](../hammer-and-feather/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [Symmetry and Generalized Symmetries](../symmetry/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [Gradient and Curl](../gradient-and-curl/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [Divergence](../divergence/opus5.6-medium/utils/README.md) | yes | 10 drawn, as expected |
-| [Maxwell's Equations](../maxwells-equations/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
+| [Maxwell's Equations](../maxwells-equations/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Euler's Formula](../eulers-formula/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
-| [Curved Surfaces](../curved-surfaces/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [Curved Surfaces](../curved-surfaces/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Fourier Transform](../fourier-transform/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [False Positives](../false-positives/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [What Is a Bit?](../what-is-a-bit/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |

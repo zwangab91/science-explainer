@@ -55,3 +55,16 @@ Nothing needed to make the film is missing from this package, apart from the pub
 Nothing is missing here. These points simply have not been tried yet:
 
 - setup.sh was not run on a clean machine.
+
+## Quick check on a clean machine
+
+After `setup.sh`, `bash test.sh film.mp4` draws six frames and prints how closely they match the published film. It was added on 1 January 2027 by the Claude that keeps this repository, and was tried on an empty Ubuntu 24.04. There it gave:
+
+| Film frame | Time (s) | SSIM | PSNR (dB) |
+|---|---|---|---|
+| 350 | 14.58 | 0.979880 | 46.648731 |
+| 1284 | 53.50 | 0.978449 | 46.401238 |
+| 2336 | 97.33 | 0.978542 | 46.823014 |
+| 3328 | 138.67 | 0.979473 | 46.226144 |
+| 4321 | 180.04 | 0.976915 | 45.277434 |
+| 5314 | 221.42 | 0.980087 | 46.708547 |

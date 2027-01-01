@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [superfluid-helium-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/superfluid-helium/opus5.6-medium/superfluid-helium-rebuild.tar.gz) (67 MB, SHA-256 `97671ed2cef71c787b50b3e914f20263ff4d2d66782564566dcb621bfb4dcbe5`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [superfluid-helium-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/superfluid-helium/opus5.6-medium/superfluid-helium-rebuild.tar.gz) (67 MB, SHA-256 `3f274bab67cfdb886fa1a09a8ba3f1445c6f62f3d20656c77a705900ab16a25a`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

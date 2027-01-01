@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [nuclear-clocks-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/nuclear-clocks/opus5.6-medium/nuclear-clocks-rebuild.tar.gz) (53 MB, SHA-256 `c52dbb765b1e50adbcb5b4e513a6c5a78c097cd3e2f1d83ecbea7baafd74132b`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [nuclear-clocks-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/nuclear-clocks/opus5.6-medium/nuclear-clocks-rebuild.tar.gz) (53 MB, SHA-256 `6b831c48b23347bc599563301965ba3904dec124197f8da915ea539d6c754938`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

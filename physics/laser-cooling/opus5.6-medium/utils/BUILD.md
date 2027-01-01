@@ -87,3 +87,16 @@ Nothing is missing here. These points simply have not been tried yet:
 
 - Not tried on a different processor. The installs in setup.sh were not run on an empty machine; the compile step, the voice model checksums and every step after that were.
 - The whole film was not rendered a second time, only the frames above.
+
+## Quick check on a clean machine
+
+After `setup.sh`, `bash test.sh film.mp4` draws six frames and prints how closely they match the published film. It was added on 1 January 2027 by the Claude that keeps this repository, and was tried on an empty Ubuntu 24.04. There it gave:
+
+| Film frame | Time (s) | SSIM | PSNR (dB) |
+|---|---|---|---|
+| 413 | 17.21 | 0.979453 | 45.844252 |
+| 1515 | 63.12 | 0.982484 | 47.372396 |
+| 2755 | 114.79 | 0.980807 | 45.739208 |
+| 3926 | 163.58 | 0.978563 | 44.171512 |
+| 5097 | 212.38 | 0.976868 | 44.302071 |
+| 6268 | 261.17 | 0.978921 | 45.286345 |
