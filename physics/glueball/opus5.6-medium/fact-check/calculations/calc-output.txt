@@ -1,0 +1,39 @@
+1. Weights in protons
+   X(2370), combined fit 2359       2.51
+     low end 2345                   2.50
+     high end 2372                  2.53
+   X(2370), 2024 fit 2395           2.55
+   predictions, low end 2300        2.45
+   predictions, high end 3000       3.20
+   eta_c 2984                       3.18
+   lightest glueball kind, 1500     1.60
+   lightest glueball kind, 1700     1.81
+2. Life of X(2370) against light crossing a proton (width 1.68 fm)
+   width 141 MeV: 4.67e-24 s, light goes 1.40 fm = 0.83 of a proton
+   width 170 MeV: 3.87e-24 s, light goes 1.16 fm = 0.69 of a proton
+   width 214 MeV: 3.08e-24 s, light goes 0.92 fm = 0.55 of a proton
+3. Sigma and anti-Sigma together
+   plus   2379 MeV = 2.54 protons, +20 MeV from X(2370)
+   zero   2385 MeV = 2.54 protons, +26 MeV from X(2370)
+   minus  2395 MeV = 2.55 protons, +36 MeV from X(2370)
+4. Clue 1, per million J/psi (BESIII Table II)
+   light + phi  : eta(1405) 3.57, X(1835) 3.37, X(2370) under 0.11  -> at least 31 to 32 times weaker
+   light + omega: eta(1405) 3.54, X(1835) under 0.11, X(2370) under 0.04 -> X(1835) does not shine this way either
+5. Clue 2
+   K*(892)K below 0.081 of K K pi: under 1 in 12.3
+   dots per lane, film 3.25 : 3.2 : 1.94 : 0.39; BESIII Table I 3.25, 3.2, 1.94, 0.39 (x 1e-4)
+6. Pseudoscalar glueball, published grid calculations (GeV)
+   no quarks, Morningstar and Peardon 1999          2.59 +- 0.14  top 2.73   = 2.76 protons
+   no quarks, Chen et al. 2006                      2.56 +- 0.12  top 2.69   = 2.73 protons
+   no quarks, Meyer (thesis)                        2.25 +- 0.12  top 2.37   = 2.40 protons
+   no quarks, Athenodorou and Teper 2020            2.60 +- 0.04  top 2.64   = 2.77 protons
+   no quarks, Gui et al. 2019                       2.40 +- 0.01  top 2.41   = 2.55 protons
+   two heavy quarks, Sun et al. 2018                2.57 +- 0.06  top 2.63   = 2.74 protons
+   two heavy quarks, lighter                        2.58 +- 0.07  top 2.65   = 2.76 protons
+   quarks at their real masses, Chen et al. 2021    2.80 +- 0.20  top 3.00   = 2.98 protons
+7. Film's own gluon field
+   24 points x 0.0931 fm = 2.23 fm = 1.33 proton widths
+   t2E reaches 0.3 at t = 3.06
+8. Dying ripples: time to fall to half
+   1 protons: 4.86e-25 s
+   2.5 protons: 1.94e-25 s

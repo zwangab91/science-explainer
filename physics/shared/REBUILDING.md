@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-88 of 88 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+89 of 89 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -80,19 +80,20 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Rutherford's Gold Foil](../rutherford-gold-foil/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [The Standard Model](../standard-model/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Feynman Diagrams](../feynman-diagrams/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
-| [The Higgs Field](../higgs-field/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [The Higgs Field](../higgs-field/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Antimatter](../antimatter/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
 | [Why Is There Something?](../why-there-is-something/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Fission and Fusion](../fission-and-fusion/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Asymptotic Freedom](../asymptotic-freedom/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
+| [The Glueball](../glueball/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Parity Violation](../parity/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Radioactive Half-Life](../half-life/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
-| [Neutrino Oscillation](../neutrino-oscillation/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [Neutrino Oscillation](../neutrino-oscillation/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Ghost Particles in Antarctic Ice](../ghost-particles-ice/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [The First Three Minutes](../first-three-minutes/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Cosmic Inflation](../cosmic-inflation/opus5.6-medium/utils/README.md) | yes | not finished yet |
 | [The Big Bang's Afterglow](../cmb-afterglow/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
-| [Where Elements Come From](../where-elements-come-from/opus5.6-medium/utils/README.md) | yes | not finished yet |
+| [Where Elements Come From](../where-elements-come-from/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [What Holds Up a Dead Star?](../dead-stars/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [The Expanding Universe](../expanding-universe/opus5.6-medium/utils/README.md) | yes | not finished yet |
 | [Olbers' Paradox](../olbers-paradox/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
@@ -103,9 +104,9 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [What If You Were an Atom?](../atom-film/opus5.6-medium/utils/README.md) | yes | not finished yet |
 | [What If You Were an Electron?](../electron-film/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [What If You Were a Molecule?](../molecule/opus5.6-medium/utils/README.md) | yes | not finished yet |
-| [What If You Were a Neutrino?](../neutrino/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [What If You Were a Neutrino?](../neutrino/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [What If You Were a Proton in a Collider?](../collider-proton/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
-| [Standing on a Neutron Star](../neutron-star-surface/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [Standing on a Neutron Star](../neutron-star-surface/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [What If You Fell Into the Sun?](../falling-into-the-sun/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [What If I Kept Shrinking?](../shrinking/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Magnets and Phase Transitions](../magnets/opus5.6-medium/utils/README.md) | yes | not finished yet |
@@ -126,7 +127,7 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Divergence](../divergence/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Maxwell's Equations](../maxwells-equations/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
 | [Euler's Formula](../eulers-formula/opus5.6-medium/utils/README.md) | not tried yet |  |
-| [The Fourier Transform](../fourier-transform/opus5.6-medium/utils/README.md) | yes | not finished yet |
+| [The Fourier Transform](../fourier-transform/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [False Positives](../false-positives/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [What Is a Bit?](../what-is-a-bit/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Nash Equilibrium](../nash-equilibrium/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |

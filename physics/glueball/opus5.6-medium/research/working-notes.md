@@ -1,0 +1,11 @@
+# Working notes for "The Glueball"
+
+What the film-maker noted for later films: the story, reusable code, and traps in the physics and the pictures.
+
+- Made 2026-12-31 (4:15, 1080p24). Folder glueball/: mp4, srt, sources-and-accuracy.md, rebuild/source.tar.gz.
+- Story: two magnets, take the magnets away and keep the push; light beams cross, gluons tangle into a ball; weigh it on a brass balance; empty space on a grid; Beijing collider; bar chart piles up; clue 1 no shine, clue 2 no favorites; claim; how settled card; two rival ideas; recap. Last line "This would be force, holding on to itself."
+- How settled: glueballs in theory solid; a particle near 2.37 GeV strong; "mostly glueball" is a BESIII preprint (arXiv 2607.20366, 22 Jul 2026), no journal version found by 31 Dec 2026, disputed by arXiv 2609.01342 (Sigma pair) and 2610.11937 (overlapping bumps), both in Physics Letters B.
+- Traps: the paper is from July, so say "summer", not "August". Only X(2370) lives shorter than light crossing a proton (width 170 MeV, 1.16 fm); the eta_c in the same chart lives longer. The predicted 2.3 to 3.0 GeV range is mostly, not only, from calculations without quarks: early ones with quarks give 2.57 to 2.8 GeV (the first cut's caption said "only"; corrected 2027-01-01). Clue 1 holds for light plus phi; in light plus omega X(1835) is dark too. The chart is one channel (K K eta-prime), read from the vector figure of arXiv 2312.05324.
+- Reusable: gl3.py (mesh renderer with glossy mirror table, tubes, glass balls, brass balance), lattice.cpp (SU(3) pure gluon field with gradient flow, 24^4 in about 8 min on 4 cores), volume view of the field, bar magnets with calculated lines, decays.py (exact breakup kinematics in a 1 T detector), collider ring.
+- Code traps: a python file named numbers.py breaks numpy; random loops need equalised width or the ball turns into a column; keep the ball's centre higher than its radius or it sinks into the mirror; ffmpeg AAC gave a +2.8 dB spike until -aac_tns 0.
+- Render traps: switch blending on when clearing each frame, or the first frame of a render piece differs (bad single frames at 2:00 and 2:16, found by comparing each frame with both neighbours). Random flashes of glow clustered above 3 a second: keep them at least 0.6 s apart with a soft rise, for sensitive viewers.

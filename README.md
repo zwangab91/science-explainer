@@ -74,6 +74,7 @@ This repository holds everything behind each film: the research, the exact promp
 | [Why Is There Something?](physics/why-there-is-something/opus5.6-medium) | 4:01 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/why-there-is-something/opus5.6-medium/why-there-is-something.mp4) | [package](physics/why-there-is-something/opus5.6-medium/utils/README.md) |
 | [Fission and Fusion](physics/fission-and-fusion/opus5.6-medium) | 4:27 | [corrected](physics/fission-and-fusion/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/fission-and-fusion/opus5.6-medium/fission-and-fusion.mp4) | [package](physics/fission-and-fusion/opus5.6-medium/utils/README.md) |
 | [Asymptotic Freedom](physics/asymptotic-freedom/opus5.6-medium) | 4:26 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/asymptotic-freedom/opus5.6-medium/asymptotic-freedom.mp4) | [package](physics/asymptotic-freedom/opus5.6-medium/utils/README.md) |
+| [The Glueball](physics/glueball/opus5.6-medium) | 4:14 | [corrected](physics/glueball/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/glueball/opus5.6-medium/glueball.mp4) | [package](physics/glueball/opus5.6-medium/utils/README.md) |
 | [Parity Violation](physics/parity/opus5.6-medium) | 4:06 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/parity/opus5.6-medium/parity.mp4) | [package](physics/parity/opus5.6-medium/utils/README.md) |
 | [Radioactive Half-Life](physics/half-life/opus5.6-medium) | 3:55 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/half-life/opus5.6-medium/half-life.mp4) | [package](physics/half-life/opus5.6-medium/utils/README.md) |
 | [Neutrino Oscillation](physics/neutrino-oscillation/opus5.6-medium) | 3:38 | [corrected](physics/neutrino-oscillation/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/neutrino-oscillation/opus5.6-medium/neutrino-oscillation.mp4) | [package](physics/neutrino-oscillation/opus5.6-medium/utils/README.md) |
@@ -161,6 +162,6 @@ Also here:
 
 ## Numbers
 
-- 88 films are published here. 55 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $831 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- 89 films are published here. 56 of them were corrected after the fact-check, and the corrections are listed film by film.
+- The model cost of making them was about $844 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026 and 1 January 2027.

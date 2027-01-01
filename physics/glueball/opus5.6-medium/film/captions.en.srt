@@ -1,0 +1,407 @@
+1
+00:00:01,600 --> 00:00:05,310
+Push two magnets together, and you
+can feel something in between.
+
+2
+00:00:05,520 --> 00:00:06,585
+It isn't metal.
+
+3
+00:00:06,795 --> 00:00:07,867
+It isn't air.
+
+4
+00:00:08,077 --> 00:00:09,331
+It's pure force.
+
+5
+00:00:09,981 --> 00:00:12,293
+Now imagine taking the magnets away.
+
+6
+00:00:12,503 --> 00:00:13,788
+And keeping the push.
+
+7
+00:00:14,538 --> 00:00:16,863
+A little lump, made of nothing but force.
+
+8
+00:00:17,713 --> 00:00:19,543
+With magnets, that can't happen.
+
+9
+00:00:19,754 --> 00:00:22,926
+But there is one force in
+nature that might just do it.
+
+10
+00:00:27,376 --> 00:00:29,717
+To see why, cross two beams of light.
+
+11
+00:00:29,927 --> 00:00:33,455
+Light is what carries the
+electric and magnetic forces.
+
+12
+00:00:33,666 --> 00:00:35,754
+And the beams pass straight
+through each other.
+
+13
+00:00:35,964 --> 00:00:37,412
+Light ignores light.
+
+14
+00:00:37,622 --> 00:00:39,437
+So it can't hold itself together.
+
+15
+00:00:40,188 --> 00:00:43,250
+But deep inside every
+atom is a stronger force.
+
+16
+00:00:43,460 --> 00:00:47,187
+It's carried by gluons, and
+it binds quarks into protons.
+
+17
+00:00:47,398 --> 00:00:49,405
+And gluons have a strange talent.
+
+18
+00:00:49,615 --> 00:00:51,362
+They don't only pull on quarks.
+
+19
+00:00:51,572 --> 00:00:52,926
+They pull on each other.
+
+20
+00:00:53,576 --> 00:00:55,885
+So when gluons meet, they don't pass.
+
+21
+00:00:56,095 --> 00:00:57,004
+They grab.
+
+22
+00:00:57,215 --> 00:00:58,170
+They tangle.
+
+23
+00:00:58,380 --> 00:01:01,355
+And, the theory says, they
+can close up into a ball.
+
+24
+00:01:01,565 --> 00:01:02,997
+No matter inside.
+
+25
+00:01:03,207 --> 00:01:04,453
+Nothing but glue.
+
+26
+00:01:05,003 --> 00:01:06,112
+That's a glueball.
+
+27
+00:01:07,562 --> 00:01:10,424
+Physicists predicted it in
+the nineteen seventies.
+
+28
+00:01:10,634 --> 00:01:13,227
+But to find one, you need
+to know what it weighs.
+
+29
+00:01:13,777 --> 00:01:16,165
+A single gluon has no mass at all.
+
+30
+00:01:16,375 --> 00:01:19,738
+But trap its energy in a ball,
+and that energy has weight.
+
+31
+00:01:19,948 --> 00:01:22,450
+That's what E equals m c squared means.
+
+32
+00:01:23,200 --> 00:01:26,783
+So physicists chop a tiny block
+of empty space into a grid,
+
+33
+00:01:26,783 --> 00:01:29,860
+and let a computer fill
+it with the gluon field.
+
+34
+00:01:30,070 --> 00:01:33,078
+This is a real one,
+calculated for this film.
+
+35
+00:01:33,628 --> 00:01:37,579
+Then they set off a ripple in the
+glue, and see how fast it dies away.
+
+36
+00:01:37,789 --> 00:01:40,130
+The faster it dies, the heavier the ball.
+
+37
+00:01:40,680 --> 00:01:43,571
+For one kind of glueball,
+the answers come out between
+
+38
+00:01:43,571 --> 00:01:45,824
+about two and a half and three protons.
+
+39
+00:01:46,034 --> 00:01:48,555
+All that weight, from
+pieces that weigh nothing.
+
+40
+00:01:49,505 --> 00:01:52,120
+To make one, you need a
+place that's full of glue.
+
+41
+00:01:52,330 --> 00:01:55,543
+In Beijing, a collider
+smashed electrons into their
+
+42
+00:01:55,543 --> 00:01:58,474
+opposites, and made a
+particle called J-psi.
+
+43
+00:01:58,684 --> 00:02:01,881
+When a J-psi dies, it
+sometimes gives off one flash
+
+44
+00:02:01,881 --> 00:02:05,228
+of light, and everything
+else turns into pure glue.
+
+45
+00:02:05,439 --> 00:02:06,587
+For an instant.
+
+46
+00:02:07,237 --> 00:02:08,886
+They made ten billion of them.
+
+47
+00:02:09,096 --> 00:02:12,120
+Now, the particle we're
+after falls apart in less
+
+48
+00:02:12,120 --> 00:02:14,750
+time than light needs to cross a proton.
+
+49
+00:02:14,960 --> 00:02:16,206
+So you never see it.
+
+50
+00:02:16,416 --> 00:02:18,068
+You only catch the pieces.
+
+51
+00:02:18,278 --> 00:02:22,300
+But add up their energy, and you get
+the weight of the thing they came from.
+
+52
+00:02:22,950 --> 00:02:25,796
+Do that over and over,
+and watch what piles up.
+
+53
+00:02:26,006 --> 00:02:29,249
+The peak on the far right is
+a particle we already knew.
+
+54
+00:02:29,459 --> 00:02:30,490
+But this one?
+
+55
+00:02:30,700 --> 00:02:32,771
+It's called X twenty-three seventy.
+
+56
+00:02:32,981 --> 00:02:34,951
+And it weighs two and a half protons.
+
+57
+00:02:35,901 --> 00:02:36,963
+The right weight.
+
+58
+00:02:37,173 --> 00:02:38,226
+But is it glue?
+
+59
+00:02:38,436 --> 00:02:41,700
+If there were quarks inside, they
+should give themselves away.
+
+60
+00:02:42,250 --> 00:02:43,082
+Clue one.
+
+61
+00:02:43,292 --> 00:02:45,983
+Quarks carry electric
+charge, so things built
+
+62
+00:02:45,983 --> 00:02:48,591
+from quarks can shine as they fall apart.
+
+63
+00:02:48,801 --> 00:02:50,468
+Gluons have no charge.
+
+64
+00:02:50,678 --> 00:02:52,059
+Glue should stay dark.
+
+65
+00:02:52,269 --> 00:02:53,859
+These two particles shine.
+
+66
+00:02:54,069 --> 00:02:55,623
+X twenty-three seventy?
+
+67
+00:02:55,833 --> 00:02:56,879
+Not a flicker.
+
+68
+00:02:57,629 --> 00:02:58,499
+Clue two.
+
+69
+00:02:58,709 --> 00:03:03,220
+Quarks come in flavors, so things built
+from quarks usually play favorites.
+
+70
+00:03:03,430 --> 00:03:05,511
+Glue has no flavor, so it can't.
+
+71
+00:03:05,721 --> 00:03:09,984
+And there is one way to break apart
+that only works if you have a favorite.
+
+72
+00:03:10,194 --> 00:03:11,303
+They looked for it.
+
+73
+00:03:11,513 --> 00:03:12,323
+Nothing.
+
+74
+00:03:13,073 --> 00:03:17,234
+So in the summer of twenty twenty-six,
+the Beijing team made the claim.
+
+75
+00:03:17,444 --> 00:03:19,663
+This particle is mostly glueball.
+
+76
+00:03:20,513 --> 00:03:21,577
+Is it settled?
+
+77
+00:03:21,787 --> 00:03:22,458
+No.
+
+78
+00:03:22,668 --> 00:03:24,494
+Few doubt that something is there.
+
+79
+00:03:24,704 --> 00:03:27,036
+The argument is about what's inside.
+
+80
+00:03:27,586 --> 00:03:32,066
+One rival idea is two heavy cousins
+of the proton, clinging together.
+
+81
+00:03:32,276 --> 00:03:33,651
+Their weight fits too.
+
+82
+00:03:33,861 --> 00:03:38,251
+Another says that clue two may be a
+mirage, made by overlapping bumps.
+
+83
+00:03:38,801 --> 00:03:42,941
+And that predicted weight comes from a
+simpler world, with no quarks in it.
+
+84
+00:03:43,151 --> 00:03:45,335
+In ours, glue and quarks can mix.
+
+85
+00:03:45,545 --> 00:03:47,126
+So it could be partly both.
+
+86
+00:03:48,076 --> 00:03:49,816
+So here's how to tell a friend.
+
+87
+00:03:50,026 --> 00:03:51,620
+Light can't stick to light.
+
+88
+00:03:51,830 --> 00:03:53,602
+But gluons stick to gluons.
+
+89
+00:03:53,812 --> 00:03:56,607
+So they can make a ball,
+with no matter inside,
+
+90
+00:03:56,607 --> 00:03:59,145
+that still weighs more than two protons.
+
+91
+00:03:59,795 --> 00:04:02,420
+And in Beijing, they may
+have caught the first one.
+
+92
+00:04:03,170 --> 00:04:06,824
+Everything you've ever touched is
+matter, held together by force.
+
+93
+00:04:07,034 --> 00:04:09,617
+This would be force, holding on to itself.
