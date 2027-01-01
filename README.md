@@ -175,4 +175,7 @@ Also here:
 
 ## Versions
 
-- **1 January 2027:** the first complete version, with all 95 films ([files as of then](https://github.com/zwangab91/science-explainer/tree/742bfe5491b5106b5fed7c990de0814560bdb80b)). The film and package checksums listed there say which files on Google Cloud Storage belong to it.
+The film and package checksums listed in a version say which files on Google Cloud Storage belong to it.
+
+- **Current, late on 1 January 2027:** all 96 films. The Twin Paradox was restructured after four independent reviews, and The Numbers was added ([files of this version](https://github.com/zwangab91/science-explainer/tree/3001be909807cf31f642494f8b7f6ffc5d19f5fd)).
+- **Early on 1 January 2027:** the first complete version, with 95 films and the 12:17 cut of The Twin Paradox ([files of that version](https://github.com/zwangab91/science-explainer/tree/742bfe5491b5106b5fed7c990de0814560bdb80b)). The cloud storage now serves the newer Twin Paradox film and package, so those two no longer match that version's checksums.
