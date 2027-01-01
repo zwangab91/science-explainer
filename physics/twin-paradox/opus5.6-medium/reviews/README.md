@@ -25,16 +25,12 @@ After that, a fifth Claude checked both new films. See the [fact-check](../fact-
 
 > For each independent reviewer, please watch the whole video without subsampling of frames.
 
-The coordinating Claude passed on the second message to all four with this note:
+The coordinating Claude passed on the second message to all four with this note, shortened by a name:
 
 > The new requirement is attached: cover every frame of the film, start to finish, with none skipped (about 22,100 frames at 30 per second). Packing consecutive frames into contact sheets is fine if each frame stays readable. An automatic frame comparison can help, but it doesn't replace looking. In your report, state exactly which frames you looked at and at what size, and say plainly if any part was not covered.
 
-The coordinator's starting instruction, as the Opus xhigh reviewer received it (the others may have had small differences):
+The coordinator's starting instruction, as the Opus xhigh reviewer received it (the others may have had small differences). Its name for the project owner and the storage paths are replaced:
 
-> # Brief as given to the Opus xhigh reviewer
->
-> ## The coordinator's task brief (1 January 2027, 16:07 UTC)
->
 > You are one of the four independent reviewers the project owner asks for in the attached message: Opus 5.6 at xhigh effort. Review only. The film's own thread handles changes and the new voice, so don't edit or replace any film file.
 >
 > The film is <project files>/twin-paradox/twin-paradox.mp4 (12:17), with subtitles in twin-paradox.srt beside it. Judge the finished film itself, picture and sound, on the project owner's four points: scientific correctness and rigor, simplicity and clarity of explanation, narrative structure, and narration quality (pace and naturalness). On pace, go segment by segment and say where a first-time viewer needs more time. The project owner's YouTube link is the reference for a natural voice. If you can't hear or open something, say so and say what you measured instead.
@@ -42,7 +38,3 @@ The coordinator's starting instruction, as the Opus xhigh reviewer received it (
 > To stay independent, form your judgment without reading the other reviewers' threads or reports, or the earlier reports in <project files>/fact-checks/. Project memory also holds verdicts on this film, so leave those aside.
 >
 > Save your report as <project files>/reviews/twin-paradox/opus-xhigh.md, with findings ranked by importance, each with its timestamp and a suggested fix. Then give the project owner the short version in this thread.
->
-> ## The coordinator's later note about covering every frame (1 January 2027, 16:13 UTC)
->
-> The project owner's new requirement is attached: cover every frame of the film, start to finish, with none skipped (about 22,100 frames at 30 per second). Packing consecutive frames into contact sheets is fine if each frame stays readable. An automatic frame comparison can help, but it doesn't replace looking. In your report, state exactly which frames you looked at and at what size, and say plainly if any part was not covered.
