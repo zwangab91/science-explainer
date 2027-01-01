@@ -22,6 +22,18 @@ A light clock with mirrors a distance h apart ticks in time h/c at rest. When it
 
 At 0.8c this is a 3-4-5 triangle: 3 years for Ada, 4 light-years travelled, 5 years for Ben. The film draws the slant at that exact angle and shortens the moving ship to 60% of its length.
 
+**Why the times fit Pythagoras.** The triangle is made of distances, not times. The film imagines a light clock 3 light-years tall, so its flash crosses exactly once on the way out.
+
+- **Slanted side:** the flash’s path for Ben, 5 light-years in his 5 years.
+- **Bottom:** the ship’s path for Ben, 0.8 × 5 = 4 light-years.
+- **Upright side:** the distance between the mirrors, √(5² − 4²) = 3 light-years.
+
+On the ship the mirrors stand still, so the same flash goes straight up that 3 light-years. Light has the same speed for Ada, so the trip takes her 3 years.
+
+The height is the same for both twins. If motion shortened lengths across its direction, two equal upright poles flying past each other would each have to be the shorter one as they passed, which is impossible.
+
+A real clock is small and ticks many times. Each tick makes a triangle with the same 3-4-5 shape, so the totals keep the same ratio.
+
 ## Counting the flashes
 
 Each twin sends one flash per birthday. The received rate is the relativistic Doppler factor:

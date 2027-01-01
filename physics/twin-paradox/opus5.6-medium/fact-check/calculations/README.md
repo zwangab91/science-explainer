@@ -10,3 +10,5 @@ Written for the fact-check. The six relativity films were first checked by one s
 - `telescope-output.txt`: the output.
 - `head_start.py`: the 11:31 cut, mainly the new passages at 4:33 to 5:07 and 5:34 to 8:03. Ada's 97.6% and 22% worked out from the turn and the reunion themselves, the two races of light, the 3.2-year gap, whether the shortcut "speed times distance" always works, and ages read off the screen. Run: `python3 head_start.py` (no extra packages). Result: every number agrees with the film.
 - `head_start-output.txt`: the output.
+- `triangle.py`: the 12:17 cut, the new scene at 1:13 to 2:17. The film's chain of steps from 4 light-years and 80% of light speed to 3 years, a separate check that the same flash goes straight up on the ship, many small ticks adding up to one big triangle, and why motion cannot change heights. Run: `python3 triangle.py` (no extra packages). Result: every step agrees with the film.
+- `triangle-output.txt`: the output.

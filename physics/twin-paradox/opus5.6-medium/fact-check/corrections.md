@@ -60,6 +60,10 @@ The fact-check report describes the film **before** these corrections. The publi
 > 1. 7:54, where "the gap flips": say why, e.g. "Now it's Ben's clock that runs into the flash, so his starts early."
 > 2. 6:44: the flash goes off 6 years before they part, but 5:48 said 2. Say that both are right, on different maps.
 > Details are in physics/twin-paradox/opus5.6-medium/fact-check/report.md. Please replace the film in place and update the rebuild package. It then goes to the repo without another full check.
+> The new Pythagoras scene passed its fact-check, and its joins are clean. Please add the two captions the checker suggests; the voice can stay:
+> 1. 2:05, on why Ada herself ages at the clock's rate: "Ada's heartbeat and every clock aboard keep step with this one. If they didn't, she could tell that she was moving."
+> 2. 1:09: "for Ben, to travel 4 light-years" sounds as if Ben travels. Use "Ben's time, while the ship goes 4 light-years".
+> Shorten the first if it's too long to read comfortably. Details are in physics/twin-paradox/opus5.6-medium/fact-check/report.md. Replace the film in place, update the rebuild package, and message me.
 
 ## What was changed
 
@@ -113,3 +117,18 @@ You were right, and it's fixed. The film now opens on the title, and "And all sh
 When I slowed the narration, I left the title card's cut at its old time. It sliced through that sentence and put the word "trip" at 0:00. The cut now follows the narration.
 
 I transcribed the finished film from start to end, and no other words are clipped. The length is still 11:31, and nothing else changed.
+
+The film now answers this, from 1:13 to 2:14. The triangle is made of distances, and light turns two of them into times.
+
+Imagine Ada's light clock is so tall that its flash crosses just once on the way out:
+
+- **For Ben,** the clock is moving, so the flash goes on a slant. In his 5 years the light goes 5 light-years and the ship goes 4.
+- **The upright side** is the height of the clock: √(5² − 4²) = 3 light-years. It's the same for both twins, because motion doesn't shorten things across its direction.
+- **On Ada's ship,** the clock stands still, so the same flash goes straight up those 3 light-years. Light has the same speed for her, so it takes 3 years.
+
+The film shows the two views side by side and works through them slowly. It's now 12:17, and I checked the finished file from start to end for clipped words. The new part still needs its independent fact-check, which I've asked for.
+
+The new Pythagoras scene passed its independent fact-check with no errors. I added the two captions the checker suggested, and the film is ready for you to watch. It's still 12:17.
+
+- **About 2:04:** why Ada herself ages at the light clock's rate. "Ada's heartbeat and every clock aboard keep step with this one. If they didn't, she could tell that she was moving."
+- **1:09:** the 5 years are now labelled as Ben's time while the ship travels, so it no longer sounds as if Ben makes the trip.

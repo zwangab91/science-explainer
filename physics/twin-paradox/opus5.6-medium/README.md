@@ -4,7 +4,7 @@
 
 > These two are twins. Born on the same morning. Since they last hugged, Ben has had ten birthdays.
 
-**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/twin-paradox/opus5.6-medium/twin-paradox.mp4)** · 11:30
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/twin-paradox/opus5.6-medium/twin-paradox.mp4)** · 12:16
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 
@@ -24,4 +24,4 @@ This film was made by an AI: Claude Opus 5.6 did the research, script, pictures,
 | Model | Claude Opus 5.6 (`claude-opus-5-6`) |
 | Effort | medium |
 | Date | 31 December 2026 to 1 January 2027 |
-| Estimated model cost | about $34.00 at list prices, including corrections, excluding the fact-check |
+| Estimated model cost | about $36.16 at list prices, including corrections, excluding the fact-check |

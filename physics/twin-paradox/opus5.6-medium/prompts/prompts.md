@@ -287,3 +287,32 @@ Removed: internal message ids, private links and storage paths, and lines about 
 **Project owner** (written 01:50 UTC, 1 January 2027):
 
 > I think the first few scenes is cut improperly? I just heard a "trip" and nothing else.
+>
+> [A screenshot of the film was attached.]
+
+## 18. Follow-up (02:29 UTC, 1 January 2027)
+
+**Coordinator:**
+
+> the project owner asks why the triangle at about 1:11 to 1:31 obeys Pythagoras (message attached). The film says the side that's left "belongs to Ada's own clock" without giving the reason. Please add that step, in voice and picture, at the same slow pace:
+> - The triangle is made of distances, the path of the light in Ada's clock. Picture a clock so tall that the light crosses it once on the way out.
+> - Slanted side: the light's path as Ben sees it, 5 light-years in 5 years. Bottom: the ship moves 5 x 0.8 = 4. Upright: the distance between the mirrors.
+> - On Ada's ship the clock stands still, so the same flash goes straight up that upright side. Light has the same speed for her, 1 light-year a year, so its length is her time: 3.
+> - The height is the same for both, because the mirrors are separated across the direction of motion.
+> - A small clock makes many small triangles of the same shape, which add up to this one (a caption is enough).
+> The clearest picture I found is the two views side by side: the flash going straight up on the ship, and the same flash on a slant for Ben. I posted a drawing like that in the project chat. The length may grow. Everything after this scene shifts, so check the title cut, the captions and the sentence joins again in the finished MP4.
+
+**Project owner** (written 02:28 UTC, 1 January 2027):
+
+> Here, viewers may wonder why the ada's time, ben's time, and ship's time satisfy Pythagorus theorem? Why?
+>
+> [A screenshot of the film was attached.]
+
+## 19. Follow-up (03:23 UTC, 1 January 2027)
+
+**Coordinator:**
+
+> The new Pythagoras scene passed its fact-check, and its joins are clean. Please add the two captions the checker suggests; the voice can stay:
+> 1. 2:05, on why Ada herself ages at the clock's rate: "Ada's heartbeat and every clock aboard keep step with this one. If they didn't, she could tell that she was moving."
+> 2. 1:09: "for Ben, to travel 4 light-years" sounds as if Ben travels. Use "Ben's time, while the ship goes 4 light-years".
+> Shorten the first if it's too long to read comfortably. Details are in physics/twin-paradox/opus5.6-medium/fact-check/report.md. Replace the film in place, update the rebuild package, and message me.

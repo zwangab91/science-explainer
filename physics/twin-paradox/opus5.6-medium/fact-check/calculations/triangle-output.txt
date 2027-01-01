@@ -1,0 +1,15 @@
+1. The film's order of steps, each from the one before
+   Ben's time 5 years, light's path 5, ship's path 4, height 3 light-years, Ada's time 3 years, ratio 60%
+2. Separate check: carry the flash's start and end over to the ship (Lorentz transformation)
+   start: time 0, sideways 0, up 0; end: time 3.0, sideways 0.0, up 3.0. So straight up, 3 light-years, 3 years
+   Ada reaches the star at her time 3.0, the same moment as the flash reaches the top: one crossing, as said
+3. A small clock: many ticks instead of one
+         1 crossings: slants add up to 5.000000, heights to 3.000000, ship 4.000000; each triangle has the same shape: height / slant 0.600
+      1000 crossings: slants add up to 5.000000, heights to 3.000000, ship 4.000000; each triangle has the same shape: height / slant 0.600
+   1000000 crossings: slants add up to 5.000000, heights to 3.000000, ship 4.000000; each triangle has the same shape: height / slant 0.600
+4. Two equal upright poles passing: suppose motion changed heights by a factor f.
+   Ben finds hers f times his, she finds his f times hers. Their tips meet at one place, so both are true at once:
+   f x f = 1, so f = 1. Neither shorter nor longer. (Along the motion the two ends are compared at two places, and
+   the twins disagree about what is 'at the same time', so there is no such conflict.)
+5. Drawn to scale? (640-pixel-wide frame) base 187 to 344, height 141 to 260, mirrors 43 wide on the ship, 26 for Ben
+   height 3.03 light-years, slant 5.02, mirror squeezed to 0.60 (should be 0.60)

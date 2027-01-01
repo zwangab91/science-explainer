@@ -69,16 +69,46 @@ function clock(t){back(t);const a=t<s('c2')?1:0;
   const d1=h*zig(d/h),d2=Math.min(d,Ls),fd=cl(Math.min((per-lp)/.22,lp/.12));g.globalAlpha=Rr*fd;line(g,[[X1,yb],[X1,yb-Math.min(d,h)]],BEN,7,d>h?.45:1);line(g,[[X2,yb],[X2+dx*d2/Ls,yb-h*d2/Ls]],ADA,7);dot(g,X1,yb-d1,15,'#e9f3ff',1,5);dot(g,X2+dx*d2/Ls,yb-h*d2/Ls,15,'#fff0d4',1,5);
   if(d>2*h){const q=(d-2*h)/v;ring(g,X1,yb,20+q*200,BEN,4,cl(1-q))}if(d>h){const q=(d-h)/v;ring(g,X1,yt,20+q*200,BEN,4,cl(1-q));txt(x,'tick',X1+160,yt+14,{size:48,font:'FrI',color:BEN,a:Rr*cl(3-lp)*1.2})}if(d>Ls){const q=(d-Ls)/v;ring(g,X2+dx,yt,20+q*200,ADA,4,cl(1-q));txt(x,'tick',X2+dx+150,yt+14,{size:48,font:'FrI',color:ADA,a:Rr*cl(3-lp)*1.2})}
   g.restore();txt(x,"Ben's clock",X1,yb+92,{size:34,color:BEN,a:Rr});txt(x,"Ada's clock, measured from Earth",X2+dx/2,yb+92,{size:34,color:ADA,a:Rr});txt(x,'same speed of light',960,240,{size:46,font:'Fr',a:Rr*PE(t,s('c3',1),s('c3',1)+.6)})}
- // 3-4-5, with the working
- const Z=PE(t,s('c4'),s('c4')+.5);if(Z>0){const q=142,X=400,Y=800,B=X+4*q,A1=PE(t,k_('c_l')+.1,k_('c_l')+1.7),A0=PE(t,k_('c_s'),k_('c_s')+1.1),A2=PE(t,k_('c_3'),k_('c_3')+.9);
-  g.save();g.globalAlpha=Z;g.fillStyle=`rgba(255,227,160,${.07*A2})`;g.beginPath();g.moveTo(X,Y);g.lineTo(B,Y);g.lineTo(B,Y-3*q);g.fill();line(g,[[X,Y],[X+4*q*A0,Y]],INK,6,A0>0?.75:0);line(g,[[X,Y],[X+4*q*A1,Y-3*q*A1]],'#ffe3a0',9,A1>0?1:0);line(g,[[B,Y],[B,Y-3*q*A2]],ADA,9,A2>0?1:0);if(A1>0&&A1<1)dot(g,X+4*q*A1,Y-3*q*A1,14,'#fff0c4',1,6);g.restore();
-  for(let i=0;i<=5;i++)if(A1*5>=i-.01&&A1>0)dot(g,X+.8*q*i,Y-.6*q*i,8,'#ffe3a0',Z,3);for(let i=0;i<=3;i++)if(A2*3>=i-.01&&A2>0)dot(g,B,Y-q*i,9,ADA,1,3);
-  {const o=Z*(1-PE(t,k_('c_l')-.1,k_('c_l')+.5)),go=P(t,s('c4')+.8,k_('c_5')+3.4),w=PE(t,s('c4')+.1,s('c4')+.7);if(o>0){line(g,[[X,Y-230],[lerp(X,B,w),Y-230]],DIM,3,.7*o);dot(g,X,Y-230,16,BEN,o,3);dot(g,B,Y-230,16,'#ffd27a',o*w,4);if(go>0)line(g,[[X,Y-230],[lerp(X,B,go),Y-230]],ADA,7,o);dot(g,lerp(X,B,go),Y-230,11,ADA,o,4);txt(x,'Earth',X,Y-170,{size:30,color:BEN,a:o});txt(x,'the star',B,Y-170,{size:30,color:'#ffd27a',a:o*w});txt(x,'4 light-years',X+2*q,Y-280,{size:40,font:'Fr',a:o*w})}}
-  txt(x,'light goes 5',X+2*q-50,Y-1.5*q-40,{size:46,font:'Fr',color:'#ffe3a0',align:'right',a:PE(t,k_('c_l')+.7,k_('c_l')+1.3)});txt(x,'ship goes 4',X+2*q,Y+66,{size:46,font:'Fr',a:PE(t,k_('c_s')+.4,k_('c_s')+1)});txt(x,'3 left',B+34,Y-1.4*q,{size:46,font:'Fr',color:ADA,align:'left',a:A2});
-  const K=(str,y,c,a,z=46)=>txt(x,str,1200,y,{size:z,font:'Fr',color:c,align:'left',a:a*Z}),k1=PE(t,k_('c_5')+2.4,k_('c_5')+3),k3=PE(t,k_('c_3')+2.2,k_('c_3')+2.8),k5=PE(t,k_('c_60')-.1,k_('c_60')+.4);
-  K('4 light-years ÷ 0.8 = 5 years',380,BEN,k1);txt(x,'for Ben, on the way out',1200,424,{size:28,color:DIM,align:'left',a:k1});K('√(5² − 4²) = 3 years',540,ADA,k3);txt(x,'for Ada, on the way out',1200,584,{size:28,color:DIM,align:'left',a:PE(t,k_('c_a')-.1,k_('c_a')+.4)});K('3 ÷ 5 = 60%',700,INK,k5,72);{const h1=PE(t,k_('c_home')-.1,k_('c_home')+.4);txt(x,'and the way home, the same again:',1200,790,{size:28,color:DIM,align:'left',a:h1*Z});K('Ben  5 + 5 = 10',850,BEN,PE(t,k_('c_ten')-.1,k_('c_ten')+.4));K('Ada  3 + 3 = 6',910,ADA,PE(t,k_('c_six')-.1,k_('c_six')+.4))}
-  txt(x,'A giant light clock on the ship: its flash crosses just once on the way out. Lengths in light-years.',960,1000,{size:26,color:DIM,a:Z*PE(t,k_('c_5')+.8,k_('c_5')+1.4)})}}
-add(RA,'whoosh',.8);{const T5=HL/.6/vL;for(let i=1;i<=4;i++)add(RA+i*T5,'tick',i%2)}{const z=s('c3')+.25;for(let i=0;z+i*3<s('c4')-1;i++){add(z+i*3+1.15,'tick',1);if(z+i*3+1.92<s('c4')-.3)add(z+i*3+1.92,'tick',0);if(z+i*3+2.3<s('c4')-.3)add(z+i*3+2.3,'tick',1)}}add(k_('c_5')+2.5,'chime',.4);add(k_('c_3')+2.4,'chime',.5);add(k_('c_60')+.1,'chime',.6);
+ // 3-4-5: the same flash on her ship (straight up) and for Ben (on a slant), then the working
+ const Z=PE(t,s('c4'),s('c4')+.5);if(Z>0){const q=118,X=560,Y=780,B=X+4*q,C=250,H3=3*q,m=k_,LT='#ffe3a0',ly='light-years';
+  // the trip out
+  {const x0=400,x1=968,yy=570,o=Z*(1-PE(t,m('c_tall')-.3,m('c_tall')+.4)),go=P(t,s('c4')+.8,m('c_5')+3.4),w=PE(t,s('c4')+.1,s('c4')+.7);if(o>0){line(g,[[x0,yy],[lerp(x0,x1,w),yy]],DIM,3,.7*o);dot(g,x0,yy,16,BEN,o,3);dot(g,x1,yy,16,'#ffd27a',o*w,4);if(go>0)line(g,[[x0,yy],[lerp(x0,x1,go),yy]],ADA,7,o);dot(g,lerp(x0,x1,go),yy,11,ADA,o,4);txt(x,'Earth',x0,yy+60,{size:30,color:BEN,a:o});txt(x,'the star',x1,yy+60,{size:30,color:'#ffd27a',a:o*w});txt(x,'4 light-years',(x0+x1)/2,yy-50,{size:40,font:'Fr',a:o*w})}}
+  // her ship: the clock grows tall, the flash goes straight up
+  const G=PE(t,m('c_tall')+.9,m('c_tall')+3.6),A0=PE(t,m('c_tall')-.1,m('c_tall')+.6),hc=lerp(46,H3,G),U1=P(t,m('c_own')+2.5,m('c_own')+4.7),U2=P(t,m('c_a')+1.6,m('c_a')+4.6),again=PE(t,m('c_a')-.1,m('c_a')+.5),up=t<m('c_a')?U1:U2;
+  if(A0>0){mirror(C,Y-hc,130,1,A0);mirror(C,Y,130,0,A0);txt(x,'On her ship',C,300,{size:40,font:'Fr',color:ADA,a:PE(t,m('c_own')-.1,m('c_own')+.5)});txt(x,'the clock stands still',C,344,{size:26,color:DIM,a:PE(t,m('c_own')+.3,m('c_own')+.9)});
+   line(g,[[C,Y],[C,Y-H3]],ADA,4,.3*(U1>=1?1:0)*A0);if(up>0){line(g,[[C,Y],[C,Y-H3*up]],t<m('c_a')?LT:ADA,9,1);dot(g,C,Y-H3*up,14,'#fff0c4',1,6)}
+   else if(A0>0)dot(g,C,Y,12,'#fff0c4',A0*PE(t,m('c_own')-.3,m('c_own')+.3),5);
+   if(t>=m('c_a'))for(let i=1;i<=3;i++)if(U2*3>=i-.01){dot(g,C,Y-q*i,9,ADA,1,3);txt(x,String(i),C+36,Y-q*i+(i==3?34:12),{size:30,font:'Fr',color:ADA,align:'left',a:1})}
+   txt(x,'how long?',C+32,Y-H3/2+12,{size:30,color:DIM,align:'left',a:PE(t,m('c_own')+4.4,m('c_own')+4.9)*(1-PE(t,m('c_l2')-.3,m('c_l2')+.3))});
+   txt(x,'3 years',C,Y+78,{size:46,font:'Fr',color:ADA,a:PE(t,m('c_a2')+2.9,m('c_a2')+3.5)})}
+  // for Ben: the ship carries the mirrors along, so the same flash slants
+  const R=PE(t,m('c_l')-.1,m('c_l')+.6),f=E(P(t,m('c_l')+1.2,m('c_l')+4.8)),lit=PE(t,m('c_t1')-.1,m('c_t1')+.4),A2=PE(t,m('c_3')+.2,m('c_3')+1.3);
+  if(R>0){const Xm=X+4*q*f,thin=.6;txt(x,'For Ben',X+2*q,300,{size:40,font:'Fr',color:BEN,a:R});txt(x,'the clock moves with the ship',X+2*q,344,{size:26,color:DIM,a:R*PE(t,m('c_l')+.3,m('c_l')+.9)});
+   mirror(X,Y-H3,130*thin,1,R*.3);mirror(X,Y,130*thin,0,R*.3);mirror(Xm,Y-H3,130*thin,1,R);mirror(Xm,Y,130*thin,0,R);
+   g.save();g.fillStyle=`rgba(255,227,160,${.08*A2})`;g.beginPath();g.moveTo(X,Y);g.lineTo(B,Y);g.lineTo(B,Y-H3);g.fill();g.restore();
+   if(f>0){line(g,[[X,Y],[Xm,Y]],INK,6,.75);line(g,[[X,Y],[Xm,Y-H3*f]],LT,9,1);if(f<1)dot(g,Xm,Y-H3*f,14,'#fff0c4',1,6)}
+   const c5=P(t,m('c_l2')+.2,m('c_l2')+2.8);for(let i=0;i<=5;i++)if(c5*5>=i-.01&&c5>0)dot(g,X+.8*q*i,Y-.6*q*i,8+4*lit*(1-PE(t,m('c_t2')-.2,m('c_t2')+.3)),LT,1,3);
+   txt(x,'light goes 5',X+2*q-46,Y-1.5*q-34,{size:42,font:'Fr',color:LT,align:'right',a:PE(t,m('c_l2')+1.6,m('c_l2')+2.2)*(1-lit)});txt(x,'light goes 5',X+2*q-46,Y-1.5*q-66,{size:42,font:'Fr',color:LT,align:'right',a:lit});txt(x,'= 5 years for Ben',X+2*q-58,Y-1.5*q-24,{size:27,color:BEN,align:'right',a:lit});
+   txt(x,'ship goes 4',X+2*q,Y+78,{size:42,font:'Fr',a:PE(t,m('c_s')+.2,m('c_s')+.8)});
+   // same height
+   const h=PE(t,m('c_h')-.1,m('c_h')+1.2),hf=.55*(1-PE(t,m('c_3')-.2,m('c_3')+.5));if(h>0&&hf>0){g.save();g.setLineDash([10,12]);line(g,[[C+70,Y-H3-13],[lerp(C+70,B-45,h),Y-H3-13]],INK,3,hf);line(g,[[C+70,Y+13],[lerp(C+70,B-45,h),Y+13]],INK,3,hf);g.restore();txt(x,'same height',(C+X)/2+10,Y-H3-36,{size:30,font:'FrI',a:hf*1.8*PE(t,m('c_h')+1.2,m('c_h')+1.8)})}
+   if(A2>0){line(g,[[B,Y],[B,Y-H3*A2]],ADA,9,1);const a=22;line(g,[[B-a,Y],[B-a,Y-a],[B,Y-a]],INK,3,.8*PE(t,m('c_3')+3.2,m('c_3')+3.8))}
+   const n3=PE(t,m('c_3b')-.1,m('c_3b')+.5),l3=PE(t,m('c_t2')-.1,m('c_t2')+.4);for(let i=0;i<=3;i++)dot(g,B,Y-q*i,9+4*l3*(1-PE(t,m('c_60')-.3,m('c_60')+.2)),ADA,n3,3);txt(x,'clock',B+26,Y-1.5*q-8,{size:34,font:'Fr',color:ADA,align:'left',a:n3*(1-l3)});txt(x,'3 tall',B+26,Y-1.5*q+34,{size:34,font:'Fr',color:ADA,align:'left',a:n3*(1-l3)});
+   txt(x,'light goes 3',B+22,Y-1.5*q-8,{size:34,font:'Fr',color:ADA,align:'left',a:l3});txt(x,'= 3 years',B+22,Y-1.5*q+30,{size:25,color:ADA,align:'left',a:l3})}
+  // the working
+  const KX=1310,K=(str,y,c,a,z=44)=>txt(x,str,KX,y,{size:z,font:'Fr',color:c,align:'left',a:a*Z}),N=(str,y,a)=>txt(x,str,KX,y,{size:26,color:DIM,align:'left',a:a*Z});
+  const k1=PE(t,m('c_5')+2.4,m('c_5')+3),k3=PE(t,m('c_sq')+1.9,m('c_sq')+2.5),k4=PE(t,m('c_a2')+2.9,m('c_a2')+3.5),k5=PE(t,m('c_60')-.1,m('c_60')+.4),h1=PE(t,m('c_home')-.1,m('c_home')+.4);
+  K('4 ÷ 0.8 = 5 years',300,BEN,k1);N("Ben's time, while the ship",340,k1);N('goes 4 light-years',375,k1);
+  K('√(5² − 4²) = 3 light-years',456,INK,k3);N("the height of Ada's clock",496,k3);
+  K('3 years',582,ADA,k4);N('for her light to go 3 light-years',622,k4);
+  K('3 ÷ 5 = 60%',716,INK,k5,66);
+  N('and the way home, the same again:',784,h1);K('Ben  5 + 5 = 10',836,BEN,PE(t,m('c_ten')-.1,m('c_ten')+.4));K('Ada  3 + 3 = 6',890,ADA,PE(t,m('c_six')-.1,m('c_six')+.4));
+  // small print
+  const sm=(a,p,o)=>p.forEach((q,i)=>txt(x,q,960,968+i*40,{size:25,color:DIM,a:a*Z*o}));
+  sm(1,['An imaginary giant clock; every length is in light-years. A real clock is small and ticks many times:','each tick makes a small triangle of this same shape, and they all add up to this one.'],PE(t,m('c_tall')+1,m('c_tall')+1.6)*(1-PE(t,m('c_h')-.3,m('c_h')+.2)));
+  sm(1,['Why not across? Let two equal upright poles fly past each other. If motion shortened them,','each would have to be shorter than the other as they pass. That is impossible.'],PE(t,m('c_h')+2.4,m('c_h')+3)*(1-PE(t,m('c_sq')-.1,m('c_sq')+.5)));
+  sm(1,["Ada's heartbeat and every clock aboard keep step with this one.","If they didn't, she could tell that she was moving."],PE(t,m('c_a2')+2.9,m('c_a2')+3.5)*(1-PE(t,m('c_home')-.1,m('c_home')+.5)))}}
+add(RA,'whoosh',.8);{const T5=HL/.6/vL;for(let i=1;i<=4;i++)add(RA+i*T5,'tick',i%2)}{const z=s('c3')+.25;for(let i=0;z+i*3<s('c4')-1;i++){add(z+i*3+1.15,'tick',1);if(z+i*3+1.92<s('c4')-.3)add(z+i*3+1.92,'tick',0);if(z+i*3+2.3<s('c4')-.3)add(z+i*3+2.3,'tick',1)}}add(k_('c_5')+2.5,'chime',.4);add(k_('c_own')+4.7,'tick',1);add(k_('c_l')+1.2,'whoosh',.6);add(k_('c_l')+4.6,'tick',1);add(k_('c_3b')+.1,'chime',.5);add(k_('c_a')+4.6,'tick',1);add(k_('c_a2')+3,'chime',.5);add(k_('c_60')+.1,'chime',.6);
 // ================= relativity of motion
 const P2=O(70.05);
 function rel(t){reset();const u=t-O(66.8);ea.spin(4.1+u*.015,u*.001);

@@ -59,11 +59,11 @@ Six frames against the published mp4 (which is compressed, so 1.0 is not expecte
 | Film frame | Time | SSIM | PSNR |
 |---|---|---|---|
 | 47 | 1.567 s | 0.983 | 45.1 dB |
-| 2220 | 74.000 s | 0.994 | 50.3 dB |
-| 9000 | 300.000 s | 0.992 | 47.4 dB |
-| 11600 | 386.667 s | 0.995 | 49.7 dB |
-| 16400 | 546.667 s | 0.994 | 49.3 dB |
-| 19700 | 656.667 s | 0.988 | 45.9 dB |
+| 3600 | 120.000 s | 0.994 | 49.0 dB |
+| 9000 | 300.000 s | 0.993 | 48.3 dB |
+| 11600 | 386.667 s | 0.995 | 50.8 dB |
+| 16400 | 546.667 s | 0.992 | 47.5 dB |
+| 19700 | 656.667 s | 0.994 | 47.6 dB |
 
 - The first 120 frames of part `p2`, drawn as a 160-frame piece, are identical to the original after decoding. (The last 39 differ because the encoder looks ahead, and a short piece ends sooner.)
 - `REMAKE=1`: the narration, `cues.json`, `events.json`, the final sound and the captions are all byte for byte the original.

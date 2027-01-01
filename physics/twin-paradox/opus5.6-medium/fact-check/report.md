@@ -1,8 +1,68 @@
 # Fact-check: Twin Paradox
 
-**Film:** `twin-paradox/twin-paradox.mp4` (11:31, the current cut). Checked 1 January 2027 by a fresh Claude that did not make the film. The checks of the earlier 10:01, 4:59 and 4:30 cuts are kept below. Their timestamps belong to those cuts.
+**Film:** `twin-paradox/twin-paradox.mp4` (12:17, the current cut). Checked 1 January 2027 by a fresh Claude that did not make the film. The checks of the earlier 11:31, 10:01, 4:59 and 4:30 cuts are kept below. Their timestamps belong to those cuts.
 
-# Current cut (11:31), 1 January 2027
+# Current cut (12:17), 1 January 2027
+
+## Verdict
+
+**The new scene (1:13 to 2:17) is right, and it answers why the times fit Pythagoras.** No number or picture needs correcting. One caption could be misread, and one further question deserves a caption: why a clock made of light should decide how fast Ada ages.
+
+The rest of the film is the cut checked below, 46 seconds later. The captions I had suggested for that cut are in.
+
+## Real errors
+
+None found.
+
+## The four points of the new scene
+
+| Point | Result |
+|---|---|
+| Straight up on the ship, slanted for Ben | Right. I carried the start and end of the flash over from Ben's view to the ship's, and it goes straight up, 3 light-years in 3 years. It reaches the top just as Ada reaches the star. The drawing is to scale. |
+| "Motion shortens things along the way they move, never across it" (1:39), and the two poles | Right. This is the standard argument, also used in the [Feynman Lectures, chapter 15](https://www.feynmanlectures.caltech.edu/I_15.html). |
+| A small clock's many triangles add up to this one (1:15) | Right. Every small triangle has the same shape, so all three sides add up in step: 5, 4 and 3. |
+| The order of the steps | Right, and it does not go in a circle. 4 ÷ 0.8 gives Ben's 5 years. Light then goes 5 and the ship 4, so the clock is 3 light-years tall. Only then does "light has the same speed for her" turn 3 light-years into 3 years. |
+
+## Would a viewer still wonder?
+
+The main question is answered: the triangle is made of distances, and light turns two of its sides into times. Three small points remain.
+
+1. **2:03, "So that takes three years."** (recommended)
+   - *Why:* this shows how long the flash takes. The film then uses it as Ada's age, without saying why her body should keep step with a flash between mirrors.
+   - *Source:* the same [Feynman chapter](https://www.feynmanlectures.caltech.edu/I_15.html). Any other clock, "operating on any principle whatsoever", and also a person's pulse, must slow "in the same proportion", or the traveler could tell that the ship is moving.
+   - *Fix:* a caption at 2:05: "Ada's heartbeat and every clock aboard keep step with this one. If they didn't, she could tell that she was moving."
+2. **1:09 to 2:26, caption "for Ben, to travel 4 light-years".** (recommended)
+   - *Why:* it reads as if Ben does the traveling.
+   - *Fix:* "Ben's time, while the ship goes 4 light-years".
+3. **1:38, the two poles.** (optional)
+   - *Why:* a careful viewer may ask why the same argument does not forbid shortening along the motion. The difference is that the tips of the poles meet at one place, so both sides must agree which is shorter.
+   - *Fix:* "Let two equal upright poles fly past each other. Their tips meet, so both sides must agree which is shorter. But if motion shortened them, each would be the shorter one. Impossible."
+
+## Joins and first frames
+
+- **First frames:** clean. The film fades in from black to the title. The 11:31 cut showed almost a second of the birthday scene before the title. I missed that in my last check, and it is fixed now.
+- **Joins of the new scene:** clean. At 1:13 the line to the star fades into the clock, and at 2:14 the scene runs on into "3 ÷ 5 = 60%". The voice is not cut off at either join, and the music continues.
+- **The rest:** I compared every frame with the 11:31 cut, at reduced size. Apart from tiny moving dots, such as stars and muons, and a slightly later camera move at 0:21, only the changes below differ.
+
+## Changes since the 11:31 cut, also checked
+
+| Change | Result |
+|---|---|
+| 7:30: "The flash is 6 years early here, 2 on Ben's map. Both are right: each map keeps its own time." | Right. "6 years before they part" would be clearer than "6 years early". |
+| 8:40: "Now Ben's clock runs into the flash, so his starts early, by the same 3.2", with a small picture of the race | Right. Both clocks move right, and Ben's meets the light. |
+| 7:17 and 7:25: arrows under the racing clocks | Fixed, they have heads again. |
+
+## Could not verify
+
+I read the narration from the captions. I checked only the sound level at the joins, and did not listen to the recording.
+
+## Calculation
+
+[triangle.py](calculations/triangle.py) repeats the film's steps and checks them in a second, independent way.
+
+# Earlier cut (11:31), 1 January 2027
+
+From 1:14 on, add 46 seconds to get the times in the current cut.
 
 ## Verdict
 
