@@ -2,7 +2,7 @@
 
 The films are made by programs. The programs work out the physics, draw every frame, record the synthetic voice, compute the music and join it all with ffmpeg. **No video generation model was used**, so running the same programs gives the same film.
 
-90 of 90 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
+91 of 91 films have a complete rebuild package so far. The others have their code in `utils/`, but still lack some inputs, tool versions or build steps. Packages are being added.
 
 ## How to do it
 
@@ -47,7 +47,7 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Why Fast Objects Look Rotated](../rotated-objects/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [The Twin Paradox](../twin-paradox/opus5.6-medium/utils/README.md) | yes | rebuilt in full, see above |
 | [Time Dilation](../muon-time-dilation/opus5.6-medium/utils/README.md) | yes | 16 drawn, as expected |
-| [The Relativity of Simultaneity](../simultaneity/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [The Relativity of Simultaneity](../simultaneity/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [The Michelson–Morley Experiment](../michelson-morley/opus5.6-medium/utils/README.md) | yes | rebuilt in full, see above |
 | [E = mc²](../emc2/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [General Relativity](../general-relativity/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
@@ -57,14 +57,14 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [GPS and Einstein](../gps-and-einstein/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Gravitational Waves](../gravitational-waves/opus5.6-medium/utils/README.md) | yes | not finished yet |
 | [Falling Into a Black Hole](../black-hole-horizon/opus5.6-medium/utils/README.md) | yes | rebuilt in full, see above |
-| [Photographing a Black Hole](../photographing-black-hole/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [Photographing a Black Hole](../photographing-black-hole/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Hawking Radiation](../hawking-radiation/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [The Double Slit](../double-slit/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [The Uncertainty Principle](../uncertainty-principle/opus5.6-medium/utils/README.md) | not tried yet |  |
-| [Quantum Tunnelling](../quantum-tunnelling/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [The Uncertainty Principle](../uncertainty-principle/opus5.6-medium/utils/README.md) | yes | 9 drawn, as expected |
+| [Quantum Tunnelling](../quantum-tunnelling/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Schrödinger's Cat](../schrodingers-cat/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Entanglement and Bell's Theorem](../entanglement/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [The Quantum Eraser](../quantum-eraser/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [The Quantum Eraser](../quantum-eraser/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Quantum Teleportation](../quantum-teleportation/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Quantum Computing](../quantum-computing/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [The Aharonov–Bohm Effect](../aharonov-bohm/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
@@ -77,8 +77,8 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [The Photoelectric Effect](../photoelectric-effect/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Blackbody Radiation](../blackbody-radiation/opus5.6-medium/utils/README.md) | yes | 10 drawn, as expected |
 | [Atomic Spectra](../atomic-spectra/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [Lasers](../lasers/opus5.6-medium/utils/README.md) | not tried yet |  |
-| [Rutherford's Gold Foil](../rutherford-gold-foil/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [Lasers](../lasers/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
+| [Rutherford's Gold Foil](../rutherford-gold-foil/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Standard Model](../standard-model/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Feynman Diagrams](../feynman-diagrams/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [The Higgs Field](../higgs-field/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
@@ -112,7 +112,7 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [What If I Kept Shrinking?](../shrinking/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Magnets and Phase Transitions](../magnets/opus5.6-medium/utils/README.md) | yes | not finished yet |
 | [Renormalization](../renormalization/opus5.6-medium/utils/README.md) | not tried yet |  |
-| [The Quantum Hall Effect](../quantum-hall-effect/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [The Quantum Hall Effect](../quantum-hall-effect/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Transistor](../transistor/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Entropy and the Arrow of Time](../entropy/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Maxwell's Demon](../maxwells-demon/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
@@ -129,7 +129,8 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Maxwell's Equations](../maxwells-equations/opus5.6-medium/utils/README.md) | yes | no quick test in this package |
 | [Euler's Formula](../eulers-formula/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [The Fourier Transform](../fourier-transform/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [False Positives](../false-positives/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [False Positives](../false-positives/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [What Is a Bit?](../what-is-a-bit/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
+| [Random Walks and the Bell Curve](../random-walks-bell-curve/opus5.6-medium/utils/README.md) | not tried yet |  |
 | [Nash Equilibrium](../nash-equilibrium/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [The Repeated Prisoner's Dilemma](../repeated-prisoners-dilemma/opus5.6-medium/utils/README.md) | not tried yet |  |
+| [The Repeated Prisoner's Dilemma](../repeated-prisoners-dilemma/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |

@@ -1,0 +1,717 @@
+{
+"dur": 269.0953333333333,
+"cues": [
+{
+"id": "a1",
+"i": 0,
+"t0": 1.6,
+"t1": 6.326,
+"text": "Drop one little steel ball through these pegs, and nobody can tell you where it will land.",
+"ph": "d\u0279\u02c8\u0251\u02d0p w\u02c8\u028cn l\u02c8\u026a\u027e\u0259l st\u02c8i\u02d0l b\u02c8\u0254\u02d0l \u03b8\u0279u\u02d0 \u00f0i\u02d0z p\u02c8\u025b\u0261z, \u00e6nd n\u02c8o\u028ab\u0251\u02d0di k\u00e6n t\u02c8\u025bl ju\u02d0 w\u02cc\u025b\u0279 \u026at w\u026al l\u02c8\u00e6nd."
+},
+{
+"id": "a2",
+"i": 0,
+"t0": 6.826,
+"t1": 7.898,
+"text": "Left, or right.",
+"ph": "l\u02c8\u025bft, \u0254\u02d0\u0279 \u0279\u02c8a\u026at."
+},
+{
+"id": "a2",
+"i": 1,
+"t0": 8.198,
+"t1": 9.271,
+"text": "Left, or right.",
+"ph": "l\u02c8\u025bft, \u0254\u02d0\u0279 \u0279\u02c8a\u026at."
+},
+{
+"id": "a2",
+"i": 2,
+"t0": 9.571,
+"t1": 11.178,
+"text": "Every bounce is down to luck.",
+"ph": "\u02c8\u025bv\u0279i b\u02c8a\u028ans \u026az d\u02cca\u028an t\u0259 l\u02c8\u028ck."
+},
+{
+"id": "a3",
+"i": 0,
+"t0": 12.078,
+"t1": 14.349,
+"text": "So what happens if we drop three thousand?",
+"ph": "s\u02cco\u028a w\u028ct h\u02c8\u00e6p\u0259nz \u026af wi\u02d0 d\u0279\u02c8\u0251\u02d0p \u03b8\u0279\u02c8i\u02d0 \u03b8\u02c8a\u028az\u0259nd?"
+},
+{
+"id": "a4",
+"i": 0,
+"t0": 18.549,
+"t1": 19.846,
+"text": "Nobody is steering them.",
+"ph": "n\u02c8o\u028ab\u0251\u02d0di \u026az st\u02c8\u026a\u0279\u026a\u014b \u00f0\u02cc\u025bm."
+},
+{
+"id": "a4",
+"i": 1,
+"t0": 20.146,
+"t1": 22.277,
+"text": "And yet, out of all that luck, comes this.",
+"ph": "\u00e6nd j\u02c8\u025bt, \u02cca\u028a\u027e\u0259v \u02c8\u0254\u02d0l \u00f0\u00e6t l\u02c8\u028ck, k\u02c8\u028cmz \u00f0\u02c8\u026as."
+},
+{
+"id": "a4",
+"i": 2,
+"t0": 22.578,
+"t1": 23.875,
+"text": "A smooth, tidy hill.",
+"ph": "\u0250 sm\u02c8u\u02d0\u00f0, t\u02c8a\u026adi h\u02c8\u026al."
+},
+{
+"id": "a5",
+"i": 0,
+"t0": 24.474,
+"t1": 26.651,
+"text": "Pour them again, and you get the same hill.",
+"ph": "p\u02c8\u0254\u02d0\u0279 \u00f0\u02cc\u025bm \u0250\u0261\u02c8\u025bn, \u00e6nd ju\u02d0 \u0261\u025bt \u00f0\u0259 s\u02c8e\u026am h\u02c8\u026al."
+},
+{
+"id": "a5",
+"i": 1,
+"t0": 26.951,
+"t1": 27.655,
+"text": "And again.",
+"ph": "\u00e6nd \u0250\u0261\u02c8\u025bn."
+},
+{
+"id": "a5",
+"i": 2,
+"t0": 27.955,
+"t1": 28.66,
+"text": "And again.",
+"ph": "\u00e6nd \u0250\u0261\u02c8\u025bn."
+},
+{
+"id": "b1",
+"i": 0,
+"t0": 32.26,
+"t1": 35.209,
+"text": "It's called the bell curve, and it isn't only about pegs.",
+"ph": "\u026ats k\u02c8\u0254\u02d0ld \u00f0\u0259 b\u02c8\u025bl k\u02c8\u025c\u02d0v, \u00e6nd \u026a\u027e \u02cc\u026az\u0259nt \u02c8o\u028anli \u0250b\u02cca\u028at p\u02c8\u025b\u0261z."
+},
+{
+"id": "b1",
+"i": 1,
+"t0": 35.509,
+"t1": 37.132,
+"text": "It shows up in people's heights.",
+"ph": "\u026at \u0283\u02c8o\u028az \u02cc\u028cp \u026an p\u02c8i\u02d0p\u0259lz h\u02c8a\u026ats."
+},
+{
+"id": "b1",
+"i": 2,
+"t0": 37.432,
+"t1": 39.279,
+"text": "In the errors of careful measurements.",
+"ph": "\u026an\u00f0\u026a \u02c8\u025b\u0279\u025az \u028cv k\u02c8\u025b\u0279f\u0259l m\u02c8\u025b\u0292\u025am\u0259nts."
+},
+{
+"id": "b1",
+"i": 3,
+"t0": 39.579,
+"t1": 41.716,
+"text": "In the way dust drifts through still water.",
+"ph": "\u026an\u00f0\u0259 w\u02c8e\u026a d\u02c8\u028cst d\u0279\u02c8\u026afts \u03b8\u0279u\u02d0 st\u02c8\u026al w\u02c8\u0254\u02d0\u027e\u025a."
+},
+{
+"id": "b2",
+"i": 0,
+"t0": 42.116,
+"t1": 44.126,
+"text": "Why would all of those draw the same shape?",
+"ph": "w\u02cca\u026a w\u028ad \u02c8\u0254\u02d0l \u028cv \u00f0o\u028az d\u0279\u02c8\u0254\u02d0 \u00f0\u0259 s\u02c8e\u026am \u0283\u02c8e\u026ap?"
+},
+{
+"id": "c1",
+"i": 0,
+"t0": 45.126,
+"t1": 48.303,
+"text": "Let's try a smaller board, with just ten rows of pegs.",
+"ph": "l\u02c8\u025bts t\u0279\u02c8a\u026a \u0250 sm\u02c8\u0254\u02d0l\u025a b\u02c8\u0254\u02d0\u0279d, w\u026a\u00f0 d\u0292\u02c8\u028cst t\u02c8\u025bn \u0279\u02c8o\u028az \u028cv p\u02c8\u025b\u0261z."
+},
+{
+"id": "c1",
+"i": 1,
+"t0": 48.603,
+"t1": 52.59,
+"text": "To land at the far right, a ball must bounce right ten times in a row.",
+"ph": "t\u0259 l\u02c8\u00e6nd \u00e6t \u00f0\u0259 f\u02c8\u0251\u02d0\u0279 \u0279\u02c8a\u026at, \u0250 b\u02c8\u0254\u02d0l m\u02c8\u028cst b\u02c8a\u028ans \u0279\u02c8a\u026at t\u02c8\u025bn t\u02c8a\u026amz \u02cc\u026an\u0250 \u0279\u02c8o\u028a."
+},
+{
+"id": "c1",
+"i": 2,
+"t0": 52.89,
+"t1": 54.869,
+"text": "There is exactly one way to do that.",
+"ph": "\u00f0\u025b\u0279 \u026az \u025b\u0261z\u02c8\u00e6ktli w\u02c8\u028cn w\u02c8e\u026a t\u0259 d\u02c8u\u02d0 \u00f0\u02c8\u00e6t."
+},
+{
+"id": "c2",
+"i": 0,
+"t0": 55.469,
+"t1": 60.253,
+"text": "But to land in the middle, it needs five rights and five lefts, in any order at all.",
+"ph": "b\u02cc\u028ct t\u0259 l\u02c8\u00e6nd \u026an\u00f0\u0259 m\u02c8\u026ad\u0259l, \u026at n\u02c8i\u02d0dz f\u02c8a\u026av \u0279\u02c8a\u026ats \u00e6nd f\u02c8a\u026av l\u02c8\u025bfts, \u026an \u02cc\u025bni \u02c8\u0254\u02d0\u0279d\u025a\u0279 \u00e6\u027e \u02c8\u0254\u02d0l."
+},
+{
+"id": "c2",
+"i": 1,
+"t0": 60.553,
+"t1": 63.22,
+"text": "And there are two hundred and fifty two ways to do that.",
+"ph": "\u00e6nd \u00f0\u025b\u0279\u02cc\u0251\u02d0\u0279 t\u02c8u\u02d0 h\u02c8\u028cnd\u0279\u026ad \u00e6nd f\u02c8\u026afti t\u02c8u\u02d0 w\u02c8e\u026az t\u0259 d\u02c8u\u02d0 \u00f0\u02c8\u00e6t."
+},
+{
+"id": "c3",
+"i": 0,
+"t0": 64.221,
+"t1": 66.441,
+"text": "So nothing is pulling the balls to the middle.",
+"ph": "s\u02cco\u028a n\u02c8\u028c\u03b8\u026a\u014b \u026az p\u02c8\u028al\u026a\u014b \u00f0\u0259 b\u02c8\u0254\u02d0lz t\u0259 \u00f0\u0259 m\u02c8\u026ad\u0259l."
+},
+{
+"id": "c3",
+"i": 1,
+"t0": 66.741,
+"t1": 68.652,
+"text": "There are just far more ways to get there.",
+"ph": "\u00f0\u025b\u0279\u02cc\u0251\u02d0\u0279 d\u0292\u02c8\u028cst f\u02c8\u0251\u02d0\u0279m\u02cc\u0254\u02d0\u0279 w\u02c8e\u026az t\u0259 \u0261\u025bt \u00f0\u02c8\u025b\u0279."
+},
+{
+"id": "c4",
+"i": 0,
+"t0": 69.152,
+"t1": 71.983,
+"text": "Count the ways into every slot, and there is the hill.",
+"ph": "k\u02c8a\u028ant \u00f0\u0259 w\u02c8e\u026az \u02cc\u026ant\u028a \u02c8\u025bv\u0279i sl\u02c8\u0251\u02d0t, \u00e6nd \u00f0\u025b\u0279 \u026az \u00f0\u0259 h\u02c8\u026al."
+},
+{
+"id": "d1",
+"i": 0,
+"t0": 73.183,
+"t1": 74.728,
+"text": "Now turn the board on its side.",
+"ph": "n\u02c8a\u028a t\u02c8\u025c\u02d0n \u00f0\u0259 b\u02c8\u0254\u02d0\u0279d \u02cc\u0254n \u026ats s\u02c8a\u026ad."
+},
+{
+"id": "d1",
+"i": 1,
+"t0": 75.028,
+"t1": 80.172,
+"text": "Each ball is really taking a walk, where every step is decided by the toss of a coin.",
+"ph": "\u02c8i\u02d0t\u0283 b\u02c8\u0254\u02d0l \u026az \u0279\u02c8i\u0259li t\u02c8e\u026ak\u026a\u014b \u0250 w\u02c8\u0254\u02d0k, w\u02cc\u025b\u0279 \u02c8\u025bv\u0279i st\u02c8\u025bp \u026az d\u1d7bs\u02c8a\u026ad\u1d7bd ba\u026a \u00f0\u0259 t\u02c8\u0254s \u0259v\u0259 k\u02c8\u0254\u026an."
+},
+{
+"id": "d1",
+"i": 2,
+"t0": 80.472,
+"t1": 81.688,
+"text": "That's a random walk.",
+"ph": "\u00f0\u00e6ts \u0250 \u0279\u02c8\u00e6nd\u0259m w\u02c8\u0254\u02d0k."
+},
+{
+"id": "d2",
+"i": 0,
+"t0": 82.188,
+"t1": 84.477,
+"text": "One walker is impossible to predict.",
+"ph": "w\u02c8\u028cn w\u02c8\u0254\u02d0k\u025a\u0279 \u026az \u026amp\u02c8\u0251\u02d0s\u1d7bb\u0259l t\u0259 p\u0279\u026ad\u02c8\u026akt."
+},
+{
+"id": "d2",
+"i": 1,
+"t0": 84.777,
+"t1": 87.866,
+"text": "But send out thousands, and the crowd spreads into a bell.",
+"ph": "b\u02cc\u028ct s\u02c8\u025bnd \u02c8a\u028at \u03b8\u02c8a\u028az\u0259ndz, \u00e6nd \u00f0\u0259 k\u0279\u02c8a\u028ad sp\u0279\u02c8\u025bdz \u02cc\u026ant\u028a \u0250 b\u02c8\u025bl."
+},
+{
+"id": "e1",
+"i": 0,
+"t0": 89.266,
+"t1": 89.894,
+"text": "Fine.",
+"ph": "f\u02c8a\u026an."
+},
+{
+"id": "e1",
+"i": 1,
+"t0": 90.194,
+"t1": 92.299,
+"text": "But most of life isn't a coin toss.",
+"ph": "b\u02cc\u028ct m\u02c8o\u028ast \u0259v l\u02c8a\u026af \u02cc\u026az\u0259nt \u0250 k\u02c8\u0254\u026an t\u02c8\u0254s."
+},
+{
+"id": "e1",
+"i": 2,
+"t0": 92.599,
+"t1": 93.803,
+"text": "So let's try dice.",
+"ph": "s\u02cco\u028a l\u02c8\u025bts t\u0279\u02c8a\u026a d\u02c8a\u026as."
+},
+{
+"id": "e2",
+"i": 0,
+"t0": 94.303,
+"t1": 97.409,
+"text": "Roll one die, and every number is equally likely.",
+"ph": "\u0279\u02c8o\u028al w\u02c8\u028cn d\u02c8a\u026a, \u00e6nd \u02c8\u025bv\u0279i n\u02c8\u028cmb\u025a\u0279 \u026az \u02c8i\u02d0kw\u0259li l\u02c8a\u026akli."
+},
+{
+"id": "e2",
+"i": 1,
+"t0": 97.709,
+"t1": 98.706,
+"text": "That's not a hill.",
+"ph": "\u00f0\u00e6ts n\u02cc\u0251\u02d0\u027e\u0259 h\u02c8\u026al."
+},
+{
+"id": "e2",
+"i": 2,
+"t0": 99.006,
+"t1": 99.799,
+"text": "It's flat.",
+"ph": "\u026ats fl\u02c8\u00e6t."
+},
+{
+"id": "e3",
+"i": 0,
+"t0": 100.499,
+"t1": 102.588,
+"text": "Add up two dice, and a peak appears.",
+"ph": "\u02c8\u00e6d \u02cc\u028cp t\u02c8u\u02d0 d\u02c8a\u026as, \u00e6nd \u0250 p\u02c8i\u02d0k \u0250p\u02c8\u026a\u0279z."
+},
+{
+"id": "e3",
+"i": 1,
+"t0": 102.888,
+"t1": 106.795,
+"text": "There are six ways to make a seven, but only one way to make a twelve.",
+"ph": "\u00f0\u025b\u0279\u02cc\u0251\u02d0\u0279 s\u02c8\u026aks w\u02c8e\u026az t\u0259 m\u02cce\u026ak \u0250 s\u02c8\u025bv\u0259n, b\u02cc\u028ct \u02c8o\u028anli w\u02c8\u028cn w\u02c8e\u026a t\u0259 m\u02cce\u026ak \u0250 tw\u02c8\u025blv."
+},
+{
+"id": "e4",
+"i": 0,
+"t0": 107.295,
+"t1": 108.188,
+"text": "Three dice.",
+"ph": "\u03b8\u0279\u02c8i\u02d0 d\u02c8a\u026as."
+},
+{
+"id": "e4",
+"i": 1,
+"t0": 108.488,
+"t1": 109.15,
+"text": "Five.",
+"ph": "f\u02c8a\u026av."
+},
+{
+"id": "e4",
+"i": 2,
+"t0": 109.45,
+"t1": 110.005,
+"text": "Ten.",
+"ph": "t\u02c8\u025bn."
+},
+{
+"id": "e4",
+"i": 3,
+"t0": 110.305,
+"t1": 111.459,
+"text": "And there it is again.",
+"ph": "\u00e6nd \u00f0\u025b\u0279 \u026a\u027e \u026az \u0250\u0261\u02c8\u025bn."
+},
+{
+"id": "e5",
+"i": 0,
+"t0": 112.759,
+"t1": 113.816,
+"text": "Now let's cheat.",
+"ph": "n\u02c8a\u028a l\u02c8\u025bts t\u0283\u02c8i\u02d0t."
+},
+{
+"id": "e5",
+"i": 1,
+"t0": 114.116,
+"t1": 117.83,
+"text": "This crooked die has three ones, a single two, and two sixes.",
+"ph": "\u00f0\u026as k\u0279\u02c8\u028ak\u026ad d\u02c8a\u026a h\u0250z \u03b8\u0279\u02c8i\u02d0 w\u02cc\u028cnz, \u0250 s\u02c8\u026a\u014b\u0261\u0259l t\u02c8u\u02d0, \u00e6nd t\u02c8u\u02d0 s\u02c8\u026aks\u1d7bz."
+},
+{
+"id": "e5",
+"i": 2,
+"t0": 118.13,
+"t1": 119.936,
+"text": "One roll looks nothing like a bell.",
+"ph": "w\u02c8\u028cn \u0279\u02c8o\u028al l\u02c8\u028aks n\u02c8\u028c\u03b8\u026a\u014b l\u02c8a\u026ak \u0250 b\u02c8\u025bl."
+},
+{
+"id": "e6",
+"i": 0,
+"t0": 120.436,
+"t1": 122.352,
+"text": "Add up three rolls, and it's a mess.",
+"ph": "\u02c8\u00e6d \u02cc\u028cp \u03b8\u0279\u02c8i\u02d0 \u0279\u02c8o\u028alz, \u00e6nd \u026ats \u0250 m\u02c8\u025bs."
+},
+{
+"id": "e6",
+"i": 1,
+"t0": 122.652,
+"t1": 123.492,
+"text": "Ten rolls.",
+"ph": "t\u02c8\u025bn \u0279\u02c8o\u028alz."
+},
+{
+"id": "e6",
+"i": 2,
+"t0": 123.792,
+"t1": 124.492,
+"text": "Fifty.",
+"ph": "f\u02c8\u026afti."
+},
+{
+"id": "e6",
+"i": 3,
+"t0": 124.792,
+"t1": 126.069,
+"text": "And the bell comes back.",
+"ph": "\u00e6nd \u00f0\u0259 b\u02c8\u025bl k\u02c8\u028cmz b\u02c8\u00e6k."
+},
+{
+"id": "e7",
+"i": 0,
+"t0": 127.269,
+"t1": 128.489,
+"text": "This is the secret.",
+"ph": "\u00f0\u026as \u026az \u00f0\u0259 s\u02c8i\u02d0k\u0279\u1d7bt."
+},
+{
+"id": "e7",
+"i": 1,
+"t0": 128.789,
+"t1": 132.596,
+"text": "To get a really big total, nearly every roll has to come up high.",
+"ph": "t\u0259 \u0261\u025bt \u0250 \u0279\u02c8i\u0259li b\u02c8\u026a\u0261 t\u02c8o\u028a\u027e\u0259l, n\u02cc\u026a\u0279li \u02c8\u025bv\u0279i \u0279\u02c8o\u028al h\u0250z t\u0259 k\u02c8\u028cm \u02cc\u028cp h\u02c8a\u026a."
+},
+{
+"id": "e7",
+"i": 2,
+"t0": 132.896,
+"t1": 136.948,
+"text": "To get a middling one, the highs and the lows can mix in countless ways.",
+"ph": "t\u0259 \u0261\u025bt \u0250 m\u02c8\u026adl\u026a\u014b w\u02cc\u028cn, \u00f0\u0259 h\u02c8a\u026az \u00e6nd \u00f0\u0259 l\u02c8o\u028az k\u00e6n m\u02c8\u026aks \u026an k\u02c8a\u028antl\u0259s w\u02c8e\u026az."
+},
+{
+"id": "e8",
+"i": 0,
+"t0": 137.448,
+"t1": 142.224,
+"text": "So when you add up lots of small, separate bits of luck, the details wash away.",
+"ph": "s\u02cco\u028a w\u025bn ju\u02d0 \u02c8\u00e6d \u02cc\u028cp l\u02c8\u0251\u02d0ts \u028cv sm\u02c8\u0254\u02d0l, s\u02c8\u025bp\u0279\u0259t b\u02c8\u026ats \u028cv l\u02c8\u028ck, \u00f0\u0259 di\u02d0t\u02c8e\u026alz w\u02c8\u0251\u02d0\u0283 \u0250w\u02c8e\u026a."
+},
+{
+"id": "e8",
+"i": 1,
+"t0": 142.524,
+"t1": 144.279,
+"text": "Coins, pegs, crooked dice.",
+"ph": "k\u02c8\u0254\u026anz, p\u02c8\u025b\u0261z, k\u0279\u02c8\u028ak\u026ad d\u02c8a\u026as."
+},
+{
+"id": "e8",
+"i": 2,
+"t0": 144.579,
+"t1": 146.572,
+"text": "It hardly matters what you started with.",
+"ph": "\u026at h\u02c8\u0251\u02d0\u0279dli m\u02c8\u00e6\u027e\u025az w\u028ct ju\u02d0 st\u02c8\u0251\u02d0\u0279\u027e\u1d7bd w\u026a\u00f0."
+},
+{
+"id": "e8",
+"i": 3,
+"t0": 146.872,
+"t1": 148.147,
+"text": "You end up with a bell.",
+"ph": "ju\u02d0 \u02c8\u025bnd \u02cc\u028cp w\u026a\u00f0 \u0250 b\u02c8\u025bl."
+},
+{
+"id": "f1",
+"i": 0,
+"t0": 149.247,
+"t1": 150.85,
+"text": "And that is why it's everywhere.",
+"ph": "\u00e6nd \u00f0\u00e6t \u026az w\u02cca\u026a \u026ats \u02c8\u025bv\u0279\u026aw\u02cc\u025b\u0279."
+},
+{
+"id": "f1",
+"i": 1,
+"t0": 151.15,
+"t1": 153.424,
+"text": "Your height isn't one roll of the dice.",
+"ph": "j\u028a\u0279 h\u02c8a\u026at \u02cc\u026az\u0259nt w\u02c8\u028cn \u0279\u02c8o\u028al \u028cv\u00f0\u0259 d\u02c8a\u026as."
+},
+{
+"id": "f1",
+"i": 2,
+"t0": 153.724,
+"t1": 154.997,
+"text": "It's thousands of them.",
+"ph": "\u026ats \u03b8\u02c8a\u028az\u0259ndz \u028cv \u00f0\u02cc\u025bm."
+},
+{
+"id": "f1",
+"i": 3,
+"t0": 155.297,
+"t1": 161.435,
+"text": "More than twelve thousand spots in our DNA are known to nudge people a little taller, or a little shorter.",
+"ph": "m\u02c8\u0254\u02d0\u0279 \u00f0\u0250n tw\u02c8\u025blv \u03b8\u02c8a\u028az\u0259nd sp\u02c8\u0251\u02d0ts \u026an \u02cca\u028a\u025a d\u02cci\u02d0\u02cc\u025bn\u02c8e\u026a \u0251\u02d0\u0279 n\u02c8o\u028an t\u0259 n\u02c8\u028cd\u0292 p\u02c8i\u02d0p\u0259l \u0250 l\u02c8\u026a\u027e\u0259l t\u02c8\u0254\u02d0l\u025a, \u0254\u02d0\u0279 \u0250 l\u02c8\u026a\u027e\u0259l \u0283\u02c8\u0254\u02d0\u0279\u027e\u025a."
+},
+{
+"id": "f1",
+"i": 4,
+"t0": 161.735,
+"t1": 164.178,
+"text": "So do food, and illness, in childhood.",
+"ph": "s\u02cco\u028a d\u02c8u\u02d0 f\u02c8u\u02d0d, \u00e6nd \u02c8\u026aln\u0259s, \u026an t\u0283\u02c8a\u026aldh\u028ad."
+},
+{
+"id": "f1",
+"i": 5,
+"t0": 164.478,
+"t1": 167.53,
+"text": "Add up all those nudges, and people line up in a bell.",
+"ph": "\u02c8\u00e6d \u02cc\u028cp \u02c8\u0254\u02d0l \u00f0o\u028az n\u02c8\u028cd\u0292\u1d7bz, \u00e6nd p\u02c8i\u02d0p\u0259l l\u02c8a\u026an \u02cc\u028cp \u026an \u0250 b\u02c8\u025bl."
+},
+{
+"id": "f2",
+"i": 0,
+"t0": 168.33,
+"t1": 169.661,
+"text": "Measurements do it too.",
+"ph": "m\u02c8\u025b\u0292\u025am\u0259nts d\u02c8u\u02d0 \u026at t\u02c8u\u02d0."
+},
+{
+"id": "f2",
+"i": 1,
+"t0": 169.961,
+"t1": 174.925,
+"text": "In eighteen seventy nine, Albert Michelson measured the speed of light a hundred times.",
+"ph": "\u026an \u02c8e\u026ati\u02d0n s\u02c8\u025bv\u0259nti n\u02c8a\u026an, \u02c8\u00e6lb\u025at m\u02c8\u026at\u0283\u025bls\u0259n m\u02c8\u025b\u0292\u025ad \u00f0\u0259 sp\u02c8i\u02d0d \u028cv l\u02c8a\u026at \u0250 h\u02c8\u028cnd\u0279\u026ad t\u02c8a\u026amz."
+},
+{
+"id": "f2",
+"i": 2,
+"t0": 175.225,
+"t1": 178.404,
+"text": "A little heat in the air, a slight tremble, a tired eye.",
+"ph": "\u0250 l\u02c8\u026a\u027e\u0259l h\u02c8i\u02d0t \u026an\u00f0\u026a \u02c8\u025b\u0279, \u0250 sl\u02c8a\u026at t\u0279\u02c8\u025bmb\u0259l, \u0250 t\u02c8a\u026a\u025ad \u02c8a\u026a."
+},
+{
+"id": "f2",
+"i": 3,
+"t0": 178.704,
+"t1": 180.549,
+"text": "Small errors, added together.",
+"ph": "sm\u02c8\u0254\u02d0l \u02c8\u025b\u0279\u025az, \u02c8\u00e6d\u1d7bd t\u0259\u0261\u02c8\u025b\u00f0\u025a."
+},
+{
+"id": "g1",
+"i": 0,
+"t0": 182.149,
+"t1": 183.667,
+"text": "And here's the strange part.",
+"ph": "\u00e6nd h\u02c8\u026a\u0279z \u00f0\u0259 st\u0279\u02c8e\u026and\u0292 p\u02c8\u0251\u02d0\u0279t."
+},
+{
+"id": "g1",
+"i": 1,
+"t0": 183.967,
+"t1": 186.421,
+"text": "The more luck you add up, the less luck matters.",
+"ph": "\u00f0\u0259 m\u02c8\u0254\u02d0\u0279 l\u02c8\u028ck ju\u02d0 \u02c8\u00e6d \u02c8\u028cp, \u00f0\u0259 l\u02c8\u025bs l\u02c8\u028ck m\u02c8\u00e6\u027e\u025az."
+},
+{
+"id": "g2",
+"i": 0,
+"t0": 186.821,
+"t1": 191.977,
+"text": "Toss a hundred coins, and you'll usually get somewhere between forty and sixty percent heads.",
+"ph": "t\u02c8\u0254s \u0250 h\u02c8\u028cnd\u0279\u026ad k\u02c8\u0254\u026anz, \u00e6nd ju\u02d0l j\u02c8u\u02d0\u0292u\u02d0\u0259li \u0261\u025bt s\u02c8\u028cmw\u025b\u0279 b\u1d7btw\u02cci\u02d0n f\u02c8\u0254\u02d0\u0279\u027ei \u00e6nd s\u02c8\u026aksti p\u025as\u02c8\u025bnt h\u02c8\u025bdz."
+},
+{
+"id": "g2",
+"i": 1,
+"t0": 192.277,
+"t1": 196.012,
+"text": "Toss a million, and it's forty nine point nine to fifty point one.",
+"ph": "t\u02c8\u0254s \u0250 m\u02c8\u026ali\u0259n, \u00e6nd \u026ats f\u02c8\u0254\u02d0\u0279\u027ei n\u02c8a\u026an p\u02c8\u0254\u026ant n\u02c8a\u026an t\u0259 f\u02c8\u026afti p\u02c8\u0254\u026ant w\u02cc\u028cn."
+},
+{
+"id": "g3",
+"i": 0,
+"t0": 196.812,
+"t1": 199.443,
+"text": "That's how a casino gets rich from games of chance.",
+"ph": "\u00f0\u00e6ts h\u02cca\u028a \u0250 k\u0250s\u02c8i\u02d0no\u028a \u0261\u02c8\u025bts \u0279\u02c8\u026at\u0283 f\u0279\u028cm \u0261\u02c8e\u026amz \u028cv t\u0283\u02c8\u00e6ns."
+},
+{
+"id": "g3",
+"i": 1,
+"t0": 199.743,
+"t1": 201.538,
+"text": "One spin is anybody's guess.",
+"ph": "w\u02c8\u028cn sp\u02c8\u026an \u026az \u02c8\u025bn\u026ab\u02cc\u0251\u02d0diz \u0261\u02c8\u025bs."
+},
+{
+"id": "g3",
+"i": 2,
+"t0": 201.838,
+"t1": 204.21,
+"text": "A million spins is practically a salary.",
+"ph": "\u0250 m\u02c8\u026ali\u0259n sp\u02c8\u026anz \u026az p\u0279\u02c8\u00e6kt\u026akli \u0250 s\u02c8\u00e6l\u025a\u0279i."
+},
+{
+"id": "h1",
+"i": 0,
+"t0": 205.41,
+"t1": 207.53,
+"text": "But the bell is not a law for everything.",
+"ph": "b\u02cc\u028ct \u00f0\u0259 b\u02c8\u025bl \u026az n\u02cc\u0251\u02d0\u027e\u0259 l\u02c8\u0254\u02d0 f\u0254\u02d0\u0279 \u02c8\u025bv\u0279\u026a\u03b8\u02cc\u026a\u014b."
+},
+{
+"id": "h1",
+"i": 1,
+"t0": 207.83,
+"t1": 212.307,
+"text": "It needs lots of small nudges, that don't depend on each other, and that add up.",
+"ph": "\u026at n\u02c8i\u02d0dz l\u02c8\u0251\u02d0ts \u028cv sm\u02c8\u0254\u02d0l n\u02c8\u028cd\u0292\u1d7bz, \u00f0\u00e6t d\u02c8o\u028ant d\u1d7bp\u02c8\u025bnd \u02cc\u0254n \u02c8i\u02d0t\u0283 \u02c8\u028c\u00f0\u025a, \u00e6nd \u00f0\u00e6t \u02c8\u00e6d \u02c8\u028cp."
+},
+{
+"id": "h2",
+"i": 0,
+"t0": 212.907,
+"t1": 214.161,
+"text": "Height works like that.",
+"ph": "h\u02c8a\u026at w\u02c8\u025c\u02d0ks l\u02c8a\u026ak \u00f0\u02c8\u00e6t."
+},
+{
+"id": "h2",
+"i": 1,
+"t0": 214.461,
+"t1": 220.51,
+"text": "Even the tallest person ever measured, who had a growth disorder, was not twice as tall as average.",
+"ph": "\u02c8i\u02d0v\u0259n \u00f0\u0259 t\u02c8\u0254\u02d0l\u026ast p\u02c8\u025c\u02d0s\u0259n \u02c8\u025bv\u025a m\u02c8\u025b\u0292\u025ad, h\u02ccu\u02d0 h\u00e6d \u0250 \u0261\u0279\u02c8o\u028a\u03b8 d\u026as\u02c8\u0254\u02d0\u0279d\u025a, w\u028cz n\u02cc\u0251\u02d0t tw\u02c8a\u026as \u00e6z t\u02c8\u0254\u02d0l \u00e6z \u02c8\u00e6v\u0279\u026ad\u0292."
+},
+{
+"id": "h3",
+"i": 0,
+"t0": 221.11,
+"t1": 222.001,
+"text": "Money doesn't.",
+"ph": "m\u02c8\u028cni d\u02c8\u028cz\u0259nt."
+},
+{
+"id": "h3",
+"i": 1,
+"t0": 222.301,
+"t1": 223.58,
+"text": "Money makes more money.",
+"ph": "m\u02c8\u028cni m\u02cce\u026aks m\u02c8\u0254\u02d0\u0279 m\u02c8\u028cni."
+},
+{
+"id": "h3",
+"i": 2,
+"t0": 223.88,
+"t1": 227.694,
+"text": "It multiplies, and one lucky break can outweigh everything else.",
+"ph": "\u026at m\u02cc\u028clt\u026apl\u02c8a\u026az, \u00e6nd w\u02c8\u028cn l\u02c8\u028cki b\u0279\u02c8e\u026ak k\u00e6n a\u028atw\u02c8e\u026a \u02c8\u025bv\u0279\u026a\u03b8\u02cc\u026a\u014b \u02c8\u025bls."
+},
+{
+"id": "h4",
+"i": 0,
+"t0": 228.194,
+"t1": 233.306,
+"text": "Picture a typical American family's wealth as a stack of coins, one centimetre high.",
+"ph": "p\u02c8\u026akt\u0283\u025a\u0279 \u0250 t\u02c8\u026ap\u026ak\u0259l \u0250m\u02c8\u025b\u0279\u026ak\u0259n f\u02c8\u00e6m\u026aliz w\u02c8\u025bl\u03b8 \u00e6z \u0250 st\u02c8\u00e6k \u028cv k\u02c8\u0254\u026anz, w\u02c8\u028cn s\u02c8\u025bnt\u026am\u02cci\u02d0\u027e\u025a h\u02c8a\u026a."
+},
+{
+"id": "h4",
+"i": 1,
+"t0": 233.606,
+"t1": 237.904,
+"text": "On that scale, the richest person's stack is over forty kilometres high.",
+"ph": "\u02cc\u0254n \u00f0\u00e6t sk\u02c8e\u026al, \u00f0\u0259 \u0279\u02c8\u026at\u0283\u026ast p\u02c8\u025c\u02d0s\u0259nz st\u02c8\u00e6k \u026az \u02cco\u028av\u025a f\u02c8\u0254\u02d0\u0279\u027ei k\u02c8\u026al\u0259m\u02cci\u02d0\u027e\u025az h\u02c8a\u026a."
+},
+{
+"id": "h4",
+"i": 2,
+"t0": 238.204,
+"t1": 239.958,
+"text": "No bell curve would ever do that.",
+"ph": "n\u02c8o\u028a b\u02c8\u025bl k\u02c8\u025c\u02d0v w\u028ad \u02c8\u025bv\u025a d\u02c8u\u02d0 \u00f0\u02c8\u00e6t."
+},
+{
+"id": "i1",
+"i": 0,
+"t0": 241.758,
+"t1": 245.36,
+"text": "So, when you see a bell curve, here's what is probably behind it.",
+"ph": "s\u02c8o\u028a, w\u02cc\u025bn ju\u02d0 s\u02c8i\u02d0 \u0250 b\u02c8\u025bl k\u02c8\u025c\u02d0v, h\u02c8\u026a\u0279z w\u028ct \u026az p\u0279\u02c8\u0251\u02d0b\u0259bli b\u1d7bh\u02c8a\u026and \u026at."
+},
+{
+"id": "i1",
+"i": 1,
+"t0": 245.66,
+"t1": 246.538,
+"text": "Not a plan.",
+"ph": "n\u02cc\u0251\u02d0\u027e\u0259 pl\u02c8\u00e6n."
+},
+{
+"id": "i1",
+"i": 2,
+"t0": 246.838,
+"t1": 248.077,
+"text": "Not a guiding hand.",
+"ph": "n\u02cc\u0251\u02d0\u027e\u0259 \u0261\u02c8a\u026ad\u026a\u014b h\u02c8\u00e6nd."
+},
+{
+"id": "i1",
+"i": 3,
+"t0": 248.377,
+"t1": 251.165,
+"text": "Just lots of small bits of luck, added together.",
+"ph": "d\u0292\u02c8\u028cst l\u02c8\u0251\u02d0ts \u028cv sm\u02c8\u0254\u02d0l b\u02c8\u026ats \u028cv l\u02c8\u028ck, \u02c8\u00e6d\u1d7bd t\u0259\u0261\u02c8\u025b\u00f0\u025a."
+},
+{
+"id": "i1",
+"i": 4,
+"t0": 251.465,
+"t1": 255.849,
+"text": "There are countless ways to end up near the middle, and hardly any to reach the edge.",
+"ph": "\u00f0\u025b\u0279\u02cc\u0251\u02d0\u0279 k\u02c8a\u028antl\u0259s w\u02c8e\u026az t\u028a \u02c8\u025bnd \u02cc\u028cp n\u02cc\u026a\u0279 \u00f0\u0259 m\u02c8\u026ad\u0259l, \u00e6nd h\u02c8\u0251\u02d0\u0279dli \u02cc\u025bni t\u0259 \u0279\u02c8i\u02d0t\u0283 \u00f0\u026a \u02c8\u025bd\u0292."
+},
+{
+"id": "i2",
+"i": 0,
+"t0": 256.649,
+"t1": 258.726,
+"text": "You can never say where one ball will fall.",
+"ph": "ju\u02d0 k\u00e6n n\u02c8\u025bv\u025a s\u02c8e\u026a w\u02cc\u025b\u0279 w\u02c8\u028cn b\u02c8\u0254\u02d0l w\u026al f\u02c8\u0254\u02d0l."
+},
+{
+"id": "i2",
+"i": 1,
+"t0": 259.026,
+"t1": 261.895,
+"text": "But you can draw the hill, before the first one drops.",
+"ph": "b\u02cc\u028ct ju\u02d0 k\u00e6n d\u0279\u02c8\u0254\u02d0 \u00f0\u0259 h\u02c8\u026al, b\u1d7bf\u02cc\u0254\u02d0\u0279 \u00f0\u0259 f\u02c8\u025c\u02d0st w\u02c8\u028cn d\u0279\u02c8\u0251\u02d0ps."
+}
+]
+}

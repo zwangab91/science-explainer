@@ -1,0 +1,429 @@
+1
+00:00:01,600 --> 00:00:04,043
+Drop one little steel
+ball through these pegs,
+
+2
+00:00:04,043 --> 00:00:06,326
+and nobody can tell
+you where it will land.
+
+3
+00:00:06,826 --> 00:00:07,898
+Left, or right.
+
+4
+00:00:08,198 --> 00:00:09,271
+Left, or right.
+
+5
+00:00:09,571 --> 00:00:11,178
+Every bounce is down to luck.
+
+6
+00:00:12,078 --> 00:00:14,349
+So what happens if we drop three thousand?
+
+7
+00:00:18,549 --> 00:00:19,846
+Nobody is steering them.
+
+8
+00:00:20,146 --> 00:00:22,277
+And yet, out of all that luck, comes this.
+
+9
+00:00:22,578 --> 00:00:23,875
+A smooth, tidy hill.
+
+10
+00:00:24,474 --> 00:00:26,651
+Pour them again, and
+you get the same hill.
+
+11
+00:00:26,951 --> 00:00:27,655
+And again.
+
+12
+00:00:27,955 --> 00:00:28,660
+And again.
+
+13
+00:00:32,260 --> 00:00:35,209
+It's called the bell curve,
+and it isn't only about pegs.
+
+14
+00:00:35,509 --> 00:00:37,132
+It shows up in people's heights.
+
+15
+00:00:37,432 --> 00:00:39,279
+In the errors of careful measurements.
+
+16
+00:00:39,579 --> 00:00:41,716
+In the way dust drifts
+through still water.
+
+17
+00:00:42,116 --> 00:00:44,126
+Why would all of those
+draw the same shape?
+
+18
+00:00:45,126 --> 00:00:48,303
+Let's try a smaller board,
+with just ten rows of pegs.
+
+19
+00:00:48,603 --> 00:00:52,590
+To land at the far right, a ball must
+bounce right ten times in a row.
+
+20
+00:00:52,890 --> 00:00:54,869
+There is exactly one way to do that.
+
+21
+00:00:55,469 --> 00:00:56,968
+But to land in the middle,
+
+22
+00:00:56,968 --> 00:01:00,253
+it needs five rights and five
+lefts, in any order at all.
+
+23
+00:01:00,553 --> 00:01:03,220
+And there are two hundred and
+fifty two ways to do that.
+
+24
+00:01:04,221 --> 00:01:06,441
+So nothing is pulling
+the balls to the middle.
+
+25
+00:01:06,741 --> 00:01:08,652
+There are just far more ways to get there.
+
+26
+00:01:09,152 --> 00:01:11,983
+Count the ways into every
+slot, and there is the hill.
+
+27
+00:01:13,183 --> 00:01:14,728
+Now turn the board on its side.
+
+28
+00:01:15,028 --> 00:01:17,110
+Each ball is really taking a walk,
+
+29
+00:01:17,110 --> 00:01:20,172
+where every step is decided
+by the toss of a coin.
+
+30
+00:01:20,472 --> 00:01:21,688
+That's a random walk.
+
+31
+00:01:22,188 --> 00:01:24,477
+One walker is impossible to predict.
+
+32
+00:01:24,777 --> 00:01:27,866
+But send out thousands, and
+the crowd spreads into a bell.
+
+33
+00:01:29,266 --> 00:01:29,894
+Fine.
+
+34
+00:01:30,194 --> 00:01:32,299
+But most of life isn't a coin toss.
+
+35
+00:01:32,599 --> 00:01:33,803
+So let's try dice.
+
+36
+00:01:34,303 --> 00:01:37,409
+Roll one die, and every
+number is equally likely.
+
+37
+00:01:37,709 --> 00:01:38,706
+That's not a hill.
+
+38
+00:01:39,006 --> 00:01:39,799
+It's flat.
+
+39
+00:01:40,499 --> 00:01:42,588
+Add up two dice, and a peak appears.
+
+40
+00:01:42,888 --> 00:01:46,795
+There are six ways to make a seven,
+but only one way to make a twelve.
+
+41
+00:01:47,295 --> 00:01:48,188
+Three dice.
+
+42
+00:01:48,488 --> 00:01:49,150
+Five.
+
+43
+00:01:49,450 --> 00:01:50,005
+Ten.
+
+44
+00:01:50,305 --> 00:01:51,459
+And there it is again.
+
+45
+00:01:52,759 --> 00:01:53,816
+Now let's cheat.
+
+46
+00:01:54,116 --> 00:01:57,830
+This crooked die has three ones,
+a single two, and two sixes.
+
+47
+00:01:58,130 --> 00:01:59,936
+One roll looks nothing like a bell.
+
+48
+00:02:00,436 --> 00:02:02,352
+Add up three rolls, and it's a mess.
+
+49
+00:02:02,652 --> 00:02:03,492
+Ten rolls.
+
+50
+00:02:03,792 --> 00:02:04,492
+Fifty.
+
+51
+00:02:04,792 --> 00:02:06,069
+And the bell comes back.
+
+52
+00:02:07,269 --> 00:02:08,489
+This is the secret.
+
+53
+00:02:08,789 --> 00:02:12,596
+To get a really big total, nearly
+every roll has to come up high.
+
+54
+00:02:12,896 --> 00:02:16,948
+To get a middling one, the highs and
+the lows can mix in countless ways.
+
+55
+00:02:17,448 --> 00:02:22,224
+So when you add up lots of small, separate
+bits of luck, the details wash away.
+
+56
+00:02:22,524 --> 00:02:24,279
+Coins, pegs, crooked dice.
+
+57
+00:02:24,579 --> 00:02:26,572
+It hardly matters what you started with.
+
+58
+00:02:26,872 --> 00:02:28,147
+You end up with a bell.
+
+59
+00:02:29,247 --> 00:02:30,850
+And that is why it's everywhere.
+
+60
+00:02:31,150 --> 00:02:33,424
+Your height isn't one roll of the dice.
+
+61
+00:02:33,724 --> 00:02:34,997
+It's thousands of them.
+
+62
+00:02:35,297 --> 00:02:40,266
+More than twelve thousand spots in our DNA
+are known to nudge people a little taller,
+
+63
+00:02:40,266 --> 00:02:41,435
+or a little shorter.
+
+64
+00:02:41,735 --> 00:02:44,178
+So do food, and illness, in childhood.
+
+65
+00:02:44,478 --> 00:02:47,530
+Add up all those nudges, and
+people line up in a bell.
+
+66
+00:02:48,330 --> 00:02:49,661
+Measurements do it too.
+
+67
+00:02:49,961 --> 00:02:51,404
+In eighteen seventy nine,
+
+68
+00:02:51,404 --> 00:02:54,925
+Albert Michelson measured the
+speed of light a hundred times.
+
+69
+00:02:55,225 --> 00:02:58,404
+A little heat in the air, a
+slight tremble, a tired eye.
+
+70
+00:02:58,704 --> 00:03:00,549
+Small errors, added together.
+
+71
+00:03:02,149 --> 00:03:03,667
+And here's the strange part.
+
+72
+00:03:03,967 --> 00:03:06,421
+The more luck you add up,
+the less luck matters.
+
+73
+00:03:06,821 --> 00:03:07,998
+Toss a hundred coins,
+
+74
+00:03:07,998 --> 00:03:11,977
+and you'll usually get somewhere
+between forty and sixty percent heads.
+
+75
+00:03:12,277 --> 00:03:16,012
+Toss a million, and it's forty nine
+point nine to fifty point one.
+
+76
+00:03:16,812 --> 00:03:19,443
+That's how a casino gets
+rich from games of chance.
+
+77
+00:03:19,743 --> 00:03:21,538
+One spin is anybody's guess.
+
+78
+00:03:21,838 --> 00:03:24,210
+A million spins is practically a salary.
+
+79
+00:03:25,410 --> 00:03:27,530
+But the bell is not a law for everything.
+
+80
+00:03:27,830 --> 00:03:32,307
+It needs lots of small nudges, that don't
+depend on each other, and that add up.
+
+81
+00:03:32,907 --> 00:03:34,161
+Height works like that.
+
+82
+00:03:34,461 --> 00:03:36,807
+Even the tallest person ever measured,
+
+83
+00:03:36,807 --> 00:03:40,510
+who had a growth disorder, was
+not twice as tall as average.
+
+84
+00:03:41,110 --> 00:03:42,001
+Money doesn't.
+
+85
+00:03:42,301 --> 00:03:43,580
+Money makes more money.
+
+86
+00:03:43,880 --> 00:03:47,694
+It multiplies, and one lucky break
+can outweigh everything else.
+
+87
+00:03:48,194 --> 00:03:52,074
+Picture a typical American family's
+wealth as a stack of coins,
+
+88
+00:03:52,074 --> 00:03:53,306
+one centimetre high.
+
+89
+00:03:53,606 --> 00:03:57,904
+On that scale, the richest person's
+stack is over forty kilometres high.
+
+90
+00:03:58,204 --> 00:03:59,958
+No bell curve would ever do that.
+
+91
+00:04:01,758 --> 00:04:05,360
+So, when you see a bell curve,
+here's what is probably behind it.
+
+92
+00:04:05,660 --> 00:04:06,538
+Not a plan.
+
+93
+00:04:06,838 --> 00:04:08,077
+Not a guiding hand.
+
+94
+00:04:08,377 --> 00:04:11,165
+Just lots of small bits
+of luck, added together.
+
+95
+00:04:11,465 --> 00:04:14,127
+There are countless ways
+to end up near the middle,
+
+96
+00:04:14,127 --> 00:04:15,849
+and hardly any to reach the edge.
+
+97
+00:04:16,649 --> 00:04:18,726
+You can never say where
+one ball will fall.
+
+98
+00:04:19,026 --> 00:04:21,895
+But you can draw the hill,
+before the first one drops.

@@ -1,0 +1,24 @@
+10 rows: ways to middle 252 edge 1 middle three 672 total 1024
+two dice: 7 in 6 ways, 12 in 1
+ten dice: 60 in 1 way, 35 in 4395456
+fair 1 largest gap between exact and bell cumulative 0.0542 skew 0.0
+fair 3 largest gap between exact and bell cumulative 0.0098 skew 0.0
+fair 10 largest gap between exact and bell cumulative 0.0026 skew 0.0
+fair 50 largest gap between exact and bell cumulative 0.0005 skew 0.0
+fair 200 largest gap between exact and bell cumulative 0.0001 skew 0.0
+crooked 1 largest gap between exact and bell cumulative 0.2251 skew 0.636
+crooked 3 largest gap between exact and bell cumulative 0.1124 skew 0.367
+crooked 10 largest gap between exact and bell cumulative 0.0422 skew 0.201
+crooked 50 largest gap between exact and bell cumulative 0.0062 skew 0.09
+crooked 200 largest gap between exact and bell cumulative 0.003 skew 0.045
+100 tosses, 40..60 heads: 0.9648
+1e6 tosses, 49.9..50.1%: 0.9546
+casino, 1e6 $1 bets on red, 38 pockets: takes 52632 sd 999
+stack in km for $945bn, $905bn at 1 cm = $215,900: 43.77026401111626 41.91755442334414
+women 20+ measured 5765 weighted mean 161.94619179505477 skew -0.00041790633
+Michelson 100 299852.4 79.01054781905178 Shapiro p 0.5137039261474811
+chance that at least one of 12 doubles five times running 0.31681143890437935
+pour 11 balls 3000 mean 0.34 sd 15.95 mm; skew -0.007 excess kurtosis -0.081 KS distance to bell 0.0255
+pour 12 balls 3000 mean 0.24 sd 15.73 mm; skew 0.02 excess kurtosis -0.146 KS distance to bell 0.0236
+pour 13 balls 3000 mean 0.31 sd 15.36 mm; skew -0.006 excess kurtosis -0.201 KS distance to bell 0.0281
+pour 14 balls 3000 mean 0.26 sd 15.76 mm; skew -0.029 excess kurtosis -0.098 KS distance to bell 0.0253

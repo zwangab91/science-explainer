@@ -7,7 +7,7 @@ G=[('Relativity',['light-speed','rotated-objects','twin-paradox','muon-time-dila
 ('Particles and forces',['standard-model','feynman-diagrams','higgs-field','antimatter','why-there-is-something','fission-and-fusion','asymptotic-freedom','glueball','parity','half-life','neutrino-oscillation','ghost-particles-ice']),
 ('The universe and empty space',['first-three-minutes','cosmic-inflation','cmb-afterglow','where-elements-come-from','dead-stars','expanding-universe','olbers-paradox','dark-energy','dark-matter','quantum-fluctuations','casimir-effect']),
 ('What would I see?',['atom-film','electron-film','molecule','neutrino','collider-proton','neutron-star-surface','falling-into-the-sun','shrinking']),
-('Matter, symmetry and mathematics',['magnets','renormalization','quantum-hall-effect','transistor','entropy','maxwells-demon','brownian-motion','chaos','foucaults-pendulum','synchronization','resonance','least-action','hammer-and-feather','symmetry','gradient-and-curl','divergence','maxwells-equations','eulers-formula','fourier-transform','false-positives','what-is-a-bit','nash-equilibrium','repeated-prisoners-dilemma'])]
+('Matter, symmetry and mathematics',['magnets','renormalization','quantum-hall-effect','transistor','entropy','maxwells-demon','brownian-motion','chaos','foucaults-pendulum','synchronization','resonance','least-action','hammer-and-feather','symmetry','gradient-and-curl','divergence','maxwells-equations','eulers-formula','fourier-transform','false-positives','what-is-a-bit','random-walks-bell-curve','nash-equilibrium','repeated-prisoners-dilemma'])]
 assert sorted(sum([b for a,b in G],[]))==sorted(M)
 CLN=json.load(open('/tmp/w/clean.json')) if os.path.exists('/tmp/w/clean.json') else {}
 def CL(f):
