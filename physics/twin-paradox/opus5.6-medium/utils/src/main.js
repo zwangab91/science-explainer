@@ -13,7 +13,7 @@ const[bd,bx]=mk(2300,1300);{const r=rng(5);const G=bx.createRadialGradient(1150,
 const back=(t,k=1)=>{F.drawImage(bd,-150-60*Math.sin(t*.02),-90-30*Math.cos(t*.025));if(k<1){F.fillStyle=`rgba(3,5,12,${1-k})`;F.fillRect(0,0,W,H)}};
 const[vc,vx]=mk(W,H);{const G=vx.createRadialGradient(W/2,H/2,520,W/2,H/2,1180);G.addColorStop(0,'rgba(0,0,0,0)');G.addColorStop(1,'rgba(0,0,0,.62)');vx.fillStyle=G;vx.fillRect(0,0,W,H)}
 const gr=[...Array(6)].map((_,k)=>{const[c,q]=mk(480,270),r=rng(k+50),d=q.createImageData(480,270);for(let i=0;i<d.data.length;i+=4){const v=r()*255;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=11}q.putImageData(d,0,0);return c});
-const ev=[];const add=(t,k,v=1)=>ev.push([t,k,v]);window.events=()=>({ev,dur:END,cuts:SC.map(q=>q[0])});
+const ev=[];const add=(t,k,v=1)=>ev.push([t,k,v]);window.events=()=>({ev,dur:END,cut:[CA,CB],cuts:SC.map(q=>q[0])});
 
 // ================= candles
 const K=D.cakeScene();const c10=i=>s('h2')+.75+i*.19,c6=i=>s('h3')+.15+i*.13;for(let i=0;i<10;i++)add(c10(i),'candle',i);for(let i=0;i<6;i++)add(c6(i),'candle',i);
@@ -25,17 +25,19 @@ function cakes(t){const I0=PE(t,.0,1.0)*.62;const b=K.ben.set(i=>P(t,c10(i),c10(
  txt(x,'BEN',p[0],y-52,{size:26,sp:9,color:BEN,w:600,a:PE(t,2.2,2.9)*o});txt(x,'ADA',q[0],y-52,{size:26,sp:9,color:ADA,w:600,a:PE(t,2.2,2.9)*o});
  if(n)txt(x,n+(n>1?' birthdays':' birthday'),p[0],y+4,{size:46,font:'Fr',a:o});if(m)txt(x,m+(m>1?' birthdays':' birthday'),q[0],y+4,{size:46,font:'Fr',a:o})}
 // ================= title
+// The title and the trip's opening were timed by hand on the first cut (17.35 and 20.5 s); SH moves them to the current narration.
+const SH=O(17.35)-17.35,CA=Math.ceil(O(17.35)*30),CB=Math.ceil(O(20.5)*30);
 const sp=D.space(),ea=D.earth(1),sh=D.ship(),st=D.star(1);sp.add(ea,sh,st);
 const reset=()=>{ea.visible=sh.visible=true;st.visible=false;ea.scale.setScalar(1);ea.position.set(0,0,0);sh.rotation.set(0,0,0);sh.scale.setScalar(1);sp.backgroundRotation.set(0,1.2,.5)};
-function title(t){reset();const u=t-17.3;ea.spin(2.2+u*.012,u*.0008);ea.position.set(0,-1.28,0);const k=P(t,17.3,20.7);sh.scale.setScalar(.12);sh.position.set(lerp(-.9,1.5,k**1.25),lerp(-.1,.62,k),lerp(.6,-.4,k));sh.rotation.z=.3;sh.rotation.y=.35;sh.rotation.x=.4;sh.fire(1,t);look(0,.12,3.1,0,.12,0,38,-.04);gl(sp);
- const a=win(t,17.7,20.6,.6);txt(x,'The Twin Paradox',960,330,{size:118,font:'Fr',w:300,a,sp:lerp(0,5,k)})}add(17.4,'whoosh',1);
+function title(t){t-=SH;reset();const u=t-17.3;ea.spin(2.2+u*.012,u*.0008);ea.position.set(0,-1.28,0);const k=P(t,17.3,20.7);sh.scale.setScalar(.12);sh.position.set(lerp(-.9,1.5,k**1.25),lerp(-.1,.62,k),lerp(.6,-.4,k));sh.rotation.z=.3;sh.rotation.y=.35;sh.rotation.x=.4;sh.fire(1,t);look(0,.12,3.1,0,.12,0,38,-.04);gl(sp);
+ const a=win(t,17.7,20.6,.6);txt(x,'The Twin Paradox',960,330,{size:118,font:'Fr',w:300,a,sp:lerp(0,5,k)})}add(17.4+SH,'whoosh',1);
 // ================= the trip
 const T0=s('t2')+.1,T1=s('t3')+2.6; // journey on screen
 const trip=t=>P(t,T0,T1);const pos=u=>u<.5?u*2:2-2*u;
-function tripS(t){reset();st.visible=true;const X=5.4;const k=PE(t,20.3,23.4);ea.spin(3.6+t*.02,t*.001);ea.position.set(-X,.2,0);ea.scale.setScalar(.95);st.position.set(X+.2,.3,-.5);st.scale.setScalar(.72);st.tick(t);
+function tripS(t){reset();st.visible=true;const X=5.4;const k=PE(t,20.3+SH,23.4+SH);ea.spin(3.6+t*.02,t*.001);ea.position.set(-X,.2,0);ea.scale.setScalar(.95);st.position.set(X+.2,.3,-.5);st.scale.setScalar(.72);st.tick(t);
  look(lerp(-4.4,0,k),lerp(.5,.75,k),lerp(5,15.6,k),lerp(-4.4,0,k),lerp(.3,-.15,k),0,35);
  const u=trip(t),q=pos(u);sh.scale.setScalar(.42);sh.position.set(lerp(-X+1.75,X-1.7,q),.25,.4);sh.rotation.y=Math.PI*(PE(u,.47,.5)-PE(u,.92,.95));sh.fire(Math.max(1-P(u,.05,.08),win(u,.49,.56,.02),u>.955?1-P(u,.985,1):0)*(u>0?1:0),t);gl(sp);
- const A=proj(-X+1.1,.25,.4),B=proj(X-1.1,.25,.4),a=PE(t,22.4,23.2);
+ const A=proj(-X+1.1,.25,.4),B=proj(X-1.1,.25,.4),a=PE(t,22.4+SH,23.2+SH);
  g.save();g.setLineDash([3,15]);line(g,[[A[0],A[1]+92],[lerp(A[0],B[0],a),A[1]+92]],INK,3,.55*a);g.restore();txt(x,'4 light-years',960,A[1]+148,{size:38,font:'Fr',a});
  txt(x,'EARTH',proj(-X,0,0)[0],250,{size:22,sp:7,w:600,color:BEN,a});txt(x,'STAR',proj(X,0,0)[0],250,{size:22,sp:7,w:600,color:ADA,a});
  txt(x,'80% of light speed',proj(sh.position.x,0,0)[0],proj(0,1,0)[1],{size:26,color:ADA,a:win(t,T0+.3,T0+3.4,.4)});
@@ -373,8 +375,8 @@ function reunion(t){const v=i=>1-P(t,BL+.05+(i%5)*.09,BL+.3+(i%5)*.09);const b=K
  const dk=PE(t,BL+.7,BL+2.2);F.fillStyle=`rgba(2,2,5,${dk})`;F.fillRect(0,0,W,H);txt(x,'Your path. Your time.',960,560,{size:84,font:'Fr',w:300,a:PE(t,BL+2,BL+2.9)*(1-PE(t,END-1.1,END-.1)),sp:1});txt(x,'Einstein 1905   ·   Hafele & Keating 1972   ·   Bailey et al. 1977',960,1000,{size:24,color:DIM,a:PE(t,BL+2.4,BL+3.2)*(1-PE(t,END-1.1,END-.1))})}
 
 const SC=[[O(0),cakes,.3],[O(17.35),title,.3],[O(20.5),tripS,.3],[O(38.5),clock,.35],[O(66.75),rel,.35],[P2,rel,.12],[O(75.22),both,.25],[O(88.3),flash,.3],[O(94.95),map,.3],[O(143.5),turn,.25],[O(149.3),bend,.2],[s('x1')-.3,coast,.25],[s('n1')-.3,nowS,.25],[s('x4')-.35,stay,.25],[s('v1')-.35,views,.25],[s("v2")-.35,lightTrip,.25],[s('v3')-.35,views,.25],[s('x6')-.3,three,.25],[s('g3')-.35,road,.3],[O(161.1),odoT,.3],[O(174.9),fly,.35],[O(188.6),muon,.3],[O(198.8),own,.35],[O(205.78),rec,.25],[Z0,reunion,.35]];
-// play order: title card first, then the birthday hook
-const order=t=>t<94/30?t+521/30:t<615/30?t-94/30:t;// scenes that share the same map dissolve into each other instead of dipping to black
+// play order: title card first, then the birthday hook. The title is frames CA to CB, which follow the narration's timing.
+const order=t=>t<(CB-CA)/30?t+CA/30:t<CB/30?t-(CB-CA)/30:t;// scenes that share the same map dissolve into each other instead of dipping to black
 const XF=new Set([turn,bend,coast,nowS,stay,views,lightTrip,three]),XD=.5,[xc,xx]=mk(W,H);
 window.draw=t=>{t=order(t)+1e-6;let i=SC.length-1;while(SC[i][0]>t)i--;const k=XF.has(SC[i][1])?cl((t-SC[i][0])/XD):1;if(k<1){paint(i-1,t);xx.globalCompositeOperation='copy';xx.drawImage(F.canvas,0,0)}paint(i,t);if(k<1){F.globalAlpha=1-E(k);F.drawImage(xc,0,0);F.globalAlpha=1}
  let d=0;const h=SC[i][2];if(!XF.has(SC[i][1]))d=Math.max(d,1-(t-SC[i][0])/h);if(SC[i+1]){if(!XF.has(SC[i+1][1]))d=Math.max(d,1-(SC[i+1][0]-t)/SC[i+1][2])}else d=Math.max(d,1-(END-t)/.6);if(d>0){F.fillStyle=`rgba(0,0,0,${E(cl(d))})`;F.fillRect(0,0,W,H)}};

@@ -36,7 +36,8 @@ first cut. Some scene times in `main.js` were set by hand against it, and the co
 In `src/script.txt`, `{#name}` before a sentence marks a moment that the pictures use (saved in `cues.json` under `marks`), and `{0.6}` after a
 sentence adds a pause in seconds. Lines listed as `SLOW` in `tts.py`, where the reasoning is hardest, are read a little slower.
 The scenes were written with the birthday first. `order()` in `main.js` plays the title card (94 frames) before it, and `music.py` and `srt.py`
-shift the sound and captions in the same way.
+shift the sound and captions in the same way. The title's first and last frame follow the narration's
+timing and are saved in `events.json` under `cut`. `music.py` stops with an error if that cut would fall inside a spoken line.
 
 ## Random numbers
 
@@ -57,7 +58,7 @@ Six frames against the published mp4 (which is compressed, so 1.0 is not expecte
 
 | Film frame | Time | SSIM | PSNR |
 |---|---|---|---|
-| 47 | 1.567 s | 0.981 | 44.3 dB |
+| 47 | 1.567 s | 0.983 | 45.1 dB |
 | 2220 | 74.000 s | 0.994 | 50.3 dB |
 | 9000 | 300.000 s | 0.992 | 47.4 dB |
 | 11600 | 386.667 s | 0.995 | 49.7 dB |

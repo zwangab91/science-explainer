@@ -107,3 +107,9 @@ The checker suggested two more captions for clarity, and I've added both:
 - **6:44** why the same flash goes off 2 years early on Ben's map and 6 on Ada's.
 
 Those two additions came after the check, so only I have reviewed them.
+
+You were right, and it's fixed. The film now opens on the title, and "And all she did was take a trip" plays whole at about 0:20.
+
+When I slowed the narration, I left the title card's cut at its old time. It sliced through that sentence and put the word "trip" at 0:00. The cut now follows the narration.
+
+I transcribed the finished film from start to end, and no other words are clipped. The length is still 11:31, and nothing else changed.

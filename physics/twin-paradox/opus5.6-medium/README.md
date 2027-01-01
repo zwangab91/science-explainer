@@ -24,4 +24,4 @@ This film was made by an AI: Claude Opus 5.6 did the research, script, pictures,
 | Model | Claude Opus 5.6 (`claude-opus-5-6`) |
 | Effort | medium |
 | Date | 31 December 2026 to 1 January 2027 |
-| Estimated model cost | about $29.62 at list prices, including corrections, excluding the fact-check |
+| Estimated model cost | about $34.00 at list prices, including corrections, excluding the fact-check |

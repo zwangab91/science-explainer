@@ -168,5 +168,5 @@ Also here:
 ## Numbers
 
 - 94 films are published here. 62 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $916 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
+- The model cost of making them was about $920 at list prices, an estimate that leaves out the fact-checks and the coordinating Claude.
 - All of it was made on 31 December 2026 and 1 January 2027.

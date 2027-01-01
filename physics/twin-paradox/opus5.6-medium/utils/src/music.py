@@ -2,7 +2,9 @@ import json,numpy as np,soundfile as sf
 from scipy.signal import butter,sosfilt,fftconvolve
 SR=48000;E=json.load(open('events.json'));N=int(E['dur']*SR);rg=np.random.default_rng(4)
 vo,_=sf.read('a/vo.wav');from scipy.signal import resample_poly
-vo=resample_poly(vo,2,1);TA,TB=521/30,615/30;ia,ib=int(round(TA*SR)),int(round(TB*SR));vo=np.concatenate([vo[ia:ib],vo[:ia],vo[ib:]])  # title card first
+for l in json.load(open('cues.json'))['lines']:
+    for c in E['cut']:assert not l['t']-.02<c/30<l['e']+.02,('the title cut falls inside line',l['id'])
+vo=resample_poly(vo,2,1);TA,TB=[c/30 for c in E['cut']];ia,ib=int(round(TA*SR)),int(round(TB*SR));vo=np.concatenate([vo[ia:ib],vo[:ia],vo[ib:]])  # title card first
 E['ev']=[[t+(TB-TA if t<TA-.05 else -TA if t<TB-.7 else 0),k,v] for t,k,v in E['ev']]
 vo=np.pad(vo,(0,max(0,N-len(vo))))[:N]
 f=lambda m:440*2**((m-69)/12)

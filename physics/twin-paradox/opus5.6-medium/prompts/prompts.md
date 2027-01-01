@@ -275,3 +275,15 @@ Removed: internal message ids, private links and storage paths, and lines about 
 > 1. 7:54, where "the gap flips": say why, e.g. "Now it's Ben's clock that runs into the flash, so his starts early."
 > 2. 6:44: the flash goes off 6 years before they part, but 5:48 said 2. Say that both are right, on different maps.
 > Details are in physics/twin-paradox/opus5.6-medium/fact-check/report.md. Please replace the film in place and update the rebuild package. It then goes to the repo without another full check.
+
+## 17. Follow-up (01:52 UTC, 1 January 2027)
+
+**Coordinator:**
+
+> the project owner is right, and I can see why in the files. To play the title card first, music.py moves the block from 521/30 to 615/30 s to the front. But line h5, "And all she did was take a trip.", runs from 16.071 to 17.864 s in cues.json, so the cut at 17.367 s lands inside it. The word "trip" plays at 0:00 to 0:00.3, before the title, and is missing from the sentence at about 0:20.5. The picture has the same slip: the first frame is the candle scene.
+>
+> Please move the cut to after the line has ended (picture, voice, music and subtitles together), so the film opens cleanly on the title and the sentence is whole. Then listen to or transcribe the first 30 seconds of the finished MP4, look at its first few frames, and check the other joins for a clipped word.
+
+**Project owner** (written 01:50 UTC, 1 January 2027):
+
+> I think the first few scenes is cut improperly? I just heard a "trip" and nothing else.
