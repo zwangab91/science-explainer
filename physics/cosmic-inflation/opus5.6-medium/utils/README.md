@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [cosmic-inflation-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/cosmic-inflation/opus5.6-medium/cosmic-inflation-rebuild.tar.gz) (90 MB, SHA-256 `92e7d2f77b6610e40adcc76eb44b18947602e719b0ce47c1020bae56fef537d3`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [cosmic-inflation-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/cosmic-inflation/opus5.6-medium/cosmic-inflation-rebuild.tar.gz) (90 MB, SHA-256 `1fc63f843535db9f82645ee38f5cc3bf68bd62969e13c82f69ae482ffa6727c3`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

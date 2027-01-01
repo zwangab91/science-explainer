@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [resonance-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/resonance/opus5.6-medium/resonance-rebuild.tar.gz) (313 MB, SHA-256 `fa4ec6a820de70975057188d866854c428de4ca0f7240831da5dd2a32ab41695`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [resonance-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/resonance/opus5.6-medium/resonance-rebuild.tar.gz) (313 MB, SHA-256 `ddab9110a99aa5797125aff372980ce42e1d340f6ff1efa1e23e192cd14bc78f`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

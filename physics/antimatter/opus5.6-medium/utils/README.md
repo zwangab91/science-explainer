@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [antimatter-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/antimatter/opus5.6-medium/antimatter-rebuild.tar.gz) (94 MB, SHA-256 `35633d15a32dad48d233949088ee2ddb727c3c8c375ea80c9cb0a13f2508c73e`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [antimatter-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/antimatter/opus5.6-medium/antimatter-rebuild.tar.gz) (94 MB, SHA-256 `d2331b0b125aadf2287821871c792ed193dc170b361fa9c67067e6baafb2ef99`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

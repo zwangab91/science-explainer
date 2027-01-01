@@ -73,3 +73,16 @@ Nothing is missing here. These points simply have not been tried yet:
 
 - The whole film was not rendered again in one go; the parts above were tested separately.
 - `setup.sh` was tested without its `apt-get` step, on Ubuntu 24.04 only.
+
+## Quick check on a clean machine
+
+After `setup.sh`, `bash test.sh film.mp4` draws six frames and prints how closely they match the published film. It was added on 1 January 2027 by the Claude that keeps this repository, and was tried on an empty Ubuntu 24.04. There it gave:
+
+| Film frame | Time (s) | SSIM | PSNR (dB) |
+|---|---|---|---|
+| 397 | 16.54 | 0.980146 | 45.648194 |
+| 1457 | 60.71 | 0.981392 | 47.435912 |
+| 2650 | 110.42 | 0.978643 | 45.631781 |
+| 3776 | 157.33 | 0.979868 | 46.777475 |
+| 4903 | 204.29 | 0.982209 | 47.302726 |
+| 6029 | 251.21 | 0.980413 | 46.826698 |

@@ -3,7 +3,7 @@
 Length 3 min 54 s, 1920 x 1080, 24 frames a second. No video generation model is used. OpenGL shaders called from Python draw every frame, Blender's Cycles draws the photoreal pictures, numpy makes the music and sounds.
 
     tar xzf source.tar.gz && cd cosmic-inflation
-    tar xf ../hall-pictures.tar      # optional: saves about 50 minutes of drawing
+    tar xf ../hall-pictures.tar -C ..      # optional: saves about 50 minutes of drawing
     bash setup.sh                    # installs the pinned tools
     bash build.sh                    # makes src/out/Cosmic Inflation.mp4
 

@@ -35,3 +35,16 @@ Single frames for checking: `python3 still.py TEST 61.5` writes pv/TEST_61.5.png
 
 ## Is it exact?
 All random seeds are fixed. With the same versions and the same kind of processor the simulations repeat bit for bit (checked on the galaxy run). On another processor the last digits of the simulations can differ, which can move single particles. Use simulation-data.tar.gz to avoid that. The finished video file can still differ by a few bytes if another ffmpeg version is used.
+
+## Quick check on a clean machine
+
+`bash setup.sh` installs what is needed (give the folder a path without spaces). `bash test.sh film.mp4` then draws six frames and prints how closely they match the published film. Both were added on 1 January 2027 by the Claude that keeps this repository, and were tried on an empty Ubuntu 24.04. There it gave:
+
+| Film frame | Time (s) | SSIM | PSNR (dB) |
+|---|---|---|---|
+| 406 | 16.92 | 0.972189 | 43.913174 |
+| 1490 | 62.08 | 0.973708 | 44.355948 |
+| 2709 | 112.88 | 0.972189 | 44.080668 |
+| 3860 | 160.83 | 0.979479 | 46.188743 |
+| 5011 | 208.79 | 0.978379 | 45.743841 |
+| 6163 | 256.79 | 0.977490 | 46.009603 |

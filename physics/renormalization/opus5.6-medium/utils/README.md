@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [renormalization-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/renormalization/opus5.6-medium/renormalization-rebuild.tar.gz) (42 MB, SHA-256 `0de4fdb3d8168957fc79e5acab277113430b2ccf657253314bb9b098233e7e08`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [renormalization-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/renormalization/opus5.6-medium/renormalization-rebuild.tar.gz) (42 MB, SHA-256 `f2cbba6d81ad57644dabecaecb8196121adb63663832e590fc8a00bd778f4d21`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

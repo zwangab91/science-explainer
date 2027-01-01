@@ -8,7 +8,7 @@ Machine used: Ubuntu 24.04, 4 cores, 16 GB memory, 15 GB free disk. Exact versio
 
 ```
 sudo apt-get install -y ffmpeg g++ libegl1 libegl-mesa0 libgl1-mesa-dri
-python3.13 -m pip install numpy==2.5.3 scipy==1.18.1 pillow==13.0.0.post1 moderngl==5.13.0 glcontext==3.3.0 soundfile==0.14.0
+python3.13 -m pip install numpy==2.5.3 scipy==1.18.1 pillow==13.0.0 moderngl==5.13.0 glcontext==3.3.0 soundfile==0.14.0
 mkdir -p /tmp/w                      # the scripts expect this folder
 tar xzf source.tar.gz -C /tmp/w
 cp render-data.tar.gz.* /tmp/w/
@@ -40,3 +40,16 @@ These steps are only needed to change the physics or the sound. They use random 
 | par.json | time windows and measured numbers (win.py, cs.py, st2.py; stickiness from src/srd3.cpp: `OMP_NUM_THREADS=1 ./srd3 shear L boxes seed 1`, with L 8, 32 and 128, averaged over seeds) |
 
 The stream flow (sim/st.bin, 3.2 GB) has no random steps after its fixed seed. It is recomputed by unpack.sh and matched the original bit for bit in a test of the first 402 of 1700 saved frames on the same kind of processor. A processor without AVX-512 may round differently in the last digit.
+
+## Quick check on a clean machine
+
+`bash setup.sh` installs what is needed (give the folder a path without spaces). `bash test.sh film.mp4` then draws six frames and prints how closely they match the published film. Both were added on 1 January 2027 by the Claude that keeps this repository, and were tried on an empty Ubuntu 24.04. There it gave:
+
+| Film frame | Time (s) | SSIM | PSNR (dB) |
+|---|---|---|---|
+| 454 | 15.13 | 0.978842 | 45.608652 |
+| 1668 | 55.60 | 0.967886 | 40.123699 |
+| 3033 | 101.10 | 0.980455 | 45.961742 |
+| 4322 | 144.07 | 0.978778 | 45.650528 |
+| 5611 | 187.03 | 0.984084 | 45.469973 |
+| 6900 | 230.00 | 0.977914 | 44.825165 |
