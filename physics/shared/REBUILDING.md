@@ -45,7 +45,7 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 |---|---|---|
 | [Moving at the Speed of Light](../light-speed/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Why Fast Objects Look Rotated](../rotated-objects/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
-| [The Twin Paradox](../twin-paradox/opus5.6-medium/utils/README.md) | yes | rebuilt in full, see above |
+| [The Twin Paradox](../twin-paradox/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Time Dilation](../muon-time-dilation/opus5.6-medium/utils/README.md) | yes | 16 drawn, as expected |
 | [The Relativity of Simultaneity](../simultaneity/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [The Michelson–Morley Experiment](../michelson-morley/opus5.6-medium/utils/README.md) | yes | rebuilt in full, see above |
@@ -93,7 +93,7 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Neutrino Oscillation](../neutrino-oscillation/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [Ghost Particles in Antarctic Ice](../ghost-particles-ice/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The First Three Minutes](../first-three-minutes/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
-| [Cosmic Inflation](../cosmic-inflation/opus5.6-medium/utils/README.md) | yes | not finished yet |
+| [Cosmic Inflation](../cosmic-inflation/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [The Big Bang's Afterglow](../cmb-afterglow/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [Where Elements Come From](../where-elements-come-from/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [What Holds Up a Dead Star?](../dead-stars/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
@@ -120,8 +120,8 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [Brownian Motion](../brownian-motion/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Chaos](../chaos/opus5.6-medium/utils/README.md) | yes | 9 drawn, as expected |
 | [Foucault's Pendulum](../foucaults-pendulum/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
-| [Synchronization](../synchronization/opus5.6-medium/utils/README.md) | yes | not finished yet |
-| [Resonance](../resonance/opus5.6-medium/utils/README.md) | yes | not finished yet |
+| [Synchronization](../synchronization/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
+| [Resonance](../resonance/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Least Action](../least-action/opus5.6-medium/utils/README.md) | yes | rebuilt in full, see above |
 | [The Hammer and the Feather](../hammer-and-feather/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
 | [Symmetry and Generalized Symmetries](../symmetry/opus5.6-medium/utils/README.md) | yes | 7 drawn, as expected |
@@ -133,6 +133,6 @@ Each package was also tried on an empty Ubuntu 24.04 system: `prepare-ubuntu.sh`
 | [The Fourier Transform](../fourier-transform/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [False Positives](../false-positives/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [What Is a Bit?](../what-is-a-bit/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
-| [Random Walks and the Bell Curve](../random-walks-bell-curve/opus5.6-medium/utils/README.md) | yes | not finished yet |
+| [Random Walks and the Bell Curve](../random-walks-bell-curve/opus5.6-medium/utils/README.md) | yes | 8 drawn, as expected |
 | [Nash Equilibrium](../nash-equilibrium/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |
 | [The Repeated Prisoner's Dilemma](../repeated-prisoners-dilemma/opus5.6-medium/utils/README.md) | yes | 6 drawn, as expected |

@@ -11,7 +11,7 @@ G=[('Relativity',['light-speed','rotated-objects','twin-paradox','muon-time-dila
 assert sorted(sum([b for a,b in G],[]))==sorted(M)
 CLN=json.load(open('/tmp/w/clean.json')) if os.path.exists('/tmp/w/clean.json') else {}
 def CL(f):
-    if f in TST: return 'yes | rebuilt in full, see above'
+    if f in TST and not TST[f].startswith('an earlier'): return 'yes | rebuilt in full, see above'
     c=CLN.get(f)
     if not c: return 'not tried yet | '
     if not c['setup']: return 'not yet | '
