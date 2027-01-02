@@ -4,7 +4,7 @@
 
 > These two are twins, born on the same morning. But since they last hugged, Ben has had ten birthdays, and Ada has had six. Nobody miscounted, and no clock was broken.
 
-**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/twin-paradox/opus5.6-medium/twin-paradox.mp4)** · 11:33
+**[Watch or download the film](https://storage.googleapis.com/science-explainer-films/physics/twin-paradox/opus5.6-medium/twin-paradox.mp4)** · 11:44
 
 This film was made by an AI: Claude Opus 5.6 did the research, script, pictures, voice direction, music and edit. A separate Claude Opus 5.6 at extra-high effort (xhigh) then checked it. No human expert has reviewed it.
 
@@ -16,9 +16,7 @@ This film was made by an AI: Claude Opus 5.6 did the research, script, pictures,
 | [film](film) | The film, captions and a still |
 | [fact-check](fact-check) | Independent report, [calculations](fact-check/calculations) behind it, and what was corrected because of it |
 | [utils](utils) | The code that made it |
-| [reviews](reviews) | Four independent reviews of the earlier 12:17 cut, and [what was done about every finding](reviews/what-was-done.md) |
-
-The sums behind this story are worked out step by step in the companion film, [The Twin Paradox: The Numbers](../../twin-paradox-the-numbers/opus5.6-medium).
+| [reviews](reviews) | Two rounds of four independent reviews of earlier cuts, and [what was done about every finding](reviews/README.md) |
 
 ## How it was made
 
@@ -26,6 +24,6 @@ The sums behind this story are worked out step by step in the companion film, [T
 |---|---|
 | Model | Claude Opus 5.6 (`claude-opus-5-6`) |
 | Effort | medium |
-| Date | 31 December 2026 to 1 January 2027 |
+| Date | 31 December 2026 to 2 January 2027 |
 | Voice | Miles, a synthetic voice from the ElevenLabs library (all other films use the free Kokoro voice) |
-| Estimated model cost | about $75.53 at list prices for this film, all its earlier cuts and The Numbers together, excluding the reviews and the fact-check |
+| Estimated model cost | about $100 at list prices for this film, all its earlier cuts and The Numbers together, excluding the reviews and the fact-check |

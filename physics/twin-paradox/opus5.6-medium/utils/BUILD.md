@@ -43,8 +43,8 @@ timing and are saved in `events.json` under `cut`. `music.py` stops with an erro
 
 ## The voice
 
-`tts.py` asks ElevenLabs for one recording per passage, 21 in all, so that the melody carries on from sentence to sentence. The answer includes the time of every
-letter, which is how numbers appear on the spoken word. Pauses are added afterwards as silence, and the hardest passages are slowed by 7% (others by 3.5%) at the
+`tts.py` asks ElevenLabs for one recording per passage, 25 in all, so that the melody carries on from sentence to sentence. The answer includes the time of every
+letter, which is how numbers appear on the spoken word. Pauses are added afterwards as silence, and passages are slowed by 3.5%, 7% or 10% by difficulty, with a few key sentences slowed a little more, at the
 same pitch, as listed under `PACE` in `tts.py`. ElevenLabs does not promise the same recording twice, even with the same seed, so the original takes are included in
 `src/takes/`. A line that you change is recorded again: that needs an ElevenLabs key in the environment variable `ELEVENLABS_API_KEY`, and `pip install requests`.
 
@@ -68,15 +68,16 @@ Frames against the finished mp4 (which is compressed, so 1.0 is not expected):
 | Film frame | Time | SSIM | PSNR |
 |---|---|---|---|
 | 47 | 1.567 s | 0.982 | 44.3 dB |
-| 3116 | 103.867 s | 0.995 | 52.0 dB |
-| 7272 | 242.400 s | 0.993 | 49.6 dB |
-| 11427 | 380.900 s | 0.994 | 49.4 dB |
-| 15582 | 519.400 s | 0.994 | 48.7 dB |
-| 18698 | 623.267 s | 0.980 | 44.6 dB |
+| 3170 | 105.667 s | 0.994 | 50.4 dB |
+| 6480 | 216.000 s | 0.994 | 49.3 dB |
+| 7397 | 246.567 s | 0.993 | 48.1 dB |
+| 11624 | 387.467 s | 0.993 | 47.8 dB |
+| 15850 | 528.333 s | 0.994 | 49.7 dB |
+| 19021 | 634.033 s | 0.994 | 48.3 dB |
 
 - `REMAKE=1 STEP=sound`: the narration, `cues.json`, `events.json`, the final sound and the captions are all byte for byte the original.
 
-This film was later rebuilt in full on an empty Ubuntu 24.04 system, from the public package, on 1 and 2 January 2027, in 46 minutes. All 20,776 frames of the compressed picture came out identical, bit for bit, and so did the subtitles. The narration was put together again from the recorded takes, and the music and effects were made again: the sound mix came out identical. The last step, compressing the sound, came out very slightly different, because Ubuntu's build of ffmpeg differs a little from the one used for the film. The package includes the published compressed sound.
+This film was later installed from the public package on an empty Ubuntu 24.04 system on 2 January 2027, where all seven test frames matched the published film. An earlier, 11:33 cut was also rebuilt in full there, with every frame, the subtitles and the sound mix identical. The full rebuild of this cut is running.
 
 Nothing needed to make the film is missing from this package, apart from the public downloads that `setup.sh` fetches.
 
@@ -87,6 +88,8 @@ Nothing needed to make the film is missing from this package, apart from the pub
 
 ## Checking the physics
 
+`python checks/check-race.py` checks the ball and light race (after Feynman), the clocks on Ada's two maps and the gentler turn with the Lorentz transformation.
+`python checks/check-light-speed.py twin-paradox.mp4` measures, in the finished picture, that light moves at one speed in every scene that shows it for two twins (times as in this cut).
 `python checks/check-numbers.py` (use `venv/bin/python`) calculates the ages, the flash times and the effect of a turn that takes time.
 `checks/check-frames.py` repeats the ages in frames moving with Ada and works out every number shown on the three maps. `cd src && CHROME=../chrome-linux64/chrome node check-flashes.mjs` reads the
 arrival times out of the animation itself.

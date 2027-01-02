@@ -1,6 +1,20 @@
-# Four independent reviews of "The Twin Paradox"
+# Independent reviews of "The Twin Paradox"
 
-On 1 January 2027, four separate Claudes reviewed the 12:17 cut, each without reading the others' reports. They looked at every one of its 22,104 frames and measured the sound. **The reports describe that earlier cut.** They led to a new script, a new voice and a split into two films: [The Twin Paradox](..) tells the story, and [The Twin Paradox: The Numbers](../../../twin-paradox-the-numbers/opus5.6-medium) works through the sums.
+Four reviewers, in two rounds. Each time they judged an earlier cut than the one published here.
+
+## Second round: the 12:49 cut
+
+On 2 January 2027 the same four reviewers looked at every frame of a 12:49 cut. They were asked whether it reaches the clarity and simplicity of Richard Feynman, and whether Feynman would explain it this way. All four found the physics right and the film not yet simple enough. That led to the film published here, 11:44 long.
+
+- The reports: [Opus 5.6, max](round-2/opus-max.md), [Opus 5.6, xhigh](round-2/opus-xhigh.md), [Fable 5.2, max](round-2/fable-max.md), [Fable 5.2, xhigh](round-2/fable-xhigh.md).
+- **[What was done about every finding](round-2/what-was-done.md)**, and what was left as it is, with the reason.
+- [The questions they were given](round-2/brief.md).
+- [Pictures of the main faults](round-2/opus-max-evidence.jpg) and [sketches of simpler pictures](round-2/opus-max-sketches.png), both from the Opus max report.
+- [Measurements](round-2/fable-max-data) and [tools and viewing notes](round-2/fable-xhigh-tools) of the two Fable reviewers. Paths in them need changing before they run elsewhere.
+
+## First round: the 12:17 cut
+
+On 1 January 2027, four separate Claudes reviewed the 12:17 cut, each without reading the others' reports. They looked at every one of its 22,104 frames and measured the sound. **The reports describe that earlier cut.** They led to a new script, a new voice and a split into two films: [The Twin Paradox](..) tells the story, and [The Twin Paradox: The Numbers](../../../twin-paradox-the-numbers/opus5.6-medium) works through the sums. A day later the second round led back to one film.
 
 | Report | Reviewer |
 |---|---|
@@ -15,7 +29,7 @@ On 1 January 2027, four separate Claudes reviewed the 12:17 cut, each without re
 
 After that, a fifth Claude checked both new films. See the [fact-check](../fact-check/report.md).
 
-## What the reviewers were asked
+### What the reviewers were asked in the first round
 
 **Project owner** (16:07 UTC, 1 January 2027):
 

@@ -17,7 +17,7 @@ This film was made by an AI: Claude Opus 5.6 did the research, script, pictures,
 | [fact-check](fact-check) | Independent report, [calculations](fact-check/calculations) behind it, and what was corrected because of it |
 | [utils](utils) | The code that made it |
 
-This is the companion to [The Twin Paradox](../../twin-paradox/opus5.6-medium), which tells the story. It was made because [four independent reviews](../../twin-paradox/opus5.6-medium/reviews) found too many numbers in one film.
+This film was made as a companion to [The Twin Paradox](../../twin-paradox/opus5.6-medium), after [four independent reviews](../../twin-paradox/opus5.6-medium/reviews) found too many numbers in one film. Since 2 January 2027 that film explains everything on its own. This one remains for anyone who wants to see the longer arithmetic step by step.
 
 ## How it was made
 

@@ -13,6 +13,13 @@ The checks were repeated after each round, and the newest result is at the top o
 > - 12:59: the hardest minute is too crowded and too fast.
 >
 > Take up anything else in the report that you agree with, and update the checklist and the rebuild package.
+> The project owner's attached message changes the plan: one film, with everything explained clearly in the main Twin Paradox, and no companion. So please stop work on The Numbers, including the planned Lorentz derivation.
+>
+> My reading: go through The Numbers and find each explanation a viewer of the main film would actually miss, such as a "why" or "where does that come from" that the main film leaves open. Bring those into the main film where the question arises, and leave out what only repeats it. The project owner's earlier points, as I understand them, still hold: not bombarding viewers with numbers, no walls of formulas, one telling picture per idea, and a calm pace where it's hard. So this shouldn't become the two films joined together.
+>
+> The three fact-check corrections still apply. Whether to finish the current redraw first or fold it into the new cut is your call. Please show the project owner in your thread what comes in and what is left out, and carry on without waiting for a reply. Keep the new cut separate from the published 11:33 film and tell me when it's ready for the fact-check.
+>
+> Leave the published copies of The Numbers where they are for now. The project owner hasn't said to remove them.
 
 ## What was changed
 

@@ -47,678 +47,754 @@ But on Ada's ship, it takes only six.
 So how can one trip take two different amounts of time?
 
 13
-00:00:44,603 --> 00:00:48,051
-Picture the simplest clock there is: a flash of light,
+00:00:43,803 --> 00:00:45,916
+And there's an even stranger question.
 
 14
-00:00:48,091 --> 00:00:52,832
-bouncing back and forth between two mirrors, where every bounce is a tick.
-
-15
-00:00:54,220 --> 00:00:57,680
-Now put that clock on Ada's ship, and watch it from Earth.
-
-16
-00:00:57,820 --> 00:01:01,324
-The mirrors keep moving while the light is on its way,
-
-17
-00:01:01,364 --> 00:01:04,015
-so it can't just go straight up and down.
-
-18
-00:01:04,155 --> 00:01:08,094
-It has to travel on a slant, and a slant is a longer path.
-
-19
-00:01:09,688 --> 00:01:12,685
-You'd think the light could hurry, to make up for that.
-
-20
-00:01:12,825 --> 00:01:18,234
-But it can't, because every experiment finds the same speed of light,
-
-21
-00:01:18,274 --> 00:01:21,472
-for Ben on Earth and for Ada on her ship.
-
-22
-00:01:21,612 --> 00:01:26,498
-So if the path is longer, then measured from Earth, every tick takes longer.
-
-23
-00:01:28,388 --> 00:01:29,995
-But how much longer?
-
-24
-00:01:30,135 --> 00:01:32,548
-The trip itself can tell us.
-
-25
-00:01:32,688 --> 00:01:37,205
-By Ben's clock, the way out takes five years.
-
-26
-00:01:37,345 --> 00:01:40,149
-Now imagine that Ada's clock is a giant,
-
-27
-00:01:40,189 --> 00:01:44,059
-so tall that light crosses it just once on the way out.
-
-28
-00:01:44,199 --> 00:01:47,622
-A real clock would be small, and tick many times,
-
-29
-00:01:47,662 --> 00:01:51,297
-but all those little ticks add up to the same thing.
-
-30
-00:01:51,437 --> 00:01:58,638
-On her ship, that clock is standing still, so the flash simply goes straight up.
-
-31
-00:01:58,778 --> 00:02:05,194
-But for Ben, the clock is moving, so that same flash has to travel on a slant.
-
-32
-00:02:05,334 --> 00:02:09,349
-The slant is how far the light goes in his five years,
-
-33
-00:02:09,389 --> 00:02:12,803
-and along the bottom is how far the ship goes.
-
-34
-00:02:12,943 --> 00:02:16,310
-The height is the clock itself, and they have to agree on that,
-
-35
-00:02:16,350 --> 00:02:19,826
-because motion only shortens things along the way they're moving.
-
-36
-00:02:19,966 --> 00:02:25,062
-If two equal poles flew past each other, and motion shortened them sideways too,
-
-37
-00:02:25,102 --> 00:02:30,006
-then each one would have to be shorter than the other, and that's impossible.
-
-38
-00:02:30,146 --> 00:02:35,695
-So this is a real triangle, made of distances, with a square corner.
-
-39
-00:02:35,835 --> 00:02:39,958
-And that means Pythagoras can tell us the height: it's three light years.
-
-40
-00:02:42,775 --> 00:02:46,901
-Now go back to the ship, where that same flash only went straight up.
-
-41
-00:02:47,041 --> 00:02:51,317
-Light has the same speed for her too, so for her,
-
-42
-00:02:51,357 --> 00:02:54,929
-the whole way out takes just three years.
-
-43
-00:02:55,069 --> 00:02:58,573
-And that's why their two times fit into one triangle.
-
-44
-00:02:58,713 --> 00:03:01,148
-The slant is the light's path for Ben,
-
-45
-00:03:01,188 --> 00:03:04,665
-and the upright is the very same light's path for Ada.
-
-46
-00:03:04,805 --> 00:03:09,734
-Hers is shorter, so less time goes by for her.
-
-47
-00:03:09,874 --> 00:03:11,868
-And it isn't only this clock.
-
-48
-00:03:12,008 --> 00:03:14,841
-Everything on board has to keep step with it,
-
-49
-00:03:14,881 --> 00:03:18,863
-even her heartbeat, or else she could tell that she was moving.
-
-50
-00:03:19,003 --> 00:03:21,263
-The way home is just the same again.
-
-51
-00:03:21,403 --> 00:03:24,256
-So that's ten years for Ben, and six for Ada.
-
-52
-00:03:26,346 --> 00:03:27,630
-But here's the trouble.
-
-53
-00:03:27,770 --> 00:03:29,213
+00:00:46,056 --> 00:00:47,776
 Motion is relative.
 
+15
+00:00:47,916 --> 00:00:52,974
+Ada can say that she never moved, and that it was Ben who flew away, and came back.
+
+16
+00:00:53,114 --> 00:00:55,095
+So why isn't Ben the younger one?
+
+17
+00:00:57,085 --> 00:01:03,005
+To answer both, we only need two facts, and both of them come from experiments.
+
+18
+00:01:03,145 --> 00:01:03,547
+One.
+
+19
+00:01:03,687 --> 00:01:09,258
+If your ship is coasting smoothly, nothing on board can tell you that it's moving.
+
+20
+00:01:09,398 --> 00:01:09,773
+Two.
+
+21
+00:01:09,913 --> 00:01:13,938
+Light has the same speed for everyone, no matter how fast they're coasting.
+
+22
+00:01:15,528 --> 00:01:19,112
+Now picture the simplest clock there is: a flash of light,
+
+23
+00:01:19,152 --> 00:01:23,736
+bouncing back and forth between two mirrors, where every bounce is a tick.
+
+24
+00:01:24,792 --> 00:01:26,931
+Put that clock on Ada's ship.
+
+25
+00:01:27,071 --> 00:01:28,781
+For her, nothing looks odd.
+
+26
+00:01:28,921 --> 00:01:32,408
+The light just goes straight up, and straight down.
+
+27
+00:01:32,548 --> 00:01:34,322
+But now watch it from Earth.
+
+28
+00:01:34,462 --> 00:01:37,697
+The mirrors keep moving while the light is on its way,
+
+29
+00:01:37,737 --> 00:01:39,577
+so it has to travel on a slant.
+
+30
+00:01:39,717 --> 00:01:41,609
+And a slant is a longer path.
+
+31
+00:01:42,727 --> 00:01:45,254
+You'd think the light could hurry, to make up for that.
+
+32
+00:01:45,394 --> 00:01:49,443
+But it can't, because light has the same speed for everyone.
+
+33
+00:01:49,583 --> 00:01:53,805
+So if the path is longer, every tick takes longer.
+
+34
+00:01:53,945 --> 00:01:55,711
+Here are both clocks together.
+
+35
+00:01:55,851 --> 00:01:59,517
+While Ben's clock ticks five times, Ada's only ticks three.
+
+36
+00:02:01,207 --> 00:02:04,062
+Why exactly five, and three?
+
+37
+00:02:04,202 --> 00:02:06,030
+Let's look at a single tick.
+
+38
+00:02:06,170 --> 00:02:10,884
+For Ben, while the light goes five steps along its slant, the ship goes four,
+
+39
+00:02:10,924 --> 00:02:14,589
+because it's flying at 80% of the speed of light.
+
+40
+00:02:14,729 --> 00:02:19,359
+And the clock stands straight up, so this corner is square.
+
+41
+00:02:19,499 --> 00:02:23,817
+A triangle with a square corner, a long side of five,
+
+42
+00:02:23,857 --> 00:02:27,929
+and a bottom of four: the upright has to be three.
+
+43
+00:02:28,069 --> 00:02:31,218
+Would Ada agree that her clock is three steps tall?
+
+44
+00:02:31,358 --> 00:02:32,435
+She has to.
+
+45
+00:02:32,575 --> 00:02:35,835
+Imagine two equal poles, flying past each other.
+
+46
+00:02:35,975 --> 00:02:39,849
+If motion shrank them, each pole would have to be the shorter one.
+
+47
+00:02:39,989 --> 00:02:43,919
+But as they pass, you can simply look, and they can't both be shorter.
+
+48
+00:02:45,864 --> 00:02:47,191
+So now go on board.
+
+49
+00:02:47,331 --> 00:02:49,571
+Here the clock isn't moving,
+
+50
+00:02:49,611 --> 00:02:54,295
+so the very same flash goes straight up: just three steps.
+
+51
+00:02:54,435 --> 00:02:58,281
+And every step of light takes the same time, for both of them.
+
+52
+00:02:58,421 --> 00:03:02,162
+So while Ben's clock counts five, hers only counts three.
+
+53
+00:03:04,252 --> 00:03:06,937
+But that was a clock made of light.
+
 54
-00:03:29,869 --> 00:03:32,364
-Out of Ada's window, her ship is standing still,
+00:03:07,077 --> 00:03:10,927
+What if it's a ball, bouncing between two plates?
 
 55
-00:03:32,404 --> 00:03:34,424
-and it's the Earth that's rushing away.
+00:03:11,067 --> 00:03:16,495
+A ball can have any speed it likes, so why should this clock run slow for Ben?
 
 56
-00:03:35,766 --> 00:03:38,751
-So, once they've allowed for the light's travel time,
+00:03:17,801 --> 00:03:21,227
+Well, let's race it against a flash of light.
 
 57
-00:03:38,791 --> 00:03:41,206
-Ben finds that Ada's clock is the slow one,
+00:03:21,367 --> 00:03:23,264
+They start together, in the middle.
 
 58
-00:03:41,246 --> 00:03:45,487
-and Ada finds that Ben's clock is the slow one, by exactly the same amount.
+00:03:23,404 --> 00:03:26,324
+The light goes up, and the ball goes down.
 
 59
-00:03:45,627 --> 00:03:48,180
-And as long as they're coasting apart, they're both right.
+00:03:26,464 --> 00:03:31,374
+The light gets there and back twice, while the ball does it just once.
 
 60
-00:03:49,934 --> 00:03:54,873
-But when they stand side by side again, they can't both be the younger one.
+00:03:31,514 --> 00:03:35,545
+And they're back together, at the very same spot.
 
 61
-00:03:55,013 --> 00:03:56,071
-So what breaks the tie?
+00:03:35,685 --> 00:03:38,756
+Now, that meeting is a fact.
 
 62
-00:03:58,161 --> 00:03:59,509
-Let's not argue about it.
+00:03:39,329 --> 00:03:41,311
+You could ring a bell with it.
 
 63
-00:03:59,649 --> 00:04:00,891
-Let's just count.
+00:03:41,451 --> 00:03:43,628
+So it has to happen for Ben, too.
 
 64
-00:04:01,031 --> 00:04:04,551
-On every birthday, each twin sends the other one flash of light.
+00:03:44,962 --> 00:03:50,745
+But for Ben, the light travels on a slant, so each of its trips takes longer.
 
 65
-00:04:06,241 --> 00:04:08,575
-Here's the whole journey on Ben's map.
+00:03:50,885 --> 00:03:55,401
+And that means the ball takes longer too.
 
 66
-00:04:08,715 --> 00:04:12,198
-Going across is distance, and going up is time.
+00:03:55,630 --> 00:04:01,025
+Pick another speed for the ball, and only the counts change.
 
 67
-00:04:13,666 --> 00:04:16,423
-Ben stays home, so his path goes straight up,
+00:04:01,165 --> 00:04:05,763
+Put her own heart in place of the ball, and it works just the same.
 
 68
-00:04:16,463 --> 00:04:19,033
-while Ada's path goes out, and comes back.
+00:04:05,903 --> 00:04:08,276
+Everything on her ship runs slow together,
 
 69
-00:04:20,811 --> 00:04:25,726
-On the way out, every flash has to chase someone who's getting farther away,
+00:04:08,316 --> 00:04:10,689
+and so she doesn't notice anything at all.
 
 70
-00:04:25,766 --> 00:04:30,421
-so Ben's very first flash only catches Ada just as she gets to the star.
+00:04:12,479 --> 00:04:14,294
+So now, back to the trip.
 
 71
-00:04:30,561 --> 00:04:35,718
-On the whole way out, she's seen just one of his birthdays.
+00:04:14,434 --> 00:04:16,211
+For Ben, four light years,
 
 72
-00:04:35,858 --> 00:04:38,557
-Now run the same years again, from Ben's side.
+00:04:16,251 --> 00:04:20,264
+at 80% of the speed of light, takes five years.
 
 73
-00:04:38,697 --> 00:04:41,789
-Her flashes have to cross more and more space too,
+00:04:20,404 --> 00:04:23,626
+In that time, Ada's clock counts three.
 
 74
-00:04:41,829 --> 00:04:44,922
-so by the time she turns, he's also seen just one.
+00:04:23,766 --> 00:04:25,940
+And the way home is just the same again.
 
 75
-00:04:45,062 --> 00:04:46,637
-So far, it's perfectly fair.
+00:04:26,080 --> 00:04:28,247
+Ten years for Ben, and six for Ada.
 
 76
-00:04:48,862 --> 00:04:53,152
-Then Ada turns around, and for her, everything changes at once.
+00:04:29,937 --> 00:04:30,718
+But wait.
 
 77
-00:04:53,292 --> 00:04:57,576
-Now she's flying into Ben's flashes, and they come at her thick and fast.
+00:04:30,858 --> 00:04:35,033
+The star is four light years away, and she got there in three years.
 
 78
-00:05:00,093 --> 00:05:02,404
-But go back to the turn, from Ben's side.
+00:04:35,173 --> 00:04:37,394
+Did she outrun light?
 
 79
-00:05:02,544 --> 00:05:07,050
-He can't see it yet, because the news has to cross all that space,
+00:04:37,534 --> 00:04:38,261
+No.
 
 80
-00:05:07,090 --> 00:05:10,701
-so for years, he just keeps getting the slow flashes.
+00:04:38,401 --> 00:04:42,954
+On her own map, she's standing still, and it's the star that comes to her,
 
 81
-00:05:10,841 --> 00:05:14,159
-Only near the very end do the rest arrive, all in a rush.
+00:04:42,994 --> 00:04:45,436
+at 80% of the speed of light.
 
 82
-00:05:17,595 --> 00:05:18,745
-So let's add it up.
+00:04:45,576 --> 00:04:50,048
+In three years, at that speed, it can't have come four light years.
 
 83
-00:05:18,885 --> 00:05:23,090
-Ada had slow flashes for half of her trip, and fast ones for the other half.
+00:04:50,188 --> 00:04:52,492
+It only came 2.4.
 
 84
-00:05:23,230 --> 00:05:26,084
-She's counted ten birthdays.
+00:04:52,632 --> 00:04:55,841
+So for her, the whole distance must be shorter.
 
 85
-00:05:26,224 --> 00:05:30,614
-Ben had slow ones nearly the whole time, and fast ones only at the end.
+00:04:55,981 --> 00:04:58,940
+It has shrunk to 60%, just like her clock.
 
 86
-00:05:30,754 --> 00:05:32,603
-He's counted six.
+00:05:00,930 --> 00:05:02,980
+Now, back to that stranger question.
 
 87
-00:05:33,243 --> 00:05:33,990
-And they both agree.
+00:05:03,375 --> 00:05:05,921
+Out of Ada's window, her ship is standing still,
 
 88
-00:05:36,080 --> 00:05:38,484
-So what broke the tie?
+00:05:05,961 --> 00:05:08,023
+and it's the Earth that's rushing away.
 
 89
-00:05:39,102 --> 00:05:40,262
-The turn.
+00:05:08,744 --> 00:05:11,316
+So she can turn the whole argument around.
 
 90
-00:05:40,896 --> 00:05:42,150
-Ada feels it.
+00:05:11,456 --> 00:05:14,206
+For Ben, Ada's clock is the slow one.
 
 91
-00:05:42,290 --> 00:05:43,697
-Ben feels nothing at all.
+00:05:14,346 --> 00:05:17,412
+For Ada, Ben's clock is the slow one.
 
 92
-00:05:44,887 --> 00:05:47,430
-But the turn didn't do anything to her clock.
+00:05:17,552 --> 00:05:20,661
+And as long as they're coasting apart, they're both right.
 
 93
-00:05:47,570 --> 00:05:49,886
-What it did was put a corner in her path.
+00:05:21,877 --> 00:05:26,194
+But when they stand side by side again, they can't both be the younger one.
 
 94
-00:05:52,576 --> 00:05:55,561
-Think of two roads between the same two towns.
+00:05:26,334 --> 00:05:27,583
+So what breaks the tie?
 
 95
-00:05:55,701 --> 00:05:58,899
-If you drive the longer one, your car shows more miles,
+00:05:29,273 --> 00:05:30,676
+Let's not argue about it.
 
 96
-00:05:58,939 --> 00:06:00,665
-and nobody finds that strange.
+00:05:30,816 --> 00:05:32,133
+Let's just count.
 
 97
-00:06:02,222 --> 00:06:04,190
-Well, a clock is like that too.
+00:05:32,273 --> 00:05:35,914
+On every birthday, each twin sends the other one flash of light.
 
 98
-00:06:04,330 --> 00:06:07,941
-It measures the length of your own path, through space and time.
+00:05:37,304 --> 00:05:39,378
+Here's the whole trip on Ben's map.
 
 99
-00:06:09,531 --> 00:06:10,749
-But there's a twist.
+00:05:39,518 --> 00:05:43,009
+Going across is distance, and going up is time.
 
 100
-00:06:10,889 --> 00:06:16,280
-Through space and time, it's the straight path that takes the most time.
+00:05:43,852 --> 00:05:46,731
+Ben stays home, so his path goes straight up,
 
 101
-00:06:16,420 --> 00:06:22,523
-It's the triangle again: whatever you spend on distance, comes out of your time.
+00:05:46,771 --> 00:05:49,455
+while Ada's path goes out, and comes back.
 
 102
-00:06:22,663 --> 00:06:25,306
-And so, the bigger your detour through space,
+00:05:50,743 --> 00:05:53,971
+First, watch Ben's flashes, on their way to Ada.
 
 103
-00:06:25,346 --> 00:06:27,691
-the less time goes by on your own clock.
+00:05:54,111 --> 00:05:59,467
+While she's flying away, every flash has to chase her, so they arrive very slowly.
 
 104
-00:06:31,781 --> 00:06:33,519
-So, case closed?
+00:05:59,607 --> 00:06:03,608
+By the time she gets to the star, she's seen just one.
 
 105
-00:06:34,056 --> 00:06:35,349
-Not for Ada.
+00:06:03,748 --> 00:06:09,315
+Then she turns around, and now she's flying into them, and they come thick and fast.
 
 106
-00:06:35,490 --> 00:06:38,360
-On her maps, she's the one standing still,
+00:06:09,455 --> 00:06:10,615
+Nine more.
 
 107
-00:06:38,400 --> 00:06:43,556
-and it's Ben's clock that runs slow, all the way out, and all the way home.
+00:06:10,834 --> 00:06:11,542
+That makes ten.
 
 108
-00:06:43,696 --> 00:06:49,298
-So while her clock counts three years going out, his counts only 1.8.
+00:06:13,537 --> 00:06:17,645
+Now the same years again, but with Ada's flashes, on their way to Ben.
 
 109
-00:06:49,438 --> 00:06:52,401
-Coming home, it's just as little again.
+00:06:17,785 --> 00:06:20,980
+They arrive slowly too, because she's flying away.
 
 110
-00:06:52,541 --> 00:06:55,845
-That doesn't even make four years.
+00:06:21,120 --> 00:06:23,529
+And when she turns, he can't see it yet.
 
 111
-00:06:55,985 --> 00:07:00,723
-And yet, when she opens the door, he's ten.
+00:06:23,669 --> 00:06:26,048
+The news has to cross all that space,
 
 112
-00:07:00,914 --> 00:07:02,523
-So where did the rest of his years go?
+00:06:26,088 --> 00:06:29,317
+so for years, he just keeps getting the slow ones.
 
 113
-00:07:04,613 --> 00:07:10,307
-The answer is hiding in a word that we use all the time: now.
+00:06:29,457 --> 00:06:30,689
+Three of them.
 
 114
-00:07:10,447 --> 00:07:13,798
-What does it even mean, to ask what Ben is doing right now,
+00:06:30,829 --> 00:06:34,852
+Only near the very end do the rest arrive, all in a rush.
 
 115
-00:07:13,838 --> 00:07:15,350
-when he's light years away?
+00:06:34,992 --> 00:06:36,160
+Three more.
 
 116
-00:07:17,690 --> 00:07:19,265
-Here's a fair way to settle it.
+00:06:36,300 --> 00:06:37,176
+That makes six.
 
 117
-00:07:19,405 --> 00:07:24,194
-Put a second clock on the star, and start both clocks with one flash of light,
+00:06:38,395 --> 00:06:41,695
+And they both agree: ten for him, and six for her.
 
 118
-00:07:24,234 --> 00:07:26,484
-set off exactly halfway between them.
+00:06:43,585 --> 00:06:45,989
+So what broke the tie?
 
 119
-00:07:26,624 --> 00:07:31,022
-For Ben, the light reaches both at the same moment,
+00:06:46,611 --> 00:06:47,771
+The turn.
 
 120
-00:07:31,062 --> 00:07:34,764
-so they start together, just as Ada leaves.
+00:06:48,289 --> 00:06:49,475
+Ada feels it.
 
 121
-00:07:34,904 --> 00:07:38,126
-And when she gets to the star, both clocks say five.
+00:06:49,615 --> 00:06:52,120
+Ben feels nothing at all.
 
 122
-00:07:40,016 --> 00:07:43,424
-Now watch that same flash on Ada's map going out,
+00:06:52,260 --> 00:06:54,123
+Coasting is relative.
 
 123
-00:07:43,464 --> 00:07:46,098
-where it's the clocks that are moving.
+00:06:54,263 --> 00:06:55,480
+Turning is not.
 
 124
-00:07:46,238 --> 00:07:50,671
-The star's clock runs into the light, so it starts early.
+00:06:57,337 --> 00:07:00,507
+But the turn didn't do anything to her clock.
 
 125
-00:07:50,811 --> 00:07:57,394
-But Ben's clock is running away, so the light has to chase it, and it starts late.
+00:07:00,647 --> 00:07:03,662
+What it did was put a corner in her path.
 
 126
-00:07:57,534 --> 00:08:01,047
-So for Ada, those two clocks never started together at all.
+00:07:05,108 --> 00:07:08,260
+Think of two roads between the same two towns.
 
 127
-00:08:03,537 --> 00:08:07,011
-Now let the trip run, until the star reaches her.
+00:07:08,400 --> 00:07:11,535
+If you drive the longer one, your car shows more miles,
 
 128
-00:08:07,151 --> 00:08:09,560
-The clock beside her says five,
+00:07:11,575 --> 00:07:13,267
+and nobody finds that strange.
 
 129
-00:08:09,600 --> 00:08:14,301
-and everyone has to agree on that, because it's right there.
+00:07:14,462 --> 00:07:16,757
+Well, a clock is like that too.
 
 130
-00:08:14,441 --> 00:08:18,657
-But Ben's clock started late, so it's still far behind.
+00:07:16,897 --> 00:07:20,765
+It measures the length of your own path, through space and time.
 
 131
-00:08:18,797 --> 00:08:22,159
-In her three years, it has only counted 1.8.
+00:07:22,531 --> 00:07:24,080
+But there's a twist.
 
 132
-00:08:24,249 --> 00:08:26,699
-Here's that same moment on Ben's map.
+00:07:24,220 --> 00:07:29,189
+Through space and time, it's the straight path that takes the most time.
 
 133
-00:08:26,839 --> 00:08:30,785
-The white line is everything that Ada calls now, and it's slanted.
+00:07:29,329 --> 00:07:34,175
+And the bigger your detour through space, the less time goes by on your own clock.
 
 134
-00:08:30,925 --> 00:08:37,810
-It runs from her, at the star, all the way down to Ben at 1.8.
-
-135
-00:08:37,950 --> 00:08:39,577
-Then she turns.
-
-136
-00:08:40,397 --> 00:08:43,354
-The clock beside her still says five.
-
-137
-00:08:43,494 --> 00:08:47,225
-But now she's on a new map, where everything moves the other way.
-
-138
-00:08:47,365 --> 00:08:50,958
-So this time, it's Ben's clock that runs into the light,
-
-139
-00:08:50,998 --> 00:08:53,423
-and his is the one that started early.
-
-140
-00:08:53,563 --> 00:08:55,558
-He was this far behind.
-
-141
-00:08:55,698 --> 00:09:01,610
-The way home is just the mirror image of the way out,
-
-142
-00:09:01,650 --> 00:09:06,102
-so now, he must be exactly as far ahead.
-
-143
-00:09:08,617 --> 00:09:10,355
-8.2.
-
-144
-00:09:11,184 --> 00:09:14,700
-And there are the missing years.
-
-145
-00:09:15,222 --> 00:09:16,940
-But nothing happened to Ben.
-
-146
-00:09:17,080 --> 00:09:22,232
-All that changed is which moment on Earth she calls now.
-
-147
-00:09:22,372 --> 00:09:23,668
-If she turned more gently,
-
-148
-00:09:23,708 --> 00:09:27,007
-her now would just sweep through those same years more gradually.
-
-149
-00:09:29,297 --> 00:09:32,666
-So does Ada actually see him leap ahead?
-
-150
-00:09:32,806 --> 00:09:36,645
-Not at all, because light from Ben takes years to reach her.
-
-151
-00:09:36,785 --> 00:09:42,167
-When she arrives at the star, her telescope shows him on his very first birthday.
-
-152
-00:09:42,307 --> 00:09:46,734
-Then she turns, and her map jumps, but in the telescope, nothing happens.
-
-153
-00:09:49,264 --> 00:09:54,930
-On the way home, on her map, Ben ages just a little more, while in her telescope,
-
-154
-00:09:54,970 --> 00:09:59,650
-he races through all the rest, because she's flying into his light.
-
-155
-00:09:59,790 --> 00:10:05,510
-And when she opens the door, the map and the telescope both say ten.
-
-156
-00:10:05,650 --> 00:10:06,927
-We never had to assume it.
-
-157
-00:10:09,317 --> 00:10:14,184
-So Ben coasts from start to finish, and one map is enough for him.
-
-158
-00:10:14,324 --> 00:10:17,124
-Ada turns, so to stand still on her own map,
-
-159
-00:10:17,164 --> 00:10:20,739
-she needs two, and his missing years were in the switch.
-
-160
-00:10:22,829 --> 00:10:24,819
+00:07:36,165 --> 00:07:38,101
 And this really happens.
 
-161
-00:10:24,959 --> 00:10:26,403
-In 1971,
+135
+00:07:38,241 --> 00:07:42,976
+At CERN, tiny particles called muons were sent around and around a ring,
 
-162
-00:10:26,443 --> 00:10:30,362
-atomic clocks were flown around the world on ordinary airliners.
-
-163
-00:10:30,502 --> 00:10:32,517
-Flying east, they lost time.
-
-164
-00:10:32,657 --> 00:10:36,340
-Flying west, they gained it, because the ground is turning too,
-
-165
-00:10:36,380 --> 00:10:39,235
-and because clocks run a little faster higher up.
-
-166
-00:10:39,375 --> 00:10:41,468
-Both times, they came home out of step by
-
-167
-00:10:41,508 --> 00:10:43,809
-about as much as Einstein's theories predict.
-
-168
-00:10:45,299 --> 00:10:50,289
-And at CERN, tiny particles called muons were sent around and around a ring,
-
-169
-00:10:50,329 --> 00:10:52,209
+136
+00:07:43,016 --> 00:07:44,899
 at almost the speed of light.
 
-170
-00:10:52,349 --> 00:10:55,377
+137
+00:07:45,039 --> 00:07:48,598
 They kept coming back to where they started, just like Ada,
 
-171
-00:10:55,417 --> 00:10:58,550
+138
+00:07:48,638 --> 00:07:52,318
 and they lived nearly thirty times longer than muons at rest.
 
+139
+00:07:52,458 --> 00:07:55,607
+The constant turning did nothing to their clocks.
+
+140
+00:07:55,747 --> 00:07:57,075
+Only the speed mattered.
+
+141
+00:07:59,565 --> 00:08:02,518
+So that settles who is younger.
+
+142
+00:08:02,658 --> 00:08:05,985
+But one puzzle is left, and it's Ada's.
+
+143
+00:08:06,125 --> 00:08:11,977
+On her maps, Ben's clock is the slow one, all the way out, and all the way home.
+
+144
+00:08:12,117 --> 00:08:14,968
+So while she counts three years going out,
+
+145
+00:08:15,008 --> 00:08:18,547
+he only gets 60% of that: 1.8.
+
+146
+00:08:18,687 --> 00:08:21,443
+Coming home, it's just as little again.
+
+147
+00:08:21,583 --> 00:08:24,379
+That doesn't even make four years.
+
+148
+00:08:24,519 --> 00:08:28,866
+And yet, when she opens the door, he's ten.
+
+149
+00:08:29,006 --> 00:08:30,985
+So where did the rest of his years go?
+
+150
+00:08:32,875 --> 00:08:38,319
+The answer is hiding in a word that we use all the time: now.
+
+151
+00:08:38,459 --> 00:08:41,810
+What does it even mean, to ask what Ben is doing right now,
+
+152
+00:08:41,850 --> 00:08:43,362
+when he's light years away?
+
+153
+00:08:45,202 --> 00:08:46,804
+Here's a fair way to settle it.
+
+154
+00:08:46,944 --> 00:08:51,818
+Put a second clock on the star, and start both clocks with one flash of light,
+
+155
+00:08:51,858 --> 00:08:54,149
+set off exactly halfway between them.
+
+156
+00:08:54,289 --> 00:08:58,415
+For Ben, the light reaches both at the same moment,
+
+157
+00:08:58,455 --> 00:09:01,928
+so they start together, just as Ada leaves.
+
+158
+00:09:02,068 --> 00:09:05,290
+And when she gets to the star, both clocks say five.
+
+159
+00:09:06,980 --> 00:09:10,318
+Now watch that same flash on Ada's map going out,
+
+160
+00:09:10,358 --> 00:09:12,937
+where it's the clocks that are moving.
+
+161
+00:09:13,077 --> 00:09:17,385
+The star's clock runs into the light, so it starts early.
+
+162
+00:09:17,525 --> 00:09:23,733
+But Ben's clock is running away, so the light has to chase it, and it starts late.
+
+163
+00:09:23,873 --> 00:09:27,386
+So for Ada, those two clocks never started together at all.
+
+164
+00:09:29,276 --> 00:09:32,717
+Now let the trip run, until the star reaches her.
+
+165
+00:09:32,857 --> 00:09:35,041
+The clock beside her says five,
+
+166
+00:09:35,081 --> 00:09:39,345
+and everyone has to agree on that, because it's right there.
+
+167
+00:09:39,485 --> 00:09:43,539
+But Ben's clock started late, so it's still far behind.
+
+168
+00:09:43,679 --> 00:09:48,968
+In her three years, it has only counted 1.8.
+
+169
+00:09:49,108 --> 00:09:51,964
+And that's how both twins could be right.
+
+170
+00:09:52,104 --> 00:09:55,441
+They never agreed on which moments happen at the same time.
+
+171
+00:09:57,431 --> 00:09:59,058
+Then she turns.
+
 172
-00:11:00,440 --> 00:11:02,161
-So here's what to tell a friend.
+00:09:59,472 --> 00:10:02,659
+The clock beside her still says five.
 
 173
-00:11:02,301 --> 00:11:05,602
-There is no single clock for the whole universe.
+00:10:02,799 --> 00:10:07,277
+But now she's on a new map, where everything moves the other way.
 
 174
-00:11:05,742 --> 00:11:06,897
-Everyone carries their own.
+00:10:07,417 --> 00:10:11,174
+So this time, it's Ben's clock that runs into the light,
 
 175
-00:11:08,587 --> 00:11:10,533
-Ben went straight through time.
+00:10:11,214 --> 00:10:14,970
+and starts early, and the star's clock that starts late.
 
 176
-00:11:10,673 --> 00:11:14,484
-Ada turned, and took a detour through space.
+00:10:15,110 --> 00:10:16,977
+Before, he was behind.
 
 177
-00:11:14,624 --> 00:11:16,028
-Same goodbye.
+00:10:17,117 --> 00:10:20,784
+Now, he's ahead, by exactly as much.
 
 178
-00:11:16,186 --> 00:11:17,590
-Same reunion.
+00:10:20,924 --> 00:10:25,378
+So when the clock beside her says five, his already says 8.2.
 
 179
-00:11:17,911 --> 00:11:19,393
-Ten years for him.
+00:10:27,368 --> 00:10:29,782
+Here's the same trip on Ben's map.
 
 180
-00:11:19,533 --> 00:11:20,459
-Six years for her.
+00:10:29,922 --> 00:10:33,065
+The white line is everything that Ada calls now.
 
 181
-00:11:22,749 --> 00:11:24,463
+00:10:33,205 --> 00:10:37,986
+Just before she turns, it runs down to Ben at 1.8.
+
+182
+00:10:38,126 --> 00:10:41,748
+Just after, it runs up to 8.2.
+
+183
+00:10:41,888 --> 00:10:45,290
+And there are the missing years.
+
+184
+00:10:45,430 --> 00:10:47,224
+But nothing happened to Ben.
+
+185
+00:10:47,364 --> 00:10:51,767
+All that changed is which moment on Earth she calls now.
+
+186
+00:10:51,907 --> 00:10:56,702
+And if she turned more gently, her now would just sweep through those same years.
+
+187
+00:10:58,592 --> 00:11:01,759
+So does she actually see him leap ahead?
+
+188
+00:11:01,899 --> 00:11:02,434
+No.
+
+189
+00:11:02,574 --> 00:11:06,022
+In her telescope, she just sees the birthdays that we counted:
+
+190
+00:11:06,062 --> 00:11:08,553
+one on the way out, and nine on the way home.
+
+191
+00:11:11,643 --> 00:11:13,563
+So here's what to tell a friend.
+
+192
+00:11:13,703 --> 00:11:17,261
+There is no single clock for the whole universe.
+
+193
+00:11:17,401 --> 00:11:18,829
+Everyone carries their own.
+
+194
+00:11:20,519 --> 00:11:22,465
+Ben went straight through time.
+
+195
+00:11:22,605 --> 00:11:26,417
+Ada turned, and took a detour through space.
+
+196
+00:11:26,557 --> 00:11:27,961
+Same goodbye.
+
+197
+00:11:28,118 --> 00:11:29,522
+Same reunion.
+
+198
+00:11:29,843 --> 00:11:31,325
+Ten years for him.
+
+199
+00:11:31,465 --> 00:11:32,391
+Six years for her.
+
+200
+00:11:34,681 --> 00:11:36,395
 Welcome home, little sister.
 

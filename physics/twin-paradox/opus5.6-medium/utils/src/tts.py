@@ -2,28 +2,40 @@
 #   python tts.py eleven <voice id>     ElevenLabs (the film's voice; needs a key, see BUILD.md)
 #   python tts.py kokoro af_heart       free stand-in, for timing previews only
 # script.txt: id|gap|text. gap = silence before the line, in seconds. "+" = the same take as the line before,
-# so that the melody carries on. {1.5} = a silence of 1.5 s. {#name} = a mark the animation can use.
-import json,re,sys,os,hashlib,numpy as np,soundfile as sf
+# so that the melody carries on. ">" = a take of its own, set into the pause before the next line (">+" continues it).
+# {-} = recorded, but left out of the film up to the end of the line (a later correction that keeps the rest of the take).
+# {~.9} = the piece after it is played a little slower (x 0.9), on top of the take's own pace.
+# {1.5} = a silence of 1.5 s. {#name} = a mark the animation can use.
+import subprocess,json,re,sys,os,hashlib,numpy as np,soundfile as sf
 ENG,V=sys.argv[1:3];SR=24000;os.makedirs('a',exist_ok=True);os.makedirs('tc',exist_ok=True)
 TITLE=(1.7,4.0,.3)   # after the hook: held picture, title card (moved to the front), a breath
 # pace by difficulty: (tempo, factor on the pauses inside the take), by the id of the take's first line.
 # Eleven v4 has no speed setting, so the recording itself is slowed by a few percent at the same pitch.
 SLOW=(.9,1.35);HARD=(.93,1.25);MID=(.965,1.1)
-PACE=dict(c1=SLOW,c4=SLOW,x6=HARD,g3=HARD,m1=HARD,n1=HARD,n3=HARD,n4=HARD,x4=HARD,h1=MID,p1=MID,j1=MID,v1=MID,r1=MID)
-takes=[]
+PACE=dict(c1=HARD,c4=SLOW,k1=(.855,1.3),c6=HARD,d1=HARD,a1=HARD,q1=MID,g3=HARD,m1=HARD,n1=HARD,n3=HARD,n4=HARD,i1=HARD,x4=HARD,h1=MID,p1=MID,f1=MID,g1=MID,j1=HARD,v1=MID,r2=MID)
+takes=[];INS={};pend=None   # INS: take number -> {line id: the take set in before that line}
 for l in open('script.txt'):
-    i,g,s=l.rstrip('\n').split('|');new=not g.startswith('+');gap=sum(TITLE) if g=='title' else float(g)
+    i,g,s=l.rstrip('\n').split('|')
+    if g.startswith('>'):
+        if g[1]!='+':pend=[]
+        pend.append((i,float(g[1:]),s.strip()));continue
+    new=not g.startswith('+');gap=sum(TITLE) if g=='title' else float(g)
     if new:takes.append([])
     takes[-1].append((i,gap,s.strip()))
+    if pend:INS.setdefault(len(takes)-1,{})[i]=pend;pend=None
+slow={}   # first position of a piece -> its own extra tempo
+drop={}   # first position of a left-out part -> line id
 # a take becomes one plain text; brk = silences, mk = marks, st = line starts, all as positions in that text
 def flat(take):
-    T='';brk={};mk={};st=[]
+    T='';brk={};mk={};st=[];drop.clear();slow.clear()
     for n,(i,gap,s) in enumerate(take):
         if n:T+=' '
         st.append((i,len(T)));
         if n:brk[len(T)]=gap
         for p in re.split(r'(\{[^}]*\})',s):
             if p.startswith('{#'):mk[p[2:-1]]=len(T)
+            elif p.startswith('{~'):slow[len(T)]=float(p[2:-1]);brk.setdefault(len(T),0) if T else 0
+            elif p=='{-}':drop[len(T)]=i;brk[len(T)]=0
             elif p.startswith('{'):brk[len(T)]=float(p[1:-1])
             else:
                 if T.endswith(' ') or not T:p=p.lstrip()
@@ -77,19 +89,25 @@ def eleven(T,brk,tempo=1):
 t=0;full=[];L=[];M={}
 def add(x):
     global t;full.append(x);t+=len(x)/SR
-for take in takes:
-    T,brk,mk,st=flat(take);tp,pf=PACE.get(take[0][0],(1,1)) if ENG=='eleven' else (1,1);brk={k:(v*pf if v<4 and v>=.4 else v) for k,v in brk.items()};add(np.zeros(int(take[0][1]*SR)));at={};end={}
+def emit(take,ins={}):
+    T,brk,mk,st=flat(take);dr=dict(drop);sl=dict(slow);ins={dict(st)[i]:q for i,q in ins.items()};tp,pf=PACE.get(take[0][0],(1,1)) if ENG=='eleven' else (1,1);brk={k:(v*pf if v<4 and v>=.4 else v) for k,v in brk.items()};add(np.zeros(int(take[0][1]*SR)));at={};end={}
     for a,x,ct in (eleven(T,brk,tp) if ENG=='eleven' else kokoro(T,brk)):
+        if a in ins:emit(ins[a])
+        if a in dr:continue
         if a and a in brk:add(np.zeros(int(brk[a]*SR)))
+        if a in sl:
+            sf.write('a/_p.wav',x,SR);subprocess.run(['ffmpeg','-y','-loglevel','error','-i','a/_p.wav','-af',f'rubberband=tempo={sl[a]}:pitchq=quality','-ar',str(SR),'a/_q.wav'],check=True);x,_=sf.read('a/_q.wav');ct=[v/sl[a] for v in ct]
         x=x*np.minimum(1,np.arange(len(x))[::-1]/900)
         for k in range(len(ct)):at.setdefault(a+k,t+ct[k])
         at[a]=t+ct[0];add(x);end[a+len(ct)-1]=t-.05
     for m,p in mk.items():M[m]=round(at[p],3)
     for n,(i,p) in enumerate(st):
-        q=st[n+1][1] if n+1<len(st) else len(T);s=T[p:q];cs=[0]+[m.end() for m in re.finditer(r'(?<=[.?!])\s+',s.rstrip())]
+        q=st[n+1][1] if n+1<len(st) else len(T);q=min([d for d,v in dr.items() if v==i]+[q]);s=T[p:q];cs=[0]+[m.end() for m in re.finditer(r'(?<=[.?!])\s+',s.rstrip())]
         E_=max(v for k,v in end.items() if k<=q and k>p)
         # the line may end inside a piece only if no silence follows it, which the format does not allow
         L.append(dict(id=i,t=round(at[p],3),e=round(E_,3),s=[round(at[p+c],3) for c in cs],text=[s[a:b].strip() for a,b in zip(cs,cs[1:]+[None])]))
+for n,take in enumerate(takes):emit(take,INS.get(n,{}))
+L.sort(key=lambda l:l['t'])
 add(np.zeros(5*SR));sf.write('a/vo.wav',np.concatenate(full),SR)
 h5=next(l for l in L if l['id']=='h5')['e'];ca=int(np.ceil((h5+TITLE[0])*30))
 json.dump(dict(lines=L,marks=M,cut=[ca,ca+round(TITLE[1]*30)],dur=round(t,2)),open('cues.json','w'),indent=0)

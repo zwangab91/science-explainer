@@ -59,3 +59,19 @@ Removed: internal message ids, private links and storage paths, and lines about 
 **Project owner** (written 16:32 UTC):
 
 > Fact-check the finished films at high effort. --> Yeah, but let's make sure we fact-check all the films on Opus 5.6 xHigh.
+
+## 4. Follow-up (07:41 UTC, 2 January 2027)
+
+**Coordinator:**
+
+> The project owner's attached message changes the plan: one film, with everything explained clearly in the main Twin Paradox, and no companion. So please stop work on The Numbers, including the planned Lorentz derivation.
+>
+> My reading: go through The Numbers and find each explanation a viewer of the main film would actually miss, such as a "why" or "where does that come from" that the main film leaves open. Bring those into the main film where the question arises, and leave out what only repeats it. The project owner's earlier points, as I understand them, still hold: not bombarding viewers with numbers, no walls of formulas, one telling picture per idea, and a calm pace where it's hard. So this shouldn't become the two films joined together.
+>
+> The three fact-check corrections still apply. Whether to finish the current redraw first or fold it into the new cut is your call. Please show the project owner in your thread what comes in and what is left out, and carry on without waiting for a reply. Keep the new cut separate from the published 11:33 film and tell me when it's ready for the fact-check.
+>
+> Leave the published copies of The Numbers where they are for now. The project owner hasn't said to remove them.
+
+**Project owner** (written 07:41 UTC, 2 January 2027):
+
+> I felt the numbers mp4 is somewhat redundant, and let's aim to explain everything clearly in the main film?

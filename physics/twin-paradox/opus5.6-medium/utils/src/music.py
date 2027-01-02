@@ -31,12 +31,10 @@ def pad(ms,d):
     e=np.minimum(1,t/2.5)*np.clip((d+3-t)/3,0,1);return L*e[:,None]/len(ms)
 # sections: start, end, chords (bass + voicing), brightness, arpeggio density
 D=E['dur'];C={'Dadd':[38,57,62,64,69],'Bm':[35,54,59,62,66],'G':[31,55,59,62,66],'A':[33,57,61,64,69],'Em':[40,55,59,64,67],'F#m':[42,54,57,61,66],'Gm':[31,55,58,62,69]}
-S=[(0,20.5,['Dadd','Bm','G'],.5,0),(20.5,38.5,['Dadd','A','Bm','G'],1,1),(38.5,66.8,['G','Dadd','Em','A','G'],.7,2),(66.8,88.3,['Bm','F#m','G','Em'],.65,0),(88.3,143.5,['Dadd','A','Bm','G','Dadd','F#m','G','A'],.8,2),(143.5,152.9,['Bm','G'],.6,0),(152.9,174.9,['G','A','F#m','Bm'],.85,1),(174.9,198.8,['Em','G','Dadd','A'],.9,2),(198.8,213,['G','A','Bm'],1,1),(213,D,['G','Dadd'],.8,1)]
-KN=np.array(E['KN']);O=lambda t:t if t>=KN[-1,0] and t==D else float(np.interp(t,KN[:,0],KN[:,1]))
-CL={l['id']:l for l in json.load(open('cues.json'))['lines']};J1,N1,R1=CL['j1']['t']-.3,CL['n1']['t']-.35,CL['r1']['t']-.35
-S=[(O(a),D if b==D else O(b),c,g,r) for a,b,c,g,r in S]
-i=[k for k,q in enumerate(S) if q[2]==['G','A','F#m','Bm']][0]  # the roads; after them, Ada's maps get their own sections
-S[i:i+1]=[(S[i][0],J1)+S[i][2:],(J1,N1,['Em','G','Dadd','A','Bm'],.7,2),(N1,R1,['G','A','F#m','Bm','G','A'],.8,1)];S[i+3]=(R1,)+S[i+3][1:]
+CL={l['id']:l for l in json.load(open('cues.json'))['lines']};at=lambda i,d=.35:CL[i]['t']-d
+S=[(0,CB_:=E['cut'][1]/30,['Dadd','Bm','G'],.5,0),(CB_,at('q1'),['Dadd','A','Bm','G'],1,1),(at('q1'),at('a1'),['Bm','Em'],.65,0),(at('a1'),at('k1'),['G','Dadd','Em','A','G','Bm'],.7,2),(at('k1'),at('c6'),['G','A','F#m','Bm'],.8,1),(at('c6'),at('d1'),['Dadd','A','G'],.9,2),(at('d1'),at('p1'),['Em','G','A'],.7,1),
+ (at('p1'),at('f1'),['Bm','F#m','G','Em'],.65,0),(at('f1'),at('g1'),['Dadd','A','Bm','G','Dadd','F#m','G','A'],.8,2),(at('g1'),at('g3'),['Bm','G'],.6,0),(at('g3'),at('r2'),['G','A','F#m','Bm'],.85,1),(at('r2'),at('j1'),['Em','G','Dadd','A'],.9,2),
+ (at('j1'),at('n1'),['Em','G','Dadd','A','Bm'],.7,2),(at('n1'),at('i1'),['G','A','F#m','Bm','G','A'],.8,1),(at('i1'),at('e1'),['Em','G','A','Bm','G','Dadd'],.85,1),(at('e1'),at('e2',.25),['G','A','Bm'],1,1),(at('e2',.25),D,['G','Dadd'],.8,1)]
 for a,b,ch,g,arp in S:
     ch=ch*max(1,round((b-a)/len(ch)/6.5))   # chords stay about six seconds long, however long the section
     d=(b-a)/len(ch)

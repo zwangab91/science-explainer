@@ -42,7 +42,7 @@ ph=f'''Each topic has a folder, and inside it one folder per way of making the f
 '''
 w(f'{A}/README.md',f'''# Science Explainer
 
-Short films about the ideas and experiments that modern physics rests on, each under five minutes except The Twin Paradox and its companion, The Numbers. Each one aims to be clear enough that you could explain the topic to a friend afterwards.
+Short films about the ideas and experiments that modern physics rests on, each under five minutes except The Twin Paradox and The Numbers. Each one aims to be clear enough that you could explain the topic to a friend afterwards.
 
 **The films were made by an AI.** Claude Opus 5.6 did the research, derivations, scripts, animation code, music and edits, from a short brief written by a person. The voices are synthetic: Miles from ElevenLabs in the two Twin Paradox films, and the free Kokoro voice in all others. A separate Claude then fact-checked every film against the literature. No human expert has reviewed them, so please [open an issue](../../issues) if you find a mistake.
 
@@ -67,14 +67,17 @@ Also here:
 
 - {n-len([h for h in HOLD if h in res])} films are published here. {c} of them were corrected after the fact-check, and the corrections are listed film by film.
 - The model cost of making them was about ${cost:,.0f} at list prices, an estimate that leaves out the fact-checks, the reviews of The Twin Paradox and the coordinating Claude.
-- All of it was made on 31 December 2026 and 1 January 2027.
+- Nearly all of it was made on 31 December 2026 and 1 January 2027. The Twin Paradox was last remade on 2 January.
 
 ## Versions
 
 The film and package checksums listed in a version say which files on Google Cloud Storage belong to it.
 
-- **Current, late on 1 January 2027:** all 96 films. The Twin Paradox was restructured after four independent reviews, and The Numbers was added ([files of this version](https://github.com/zwangab91/science-explainer/tree/3001be909807cf31f642494f8b7f6ffc5d19f5fd)).
-- **Early on 1 January 2027:** the first complete version, with 95 films and the 12:17 cut of The Twin Paradox ([files of that version](https://github.com/zwangab91/science-explainer/tree/742bfe5491b5106b5fed7c990de0814560bdb80b)). The cloud storage now serves the newer Twin Paradox film and package, so those two no longer match that version's checksums.
+- **Current, 2 January 2027:** all 96 films, with the 11:44 cut of The Twin Paradox, which explains everything in one film ([files of this version](https://github.com/zwangab91/science-explainer/tree/main)).
+- **Late on 1 January 2027:** the first version with all 96 films and the 11:33 cut of The Twin Paradox. The Twin Paradox was restructured after four independent reviews, and The Numbers was added ([files of that version](https://github.com/zwangab91/science-explainer/tree/3001be909807cf31f642494f8b7f6ffc5d19f5fd)).
+- **Early on 1 January 2027:** the first complete version, with 95 films and the 12:17 cut of The Twin Paradox ([files of that version](https://github.com/zwangab91/science-explainer/tree/742bfe5491b5106b5fed7c990de0814560bdb80b)).
+
+The cloud storage serves only the newest Twin Paradox film and package, so those two don't match the checksums in the older versions.
 ''')
 w(f'{A}/physics/README.md',f'# Physics\n\n{ph}{table("")}')
 w(f'{A}/LICENSE.md','''# Licence

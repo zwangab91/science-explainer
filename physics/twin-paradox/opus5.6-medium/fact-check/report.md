@@ -1,6 +1,331 @@
 # Fact-check: Twin Paradox
 
-**Film:** `twin-paradox/twin-paradox.mp4` (11:33, the current cut). Checked 1 January 2027 by a fresh Claude that did not make the film. The checks of the earlier 11:08, 12:17, 11:31, 10:01, 4:59 and 4:30 cuts are kept below. Their timestamps belong to those cuts.
+**Film:** `twin-paradox/twin-paradox.mp4` (11:33, the current cut). Checked 1 January 2027 by a fresh Claude that did not make the film. A new cut that is meant to replace it (11:44) passed its recheck on 2 January 2027 and comes first below, followed by the first check of that cut. Two trial cuts from before it (12:49 and 12:09) follow. The checks of the earlier 11:08, 12:17, 11:31, 10:01, 4:59 and 4:30 cuts are kept below. Their timestamps belong to those cuts.
+
+# New cut as one film (11:44), corrected, 2 January 2027
+
+**Film:** `twin-paradox/next-cut/one-film/twin-paradox-11m44s.mp4`, the corrected version. Rechecked by the same Claude that checked the first version (next section) and did not make the film.
+
+## Verdict
+
+**Passed. This cut can replace the published 11:33 film.** All the faults found in the first version are fixed, nothing else moved, and I found no new error. The physics, the words and the numbers are as they were: right.
+
+## The light, measured in the finished film
+
+I followed the flash frame by frame. The numbers are pixels a second along its path, at 1920 wide.
+
+| Scene | One twin | The other twin | Ratio |
+|---|---|---|---|
+| 1:43, two clocks, first run | Ben's clock 131.6 | Ada's clock 131.5 | 0.999 |
+| 1:54, two clocks, five against three | Ben's clock 258.9 | Ada's clock 258.9 | 1.000 |
+| 3:24 and 3:41, the ball and the light | on her ship 121.2 | for Ben 121.1 | 0.999 |
+
+Before, the last two ratios were 1.07 and 1.055. The faster ball (3:56) and the heart (4:01) are deliberately played faster, and a caption says so now in both places. The light moves at one steady speed there too, with the right slant: four across for every three up. The other scenes with light have not changed since the first check, where they were right.
+
+## The other changes
+
+| Time | Change | In the film |
+|---|---|---|
+| 1:54 to 2:01 | "5 against 3" stays longer | Done. Both counts stand from 1:59.4 to 2:00.9, and the voice says "three" just as they appear. |
+| 3:56 | The caption says "Played faster." | Done, and it fits on the screen. |
+| 9:47 and 10:03 | No captions on top of each other | Done. The old one is gone before the new one comes. |
+| 8:20 | "3 years × 60% = 1.8" moved | Done. It no longer reads as one line with "1.8". |
+| 10:52 | The number is hidden during the gentler turn | Done. The line still sweeps steadily through the years. |
+| 7:18 | "1 year" | Done, for both clocks. |
+| 6:57 to 7:03, 7:24, 10:47 | Key sentences slowed | Done. They ran at 211 to 229 words a minute and now run at 196, 209, 195 and 199. Speech recognition hears every word, and the numbers and words on screen still come in on time. |
+| 10:18 | Ada slides across the picture | Left as it is. That is fine: the ruler moves with her, and a caption says that the picture follows the clocks. |
+
+All 51 "Fixed" rows of `review-checklist.md` hold now.
+
+## Did anything else move?
+
+No. I compared all 21,134 frames and the whole soundtrack with the first version.
+
+- **Pictures:** they differ only at the places above. In a few other frames between 8:38 and 10:40, a moving line or number is a fraction of a frame earlier or later.
+- **Sound:** new only at the slowed sentences and the ticks at 1:54. Loudness is the same (−14.3 LUFS, peaks at −1.4 dBFS).
+- **Restarts:** I looked at every frame around 2:01, 3:41, 3:55 and 4:01. They fade cleanly, without a flicker. A program found no flash or foreign frame anywhere in the film.
+- **Captions:** the same words, 200 of them, none overlap, and the ones inside the film match the separate file.
+
+## Two trifles, no reason to render again
+
+- At 1:54.1 the fading line "longer path, same speed: a slower tick" still shows faintly for about five frames under the first "0 ticks".
+- In the same scene, Ada's ticks 1 and 3 are written on her path but tick 2 is not. The counter below shows all three.
+
+# First check of the 11:44 cut, 2 January 2027
+
+The faults listed here are fixed in the corrected version above. The checks of the argument, the numbers and the sources still apply.
+
+**Film:** `twin-paradox/next-cut/one-film/twin-paradox-11m44s.mp4`. It is meant to replace the published 11:33 film and to stand alone, without The Numbers. Checked by a fresh Claude that did not make the film.
+
+## Verdict
+
+**The physics is right, and the film stands alone. It should not replace the published film yet, because one fault is left in the pictures: in two scenes the light for Ben is still drawn faster than the light for Ada.** That is the one thing the film says can't happen. The fix is two small numbers in the drawing code, and nothing needs recording again. I would fix points 2 and 3 in the same render. After that, only 1:43 to 2:01, 3:04 to 4:10 and the changed captions need another look.
+
+I found no wrong statement in the voice, the captions or the numbers.
+
+## To fix first
+
+| # | Time | What is shown | Why it is wrong | Suggested fix |
+|---|---|---|---|---|
+| 1a | 1:43 to 2:01, five ticks against three | At 1920 wide, the light in Ben's clock moves 278 pixels a second and the light in Ada's clock 298. That is 7% faster, under the caption "the same speed of light". | The equal speed of light is the fact the scene rests on, and the film states it at 1:10. The cause is the same as in the 12:49 cut. The sideways step is 4/3 of the distance between the plates, but the light turns 14 pixels before each plate, so it climbs less than that distance. | In `main.js`, the clock scene, make the sideways step 4/3 of the height the light travels: `(h-28)*4/3` = 349 instead of `h*4/3` = 387. |
+| 1b | 3:41 to 4:10, the ball and the light for Ben (also the faster ball and the heart) | The light moves 121 pixels a second on Ada's ship and 128 for Ben: 5.5% faster. | The same cause. The slanted path is 1.76 times the upright one, and it should be 1.67. | In `ballRace`, `4/3*(H-20)` = 313 instead of `4/3*H` = 340. |
+
+Everywhere else the light is drawn at one speed: the ship at 1:33, the steps of the triangle at 2:07 and 2:55, and both scenes with two clocks, where Ada's 0.8 of light speed is right too.
+
+## Worth fixing in the same render
+
+| # | Time | What happens | Suggested change |
+|---|---|---|---|
+| 2 | 2:00.7 | The counts reach 5 and 3, the result of the whole scene, and 0.2 seconds later the scene starts to fade. | Finish the run a little earlier, or hold the last picture for about 1.5 seconds. |
+| 3 | 9:47.4 and 10:02.8 to 10:03.1 | Two captions fade over each other. At 9:47 "behind" lies under "5 − 1.8 = 3.2 behind". At 10:03 the heading of the way out lies under the heading of the way home, and "1.8" under "?". Each lasts a fraction of a second. | Fade the old one out before the new one comes in. |
+
+## Optional
+
+| # | Time | What happens | Suggested change |
+|---|---|---|---|
+| 4 | 10:52 to 10:58, the gentler turn | The voice says "those same years", just after 1.8 to 8.2. The number on screen runs from 1.5 to 8.5. That is right for the turn drawn here, which starts earlier and lasts 1.8 years on Ben's map, but it looks like a contradiction. Her path also turns a little before the star. | Hide the number during the sweep. |
+| 5 | 8:20 to 8:25 | "1.8" and "3 years × 60% = 1.8" stand so close that they read as one line: "1.8 3 years × 60% = 1.8". | Move the sum a little to the right. |
+| 6 | 6:57 to 7:03, 7:24, 10:47 | Four key sentences still run above 200 words a minute: "But the turn didn't do anything to her clock" (216), "What it did was put a corner in her path" (229), "Through space and time, it's the straight path that takes the most time" (211), "All that changed is which moment on Earth she calls now" (213). | Slow these four, if the sound is touched again. |
+| 7 | 10:18 to 10:23 | Ada slides left across the picture under the heading "she stands still", because the picture follows the clocks. The ruler moves with her, and a small caption says so, so it is correct. | Keep her fixed, as on the way out, if there is room. |
+| 8 | 7:18 | The counter shows "1 years" for a moment. | "1 year". |
+
+## The ball and the light (3:04 to 4:10)
+
+This is Feynman's own argument (Lectures I, section 16-3, Fig. 16-1), and the credit on screen is right. A particle bounces inside the light clock at a fraction of light speed. Its clicks coincide with every second, third or later click of the light. A coincidence is a coincidence for everyone, so the particle has to slow down in the same ratio as the light.
+
+| Step in the film | Check |
+|---|---|
+| On her ship the light goes there and back twice while the ball goes once. They meet at the middle plate. | Right for a ball at half the speed of light. |
+| "So it has to happen for Ben, too." | Right. Two things that meet at one place and one moment meet for everyone. |
+| For Ben each trip of the light is longer, so each trip of the ball is longer too. | Right. The light keeps its speed, the ship takes 0.8 of it, and 0.6 is left for the way up and down. Each trip takes 5/3 as long. |
+| "For Ben, the ball goes up and down at 60% of the speed Ada measures." | Right. The words "up and down" matter: as a whole the ball moves faster for Ben (0.85 of light speed), because the ship carries it along. |
+| "Pick another speed for the ball, and only the counts change." The faster ball makes two trips while the light makes three. | Right. This ball moves at 2/3 of light speed. The times are 6 for Ada and 10 for Ben, so the ratio is 3 to 5 again. |
+| "Any speed works. If the counts don't fit exactly, they fit as closely as you like." | Right. Each return of the ball to the middle plate falls between two returns of the light to the same place. The order of events at one place is the same for everyone. So the count is never off by more than one trip of the light. After 10 trips the ratio is known to lie between 1.59 and 1.70, after 1,000 trips between 1.6663 and 1.6674, and it closes in on 5/3. |
+| "Everything on her ship runs slow together, and so she doesn't notice anything at all." | Right, and it comes as the result. |
+
+**Is it circular?** No. It uses three things that the film has already given: light has the same speed for everyone (1:10), the height is the same for both (2:28, the poles), and a meeting is a fact. The slow ball comes out at the end.
+
+## Ada's shorter distance (from 4:30)
+
+Right. The star comes to her at 0.8 of light speed for 3 years, and 0.8 × 3 = 2.4 light-years. That is 60% of 4. So she never beats light: on her own map light would need 2.4 years for that distance, and she needs 3. The caption at 4:57 says that lengths along the motion shrink and that her ship does too on Ben's map. This also explains the squashed ship at 1:34.
+
+## The two clocks on Ada's maps (8:45 to 10:25)
+
+I calculated every event on both maps with the Lorentz transformation and compared it with the film. The unit is years.
+
+| On Ada's map | Going out | Coming home |
+|---|---|---|
+| The two clocks are apart | 2.4 light-years | 2.4 light-years |
+| The flash from the middle reaches the first clock after | 0.67 (the star's) | 0.67 (Ben's) |
+| and the second clock after | 6 (Ben's) | 6 (the star's) |
+| At the turn, the star's clock reads | 5 | 5 |
+| At that same moment on her map, Ben's clock reads | 1.8 | 8.2 |
+| Difference | 3.2 behind | 3.2 ahead |
+
+All of this is right in the film. The light, the clocks and Ada run on one scale of time. That one flash starts both clocks fairly is Einstein's and Feynman's own way of setting two clocks (Lectures I, section 15-6). "They never agreed on which moments happen at the same time" is the right reason why both twins can call the other one's clock slow.
+
+## The gentler turn (from 10:50)
+
+Right. I calculated her "now" on Earth for a rounded turn with the same speed before and after it. It moves forward all the time and never jumps. For the turn drawn here it sweeps from 1.48 to 8.52, and the film shows 1.5 and 8.5. A sharper turn gives 1.8 and 8.2. See point 4 for the number on screen.
+
+## Other numbers
+
+| Shown or said | Check |
+|---|---|
+| 10 years for Ben, 6 for Ada | Right: 8 light-years at 0.8, and 60% of it. |
+| 3 ÷ 5 = 60% from the triangle with sides 3, 4 and 5 | Right. |
+| Ada sees 1 slow flash and 9 fast ones, Ben sees 3 and 3 | Right. Ada gets Ben's first flash at her year 3, and the other nine on the way home. Ben gets Ada's at his years 3, 6, 9, 9⅓, 9⅔ and 10. |
+| 1.8 + 6.4 + 1.8 = 10 | Right. |
+| Muons: 2.2 and 64 millionths of a second, "nearly thirty times longer" | Right, 29.3. |
+| "about a billion billion times harder than gravity pulls us" | Right. I get 1.1 × 10¹⁸ for a ring of 7 metres radius, and the literature gives 10¹⁸. |
+| "Their speed alone accounts for the longer life, to within 0.2%" | Right. Measured and expected lifetimes differ by 0.14% and 0.02%. |
+
+## Do the "Fixed" rows hold?
+
+I checked all 51 rows of `review-checklist.md` in the finished film. 47 hold. These four don't, or only partly:
+
+| Row | In the film |
+|---|---|
+| "Ben's light in the race drawn 9% too fast": redrawn at the same speed for both twins | **Does not hold.** It is 5.5% too fast now, and 7% in the clock scene (point 1). |
+| "The two light clocks restart six times": two long runs, and in the second "you count five ticks against three" | **Partly.** There are two long runs, and the ticks can be counted. But the final 5 and 3 pass in 0.2 seconds (point 2). |
+| "Captions fade in over each other": redrawn | **Mostly.** Two short places are left (point 3). |
+| "Key sentences are the fastest": now at about 200 words a minute | **Mostly.** Four run at 211 to 229 (point 6). The ball scene does run at 151, as the checklist says. |
+
+Ben's ten candles can all be counted at 11:33. The two on the far left stand almost behind each other.
+
+## Does it stand alone?
+
+Yes. Every number in the film (5, 3, 60%, 10, 6, 2.4, 1.8, 3.2, 8.2 and 6.4) gets its reason in the film, before or as it appears. The two facts from experiment are stated at 0:57, before they are used. The puzzle is asked at 0:44 and answered at 6:53 ("Coasting is relative. Turning is not."). Nothing points to The Numbers any more.
+
+## Pictures, sound and captions
+
+- **Pictures:** I looked at stills from the whole film, one every 1.5 seconds, and at every frame or every second frame around the restarts and the fades named above. A program compared all 21,134 frames. There is no flicker, no single bright frame and no leftover from another scene. The long still moments are deliberate pauses.
+- **Clocks:** they run until the star reaches Ada, and then hold at the moment the voice talks about.
+- **Sound:** speech recognition of the finished film gives the script back. Loudness is −14.3 LUFS, with peaks at −1.3 dBFS. I can't judge tone or pronunciation by ear.
+- **Pace:** 1,722 words, about 147 a minute over the whole film.
+- **Captions:** 200, none overlap, and the ones inside the film match the separate file.
+
+## Simplifications that are fine
+
+- The turn is instant until 10:50, and then the gentler one is shown.
+- At 80% of light speed the faces would change colour and the picture would be distorted. The film shows only how fast they age.
+- The muons turn all the time and not once. The point holds: a clock that leaves and comes back.
+- Earth's own motion and gravity are left out. They change the result far less than a year.
+
+## Sources
+
+- R. P. Feynman, *The Feynman Lectures on Physics*, volume I, [sections 15-4 and 15-6](https://www.feynmanlectures.caltech.edu/I_15.html), and [sections 16-2 and 16-3 with Fig. 16-1](https://www.feynmanlectures.caltech.edu/I_16.html).
+- A. Einstein, "On the Electrodynamics of Moving Bodies", 1905.
+- J. Bailey and others, "Measurements of relativistic time dilatation for positive and negative muons in a circular orbit", *Nature* 268, 301 (1977). I could not open the paper itself. The lifetimes come from a [later paper that quotes it](https://arxiv.org/pdf/1807.07188), and the 10¹⁸ from [Wikipedia](https://en.wikipedia.org/wiki/Experimental_testing_of_time_dilation) and my own calculation.
+
+# Earlier trial cut with the ball and the flash of light (12:49), 2 January 2027
+
+This cut was replaced by the 11:44 cut above.
+
+**Film:** `twin-paradox/next-cut/with-mechanical-clock/twin-paradox-12m49s.mp4`. It is the 11:33 film with one new scene, 3:18 to 4:35. A ball races a flash of light between two plates, to show why a clock that isn't made of light runs slow too.
+
+## Verdict
+
+**The argument is right and complete, and it is not circular. The cut is not ready yet, because of three small faults in and just before the scene.** They are a flicker, one sentence that still gives the old argument, and light drawn at two speeds. The rest of the film is unchanged. Once these are fixed, only 3:10 to 4:35 and the sound need another look.
+
+## To fix first
+
+| # | Time | What is said or shown | Why it is a problem | Suggested fix |
+|---|---|---|---|---|
+| 1 | 3:58.5 to 3:58.6 | Four frames before the second race starts, the ball and the light light up again at their old places on Ada's side. Then they vanish and fade in at the bottom. At the same moment Ben's plates and ball drop from full to almost invisible in one frame, and fade in again. | A visible flicker, at the moment the key picture begins. | Keep Ada's ball and light hidden until the new race starts, and don't fade Ben's plates in a second time. |
+| 2 | 3:12 to 3:17 | "Everything on board has to keep step with it, even her heartbeat, or else she could tell that she was moving." | This is the side-by-side argument that the new scene was made to replace. It is correct, but it says that the clocks must agree without showing how. Right after it the film asks why a ball should slow down, as if nothing had been said. | State only the claim, and let the race give the reason: "And it isn't only this clock. Everything on board runs slow with it, even her heartbeat." |
+| 3 | 3:59 to 4:26 | The same flash crosses Ada's picture at 121 pixels a second and Ben's at 132 (at 1920 wide). | "Light has the same speed for both" is the one fact the scene rests on. The cause: the plates are drawn 270 pixels apart, the light turns 16 pixels before each of them, but the sideways step is still 4/3 of 270. So the slanted path is 1.81 times the upright one, and it should be 1.67. | Make the sideways step 4/3 of the height the light really travels: 317 pixels instead of 360. |
+
+## Should be better
+
+| # | Time | What happens | Suggested change |
+|---|---|---|---|
+| 4 | 3:28 | "A ball has no fixed speed, so why would it go any slower for Ben?" For Ben the ball is faster as a whole (0.82 of light speed, against 0.33 for Ada), because the ship carries it along. Only its climb is slower, as the film says correctly at 4:12. | "so why would it tick any slower for Ben?" |
+| 5 | 4:25.3 | The faster ball meets the light for Ben after the sentence "the answer comes out just the same" has ended, and the picture fades a second later. | Hold the scene about one second longer. |
+| 6 | 3:32 to 3:38.7 | The label "a flash of light" stands beside the plates for six seconds before there is any light. | Show the label when the light starts. |
+| 7 | 4:20.8 to 4:21.2 | Before the faster ball, the plates, lines and bars are all gone for 0.4 seconds, with only the titles and the 60% caption left. Then "3 to 5, just like the light clock" is back at once, four seconds before the meeting that shows it. | Keep Ada's plates on screen, as at 4:10, and bring "3 to 5" back when the ball meets the light for Ben. |
+
+## The argument, step by step
+
+| Step in the film | Check |
+|---|---|
+| The ball and the flash leave the bottom together. For Ada the light goes up, down and up, and meets the ball at the top. | Right for a ball at 1/3 of light speed: three light trips, one climb. |
+| "Now, that meeting is a fact." It has to happen for Ben too. | Right. Two things that touch at one place and one moment touch for everyone. The film uses the same rule later, at the star ("Same place, same moment: every map agrees"). |
+| For Ben, every light trip is slanted and takes longer. | Right. The light keeps its speed, and the ship takes 0.8 of it. So √(1 − 0.64) = 0.6 is left for the climb, and every trip takes 5/3 as long. |
+| So the ball's climb takes longer too, over "the very same height". | Right. That the height is the same for both was shown before, with the two poles (2:20). |
+| "For Ben, the ball climbs more slowly, at just sixty percent of the speed that Ada measures." | Right: the same height in 5/3 of the time. |
+| "Take a faster ball, and it meets the light sooner, but the answer comes out just the same." | Right. At 0.6 of light speed it meets the light on its way down, at three quarters of the height, after 1.25 light trips for Ada. For Ben that takes 1.25 ÷ 0.6 = 2.08. The ratio is 3 to 5 again. |
+| "You can time anything against light like this: springs, and gears, and even her own heart." | Right for anything that rides along. Each tick happens at one place on the ship, and the plates can always be set so that a flash arrives there at that moment. |
+
+**Is anything missing?** No. The argument uses three things: light has the same speed for Ben, the height is the same for Ben, and a meeting is a meeting for everyone. All three are in the film before they are needed.
+
+**Is it circular?** No. The slower ball comes out at the end and is never assumed. Nothing is ruled out by "otherwise she could tell that she was moving". It is a direct derivation from the speed of light, and it gives the climbing speed for Ada and for Ben. N. David Mermin derives Einstein's rule for adding speeds in the same way, from a race between a particle and a flash of light on a train, without the Lorentz transformation. The older argument is in Feynman's Lectures (section 15-4). It is valid, but it rests on a principle and does not show the ball slowing.
+
+## Worked out separately
+
+I calculated the meetings in two ways. First from the speed of light alone, with 0.6 left for the climb. Then with the Lorentz transformation, t = (t' + 0.8 x') ÷ 0.6 with x' = 0. I did this for six ball speeds from 0.05 to 0.999 of light speed, and for every meeting during 40 light trips, not only the first. Both ways agree, and Ben's time is always 5/3 of Ada's. The maker's own check (`check-race.py`) is correct as well.
+
+With the slower ball, the light also passes the ball once halfway up, at 3:41.7, and the film does not mention it. That is fine, because this meeting gives the same 3 to 5.
+
+## The bars and captions
+
+- "Ada's time for the climb" and "Ben's time for the climb" are drawn 336 and 560 pixels long: exactly 3 to 5. Each bar has three parts, one for each light trip. They fill at one pace, and each is full when its own meeting happens.
+- For the faster ball the bars are 1.25 and 2.08 units long: 3 to 5 again, and the label changes to "until they meet".
+- "They meet at the top.", "They meet for Ben, too.", "For Ben, the ball climbs at 60% of the speed Ada measures." and "For Ben, all of it runs at 60%." are all right.
+
+## Can a first-time viewer follow it?
+
+Yes. There is one picture, no formula, and only two numbers: "3 to 5" and 60%. The passages run at 146 to 168 words a minute with pauses, slower than the light clock before them. The pauses of about two seconds come after the right sentences: after the meeting, after "every one of its trips takes longer", and after "the very same height". The answer to the question is now spoken, which was missing in the 12:09 cut. The densest part is the faster ball (see point 5).
+
+## Movement, and the rest of the film
+
+- **No clock freezes any more.** The ball and the light move all the time. I looked at every frame around the three restarts: those at 4:10 and 4:21 fade cleanly, and the one at 3:58 has the flicker in point 1.
+- **Before the scene:** the picture is identical, pixel for pixel, up to 3:16, and the same up to the crossfade at 3:18. The narration is the same recording.
+- **After the scene:** the same pictures and the same recordings, 76.2 s later. I compared every frame with the published film. Only timing below one frame, blinks, and the positions of some moving dots and clock hands differ.
+- **Joins:** clean at 3:18 and at 4:35. Apart from point 1 there is no flash, no foreign scene and no cut word.
+- **Sound:** the music is mixed again from the first second on, at the same level. Speech recognition hears every new line correctly.
+- **Captions:** 19 new ones. All others have the same words, 76.2 s later after the scene. None overlap, and the captions inside the film match the separate file.
+
+## Sources
+
+- A. Einstein, "On the Electrodynamics of Moving Bodies", 1905.
+- N. D. Mermin, "Relativistic addition of velocities directly from the constancy of the velocity of light", in *Boojums All the Way Through*, Cambridge University Press, 1990, pages 243 to 246: https://www.cambridge.org/core/books/abs/boojums-all-the-way-through/relativistic-addition-of-velocities-directly-from-the-constancy-of-the-velocity-of-light/CDE6CE7CEE648AE635126E48DB773904 (I could read the summary, not the whole chapter.)
+- R. P. Feynman, *The Feynman Lectures on Physics*, volume I, section 15-4: https://www.feynmanlectures.caltech.edu/I_15.html
+
+# Earlier trial cut with a mechanical clock (12:09), 2 January 2027
+
+*The scene checked here was replaced in the 12:49 cut above. It is kept for the record.*
+
+**Film:** `twin-paradox/next-cut/with-mechanical-clock/twin-paradox-12m09s.mp4`. It is the 11:33 film with one new scene, 3:18 to 3:55, about a clock made of springs and gears.
+
+## Verdict
+
+**Not ready to replace the 11:33 film yet, but close.** The argument is right, every caption is true, and the rest of the film is unchanged. Two things in the new scene should be fixed first: both clocks stand still twice, and the answer to the question is never spoken. Three smaller points can be fixed in the same pass.
+
+## To fix first
+
+| # | Time | What is said or shown | Why it is a problem | Suggested fix |
+|---|---|---|---|---|
+| 1 | 3:24.4 to 3:27.7, and 3:37.8 to 3:39.6 | Both clocks stop. The light hangs still in the light clock for 3.3 s, later for 1.9 s. Then, from one frame to the next, the light jumps to the lower mirror and the hand jumps back to 12 (from 5, later from 9). | The voice says "suppose only the light clock ran slow", and the picture shows both clocks stopped. Light that stands still also goes against the rest of the film. | Keep both clocks running all the time. Slow down only the light clock when the voice says so, and start new tick rows at that moment. If a restart is needed, fade the clocks out and in. |
+| 2 | 3:45 to 3:55 | Voice: "So her two clocks have to stay together, tick for tick." Then: "We only picked the light clock because it's the easy one to work out." | The question was whether a mechanical clock breaks the argument. The answer, that it runs slow too, is only in the caption "Measured from Earth, both run at 60%", while the voice talks about something else. The film has just rejected "only the light clock ran slow", so a first-time viewer can take "stay together" to mean that neither runs slow. | One more spoken sentence after "tick for tick", for example: "So if one runs slow for Ben, the other does too." Show the caption with it. |
+
+## Should be better
+
+| # | Time | What happens | Suggested change |
+|---|---|---|---|
+| 3 | 3:45 | Caption "Steady motion can't be felt, so the two must agree." True, but "felt" is too weak for the "so": a clock could notice what a person can't feel. | "Steady motion can't be detected from inside, so the two must agree." |
+| 4 | 3:38 to 3:39.6 | Caption "No experiment has ever seen this." The tick rows fade out at 3:38.0, so "this" points at two empty rows for more than half of the caption's time. | Keep the rows until the caption goes. |
+| 5 | 3:18 to 3:55 | Both tick rows are labelled "its ticks". Only the colour, pale yellow or tan, says which clock is meant. | "light clock" and "springs and gears". |
+
+Also worth a try: the question at 3:18 is spoken at 244 words a minute. Only one very short line in the opening is faster. Everything in the scene depends on this question, so it could be a tenth slower.
+
+## The argument, step by step
+
+| Step in the film | Check |
+|---|---|
+| If only the light clock slowed, the two clocks would drift apart on her ship. | Right. How many ticks each clock makes between two meetings is a count, and everyone agrees on it. |
+| That would tell her that she is moving, without looking out. | Right. At rest the two agree, so a drift would show motion, and its size would give the speed. |
+| "But nobody has ever managed that." | Right for steady motion in a straight line, which is what the scene is about. Turning and speeding up can be noticed from inside, and the film shows that itself at the turn (6:18, force meter). |
+| "On a smooth flight, with the blinds down, everything works just as it does at home." | Right. It is Galileo's ship cabin in a modern form. |
+| So the clocks stay together. | Right. This is the standard argument (Einstein's first postulate). John Norton's course at the University of Pittsburgh gives the same one: all clocks must slow, "not just light clocks". |
+| "We only picked the light clock because it's the easy one to work out." | Right. |
+
+I also worked out two mechanical clocks directly, for a ship at 80% of light speed. Both come out at 60%, without using the argument above:
+
+- **A mass on a spring that swings sideways to the motion.** Seen from Earth, its inertia is 5/3 as large and the spring is 3/5 as stiff. The rate is the square root of (3/5 ÷ 5/3), which is 0.6.
+- **A ball bouncing sideways at 0.9 of light speed.** Seen from Earth, its sideways speed is 0.9 × 0.6 = 0.54, so it also ticks at 60%.
+
+## The captions
+
+| Caption | Check |
+|---|---|
+| "They drift apart, so she could tell she was moving." (3:32) | Right, under the heading "Suppose only the light clock ran slow". |
+| "No experiment has ever seen this." (3:37) | Right, and it has been tested closely. A clock that runs on waves trapped in a crystal was compared with an atomic clock for six years, while Earth's speed through space changed. No drift linked to that motion was found. The limit is about two parts in 10 million of the effect that a slowing of only one of the clocks would give (Tobar and others, 2010). Quartz crystals that vibrate mechanically show no effect either (Lo and others, 2016). These tests use Earth's own speeds, not 80% of light speed. |
+| "Steady motion can't be felt, so the two must agree." (3:45) | True. See point 3. |
+| "Measured from Earth, both run at 60%." (3:50) | Right: 3 ÷ 5 = 0.6, as in the triangle just before. |
+
+## The tick rows
+
+The gear clock ticks every 1.2 s. The supposed slow light clock ticks every 2.0 s, which is 60% of the pace. Before the rows fade there are 8 ticks against 5, and the third light tick stands exactly above the fifth gear tick. In the two other parts both clocks tick together, and the lines between the rows join the right ticks. The tick sounds fit the picture. The gears mesh, and neighbours turn in opposite directions at the right speeds.
+
+## Does it answer the question?
+
+Mostly. The scene asks the question in a viewer's own words, shows one clear picture, and uses no spoken number. The step from "she can't tell" to "they stay together" can be followed. What is missing is the last step, said aloud: the mechanical clock runs slow too (point 2).
+
+## The rest of the film
+
+- **Before the scene:** the picture is identical, pixel for pixel, up to 3:16, and the same up to the crossfade at 3:18. The narration is the same recording.
+- **After the scene:** the same pictures and the same recordings, 36.4 s later. I compared every frame with the published film. What differs is timing below one frame, blinks, and the positions of a few moving dots and clock hands.
+- **Joins:** the scene fades in at 3:18 and out at 3:55, over the triangle, cleanly. "The way home is just the same again" follows as before. No one-frame flash, no foreign scene and no cut word. The dips to black are the same as before.
+- **Sound:** the music is mixed again from the first second on, at the same level. The new lines are as loud as their neighbours, and speech recognition hears them correctly.
+- **Captions:** eight new ones. All others have the same words, and after the scene they come 36.4 s later. None overlap, and the captions inside the film match the separate file.
+
+## Sources
+
+- A. Einstein, "On the Electrodynamics of Moving Bodies", 1905, section 2 (the two postulates).
+- J. D. Norton, "Special relativity: clocks and rods", University of Pittsburgh: https://sites.pitt.edu/~jdnorton/teaching/HPS_0410/chapters/Special_relativity_clocks_rods/index.html
+- M. E. Tobar and others, Physical Review D 81, 022003 (2010): https://arxiv.org/abs/0912.2803
+- A. Lo and others, "Acoustic tests of Lorentz symmetry using quartz oscillators", Physical Review X 6, 011018 (2016): https://arxiv.org/abs/1412.2142
 
 # Current cut (11:33), 1 January 2027
 

@@ -1,0 +1,1274 @@
+[
+{
+"k": 0,
+"id": "h1",
+"start": 4.8,
+"end": 7.58,
+"ref": "These two are twins, born on the same morning.",
+"hyp": "These two are twins, born on the same morning."
+},
+{
+"k": 1,
+"id": "h2",
+"start": 7.98,
+"end": 12.96,
+"ref": "But since they last hugged, Ben has had ten birthdays, and Ada has had six.",
+"hyp": "But since they last hugged, Ben has had 10 birthdays and Ada has had 6."
+},
+{
+"k": 2,
+"id": "h4",
+"start": 14.18,
+"end": 17.17,
+"ref": "Nobody miscounted, and no clock was broken.",
+"hyp": "Nobody miscounted and no clock was broken."
+},
+{
+"k": 3,
+"id": "h4",
+"start": 17.17,
+"end": 19.4,
+"ref": "Ada really is younger than her own twin.",
+"hyp": "Ada really is younger than her own twin."
+},
+{
+"k": 4,
+"id": "h5",
+"start": 20.14,
+"end": 21.7,
+"ref": "And all she did was take a trip.",
+"hyp": "And all she did was take a trip."
+},
+{
+"k": 5,
+"id": "t1",
+"start": 23.75,
+"end": 24.66,
+"ref": "Here's the trip.",
+"hyp": "Here's the trip."
+},
+{
+"k": 6,
+"id": "t1",
+"start": 24.66,
+"end": 26.91,
+"ref": "There's a star, four light years away.",
+"hyp": "There's a star four light years away."
+},
+{
+"k": 7,
+"id": "t2",
+"start": 27.28,
+"end": 33.2,
+"ref": "Ada flies there at eighty percent of the speed of light, turns around, and comes straight home, while Ben stays put.",
+"hyp": "Ada flies there at 80% of the speed of light, turns around and comes straight home while Ben stays put."
+},
+{
+"k": 8,
+"id": "t3",
+"start": 33.77,
+"end": 36.45,
+"ref": "On Earth, that journey takes ten years.",
+"hyp": "On Earth, that journey takes 10 years."
+},
+{
+"k": 9,
+"id": "t3",
+"start": 36.45,
+"end": 38.74,
+"ref": "But on Ada's ship, it takes only six.",
+"hyp": "but on Aida's ship it takes only six."
+},
+{
+"k": 10,
+"id": "t4",
+"start": 39.96,
+"end": 42.85,
+"ref": "So how can one trip take two different amounts of time?",
+"hyp": "So how can one trip take two different amounts of time?"
+},
+{
+"k": 11,
+"id": "c1",
+"start": 44.6,
+"end": 52.87,
+"ref": "Picture the simplest clock there is: a flash of light, bouncing back and forth between two mirrors, where every bounce is a tick.",
+"hyp": "Picture the simplest clock there is. A flash of light bouncing back and forth between two mirrors where every bounce is a tick."
+},
+{
+"k": 12,
+"id": "c2",
+"start": 54.22,
+"end": 57.82,
+"ref": "Now put that clock on Ada's ship, and watch it from Earth.",
+"hyp": "Now put that clock on Aida's ship and watch it from Earth."
+},
+{
+"k": 13,
+"id": "c2",
+"start": 57.82,
+"end": 64.16,
+"ref": "The mirrors keep moving while the light is on its way, so it can't just go straight up and down.",
+"hyp": "The mirrors keep moving while the light is on its way, so it can't just go straight up and down."
+},
+{
+"k": 14,
+"id": "c2",
+"start": 64.16,
+"end": 68.13,
+"ref": "It has to travel on a slant, and a slant is a longer path.",
+"hyp": "It has to travel on a slant, and a slant is a longer path."
+},
+{
+"k": 15,
+"id": "c3",
+"start": 69.69,
+"end": 72.83,
+"ref": "You'd think the light could hurry, to make up for that.",
+"hyp": "You'd think the leg could hurry to make up for that."
+},
+{
+"k": 16,
+"id": "c3",
+"start": 72.83,
+"end": 81.61,
+"ref": "But it can't, because every experiment finds the same speed of light, for Ben on Earth and for Ada on her ship.",
+"hyp": "But I can't because every experiment finds the same speed of light, for Ben on Earth and for Ada on her ship."
+},
+{
+"k": 17,
+"id": "c3",
+"start": 81.61,
+"end": 86.54,
+"ref": "So if the path is longer, then measured from Earth, every tick takes longer.",
+"hyp": "So if the path is longer, then measured from Earth, every tick takes longer."
+},
+{
+"k": 18,
+"id": "c4",
+"start": 88.39,
+"end": 90.14,
+"ref": "But how much longer?",
+"hyp": "But how much longer?"
+},
+{
+"k": 19,
+"id": "c4",
+"start": 90.14,
+"end": 92.69,
+"ref": "The trip itself can tell us.",
+"hyp": "The trip itself can tell us."
+},
+{
+"k": 20,
+"id": "c4",
+"start": 92.69,
+"end": 97.34,
+"ref": "By Ben's clock, the way out takes five years.",
+"hyp": "By Ben's clock, the way out takes five years."
+},
+{
+"k": 21,
+"id": "c4",
+"start": 97.34,
+"end": 104.2,
+"ref": "Now imagine that Ada's clock is a giant, so tall that light crosses it just once on the way out.",
+"hyp": "Now imagine that Aida's clock is a giant, so tall that light crosses it just once on the way out."
+},
+{
+"k": 22,
+"id": "c4",
+"start": 104.2,
+"end": 111.44,
+"ref": "A real clock would be small, and tick many times, but all those little ticks add up to the same thing.",
+"hyp": "A real clock would be small and tick many times, but all those little ticks add up to the same thing."
+},
+{
+"k": 23,
+"id": "c4",
+"start": 111.44,
+"end": 118.78,
+"ref": "On her ship, that clock is standing still, so the flash simply goes straight up.",
+"hyp": "On her ship, that clock is standing still, so the flash simply goes straight up."
+},
+{
+"k": 24,
+"id": "c4",
+"start": 118.78,
+"end": 125.33,
+"ref": "But for Ben, the clock is moving, so that same flash has to travel on a slant.",
+"hyp": "But for Ben, the clock is moving, so that same flash has to travel on a slant."
+},
+{
+"k": 25,
+"id": "c4",
+"start": 125.33,
+"end": 132.94,
+"ref": "The slant is how far the light goes in his five years, and along the bottom is how far the ship goes.",
+"hyp": "The slant is how far the light goes in his five years, and along the bottom is how far the ship goes. The..."
+},
+{
+"k": 26,
+"id": "c4",
+"start": 132.94,
+"end": 139.97,
+"ref": "The height is the clock itself, and they have to agree on that, because motion only shortens things along the way they're moving.",
+"hyp": "The height is the clock itself, and they have to agree on that, because motion only shortens things along the way they're moving."
+},
+{
+"k": 27,
+"id": "c4",
+"start": 139.97,
+"end": 150.15,
+"ref": "If two equal poles flew past each other, and motion shortened them sideways too, then each one would have to be shorter than the other, and that's impossible.",
+"hyp": "If two equal poles flew past each other and motion shortened them sideways too, then each one would have to be shorter than the other, and that's impossible. So..."
+},
+{
+"k": 28,
+"id": "c4",
+"start": 150.15,
+"end": 155.84,
+"ref": "So this is a real triangle, made of distances, with a square corner.",
+"hyp": "So this is a real triangle made of distances with a square corner."
+},
+{
+"k": 29,
+"id": "c4",
+"start": 155.84,
+"end": 160.0,
+"ref": "And that means Pythagoras can tell us the height: it's three light years.",
+"hyp": "And that means Pythagoras can tell us the height. It's three light years."
+},
+{
+"k": 30,
+"id": "c5",
+"start": 162.78,
+"end": 167.04,
+"ref": "Now go back to the ship, where that same flash only went straight up.",
+"hyp": "Now go back to the ship where that same flash only went straight up."
+},
+{
+"k": 31,
+"id": "c5",
+"start": 167.04,
+"end": 175.07,
+"ref": "Light has the same speed for her too, so for her, the whole way out takes just three years.",
+"hyp": "Light has the same speed for her too, so for her, the whole way out takes just three years."
+},
+{
+"k": 32,
+"id": "c5",
+"start": 175.07,
+"end": 178.71,
+"ref": "And that's why their two times fit into one triangle.",
+"hyp": "And that's why there are two times fit into one triangle."
+},
+{
+"k": 33,
+"id": "c5",
+"start": 178.71,
+"end": 184.81,
+"ref": "The slant is the light's path for Ben, and the upright is the very same light's path for Ada.",
+"hyp": "The slant is the light's path for Ben, and the upright is the very same light's path for Ada."
+},
+{
+"k": 34,
+"id": "c5",
+"start": 184.81,
+"end": 189.87,
+"ref": "Hers is shorter, so less time goes by for her.",
+"hyp": "Her is a shorter, so less time goes by for her."
+},
+{
+"k": 35,
+"id": "c5",
+"start": 189.87,
+"end": 192.01,
+"ref": "And it isn't only this clock.",
+"hyp": "And it isn't only this clock, everything"
+},
+{
+"k": 36,
+"id": "c5",
+"start": 192.01,
+"end": 197.17,
+"ref": "Everything on board has to keep step with it, even her heartbeat, or else she could tell that she was moving.",
+"hyp": "Everything on board has to keep step with it. Even her heartbeat or else she could tell that she was moving."
+},
+{
+"k": 37,
+"id": "k1",
+"start": 198.42,
+"end": 201.68,
+"ref": "But suppose her clock isn't made of light at all.",
+"hyp": "But supposed her clock isn't made of light at all."
+},
+{
+"k": 38,
+"id": "k1",
+"start": 201.68,
+"end": 205.7,
+"ref": "Say it's a ball, bouncing between two plates.",
+"hyp": "Say it's a ball bouncing between two plates."
+},
+{
+"k": 39,
+"id": "k1",
+"start": 205.7,
+"end": 210.24,
+"ref": "A ball has no fixed speed, so why would it go any slower for Ben?",
+"hyp": "A ball has no fixed speed, so why would it go any slower for Ben?"
+},
+{
+"k": 40,
+"id": "k2",
+"start": 212.16,
+"end": 215.59,
+"ref": "Well, let's race it against a flash of light.",
+"hyp": "Well, let's race it against the flash of light."
+},
+{
+"k": 41,
+"id": "k2",
+"start": 215.59,
+"end": 218.67,
+"ref": "On her ship, they leave the bottom together.",
+"hyp": "On her ship, they leave the bottom together."
+},
+{
+"k": 42,
+"id": "k2",
+"start": 218.67,
+"end": 229.26,
+"ref": "The light goes up, and down, and up again, and right there, at the top, it meets the ball.",
+"hyp": "The light goes up and down and up again and right there at the top it meets the ball."
+},
+{
+"k": 43,
+"id": "k2",
+"start": 229.26,
+"end": 231.38,
+"ref": "Now, that meeting is a fact.",
+"hyp": "Now that meeting is a fact."
+},
+{
+"k": 44,
+"id": "k2",
+"start": 231.38,
+"end": 232.31,
+"ref": "They touch.",
+"hyp": "They touch."
+},
+{
+"k": 45,
+"id": "k2",
+"start": 232.31,
+"end": 234.33,
+"ref": "You could ring a bell with it.",
+"hyp": "You could ring a bell with it."
+},
+{
+"k": 46,
+"id": "k2",
+"start": 234.33,
+"end": 236.34,
+"ref": "So it has to happen for Ben, too.",
+"hyp": "So it has to happen for Ben too."
+},
+{
+"k": 47,
+"id": "k3",
+"start": 238.43,
+"end": 245.66,
+"ref": "But for Ben, the light travels on a slant, so every one of its trips takes longer.",
+"hyp": "But for Ben, the light travels on a slant, so every one of its trips takes longer."
+},
+{
+"k": 48,
+"id": "k3",
+"start": 245.66,
+"end": 251.99,
+"ref": "And that means the ball takes longer too, to climb the very same height.",
+"hyp": "And that means the ball takes longer too, to climb the very same height."
+},
+{
+"k": 49,
+"id": "k3",
+"start": 251.99,
+"end": 257.61,
+"ref": "So for Ben, the ball climbs more slowly, at just sixty percent of the speed that Ada measures.",
+"hyp": "So for Ben, the ball climbs more slowly, at just 60% of the speed that ADA measures."
+},
+{
+"k": 50,
+"id": "k4",
+"start": 260.27,
+"end": 266.65,
+"ref": "Take a faster ball, and it meets the light sooner, but the answer comes out just the same.",
+"hyp": "Take a faster ball and it meets the light sooner, but the answer comes out just the same."
+},
+{
+"k": 51,
+"id": "k4",
+"start": 266.65,
+"end": 273.07,
+"ref": "And you can time anything against light like this: springs, and gears, and even her own heart.",
+"hyp": "And you can time anything against light like this. Springs and gears and even her own heart."
+},
+{
+"k": 52,
+"id": "c6",
+"start": 275.18,
+"end": 277.57,
+"ref": "The way home is just the same again.",
+"hyp": "The way home is just the same again."
+},
+{
+"k": 53,
+"id": "c6",
+"start": 277.57,
+"end": 280.47,
+"ref": "So that's ten years for Ben, and six for Ada.",
+"hyp": "So that's 10 years for Ben and 6 for Ada."
+},
+{
+"k": 54,
+"id": "p1",
+"start": 282.52,
+"end": 283.94,
+"ref": "But here's the trouble.",
+"hyp": "But here's the trouble."
+},
+{
+"k": 55,
+"id": "p1",
+"start": 283.94,
+"end": 285.43,
+"ref": "Motion is relative.",
+"hyp": "Motion is relative."
+},
+{
+"k": 56,
+"id": "p2",
+"start": 286.04,
+"end": 290.64,
+"ref": "Out of Ada's window, her ship is standing still, and it's the Earth that's rushing away.",
+"hyp": "Out of Ada's window, her ship is standing still, and it's the Earth that's rushing away."
+},
+{
+"k": 57,
+"id": "p3",
+"start": 291.94,
+"end": 301.8,
+"ref": "So, once they've allowed for the light's travel time, Ben finds that Ada's clock is the slow one, and Ada finds that Ben's clock is the slow one, by exactly the same amount.",
+"hyp": "So, once they've allowed for the light's travel time, Ben finds that Ada's clock is the slow one, and Ada finds that Ben's clock is the slow one, by exactly the same amount."
+},
+{
+"k": 58,
+"id": "p3",
+"start": 301.8,
+"end": 304.39,
+"ref": "And as long as they're coasting apart, they're both right.",
+"hyp": "And as long as they're coasting apart, they're both right."
+},
+{
+"k": 59,
+"id": "p4",
+"start": 306.11,
+"end": 311.19,
+"ref": "But when they stand side by side again, they can't both be the younger one.",
+"hyp": "But when they stand side by side again, they can't both be the younger one."
+},
+{
+"k": 60,
+"id": "p4",
+"start": 311.19,
+"end": 312.28,
+"ref": "So what breaks the tie?",
+"hyp": "So what breaks the tie?"
+},
+{
+"k": 61,
+"id": "f1",
+"start": 314.33,
+"end": 315.82,
+"ref": "Let's not argue about it.",
+"hyp": "Let's not argue about it."
+},
+{
+"k": 62,
+"id": "f1",
+"start": 315.82,
+"end": 317.2,
+"ref": "Let's just count.",
+"hyp": "Let's just count."
+},
+{
+"k": 63,
+"id": "f1",
+"start": 317.2,
+"end": 320.76,
+"ref": "On every birthday, each twin sends the other one flash of light.",
+"hyp": "On every birthday, each twin sends the other one flash of light."
+},
+{
+"k": 64,
+"id": "m1",
+"start": 322.41,
+"end": 324.89,
+"ref": "Here's the whole journey on Ben's map.",
+"hyp": "Here's the whole journey on Ben's map."
+},
+{
+"k": 65,
+"id": "m1",
+"start": 324.89,
+"end": 328.41,
+"ref": "Going across is distance, and going up is time.",
+"hyp": "Going across is distance and going up is time."
+},
+{
+"k": 66,
+"id": "m2",
+"start": 329.84,
+"end": 335.25,
+"ref": "Ben stays home, so his path goes straight up, while Ada's path goes out, and comes back.",
+"hyp": "Ben stays home, so his path goes straight up. While Ada's path goes out and comes back."
+},
+{
+"k": 67,
+"id": "m3",
+"start": 336.98,
+"end": 346.73,
+"ref": "On the way out, every flash has to chase someone who's getting farther away, so Ben's very first flash only catches Ada just as she gets to the star.",
+"hyp": "On the way out, every Flash has to chase someone who's getting farther away, so Ben's very first Flash only catches Ada just as she gets to the star."
+},
+{
+"k": 68,
+"id": "m3",
+"start": 346.73,
+"end": 352.03,
+"ref": "On the whole way out, she's seen just one of his birthdays.",
+"hyp": "On the whole way out, she seemed just one of his birthdays. No?"
+},
+{
+"k": 69,
+"id": "m3",
+"start": 352.03,
+"end": 354.87,
+"ref": "Now run the same years again, from Ben's side.",
+"hyp": "Now run the same years again from Ben's side."
+},
+{
+"k": 70,
+"id": "m3",
+"start": 354.87,
+"end": 361.24,
+"ref": "Her flashes have to cross more and more space too, so by the time she turns, he's also seen just one.",
+"hyp": "Her flashes have to cross more and more space too, so by the time she turns, he's also seen just one. So..."
+},
+{
+"k": 71,
+"id": "m3",
+"start": 361.24,
+"end": 362.85,
+"ref": "So far, it's perfectly fair.",
+"hyp": "So far, it's perfectly fair."
+},
+{
+"k": 72,
+"id": "m4",
+"start": 365.03,
+"end": 369.46,
+"ref": "Then Ada turns around, and for her, everything changes at once.",
+"hyp": "Then Ada turns around, and for her, everything changes at once."
+},
+{
+"k": 73,
+"id": "m4",
+"start": 369.46,
+"end": 373.79,
+"ref": "Now she's flying into Ben's flashes, and they come at her thick and fast.",
+"hyp": "Now she's flying into Ben's flashes and they come at her thick and fast."
+},
+{
+"k": 74,
+"id": "m5",
+"start": 376.26,
+"end": 378.72,
+"ref": "But go back to the turn, from Ben's side.",
+"hyp": "But go back to the turn from Ben's side."
+},
+{
+"k": 75,
+"id": "m5",
+"start": 378.72,
+"end": 387.01,
+"ref": "He can't see it yet, because the news has to cross all that space, so for years, he just keeps getting the slow flashes.",
+"hyp": "He can't see it yet because the news has to cross all that space. So for years, he just keeps getting the slow flashes."
+},
+{
+"k": 76,
+"id": "m5",
+"start": 387.01,
+"end": 390.37,
+"ref": "Only near the very end do the rest arrive, all in a rush.",
+"hyp": "Only near the very end did the rest arrive, all in a rush."
+},
+{
+"k": 77,
+"id": "m6",
+"start": 393.77,
+"end": 395.06,
+"ref": "So let's add it up.",
+"hyp": "So let's add it up."
+},
+{
+"k": 78,
+"id": "m6",
+"start": 395.06,
+"end": 399.4,
+"ref": "Ada had slow flashes for half of her trip, and fast ones for the other half.",
+"hyp": "Ada had slow flashes for half of her trip and fast ones for the other half."
+},
+{
+"k": 79,
+"id": "m6",
+"start": 399.4,
+"end": 402.4,
+"ref": "She's counted ten birthdays.",
+"hyp": "She's counted 10 birthdays."
+},
+{
+"k": 80,
+"id": "m6",
+"start": 402.4,
+"end": 406.93,
+"ref": "Ben had slow ones nearly the whole time, and fast ones only at the end.",
+"hyp": "Ben had slow ones nearly the whole time, and fast ones only at the end. He's"
+},
+{
+"k": 81,
+"id": "m6",
+"start": 406.93,
+"end": 409.42,
+"ref": "He's counted six.",
+"hyp": "He's counted six."
+},
+{
+"k": 82,
+"id": "m6",
+"start": 409.42,
+"end": 410.2,
+"ref": "And they both agree.",
+"hyp": "and they both agree."
+},
+{
+"k": 83,
+"id": "g1",
+"start": 412.25,
+"end": 415.27,
+"ref": "So what broke the tie?",
+"hyp": "So what broke the tie?"
+},
+{
+"k": 84,
+"id": "g1",
+"start": 415.27,
+"end": 417.07,
+"ref": "The turn.",
+"hyp": "The turn is..."
+},
+{
+"k": 85,
+"id": "g1",
+"start": 417.07,
+"end": 418.46,
+"ref": "Ada feels it.",
+"hyp": "Aida feels it."
+},
+{
+"k": 86,
+"id": "g1",
+"start": 418.46,
+"end": 419.91,
+"ref": "Ben feels nothing at all.",
+"hyp": "Ben feels nothing at all."
+},
+{
+"k": 87,
+"id": "g2",
+"start": 421.06,
+"end": 423.74,
+"ref": "But the turn didn't do anything to her clock.",
+"hyp": "But the turn didn't do anything to her clock."
+},
+{
+"k": 88,
+"id": "g2",
+"start": 423.74,
+"end": 426.1,
+"ref": "What it did was put a corner in her path.",
+"hyp": "What it did was put a corner in her path."
+},
+{
+"k": 89,
+"id": "g3",
+"start": 428.75,
+"end": 431.87,
+"ref": "Think of two roads between the same two towns.",
+"hyp": "Think of two roads between the same two towns."
+},
+{
+"k": 90,
+"id": "g3",
+"start": 431.87,
+"end": 436.88,
+"ref": "If you drive the longer one, your car shows more miles, and nobody finds that strange.",
+"hyp": "If you drive the longer one, your car shows more miles, and nobody finds that strange."
+},
+{
+"k": 91,
+"id": "g4",
+"start": 438.39,
+"end": 440.5,
+"ref": "Well, a clock is like that too.",
+"hyp": "Well, a clock is like that too."
+},
+{
+"k": 92,
+"id": "g4",
+"start": 440.5,
+"end": 444.15,
+"ref": "It measures the length of your own path, through space and time.",
+"hyp": "It measures the length of your own path through space and time."
+},
+{
+"k": 93,
+"id": "g5",
+"start": 445.7,
+"end": 447.06,
+"ref": "But there's a twist.",
+"hyp": "But there's a twist through..."
+},
+{
+"k": 94,
+"id": "g5",
+"start": 447.06,
+"end": 452.59,
+"ref": "Through space and time, it's the straight path that takes the most time.",
+"hyp": "Through space and time, it's the straight path that takes the most time."
+},
+{
+"k": 95,
+"id": "g5",
+"start": 452.59,
+"end": 458.83,
+"ref": "It's the triangle again: whatever you spend on distance, comes out of your time.",
+"hyp": "It's the triangle again. Whatever you spend on distance comes out of your time."
+},
+{
+"k": 96,
+"id": "g5",
+"start": 458.83,
+"end": 463.9,
+"ref": "And so, the bigger your detour through space, the less time goes by on your own clock.",
+"hyp": "And so, the bigger your detour through space, the less time goes by on your own clock."
+},
+{
+"k": 97,
+"id": "j1",
+"start": 467.95,
+"end": 470.23,
+"ref": "So, case closed?",
+"hyp": "So, case closed?"
+},
+{
+"k": 98,
+"id": "j1",
+"start": 470.23,
+"end": 471.66,
+"ref": "Not for Ada.",
+"hyp": "Not for Ada."
+},
+{
+"k": 99,
+"id": "j1",
+"start": 471.66,
+"end": 479.87,
+"ref": "On her maps, she's the one standing still, and it's Ben's clock that runs slow, all the way out, and all the way home.",
+"hyp": "On her maps, she's the one standing still, and it's Ben's clock that runs slow, all the way out and all the way home."
+},
+{
+"k": 100,
+"id": "j1",
+"start": 479.87,
+"end": 485.61,
+"ref": "So while her clock counts three years going out, his counts only one point eight.",
+"hyp": "So while Herclock counts 3 years going out, his counts only 1.8."
+},
+{
+"k": 101,
+"id": "j1",
+"start": 485.61,
+"end": 488.71,
+"ref": "Coming home, it's just as little again.",
+"hyp": "Coming home, it's just as little again."
+},
+{
+"k": 102,
+"id": "j1",
+"start": 488.71,
+"end": 492.16,
+"ref": "That doesn't even make four years.",
+"hyp": "That doesn't even make four years."
+},
+{
+"k": 103,
+"id": "j1",
+"start": 492.16,
+"end": 497.09,
+"ref": "And yet, when she opens the door, he's ten.",
+"hyp": "And yet, when she opens the door, he's ten."
+},
+{
+"k": 104,
+"id": "j1",
+"start": 497.09,
+"end": 498.74,
+"ref": "So where did the rest of his years go?",
+"hyp": "So where did the rest of his years go?"
+},
+{
+"k": 105,
+"id": "n1",
+"start": 500.79,
+"end": 506.62,
+"ref": "The answer is hiding in a word that we use all the time: now.",
+"hyp": "The answer is hiding in a word that we use all the time. Now."
+},
+{
+"k": 106,
+"id": "n1",
+"start": 506.62,
+"end": 511.56,
+"ref": "What does it even mean, to ask what Ben is doing right now, when he's light years away?",
+"hyp": "What does it even mean to ask what Ben is doing right now when he's light years away?"
+},
+{
+"k": 107,
+"id": "n2",
+"start": 513.86,
+"end": 515.58,
+"ref": "Here's a fair way to settle it.",
+"hyp": "Here's a fair way to settle it."
+},
+{
+"k": 108,
+"id": "n2",
+"start": 515.58,
+"end": 522.8,
+"ref": "Put a second clock on the star, and start both clocks with one flash of light, set off exactly halfway between them.",
+"hyp": "Put a second clock on the star and start both clocks with one flash of light set off exactly halfway between them."
+},
+{
+"k": 109,
+"id": "n2",
+"start": 522.8,
+"end": 531.08,
+"ref": "For Ben, the light reaches both at the same moment, so they start together, just as Ada leaves.",
+"hyp": "For Ben, the light reaches both at the same moment, so they start together, just as Ada leaves."
+},
+{
+"k": 110,
+"id": "n2",
+"start": 531.08,
+"end": 534.34,
+"ref": "And when she gets to the star, both clocks say five.",
+"hyp": "And when she gets to the star, both clocks say 5."
+},
+{
+"k": 111,
+"id": "n3",
+"start": 536.19,
+"end": 542.41,
+"ref": "Now watch that same flash on Ada's map going out, where it's the clocks that are moving.",
+"hyp": "Now watch that same flash on Ada's map going out, where it's the clocks that are moving."
+},
+{
+"k": 112,
+"id": "n3",
+"start": 542.41,
+"end": 546.98,
+"ref": "The star's clock runs into the light, so it starts early.",
+"hyp": "The Stars clock runs into the light, so it starts early."
+},
+{
+"k": 113,
+"id": "n3",
+"start": 546.98,
+"end": 553.71,
+"ref": "But Ben's clock is running away, so the light has to chase it, and it starts late.",
+"hyp": "But Ben's clock is running away, so the light has to chase it and it starts late."
+},
+{
+"k": 114,
+"id": "n3",
+"start": 553.71,
+"end": 557.26,
+"ref": "So for Ada, those two clocks never started together at all.",
+"hyp": "So for ADA, those two clocks never started together at all."
+},
+{
+"k": 115,
+"id": "n4",
+"start": 559.71,
+"end": 563.32,
+"ref": "Now let the trip run, until the star reaches her.",
+"hyp": "Now let the trip run until the star reaches her."
+},
+{
+"k": 116,
+"id": "n4",
+"start": 563.32,
+"end": 570.61,
+"ref": "The clock beside her says five, and everyone has to agree on that, because it's right there.",
+"hyp": "The clock beside her says five, and everyone has to agree on that because it's right there. But..."
+},
+{
+"k": 117,
+"id": "n4",
+"start": 570.61,
+"end": 574.97,
+"ref": "But Ben's clock started late, so it's still far behind.",
+"hyp": "But Ben's clock started late, so it's still far behind."
+},
+{
+"k": 118,
+"id": "n4",
+"start": 574.97,
+"end": 578.37,
+"ref": "In her three years, it has only counted one point eight.",
+"hyp": "In her three years, it has only counted 1.8."
+},
+{
+"k": 119,
+"id": "x4",
+"start": 580.42,
+"end": 583.01,
+"ref": "Here's that same moment on Ben's map.",
+"hyp": "Here's that same moment on Ben's map."
+},
+{
+"k": 120,
+"id": "x4",
+"start": 583.01,
+"end": 587.1,
+"ref": "The white line is everything that Ada calls now, and it's slanted.",
+"hyp": "The white line is everything that Ada calls now, and it's slanted."
+},
+{
+"k": 121,
+"id": "x4",
+"start": 587.1,
+"end": 594.12,
+"ref": "It runs from her, at the star, all the way down to Ben at one point eight.",
+"hyp": "It runs from her at the star, all the way down to Ben at 1.8. Ben?"
+},
+{
+"k": 122,
+"id": "x4",
+"start": 594.12,
+"end": 596.57,
+"ref": "Then she turns.",
+"hyp": "Then she turns."
+},
+{
+"k": 123,
+"id": "x4",
+"start": 596.57,
+"end": 599.67,
+"ref": "The clock beside her still says five.",
+"hyp": "The clock beside her still says five."
+},
+{
+"k": 124,
+"id": "x4",
+"start": 599.67,
+"end": 603.54,
+"ref": "But now she's on a new map, where everything moves the other way.",
+"hyp": "But now she's on a new map where everything moves the other way."
+},
+{
+"k": 125,
+"id": "x4",
+"start": 603.54,
+"end": 609.74,
+"ref": "So this time, it's Ben's clock that runs into the light, and his is the one that started early.",
+"hyp": "So this time, it's Ben's clock that runs into the light, and his is the one that started early."
+},
+{
+"k": 126,
+"id": "x4",
+"start": 609.74,
+"end": 611.87,
+"ref": "He was this far behind.",
+"hyp": "He was this far behind."
+},
+{
+"k": 127,
+"id": "x4",
+"start": 611.87,
+"end": 624.79,
+"ref": "The way home is just the mirror image of the way out, so now, he must be exactly as far ahead.",
+"hyp": "The way home is just the mirror image of the way out, so now he must be exactly as far ahead. 8."
+},
+{
+"k": 128,
+"id": "x4",
+"start": 624.79,
+"end": 627.36,
+"ref": "Eight point two.",
+"hyp": "8.2 and"
+},
+{
+"k": 129,
+"id": "x4",
+"start": 627.36,
+"end": 631.39,
+"ref": "And there are the missing years.",
+"hyp": "And where are the missing years?"
+},
+{
+"k": 130,
+"id": "x4",
+"start": 631.39,
+"end": 633.25,
+"ref": "But nothing happened to Ben.",
+"hyp": "But nothing happened to Ben."
+},
+{
+"k": 131,
+"id": "x4",
+"start": 633.25,
+"end": 638.54,
+"ref": "All that changed is which moment on Earth she calls now.",
+"hyp": "All that changed is which moment on Earth she calls now."
+},
+{
+"k": 132,
+"id": "x4",
+"start": 638.54,
+"end": 643.22,
+"ref": "If she turned more gently, her now would just sweep through those same years more gradually.",
+"hyp": "If she turned more gently, her now would just sweep through those same years more gradually."
+},
+{
+"k": 133,
+"id": "v1",
+"start": 645.47,
+"end": 648.98,
+"ref": "So does Ada actually see him leap ahead?",
+"hyp": "So does Ada actually see him leap ahead?"
+},
+{
+"k": 134,
+"id": "v1",
+"start": 648.98,
+"end": 652.96,
+"ref": "Not at all, because light from Ben takes years to reach her.",
+"hyp": "Not at all, because Light from Ben takes years to reach her."
+},
+{
+"k": 135,
+"id": "v1",
+"start": 652.96,
+"end": 658.48,
+"ref": "When she arrives at the star, her telescope shows him on his very first birthday.",
+"hyp": "When she arrives at the star, her telescope shows him on his very first birthday."
+},
+{
+"k": 136,
+"id": "v1",
+"start": 658.48,
+"end": 662.95,
+"ref": "Then she turns, and her map jumps, but in the telescope, nothing happens.",
+"hyp": "Then she turns and her map jumps, but in the telescope nothing happens."
+},
+{
+"k": 137,
+"id": "v3",
+"start": 665.44,
+"end": 675.96,
+"ref": "On the way home, on her map, Ben ages just a little more, while in her telescope, he races through all the rest, because she's flying into his light.",
+"hyp": "On the way home, on her map, Ben ages just a little more, while in her telescope he races through all the rest, because she's flying into his light."
+},
+{
+"k": 138,
+"id": "v3",
+"start": 675.96,
+"end": 681.82,
+"ref": "And when she opens the door, the map and the telescope both say ten.",
+"hyp": "And when she opens the door, the map and the telescope both say 10."
+},
+{
+"k": 139,
+"id": "v3",
+"start": 681.82,
+"end": 683.14,
+"ref": "We never had to assume it.",
+"hyp": "We never had to assume it."
+},
+{
+"k": 140,
+"id": "x6",
+"start": 685.49,
+"end": 690.5,
+"ref": "So Ben coasts from start to finish, and one map is enough for him.",
+"hyp": "So Ben coasts from start to finish and one map is enough for him."
+},
+{
+"k": 141,
+"id": "x6",
+"start": 690.5,
+"end": 696.95,
+"ref": "Ada turns, so to stand still on her own map, she needs two, and his missing years were in the switch.",
+"hyp": "Ada turns, so to stand still on her own map she needs two, and his missing years were in the switch."
+},
+{
+"k": 142,
+"id": "r1",
+"start": 699.0,
+"end": 701.13,
+"ref": "And this really happens.",
+"hyp": "And this really happens."
+},
+{
+"k": 143,
+"id": "r1",
+"start": 701.13,
+"end": 706.67,
+"ref": "In nineteen seventy one, atomic clocks were flown around the world on ordinary airliners.",
+"hyp": "In 1971, atomic clocks were flown around the world on ordinary airliners."
+},
+{
+"k": 144,
+"id": "r1",
+"start": 706.67,
+"end": 708.83,
+"ref": "Flying east, they lost time.",
+"hyp": "Flying east, they lost time."
+},
+{
+"k": 145,
+"id": "r1",
+"start": 708.83,
+"end": 715.55,
+"ref": "Flying west, they gained it, because the ground is turning too, and because clocks run a little faster higher up.",
+"hyp": "Flying west, they gained it, because the ground is turning two, and because clocks run a little faster higher up. Both"
+},
+{
+"k": 146,
+"id": "r1",
+"start": 715.55,
+"end": 720.02,
+"ref": "Both times, they came home out of step by about as much as Einstein's theories predict.",
+"hyp": "Both times, they came home out of step by about as much as Einstein's theories predict."
+},
+{
+"k": 147,
+"id": "r2",
+"start": 721.47,
+"end": 728.52,
+"ref": "And at CERN, tiny particles called muons were sent around and around a ring, at almost the speed of light.",
+"hyp": "And at CERN, tiny particles called muons were sent around and around a ring, at almost the speed of light."
+},
+{
+"k": 148,
+"id": "r2",
+"start": 728.52,
+"end": 734.76,
+"ref": "They kept coming back to where they started, just like Ada, and they lived nearly thirty times longer than muons at rest.",
+"hyp": "They kept coming back to where they started, just like Ada, and they lived nearly 30 times longer than new ones at rest."
+},
+{
+"k": 149,
+"id": "e1",
+"start": 736.61,
+"end": 738.47,
+"ref": "So here's what to tell a friend.",
+"hyp": "So here's what to tell a friend."
+},
+{
+"k": 150,
+"id": "e1",
+"start": 738.47,
+"end": 741.91,
+"ref": "There is no single clock for the whole universe.",
+"hyp": "There is no single clock for the whole universe."
+},
+{
+"k": 151,
+"id": "e1",
+"start": 741.91,
+"end": 743.11,
+"ref": "Everyone carries their own.",
+"hyp": "Everyone carries their own."
+},
+{
+"k": 152,
+"id": "e2",
+"start": 744.76,
+"end": 746.85,
+"ref": "Ben went straight through time.",
+"hyp": "Then went straight through time."
+},
+{
+"k": 153,
+"id": "e2",
+"start": 746.85,
+"end": 750.8,
+"ref": "Ada turned, and took a detour through space.",
+"hyp": "Ada turned and took a detour through space."
+},
+{
+"k": 154,
+"id": "e2",
+"start": 750.8,
+"end": 752.36,
+"ref": "Same goodbye.",
+"hyp": "same goodbye"
+},
+{
+"k": 155,
+"id": "e2",
+"start": 752.36,
+"end": 754.08,
+"ref": "Same reunion.",
+"hyp": "same reunion"
+},
+{
+"k": 156,
+"id": "e2",
+"start": 754.08,
+"end": 755.71,
+"ref": "Ten years for him.",
+"hyp": "10 years for him, 6 years"
+},
+{
+"k": 157,
+"id": "e2",
+"start": 755.71,
+"end": 756.67,
+"ref": "Six years for her.",
+"hyp": "six years for her."
+},
+{
+"k": 158,
+"id": "e3",
+"start": 758.92,
+"end": 760.67,
+"ref": "Welcome home, little sister.",
+"hyp": "Welcome home, little sister."
+}
+]

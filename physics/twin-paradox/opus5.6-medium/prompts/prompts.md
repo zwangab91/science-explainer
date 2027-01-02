@@ -2,7 +2,7 @@
 
 Every instruction given to the Claude that made this film, in order, word for word. **Project owner** is the person who commissioned the films. **Coordinator** is a second Claude that split the work up and passed messages on.
 
-Removed: internal message ids, private links and storage paths, and lines about private file copies. The built-in system prompt of the product is not included. Times are UTC, 31 December 2026 to 1 January 2027.
+Removed: internal message ids, private links and storage paths, and lines about private file copies. The built-in system prompt of the product is not included. Times are UTC, 31 December 2026 to 2 January 2027.
 
 - Model: Claude Opus 5.6 (`claude-opus-5-6`)
 - Effort: medium
@@ -459,3 +459,264 @@ Removed: internal message ids, private links and storage paths, and lines about 
 **Coordinator:**
 
 > One more fault from the independent check, for the same round of corrections. In the main film, from 2:12.5 to 2:22.4, two equal poles fly past each other and both direction arrows point the wrong way: Ada's pole moves right while its arrow points left, and the reverse for Ben's. The companion film has the same scene at 2:19 with the same fault. It's now no. 3 in the "To fix" list in fact-checks/twin-paradox.md, so the numbering there has shifted from my last message.
+
+## 33. Follow-up (03:50 UTC, 2 January 2027)
+
+**Project owner** (written 03:50 UTC, 2 January 2027):
+
+> One question - if the clock is modeled NOT as a light bouncing between mirrors, but as a for example, mechanical clock, wouldn't the argument break?
+
+## 34. Follow-up (03:51 UTC, 2 January 2027)
+
+**Coordinator:**
+
+> Your suggested scene fits the project owner's earlier feedback (attached) that an obvious objection should be answered in the film, so please go ahead with it in the main film. That's my call, not a request from the project owner, so if the project owner says otherwise here, follow that.
+>
+> Keep it short, with one picture and as few spoken numbers as possible, in keeping with the restructure. Save the cut under a new file name and leave the published 11:33 film in place until the new scene has been fact-checked. Tell me when it's ready, with the times that changed.
+
+*(The project owner's message from 10:30 UTC, above, was attached again.)*
+
+## 35. Follow-up (04:40 UTC, 2 January 2027)
+
+**Coordinator:**
+
+> The fact-check of the 12:09 cut is back: the science is right and the rest of the film is unchanged, but the new scene needs fixes before it replaces the published film.
+>
+> 1. Both clocks freeze at 3:24 (3.3 seconds) and 3:38 (1.9 seconds), then jump.
+> 2. Only a caption says the mechanical clock runs slow too. The voice should say it, for example "So if one runs slow for Ben, the other does too."
+> 3. Three smaller caption and label fixes are in physics/twin-paradox/opus5.6-medium/fact-check/report.md.
+>
+> Please correct these in the separate cut, update its captions and rebuild package, and tell me when it's ready for a recheck, with the times that changed.
+
+## 36. Follow-up (05:03 UTC, 2 January 2027)
+
+**Project owner** (written 05:03 UTC, 2 January 2027):
+
+> I think the ball argument does not hold though?
+>
+> For light, we have speed of light is always 3 * 10^8 m/s, so the longer the path, the slower the tick, so Ada's time is 60% the time lapsing speed that of Ben.
+>
+> If it is a physical ball though, we don't have the property that the speed of the ball is fixed like the light?
+
+## 37. Follow-up (05:12 UTC, 2 January 2027)
+
+**Project owner** (written 05:12 UTC, 2 January 2027):
+
+> I find the argument circular, we can't just say if the mechanical clock were not slower, than putting it side by side with the light clock would lead to a contradiction. This is not argument by first principle, a first principle argument should be to use the special theory of relativity to derive the speed of the ball in Ada and Ben's reference frames respectively, and reach the conclusion that the ball in Ada's reference frame is only 60% that in Ben's frame (in the perpendicular direction to the plates). Does that make sense?
+
+## 38. Follow-up (05:33 UTC, 2 January 2027)
+
+**Project owner** (written 05:33 UTC, 2 January 2027):
+
+> For light, gamma = 1, but the x, y formula no longer hold?
+>
+> [A screenshot was attached.]
+
+## 39. Follow-up (05:37 UTC, 2 January 2027)
+
+**Project owner** (written 05:37 UTC, 2 January 2027):
+
+> And for light, t = gamma t' would yield t = t' because gamma = 1?
+
+## 40. Follow-up (05:38 UTC, 2 January 2027)
+
+**Project owner** (written 05:38 UTC, 2 January 2027):
+
+> [A screenshot was attached.]
+
+## 41. Follow-up (06:01 UTC, 2 January 2027)
+
+**Project owner** (written 06:01 UTC, 2 January 2027):
+
+> OKOK got it
+
+## 42. Follow-up (06:06 UTC, 2 January 2027)
+
+**Project owner** (written 06:06 UTC, 2 January 2027):
+
+> How do you plan to update the film?
+
+## 43. Follow-up (06:16 UTC, 2 January 2027)
+
+**Project owner** (written 06:16 UTC, 2 January 2027):
+
+> Is this too much details for a viewer? I don't want to scare them away... What would Feynman do to explain this?
+>
+> [A screenshot was attached.]
+
+## 44. Follow-up (07:21 UTC, 2 January 2027)
+
+**Coordinator:**
+
+> The fact-check of the 12:49 cut is back. The ball and light argument is right, complete and not circular, and the rest of the film is unchanged. Three small faults need fixing before it can replace the published film:
+>
+> 1. At 3:58.5 the ball and light flicker for four frames.
+> 2. At 3:12 the voice still gives the reason the project owner found circular: "or else she could tell that she was moving".
+> 3. Ben's light is drawn 9% faster than Ada's.
+>
+> The suggested fixes and four smaller suggestions are in physics/twin-paradox/opus5.6-medium/fact-check/report.md. Take up the ones you agree with. The same heartbeat sentence is in The Numbers, so handle it there too when you add the Lorentz derivation.
+>
+> Please update the separate cut, its captions and rebuild package, and tell me when it's ready for a recheck, with the times that changed.
+
+## 45. Follow-up (07:41 UTC, 2 January 2027)
+
+**Coordinator:**
+
+> The project owner's attached message changes the plan: one film, with everything explained clearly in the main Twin Paradox, and no companion. So please stop work on The Numbers, including the planned Lorentz derivation.
+>
+> My reading: go through The Numbers and find each explanation a viewer of the main film would actually miss, such as a "why" or "where does that come from" that the main film leaves open. Bring those into the main film where the question arises, and leave out what only repeats it. The project owner's earlier points, as I understand them, still hold: not bombarding viewers with numbers, no walls of formulas, one telling picture per idea, and a calm pace where it's hard. So this shouldn't become the two films joined together.
+>
+> The three fact-check corrections still apply. Whether to finish the current redraw first or fold it into the new cut is your call. Please show the project owner in your thread what comes in and what is left out, and carry on without waiting for a reply. Keep the new cut separate from the published 11:33 film and tell me when it's ready for the fact-check.
+>
+> Leave the published copies of The Numbers where they are for now. The project owner hasn't said to remove them.
+
+**Project owner** (written 07:41 UTC, 2 January 2027):
+
+> I felt the numbers mp4 is somewhat redundant, and let's aim to explain everything clearly in the main film?
+
+## 46. Follow-up (07:43 UTC, 2 January 2027)
+
+**Coordinator:**
+
+> The four reviewers are re-examining the 12:49 cut now, on the project owner's two Feynman questions. Please keep twin-paradox-12m49s.mp4 and its .srt in place and unchanged while they work.
+>
+> Go on with the plan and draft script for the single film, but hold new recording and the full render until their reports are in, so the film is only rebuilt once. They'll be in <project files>/reviews/twin-paradox/round-2/, and I'll tell you when all four are there.
+
+**Project owner** (written 07:42 UTC, 2 January 2027):
+
+> Can we have the 4 judges re-examine the most recent version of the main film? Does it reach Feynman level clarity and simplicity? Would Feynman explain the paradox in the same way?
+
+## 47. Follow-up (08:21 UTC, 2 January 2027)
+
+**Coordinator:**
+
+> The project owner found that the ball and light race is Feynman's own argument: Lectures I, chapter 16, the section on transforming velocities, Fig. 16-1. A particle bounces at 1/n of light speed in the same clock, so its clicks coincide with every nth click of the light, and a coincidence holds in any frame. Your earlier answer in the thread cited only section 15-4, so this adds to it.
+>
+> Please compare the scene with this version, starting with its picture: light above, particle below, both leaving one point and meeting again at one point after a full round trip. It may be simpler than our race, where they meet at the top plate. Use whichever is clearer, and add the source to the accuracy sheet. Recording still waits for the remaining three reports.
+
+**Project owner** (written 08:21 UTC, 2 January 2027):
+
+> I think the light / ball bounce clock is also used in Feynman's explanation.
+>
+> [A screenshot was attached.]
+
+## 48. Follow-up (09:20 UTC, 2 January 2027)
+
+**Coordinator:**
+
+> All four reports are in <project files>/reviews/twin-paradox/round-2/ (opus-xhigh.md, opus-max.md, fable-xhigh.md, fable-max.md), so you can revise the script, then record and render. The project owner hasn't replied to the reports yet.
+>
+> From the judges' summaries, all four say the physics is right and the film is not yet as simple as Feynman. Points that several share:
+> - State the basic facts first: you can't feel steady coasting, so coasting is relative and turning is not. Opus max also wants the puzzle itself in the first minute.
+> - One short run of the ball scene.
+> - Say aloud why the distance is 2.4 for Ada.
+> - Remove the pointers to The Numbers. Two judges would also cut the airliner clocks.
+> - Feynman's answer ends at the turn. The two Opus judges put the better length at roughly 9½ to just over 10 minutes.
+>
+> Two places need care:
+> 1. Ada's side (from 7:48) is the dense part, and Feynman never works it out. The project owner asked for it, though, including where 1.8 and 8.2 come from. My recommendation: finish the answer first, then open Ada's side plainly as a second question, and keep it short. Weigh your planned one-map scene against that length.
+> 2. Fable max wants to keep the heartbeat sentence at 3:12. The project owner rejected that reasoning as not from first principles, so let Feynman's ball and light carry the proof.
+>
+> Judge the rest yourself, and keep a short list of what you took up and what you didn't, with reasons. Save the result as a separate cut and tell me when it's ready for the fact-check.
+
+*(The project owner's message from 07:41 UTC, 2 January 2027, above, was attached again.)*
+
+*(The project owner's message from 07:42 UTC, 2 January 2027, above, was attached again.)*
+
+## 49. Follow-up (09:36 UTC, 2 January 2027)
+
+**Coordinator:**
+
+> The project owner asks for the list of issues and the fixing plan. I'm posting a synthesis of the four reports in the project chat now. I read the reports but haven't seen your revised script, so I'm presenting it as the plan, not as what is already done.
+>
+> The plan I'm giving the project owner:
+> 1. Rule first: nothing on a smoothly coasting ship tells you you're moving. At the turn: coasting is relative, turning is not.
+> 2. The puzzle in the first minute.
+> 3. Say aloud why the star is only 2.4 light years away for Ada, which also explains the shorter ship.
+> 4. A lighter triangle scene.
+> 5. One run of the ball scene with Feynman's picture, ending on a spoken conclusion.
+> 6. Birthday flashes with fewer replays, and the sums on screen: 1 + 9 and 3 + 3.
+> 7. Close the answer at the two roads, then open Ada's side as a second question.
+> 8. In Ada's side: say where 1.8 comes from, show the way home full size, and draw the gentler turn.
+> 9. Cut the airliner clocks, "We never had to assume it" and the pointers to The Numbers. Keep the muon ring.
+> 10. Slow the key sentences, and fix the small picture faults.
+>
+> Before the full render, please write a checklist covering every finding in the four reports: fixed (with the new time), left as is (with the reason), or still open. Post it in your thread with the revised script, so that the project owner can read both. If your script differs from a point above, keep your choice if it's better and say why. Carry on without waiting for a reply.
+
+**Project owner** (written 09:36 UTC, 2 January 2027):
+
+> So have you summarized and synthesized a list of issues to fix and your fixing plan?
+
+## 50. Follow-up (09:47 UTC, 2 January 2027)
+
+**Coordinator:**
+
+> The project owner wants the script compared with the synthesized list, and a fix plan, before the actual fix is made. So please pause the recording, drawing and rendering here, keep what you have, and wait for the project owner's answer to the plan. I'm writing the comparison from your script.md and review-checklist.md and will post it in the project chat.
+
+**Project owner** (written 09:47 UTC, 2 January 2027):
+
+> Can you compare your script with the synthesized list and come up with a fix plan before you conduct the actual fix?
+
+## 51. Follow-up (09:56 UTC, 2 January 2027)
+
+**Coordinator:**
+
+> The project owner has approved the plan, so please resume. The plan, my later correction to it and the project owner's answer are attached. The changes to make:
+>
+> 1. Ball scene (3:04): slow it to about 150 words a minute, with a pause after "that meeting is a fact".
+> 2. Same scene: add a short line for other ball speeds. My suggested wording is "Pick another speed, and only the count changes." Please check that it's strictly true with Feynman's picture, where the two meet at the middle plate, and reword it if it isn't. Your faster replay may be the picture for it.
+> 3. At 4:16: say 2.4 light years aloud, in one short line.
+> 4. Ada's never-turning map stays out. The other lines stay as they are.
+>
+> Then draw the film, check every frame, measure the pace of each key sentence, and tell me when the separate cut is ready for the fact-check.
+>
+> [The plan, as the coordinator had posted it to the project owner at 09:47 UTC:]
+>
+> **Script against the list**
+>
+> | Issue | In the new script |
+> |---|---|
+> | 1. Basic rule never stated | Fixed: 0:57, and "Coasting is relative. Turning is not." at 6:27 |
+> | 2. Puzzle comes too late | Fixed: 0:43 |
+> | 3. Ada seems to beat light | Fixed: 4:16. The voice says 60%, and 2.4 is on screen |
+> | 4. Crowded triangle | Fixed: about 1 minute, was 1:50 |
+> | 5. Ball scene too long | **Partly:** shorter, but two gaps, below |
+> | 6. Flash counting replays | Fixed: one run for each twin, sums on screen |
+> | 7. Solves the paradox several times | Fixed: settled by 7:42, then a second question |
+> | 8. Ada's side | Fixed: 1.8 explained, way home full screen, gentler turn drawn |
+> | 9. Key sentences too fast | **Partly:** most scenes are slower, but the ball scene isn't |
+> | Cuts | All made |
+>
+> **Fix plan**
+> 1. **Slow the ball scene (3:04).** It's now the fastest in the film, at about 172 words a minute, and it carries the proof. Bring it to about 150, with a pause after "that meeting is a fact". This adds about 8 seconds.
+> 2. **Close a gap in that proof.** The voice says a ball can have any speed, but the scene shows only one. Add a line such as "Pick another speed, and only the count changes."
+> 3. **Keep the other lines as they are.** Then draw the film, check every frame, and measure the pace of each key sentence.
+> 4. **Fact-check it independently** before it replaces the 11:33 film.
+>
+> **Your call:** you once asked for the map of Ada's that never turns. I'd leave it out, because it's a third explanation of the same result.
+>
+> Shall I go ahead with this plan, without that map?
+
+**Project owner** (written 09:56 UTC, 2 January 2027):
+
+> Shall I go ahead with this plan, without that map? --> Yes, proceed.
+
+## 52. Follow-up (10:55 UTC, 2 January 2027)
+
+**Coordinator:**
+
+> The fact-check of the 11:44 cut is back. The physics, every line and every number are right, and the film stands alone without The Numbers. One fault has to be fixed before it can replace the published film:
+>
+> - Light is still drawn faster for Ben than for Ada, by 7% at 1:43 and 5.5% at 3:41. Your checklist lists this as fixed for the race, so please measure the light's speed along its path in every scene that shows it, in the finished frames.
+>
+> The checker also suggests, in the same render: hold "5 against 3" longer at 2:00, and separate the overlapping captions at 9:47 and 10:03.
+>
+> Details are in physics/twin-paradox/opus5.6-medium/fact-check/report.md. No words need to change. Please tell me when the corrected cut is ready for the recheck, with the times that changed.
+
+## 53. Follow-up (11:35 UTC, 2 January 2027)
+
+**Coordinator:**
+
+> The corrected 11:44 cut passed the recheck, and the checker says it can replace the 11:33 film. Please put it in place as <project files>/twin-paradox/twin-paradox.mp4, with its .srt, science notes and rebuild/, and check that the copied file's streams match the checked cut. Keep the 11:33 version in a clearly named subfolder, and leave the The Numbers folder alone.
+
+*(The project owner's message from 09:56 UTC, 2 January 2027, above, was attached again.)*

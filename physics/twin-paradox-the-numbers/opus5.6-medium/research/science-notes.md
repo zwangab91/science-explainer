@@ -2,20 +2,23 @@
 
 31 December 2026
 
-Ada ages 6 years while Ben ages 10. That follows from special relativity alone, and two independent routes (path length and counted light signals) give the same answer. Every number in both films was recomputed from the equations below.
+Ada ages 6 years while Ben ages 10. That follows from special relativity alone, and two independent routes (path length and counted light signals) give the same answer. Every number in the film was recomputed from the equations below.
 
-## The two films
+## The film, part by part
 
-These notes cover both. Where a section says “the film”, this table shows which one.
+The Twin Paradox runs 11:44 and explains everything in one film. These notes also hold the longer arithmetic that the film leaves out: Map 2, the steps to 3.2, and the 1⅓ and 12 years. An earlier companion film, The Numbers (15:38), shows that arithmetic.
 
-| Topic | The Twin Paradox (11:33) | The Numbers (15:38) |
+| Starts at | Part | The idea |
 | --- | --- | --- |
-| Light clock and the triangle | Yes | Yes, with the sum 5² − 4² = 3² |
-| Counting the flashes | The counts | The counts, and why the slow rate is one in three years and the fast rate three a year |
-| Map 2, which never turns | No | Yes, with 0.976c, 22% and almost 14 years |
-| Two clocks and one flash | The idea, with 1.8 and 8.2 | Every step to 3.2, including 2/3, 6 and 5⅓ years |
-| What she sees in the telescope | Yes | Yes, with the 1⅓ and 12 years |
-| Airliner clocks and CERN muons | Yes | No |
+| 0:04 | The twins, the trip, two questions | Ten birthdays and six, and why it isn’t the other way round |
+| 0:57 | Two facts | Coasting can’t be felt, and light has one speed for everyone |
+| 1:15 | The light clock | A slant is longer than a straight line, so ticks take longer: five against three |
+| 3:04 | The ball and the light | Any other clock slows by the same amount |
+| 4:12 | Ten and six | The ages, and the distance that shrinks for Ada |
+| 5:00 | Both are right, then counting birthdays | While they coast apart, each finds the other’s clock slow. The flashes received are ten and six |
+| 6:43 | The turn, two roads, CERN’s muons | Turning isn’t relative. The straight path takes the most time |
+| 7:59 | Ada’s side and the word “now” | Two clocks and one flash give 1.8 before the turn and 8.2 after it |
+| 10:58 | What she sees, and what to tell a friend | One birthday seen on the way out, nine on the way home |
 
 ## The trip
 
@@ -35,7 +38,7 @@ A light clock with mirrors a distance h apart ticks in time h/c at rest. When it
 
 At 0.8c this is a 3-4-5 triangle: 3 years for Ada, 4 light-years travelled, 5 years for Ben. The film draws the slant at that exact angle and shortens the moving ship to 60% of its length.
 
-**Why the times fit Pythagoras.** The triangle is made of distances, not times. The film imagines a light clock 3 light-years tall, so its flash crosses exactly once on the way out.
+**Why the times fit Pythagoras.** The triangle is made of distances, not times. The film counts them in steps of five, four and three. In light-years, imagine a light clock 3 light-years tall, so that its flash crosses exactly once on the way out.
 
 - **Slanted side:** the flash’s path for Ben, 5 light-years in his 5 years.
 - **Bottom:** the ship’s path for Ben, 0.8 × 5 = 4 light-years.
@@ -46,6 +49,8 @@ On the ship the mirrors stand still, so the same flash goes straight up that 3 l
 The height is the same for both twins. If motion shortened lengths across its direction, two equal upright poles flying past each other would each have to be the shorter one as they passed, which is impossible.
 
 A real clock is small and ticks many times. Each tick makes a triangle with the same 3-4-5 shape, so the totals keep the same ratio.
+
+**Why a ball clock slows too.** This is Feynman’s argument ([Lectures on Physics, vol. I, section 16-3, Fig. 16-1](https://www.feynmanlectures.caltech.edu/I_16.html)). A ball bounces in the light clock at half the speed of light. On the ship, light makes two round trips while the ball makes one, and they are back together at one spot. A meeting at one place and moment happens in every frame, so it happens for Ben too. Each light trip takes 5/3 as long for him, so the ball’s trip does as well. The height is the same for both twins, so the ball’s up-and-down speed for Ben is 60% of what Ada measures. The Lorentz transformation gives the same result: t = γt′ at x′ = 0, and y = y′.
 
 ## Counting the flashes
 
@@ -80,7 +85,7 @@ No inertial frame makes Ada’s whole path straight, because she uses two of the
 | Ada’s outbound | 0, then 0.976c | 6 | 0.8c throughout | 10 |
 | Ada’s homebound | 0.976c, then 0 | 6 | 0.8c throughout | 10 |
 
-Ben’s path is straight in every row and Ada’s always has a corner. The flash counts are arrivals, so every frame agrees on them too. The film draws one that coasts with Ada’s outbound motion and never turns (Map 2 in these notes), with this exact transformation.
+Ben’s path is straight in every row and Ada’s always has a corner. The flash counts are arrivals, so every frame agrees on them too. The Numbers draws the map that coasts with Ada’s outbound motion and never turns (Map 2 in these notes), with this exact transformation.
 
 Drawing Ada as one straight line means gluing her two frames together at the turn. They disagree about what Ben is doing at that moment: 1.8 years into the trip in one, 8.2 in the other. The film calls these Ada’s map going out and Ada’s map coming home (together, Map 3 in these notes), and it shows the 6.4 years between the two values. Leaving them out would give only 1.8 + 1.8 = 3.6 years for Ben, which is the usual mistake.
 
@@ -123,7 +128,7 @@ w=\frac{0.8+0.8}{1+0.8^2}=0.9756,\qquad \Delta t=\frac{2.4}{w-0.8}=13.67
 
 During the chase Ben’s clock runs at 0.6 and Ada’s at √(1 − w²) = 0.2195. Ben ages 13.67 × 0.6 = 8.2 and Ada ages 13.67 × 0.2195 = 3. The totals are again 1.8 + 8.2 = 10 and 3 + 3 = 6.
 
-Her speed has to be 0.9756 here and not 0.976, because the difference from 0.8 is small: 2.4 ÷ 0.1756 = 13.67, while the rounded speed would give 13.6. The film borrows Einstein’s rule for combining speeds and says so. It then tests the rule: light still comes out at speed 1, and the ages come out as 10 and 6 again. The rule is explained in the [Physics FAQ](https://www.desy.de/user/projects/Physics/Relativity/SR/velocity.html).
+Her speed has to be 0.9756 here and not 0.976, because the difference from 0.8 is small: 2.4 ÷ 0.1756 = 13.67, while the rounded speed would give 13.6. The companion film, The Numbers, borrows Einstein’s rule for combining speeds and says so. It then tests the rule: light still comes out at speed 1, and the ages come out as 10 and 6 again. The rule is explained in the [Physics FAQ](https://www.desy.de/user/projects/Physics/Relativity/SR/velocity.html).
 
 **Map 3 turns with Ada.** The jump at the turn is 2 × 0.8 × 4 = 6.4 years, from 1.8 to 8.2. On the way home Ben is moving on her map again, so he ages 3 × 0.6 = 1.8 more. The sum is 1.8 + 6.4 + 1.8 = 10, which is a result and not an assumption, and it agrees with Ben’s map. The jump is a change in which moment on Earth her map calls “now”. Nothing happens to Ben, and she does not see it happen: at the turn, the light reaching her left Earth in Ben’s year 1. If the turn takes time, the “now” line sweeps through those years smoothly.
 
@@ -146,7 +151,9 @@ A gap that grows by 1.8 light-years a year does not break the light-speed limit.
 
 In Ben’s telescope, Ada goes from 0 to 3 over his first 9 years, then from 3 to 6 in his last year.
 
-## Evidence shown in the main film
+## Evidence
+
+The film shows the CERN muons. The airliner clocks are a second test, not shown.
 
 | Experiment | Measured | Predicted | Source |
 | --- | --- | --- | --- |
@@ -173,5 +180,6 @@ The airliner numbers combine speed and gravity, and they are relative to clocks 
 - [HyperPhysics on Hafele and Keating](https://hyperphysics.gsu.edu/hbase/Relativ/airtim.html): predictions, measurements and uncertainties, from Science 177, 166 (1972).
 - [arXiv:1508.02339](https://arxiv.org/pdf/1508.02339): the CERN muon figures. The original papers are Bailey et al., Nature 268, 301 (1977), and Nuclear Physics B 150, 1 (1979).
 - [Botermann et al. 2014](https://arxiv.org/pdf/1409.7951): time dilation holds to about 2 parts in a billion for lithium ions at 33.8% of light speed. Not shown in the film.
+- [Feynman, Lectures on Physics, vol. I, chapters 15 and 16](https://www.feynmanlectures.caltech.edu/I_16.html): the light clock (15-4), two clocks started by one flash from the middle (15-6), the twins (16-2), and the particle bouncing inside the light clock (16-3, Fig. 16-1).
 
 The original Science and Nature papers were not accessible to me, so those numbers come from the linked secondary sources.

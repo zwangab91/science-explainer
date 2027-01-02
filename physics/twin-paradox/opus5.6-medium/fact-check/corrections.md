@@ -73,6 +73,88 @@ The checks were repeated after each round, and the newest result is at the top o
 >
 > Please correct them, take up anything else in the report that you agree with, and update the checklist and the rebuild package. The companion film is being checked now, and I'll send you its findings separately.
 > One more fault from the independent check, for the same round of corrections. In the main film, from 2:12.5 to 2:22.4, two equal poles fly past each other and both direction arrows point the wrong way: Ada's pole moves right while its arrow points left, and the reverse for Ben's. The companion film has the same scene at 2:19 with the same fault. It's now no. 3 in the "To fix" list in fact-checks/twin-paradox.md, so the numbering there has shifted from my last message.
+> Your suggested scene fits the project owner's earlier feedback (attached) that an obvious objection should be answered in the film, so please go ahead with it in the main film. That's my call, not a request from the project owner, so if the project owner says otherwise here, follow that.
+>
+> Keep it short, with one picture and as few spoken numbers as possible, in keeping with the restructure. Save the cut under a new file name and leave the published 11:33 film in place until the new scene has been fact-checked. Tell me when it's ready, with the times that changed.
+> The fact-check of the 12:09 cut is back: the science is right and the rest of the film is unchanged, but the new scene needs fixes before it replaces the published film.
+>
+> 1. Both clocks freeze at 3:24 (3.3 seconds) and 3:38 (1.9 seconds), then jump.
+> 2. Only a caption says the mechanical clock runs slow too. The voice should say it, for example "So if one runs slow for Ben, the other does too."
+> 3. Three smaller caption and label fixes are in physics/twin-paradox/opus5.6-medium/fact-check/report.md.
+>
+> Please correct these in the separate cut, update its captions and rebuild package, and tell me when it's ready for a recheck, with the times that changed.
+> The fact-check of the 12:49 cut is back. The ball and light argument is right, complete and not circular, and the rest of the film is unchanged. Three small faults need fixing before it can replace the published film:
+>
+> 1. At 3:58.5 the ball and light flicker for four frames.
+> 2. At 3:12 the voice still gives the reason the project owner found circular: "or else she could tell that she was moving".
+> 3. Ben's light is drawn 9% faster than Ada's.
+>
+> The suggested fixes and four smaller suggestions are in physics/twin-paradox/opus5.6-medium/fact-check/report.md. Take up the ones you agree with. The same heartbeat sentence is in The Numbers, so handle it there too when you add the Lorentz derivation.
+>
+> Please update the separate cut, its captions and rebuild package, and tell me when it's ready for a recheck, with the times that changed.
+> The project owner's attached message changes the plan: one film, with everything explained clearly in the main Twin Paradox, and no companion. So please stop work on The Numbers, including the planned Lorentz derivation.
+>
+> My reading: go through The Numbers and find each explanation a viewer of the main film would actually miss, such as a "why" or "where does that come from" that the main film leaves open. Bring those into the main film where the question arises, and leave out what only repeats it. The project owner's earlier points, as I understand them, still hold: not bombarding viewers with numbers, no walls of formulas, one telling picture per idea, and a calm pace where it's hard. So this shouldn't become the two films joined together.
+>
+> The three fact-check corrections still apply. Whether to finish the current redraw first or fold it into the new cut is your call. Please show the project owner in your thread what comes in and what is left out, and carry on without waiting for a reply. Keep the new cut separate from the published 11:33 film and tell me when it's ready for the fact-check.
+>
+> Leave the published copies of The Numbers where they are for now. The project owner hasn't said to remove them.
+> All four reports are in <project files>/reviews/twin-paradox/round-2/ (opus-xhigh.md, opus-max.md, fable-xhigh.md, fable-max.md), so you can revise the script, then record and render. The project owner hasn't replied to the reports yet.
+>
+> From the judges' summaries, all four say the physics is right and the film is not yet as simple as Feynman. Points that several share:
+> - State the basic facts first: you can't feel steady coasting, so coasting is relative and turning is not. Opus max also wants the puzzle itself in the first minute.
+> - One short run of the ball scene.
+> - Say aloud why the distance is 2.4 for Ada.
+> - Remove the pointers to The Numbers. Two judges would also cut the airliner clocks.
+> - Feynman's answer ends at the turn. The two Opus judges put the better length at roughly 9½ to just over 10 minutes.
+>
+> Two places need care:
+> 1. Ada's side (from 7:48) is the dense part, and Feynman never works it out. The project owner asked for it, though, including where 1.8 and 8.2 come from. My recommendation: finish the answer first, then open Ada's side plainly as a second question, and keep it short. Weigh your planned one-map scene against that length.
+> 2. Fable max wants to keep the heartbeat sentence at 3:12. The project owner rejected that reasoning as not from first principles, so let Feynman's ball and light carry the proof.
+>
+> Judge the rest yourself, and keep a short list of what you took up and what you didn't, with reasons. Save the result as a separate cut and tell me when it's ready for the fact-check.
+> The project owner has approved the plan, so please resume. The plan, my later correction to it and the project owner's answer are attached. The changes to make:
+>
+> 1. Ball scene (3:04): slow it to about 150 words a minute, with a pause after "that meeting is a fact".
+> 2. Same scene: add a short line for other ball speeds. My suggested wording is "Pick another speed, and only the count changes." Please check that it's strictly true with Feynman's picture, where the two meet at the middle plate, and reword it if it isn't. Your faster replay may be the picture for it.
+> 3. At 4:16: say 2.4 light years aloud, in one short line.
+> 4. Ada's never-turning map stays out. The other lines stay as they are.
+>
+> Then draw the film, check every frame, measure the pace of each key sentence, and tell me when the separate cut is ready for the fact-check.
+>
+> [The plan, as the coordinator had posted it to the project owner at 09:47 UTC:]
+>
+> **Script against the list**
+>
+> | Issue | In the new script |
+> |---|---|
+> | 1. Basic rule never stated | Fixed: 0:57, and "Coasting is relative. Turning is not." at 6:27 |
+> | 2. Puzzle comes too late | Fixed: 0:43 |
+> | 3. Ada seems to beat light | Fixed: 4:16. The voice says 60%, and 2.4 is on screen |
+> | 4. Crowded triangle | Fixed: about 1 minute, was 1:50 |
+> | 5. Ball scene too long | **Partly:** shorter, but two gaps, below |
+> | 6. Flash counting replays | Fixed: one run for each twin, sums on screen |
+> | 7. Solves the paradox several times | Fixed: settled by 7:42, then a second question |
+> | 8. Ada's side | Fixed: 1.8 explained, way home full screen, gentler turn drawn |
+> | 9. Key sentences too fast | **Partly:** most scenes are slower, but the ball scene isn't |
+> | Cuts | All made |
+>
+> **Fix plan**
+> 1. **Slow the ball scene (3:04).** It's now the fastest in the film, at about 172 words a minute, and it carries the proof. Bring it to about 150, with a pause after "that meeting is a fact". This adds about 8 seconds.
+> 2. **Close a gap in that proof.** The voice says a ball can have any speed, but the scene shows only one. Add a line such as "Pick another speed, and only the count changes."
+> 3. **Keep the other lines as they are.** Then draw the film, check every frame, and measure the pace of each key sentence.
+> 4. **Fact-check it independently** before it replaces the 11:33 film.
+>
+> **Your call:** you once asked for the map of Ada's that never turns. I'd leave it out, because it's a third explanation of the same result.
+>
+> Shall I go ahead with this plan, without that map?
+> The fact-check of the 11:44 cut is back. The physics, every line and every number are right, and the film stands alone without The Numbers. One fault has to be fixed before it can replace the published film:
+>
+> - Light is still drawn faster for Ben than for Ada, by 7% at 1:43 and 5.5% at 3:41. Your checklist lists this as fixed for the race, so please measure the light's speed along its path in every scene that shows it, in the finished frames.
+>
+> The checker also suggests, in the same render: hold "5 against 3" longer at 2:00, and separate the overlapping captions at 9:47 and 10:03.
+>
+> Details are in physics/twin-paradox/opus5.6-medium/fact-check/report.md. No words need to change. Please tell me when the corrected cut is ready for the recheck, with the times that changed.
 
 ## What was changed
 
@@ -173,3 +255,164 @@ Both Twin Paradox films are corrected and ready to watch. An independent check f
 - **The Numbers** (15:38): the telescope part at 13:20 is slower and shows one map at a time.
 
 The checklist lists every change.
+
+No, the argument survives, but it does need one extra step for a mechanical clock.
+
+**Why every clock must agree.** Put a mechanical clock next to the light clock on Ada's ship, ticking together. Suppose motion slowed only the light clock. Then Ada would see the two drift apart, and she could tell she was moving without looking outside. The principle of relativity says no experiment can do that, because steady motion feels just like standing still. So the mechanical clock has to slow by exactly the same factor.
+
+**Where the intuition goes wrong.** Picture a ball bouncing between two plates instead of light. Everyday physics says the ship's motion doesn't change the ball's up-and-down speed, so the clock wouldn't slow at all. But say the ball bounces at 0.9 of light speed on a ship moving at 0.8. Combining those the everyday way gives Ben a ball moving at about 1.2 times light speed, which is impossible. Under the correct rule, Ben sees the ball's up-and-down speed fall to 60%: 0.54 instead of 0.9. So it ticks at 60%, just like the light clock.
+
+Light isn't what causes the slowing. We use it because its speed is the same for everyone, which makes the sum easy. A mechanical clock gives the same answer with harder math.
+
+**Nature agrees.** Muons contain no mirrors or bouncing light, and at CERN they still lived nearly 30 times longer, as predicted.
+
+The film covers this in one sentence at 3:12: "Everything on board has to keep step with it, even her heartbeat, or else she could tell that she was moving." Since you stopped there, other viewers probably will too. I'd give it a short scene of its own, with the two clocks side by side on the ship.
+
+Your mechanical clock question is now answered in the main film, in a new scene from 3:18 to 3:55. A clock of springs and gears ticks beside the light clock on Ada's ship. If only the light clock slowed, she'd see them drift apart and know she was moving, so the two have to stay in step.
+
+This is a separate 12:09 cut. The 11:33 film stays in place until the new scene has been independently fact-checked.
+
+You're right: a ball's speed isn't fixed, so "longer path, slower tick" works only for light. What I told you about the ball earlier was a result without a reason. Here is the reason, and it never needs the ball's speed for Ben.
+
+Put both clocks side by side on Ada's ship, equally tall. Say the ball moves at half the speed of light **for Ada**.
+
+1. **For Ada:** while the ball goes up and down once, the light goes up and down exactly twice. So the two arrive back at the bottom at the same moment, side by side.
+2. **For Ben:** they must arrive together too. Two things meeting at one place is a plain fact. Imagine a bell that rings only if both hit it at once: it can't ring for Ada and stay silent for Ben.
+3. **The light's two round trips take longer for Ben**, by your argument: longer path, same speed. If they take 6 seconds for Ada, they take 10 for Ben.
+4. **So the ball's one round trip also takes 10 seconds for Ben.** It started and finished with the light.
+
+The fixed speed of light is used only once, for the light clock. The ball is then tied to it by the meetings. The same works for gears, a heartbeat, or anything else that ticks beside it.
+
+The ball's speed for Ben then comes out as a result. It crosses the clock's height in 10 seconds instead of 6, so its up-and-down speed is 60% of what Ada measures. Everyday physics says that speed shouldn't change, and that is the part that fails at high speed.
+
+The new scene in the film uses this side-by-side idea, not the ball's speed, so your objection doesn't affect it.
+
+Yes, that makes sense, and your version is the better one. I wouldn't call the side-by-side argument circular, because it only uses the principle of relativity. But it's indirect: it shows the ball must slow without showing how. Here is the direct derivation, with c = 1.
+
+**Setup.** On Ada's ship the ball goes straight up at speed u′. So its position is x′ = 0, y′ = u′t′.
+
+**Change to Ben's frame** with the Lorentz transformation, where γ = 1/√(1 − v²) = 5/3 at v = 0.8:
+
+- t = γ(t′ + v x′) = γt′, because x′ = 0
+- x = γ(x′ + v t′) = v t
+- y = y′ = u′t′ = u′t/γ
+
+**The speeds for Ben:**
+
+- sideways: 0.8, the same as the ship
+- up and down: u′/γ = **0.6 u′**
+
+So it's Ben who measures the smaller up-and-down speed: 60% of Ada's, not the other way round. The plates are the same distance apart for both, so each tick takes 1/0.6 = 5/3 as long for Ben.
+
+**Two things to notice:**
+
+- **u′ was never specified.** A ball at any speed gives the same 60%.
+- **Light is a special case.** Put in u′ = 1, and Ben gets 0.6 up and 0.8 sideways. That gives √(0.36 + 0.64) = 1, so light keeps its speed. A ball with u′ = 0.5 gets 0.3 up, and its total speed changes from 0.5 to about 0.85. You were right that a ball's speed isn't fixed, and it doesn't need to be.
+
+The Lorentz transformation itself comes from two postulates: the same physics for everyone in steady motion, and the same speed of light for everyone. It assumes nothing about balls or clocks.
+
+I'm now rebuilding the new scene around this derivation, with a bouncing ball in place of the side-by-side argument. It stays a separate cut, so the 11:33 film isn't affected.
+
+The formulas do hold for light. The catch is which speed goes into γ: it's the **ship's** speed (v = 0.8), not the speed of whatever is moving inside the ship. γ converts between Ada's frame and Ben's frame, so it stays 5/3 whether the thing bouncing is a ball or light.
+
+For light, only u′ changes. Set u′ = 1:
+
+- t = γt′ = (5/3) t′, so t is not equal to t′. That is the light clock running at 60% for Ben.
+- x = 0.8 t
+- y = u′t/γ = 0.6 t
+
+Check: √(0.8² + 0.6²) = 1, so Ben also measures light moving at light speed, as he must.
+
+γ = 1 would mean v = 0, a ship standing still relative to Ben, and then t = t′ would be right. If you did put light's speed into γ, you'd get 1/√(1 − 1), which is infinite rather than 1. That is why there is no "light's own frame" to transform into.
+
+Viewers could trip on the same point, so I'm adding it to the new scene, in the voice and on screen: the 60% comes from the ship's speed, not the ball's.
+
+I'm replacing the side-by-side clocks with your derivation, as one new scene of about a minute and a half (3:18 to 4:50), right after the light clock. It is recorded and animated, and the film is being redrawn now. The rest of the film stays the same, and it comes out at about 13:04.
+
+1. **The question:** suppose her clock isn't light at all, but a ball bouncing between two plates. A ball has no fixed speed, so "longer path, longer time" isn't enough.
+2. **Ada's view:** the ball goes straight up at any speed u′.
+3. **The rules:** the Lorentz transformation appears, with the two facts it follows from.
+4. **Ben's view:** same height, carried along with the ship, longer time. So its up-and-down speed is 0.6 u′.
+5. **Your last question:** the 60% comes from the ship's speed, not from what moves inside. Put in light and you get the light clock back.
+6. **Springs and gears:** they're moving parts too, so the same rules hold.
+
+The voice says only "sixty percent", and the formulas stay on screen beside the picture, as in the attached frame. It will be saved as a separate file and independently fact-checked before it replaces the 11:33 film.
+
+You're right, a wall of algebra would lose people, so I'm taking all of it out of the main film.
+
+In his lectures, Feynman actually uses the argument you found circular: if a gear clock didn't slow down along with the light clock, the traveller could tell she was moving ([section 15-4](https://www.feynmanlectures.caltech.edu/I_15.html)). But I think we can answer you directly, in his style, with one picture and no formulas. **Race the ball against a flash of light:**
+
+1. On Ada's ship, the ball and the flash leave the bottom plate together. The light goes up, down and up again, and meets the ball exactly at the top plate.
+2. They touch, and you could ring a bell with it. So that meeting has to happen for Ben too.
+3. For Ben, each of the light's trips is slanted, so each takes longer. We already know that from the light clock.
+4. So the ball also takes longer to climb the same height. For Ben, it climbs at 60% of the speed Ada measures.
+
+This is still first principles. It uses only the fixed speed of light and the fact that a meeting at one spot happens for everyone, and it gives the same 60% as the Lorentz transformation. A faster ball just meets the light sooner, so it works for any speed.
+
+I'm rebuilding the scene this way now. The Lorentz version belongs in the companion film, "The Numbers".
+
+The simpler version is ready: the ball races a flash of light, and there is no algebra in the scene. It's a separate cut of 12:49, and the new scene runs from 3:18 to 4:35. Your 11:33 film is unchanged.
+
+The only numbers on screen in it are "3 to 5", on two time bars, and 60%. It also shows a faster ball, which meets the light sooner but gives the same ratio. I checked the race against the Lorentz transformation for four ball speeds, and Ben's climbing speed came out at 60% of Ada's each time.
+
+It still needs the independent fact-check before it replaces the 11:33 film. The Lorentz derivation isn't in "The Numbers" yet. I'll add it once you're happy with this scene, so the two films match.
+
+Agreed: one film. I compared the two scripts line by line, and the main film leaves only two real questions open. Both come in as short scenes with one picture each:
+
+1. **Did she outrun light?** The star is four light years away, and Ada gets there in three years by her own clock. Today a small caption just sends viewers to "The Numbers". The answer: on her map the star comes to her at 80% of light speed for three years, so the distance itself must be shorter, by the same 60%.
+2. **Why can't Ada use one map, like Ben?** She can. If she keeps the map she set out with, she has to chase Ben after the turn. Now she's the fast one, and it still ends at ten and six.
+
+**What stays out:** the sums behind the birthday flashes, the star clock's head start, the rule for adding speeds, and the Lorentz formulas. They repeat results the main film already reaches with a picture.
+
+The captions pointing to "The Numbers" go too. The draft lines are in the attached plan. The four reviewers are now checking the 12:49 cut against your Feynman questions, so I'll record and redraw once, after their reports are in.
+
+Good find, and it corrects what I told you. I had cited only section 15-4, the argument you found circular. In [section 16-3](https://www.feynmanlectures.caltech.edu/I_16.html), Feynman gives the direct one: a particle bounces inside the light clock, and its meetings with the light hold in every frame. That is the same reasoning as our race.
+
+His picture is clearer than ours, so I'm switching to it (sketch attached). Light goes up and the ball goes down from one shared middle plate. The light gets there and back twice, the ball once, and they meet again at one point.
+
+- **The paths never cross.** In our version the light also passes the ball halfway, which the film never mentions.
+- **You can see them meet.** In our version they are drawn slightly apart while the voice says "they touch".
+
+I've added Feynman to the science notes, and the scene will credit him on screen. Recording still waits for the remaining reviews.
+
+Yes. All the issues are in one list now, and the fixing plan has become a finished script.
+
+- The checklist has every finding from the four reviews, with its new time in the film or the reason I left it alone.
+- The script is the full narration, as Miles recorded it.
+
+**The plan in short:** two facts first, then the puzzle answered once, at the turn. "But where did Ben's missing years go?" comes after that, as a separate second question. The ball and the light follow Feynman's own picture.
+
+**Three places where I didn't follow a reviewer:**
+- One wanted "or else she could tell that she's moving" as the proof that every clock slows. You found that kind of argument circular, so the ball racing the light carries the proof.
+- Two wanted about 10 minutes. It runs 11:25, because the puzzle, her shorter distance and the way home now get proper explanations.
+- I had planned to show the trip on one map of Ada's that never turns. I left it out, because it would be a third full explanation.
+
+The narration is recorded and the pictures are being drawn now, so a wording change is still possible but means redrawing the scenes after it. Next come my own checks of every frame, then the independent fact-check.
+
+I've paused the film. Nothing more gets recorded or drawn until you've agreed the fix plan.
+
+I went ahead too early: the narration was already recorded and about a third of the pictures drawn. All of that is kept, and any of it can still change.
+
+Comparing my script with the list turned up one real gap. The plan says the voice should name Ada's shorter distance, 2.4 light years. My script only says it has "shrunk to sixty percent", and shows the number on screen. I had marked that as fixed, so I've corrected the checklist.
+
+The full comparison and the fix plan will be in the project chat, for you to approve or change there.
+
+The new cut is ready to watch: twin-paradox-11m44s.mp4. It runs 11:44 and follows the plan you approved.
+
+- **The ball scene (3:04)** is slower, 151 words a minute instead of 172, with a pause after "that meeting is a fact".
+- **Other ball speeds (3:55):** the voice now says "Pick another speed for the ball, and only the counts change", and you see a faster ball race the light.
+- **Ada's distance (4:50):** the voice now says it, "It only came two point four."
+
+I made two small changes beyond the plan. Nine key sentences were still too quick, so I slowed them without changing the words. In the ball scene, the line about her heart now ends "and it works just the same", because "the count comes out just the same" clashed with the new line.
+
+I scanned every frame, and the rebuild package passed its test. The independent fact-check is next, and the published 11:33 film stays in place until this one passes.
+
+The fact-check of the 11:44 cut found the physics, the words and the numbers right, but one fault in the pictures: light still moved 5 to 7% faster for one twin than for the other (1:43 and 3:41). I had marked that as fixed, and it wasn't.
+
+It is fixed now. I measured the light in the finished film everywhere both twins' light is compared, and its speed matches to within 0.7%. I also cleaned up a few captions and slowed four more key sentences.
+
+The corrected twin-paradox-11m44s.mp4 goes back for a recheck next. You don't need to do anything.
+
+The new Twin Paradox film (11:44) is ready for you to watch. It passed the independent fact-check and has replaced the 11:33 version, which I kept in its own folder. Everything is now explained in this one film, including the ball and light race after Feynman (3:04) and a slower walk through "now" (8:32).
+
+The science notes now match it. Tell me if anything still feels unclear or rushed.

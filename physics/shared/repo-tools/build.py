@@ -33,7 +33,7 @@ def human(i):
     if i.endswith('waa8m2'): x+=''
     return t,scrub(x)
 quote=lambda x:'\n'.join('> '+l if l else '>' for l in x.strip().split('\n'))
-hm=lambda t:t[11:16]+' UTC'+(', 1 January 2027' if t>'2027' else '')
+hm=lambda t:t[11:16]+' UTC'+(f', {int(t[8:10])} January 2027' if t>'2027' else '')
 COORD={'RKaZ6XCqaQvQfGWtukmFRy':None}
 coord_ans=open('/tmp/w/coordans.md').read()
 DOCS={}
@@ -64,8 +64,8 @@ def summary(ti):
     return ''
 TWO=('twin-paradox','twin-paradox-the-numbers')
 VO='| Voice | Miles, a synthetic voice from the ElevenLabs library (all other films use the free Kokoro voice) |\n'
-COST={'twin-paradox':'about $75.53 at list prices for this film, all its earlier cuts and The Numbers together, excluding the reviews and the fact-check','twin-paradox-the-numbers':'included in the figure for [The Twin Paradox](../../twin-paradox/opus5.6-medium)'}
-ROW={'twin-paradox':'| [reviews](reviews) | Four independent reviews of the earlier 12:17 cut, and [what was done about every finding](reviews/what-was-done.md) |\n\nThe sums behind this story are worked out step by step in the companion film, [The Twin Paradox: The Numbers](../../twin-paradox-the-numbers/opus5.6-medium).\n','twin-paradox-the-numbers':'\nThis is the companion to [The Twin Paradox](../../twin-paradox/opus5.6-medium), which tells the story. It was made because [four independent reviews](../../twin-paradox/opus5.6-medium/reviews) found too many numbers in one film.\n'}
+COST={'twin-paradox':'about $100 at list prices for this film, all its earlier cuts and The Numbers together, excluding the reviews and the fact-check','twin-paradox-the-numbers':'included in the figure for [The Twin Paradox](../../twin-paradox/opus5.6-medium)'}
+ROW={'twin-paradox':'| [reviews](reviews) | Two rounds of four independent reviews of earlier cuts, and [what was done about every finding](reviews/README.md) |\n','twin-paradox-the-numbers':'\nThis film was made as a companion to [The Twin Paradox](../../twin-paradox/opus5.6-medium), after [four independent reviews](../../twin-paradox/opus5.6-medium/reviews) found too many numbers in one film. Since 2 January 2027 that film explains everything on its own. This one remains for anyone who wants to see the longer arithmetic step by step.\n'}
 def film(f):
     th,title,cost=M[f]; B=f'{R}/{f}/opus5.6-medium'
     shutil.rmtree(B,ignore_errors=True)
@@ -75,7 +75,7 @@ def film(f):
     md=json.load(open(f'/tmp/w/media/{f}.json'))
     if f in TWO: md['dur']=round(md['dur'])
     tid=[k for k,v in T.items() if v['title']==th][0]; v=T[tid]
-    dt='1 January 2027' if v['t']>'2027' else '31 December 2026' if max([x[0] for x in D['rep'].get(tid,{}).values()],default='2026')<'2027' else '31 December 2026 to 1 January 2027'  # from the last reply
+    last=max([x[0] for x in D['rep'].get(tid,{}).values()],default='2026'); dt='1 January 2027' if v['t']>'2027' else '31 December 2026 to 2 January 2027' if last>'2027-01-02' else '31 December 2026' if max([x[0] for x in D['rep'].get(tid,{}).values()],default='2026')<'2027' else '31 December 2026 to 1 January 2027'  # from the last reply
     # research
     if f in DOCS or f=='twin-paradox-the-numbers': w(f'{B}/research/science-notes.md',scrub(DOCS['twin-paradox' if f=='twin-paradox-the-numbers' else f]))
     for n in ['sources-and-accuracy.md','physics-and-sources.md','sources-and-derivations.md','sources.md']:

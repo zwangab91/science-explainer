@@ -1,6 +1,6 @@
-# Outline of the two films, and the script of the main one
+# Earlier outline: two films, and the script of the main one
 
-Written on 1 January 2027, before the new cut was made. A few lines and the lengths changed afterwards. The final words are in [narration.md](narration.md).
+Written on 1 January 2027 for the 11:08 and 11:33 cuts. On 2 January the film was rewritten to explain everything by itself: see [one-film-plan.md](one-film-plan.md) and [one-film-script.md](one-film-script.md). The final words are in [narration.md](narration.md).
 
 The main film is now six parts with one picture each. It runs about 11 minutes, and the voice says about 40 numbers, down from about 127 in this morning’s 15:53 version.
 

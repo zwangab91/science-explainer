@@ -1,6 +1,6 @@
 # Science Explainer
 
-Short films about the ideas and experiments that modern physics rests on, each under five minutes except The Twin Paradox and its companion, The Numbers. Each one aims to be clear enough that you could explain the topic to a friend afterwards.
+Short films about the ideas and experiments that modern physics rests on, each under five minutes except The Twin Paradox and The Numbers. Each one aims to be clear enough that you could explain the topic to a friend afterwards.
 
 **The films were made by an AI.** Claude Opus 5.6 did the research, derivations, scripts, animation code, music and edits, from a short brief written by a person. The voices are synthetic: Miles from ElevenLabs in the two Twin Paradox films, and the free Kokoro voice in all others. A separate Claude then fact-checked every film against the literature. No human expert has reviewed them, so please [open an issue](../../issues) if you find a mistake.
 
@@ -14,7 +14,7 @@ This repository holds everything behind each film: the research, the exact promp
 |---|---|---|---|---|
 | [Moving at the Speed of Light](physics/light-speed/opus5.6-medium) | 4:42 | [corrected](physics/light-speed/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/light-speed/opus5.6-medium/light-speed.mp4) | [package](physics/light-speed/opus5.6-medium/utils/README.md) |
 | [Why Fast Objects Look Rotated](physics/rotated-objects/opus5.6-medium) | 4:27 | [corrected](physics/rotated-objects/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/rotated-objects/opus5.6-medium/rotated-objects.mp4) | [package](physics/rotated-objects/opus5.6-medium/utils/README.md) |
-| [The Twin Paradox](physics/twin-paradox/opus5.6-medium) | 11:33 | [corrected](physics/twin-paradox/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/twin-paradox/opus5.6-medium/twin-paradox.mp4) | [package](physics/twin-paradox/opus5.6-medium/utils/README.md) |
+| [The Twin Paradox](physics/twin-paradox/opus5.6-medium) | 11:44 | [corrected](physics/twin-paradox/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/twin-paradox/opus5.6-medium/twin-paradox.mp4) | [package](physics/twin-paradox/opus5.6-medium/utils/README.md) |
 | [The Twin Paradox: The Numbers](physics/twin-paradox-the-numbers/opus5.6-medium) | 15:38 | [corrected](physics/twin-paradox-the-numbers/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/twin-paradox-the-numbers/opus5.6-medium/twin-paradox-the-numbers.mp4) | [package](physics/twin-paradox-the-numbers/opus5.6-medium/utils/README.md) |
 | [Time Dilation](physics/muon-time-dilation/opus5.6-medium) | 3:57 | [corrected](physics/muon-time-dilation/opus5.6-medium/fact-check/corrections.md) | [film](https://storage.googleapis.com/science-explainer-films/physics/muon-time-dilation/opus5.6-medium/muon-time-dilation.mp4) | [package](physics/muon-time-dilation/opus5.6-medium/utils/README.md) |
 | [The Relativity of Simultaneity](physics/simultaneity/opus5.6-medium) | 3:40 | passed | [film](https://storage.googleapis.com/science-explainer-films/physics/simultaneity/opus5.6-medium/simultaneity.mp4) | [package](physics/simultaneity/opus5.6-medium/utils/README.md) |
@@ -170,12 +170,15 @@ Also here:
 ## Numbers
 
 - 96 films are published here. 64 of them were corrected after the fact-check, and the corrections are listed film by film.
-- The model cost of making them was about $980 at list prices, an estimate that leaves out the fact-checks, the reviews of The Twin Paradox and the coordinating Claude.
-- All of it was made on 31 December 2026 and 1 January 2027.
+- The model cost of making them was about $1,004 at list prices, an estimate that leaves out the fact-checks, the reviews of The Twin Paradox and the coordinating Claude.
+- Nearly all of it was made on 31 December 2026 and 1 January 2027. The Twin Paradox was last remade on 2 January.
 
 ## Versions
 
 The film and package checksums listed in a version say which files on Google Cloud Storage belong to it.
 
-- **Current, late on 1 January 2027:** all 96 films. The Twin Paradox was restructured after four independent reviews, and The Numbers was added ([files of this version](https://github.com/zwangab91/science-explainer/tree/3001be909807cf31f642494f8b7f6ffc5d19f5fd)).
-- **Early on 1 January 2027:** the first complete version, with 95 films and the 12:17 cut of The Twin Paradox ([files of that version](https://github.com/zwangab91/science-explainer/tree/742bfe5491b5106b5fed7c990de0814560bdb80b)). The cloud storage now serves the newer Twin Paradox film and package, so those two no longer match that version's checksums.
+- **Current, 2 January 2027:** all 96 films, with the 11:44 cut of The Twin Paradox, which explains everything in one film ([files of this version](https://github.com/zwangab91/science-explainer/tree/main)).
+- **Late on 1 January 2027:** the first version with all 96 films and the 11:33 cut of The Twin Paradox. The Twin Paradox was restructured after four independent reviews, and The Numbers was added ([files of that version](https://github.com/zwangab91/science-explainer/tree/3001be909807cf31f642494f8b7f6ffc5d19f5fd)).
+- **Early on 1 January 2027:** the first complete version, with 95 films and the 12:17 cut of The Twin Paradox ([files of that version](https://github.com/zwangab91/science-explainer/tree/742bfe5491b5106b5fed7c990de0814560bdb80b)).
+
+The cloud storage serves only the newest Twin Paradox film and package, so those two don't match the checksums in the older versions.
