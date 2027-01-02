@@ -1,12 +1,14 @@
 // Draws frames of the film in headless Chrome and saves them.
 //   node shot.mjs frames n1 n2 ...      single frames, s/<n>.jpg
 //   node shot.mjs video first last out  frames first..last-1 piped to ffmpeg
+//   CUES=cues_early.json node shot.mjs ...    draws with another file of line timings in place of cues.json (see BUILD.md, "Two sets of timings")
 //   node shot.mjs events                       times of the sound effects, events.json
 import {chromium} from 'playwright-core';import srv from './srv.mjs';import fs from 'fs';import{spawn}from'child_process';
 const[,,m,...a]=process.argv,args=['--enable-unsafe-swiftshader','--force-color-profile=srgb'];
 if(process.getuid?.()===0)args.push('--no-sandbox');
 const s=await srv(),b=await chromium.launch({executablePath:process.env.CHROME,args});
 const p=await b.newPage({viewport:{width:1920,height:1080}});p.on('pageerror',e=>{console.log('ERR',e.stack.slice(0,500))});
+if(process.env.CUES)await p.route('**/cues.json',r=>r.fulfill({contentType:'application/json',body:fs.readFileSync(process.env.CUES,'utf8')}));
 await p.goto(`http://127.0.0.1:${s.address().port}/index.html`);await p.waitForFunction('window.ready',null,{timeout:120000});
 const get=n=>p.evaluate(t=>{draw(t);return document.getElementById('F').toDataURL('image/jpeg',.95).slice(23)},n/30).then(x=>Buffer.from(x,'base64'));
 if(m=='frames'){fs.mkdirSync('s',{recursive:true});for(const n of a)fs.writeFileSync(`s/${n}.jpg`,await get(+n))}

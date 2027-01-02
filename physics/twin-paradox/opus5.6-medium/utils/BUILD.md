@@ -11,7 +11,7 @@ On Ubuntu 24.04, x86_64, with node 22 installed:
 
     ./setup.sh             # pinned tools and downloads, each checked by SHA-256
     ./build.sh             # makes twin-paradox.mp4 and twin-paradox.srt
-    ./test.sh film.mp4     # optional: draws six frames and compares them with a finished film
+    ./test.sh film.mp4     # optional: draws eight frames and compares them with a finished film
 
 `REMAKE=1 ./build.sh` also assembles the narration again from the recorded takes in `src/takes/` and rebuilds the sound. It needs no ElevenLabs account.
 Without it, the finished sound in `audio/` is used, already compressed as in the published film.
@@ -34,6 +34,13 @@ Times are for 4 cores of an Intel Xeon at 2.3 GHz.
 
 `src/cues.json` holds the start of every sentence, and the scenes are timed from it. `src/cues_old.json` holds the sentence times of the very
 first cut. Some scene times in `main.js` were set by hand against it, and the code converts them. It is data and is not remade by the build.
+### Two sets of timings
+
+After two pieces of the film were drawn, frames 16000 to 16999 and 20000 to 20999, four sentences were slowed a little. That moved some line times from 417 s onward by a
+thousandth of a second. The two pieces were kept, so they follow the earlier timings in `src/cues_early.json`, and every other piece follows `src/cues.json`. `build.sh` and `test.sh`
+choose the right file by themselves. To draw a single frame from those pieces by hand: `cd src && CUES=cues_early.json node shot.mjs frames 16260`.
+`cues_early.json` is data and is not remade by the build.
+
 In `src/script.txt`, each line is `id|gap|text`. `gap` is the silence before the line in seconds, and `+` in front of it means that the line belongs to the
 same recording as the line before. `{1.5}` is a silence of 1.5 seconds, and `{#name}` marks a word that the pictures wait for (saved in `cues.json` under `marks`).
 
@@ -73,11 +80,16 @@ Frames against the finished mp4 (which is compressed, so 1.0 is not expected):
 | 7397 | 246.567 s | 0.993 | 48.1 dB |
 | 11624 | 387.467 s | 0.993 | 47.8 dB |
 | 15850 | 528.333 s | 0.994 | 49.7 dB |
+| 16260 | 542.000 s | 0.995 | 50.9 dB |
 | 19021 | 634.033 s | 0.994 | 48.3 dB |
 
 - `REMAKE=1 STEP=sound`: the narration, `cues.json`, `events.json`, the final sound and the captions are all byte for byte the original.
 
-This film was later installed from the public package on an empty Ubuntu 24.04 system on 2 January 2027, where all seven test frames matched the published film. An earlier, 11:33 cut was also rebuilt in full there, with every frame, the subtitles and the sound mix identical. The full rebuild of this cut is running.
+- The two pieces drawn from `cues_early.json` were drawn again with `STEP=render`, and both came out byte for byte the original. Joined with the original other
+  pieces and encoded with `STEP=encode`, they give a film whose picture and sound streams are identical to the published ones
+  (MD5 `ca520e5a0549b6cf2196dfbd618c5637` for the picture, `91e33fc21e15700ec49976d4d5bffce3` for the sound).
+
+Before `cues_early.json` was added, a full rebuild on an empty Ubuntu gave the same sound mix and captions, and 20,051 of 21,134 identical frames. The rest lay in or just after those two pieces. With that file, this film was installed from the public package on an empty Ubuntu 24.04 system on 2 January 2027, where all eight test frames matched the published film. The full rebuild with it is running.
 
 Nothing needed to make the film is missing from this package, apart from the public downloads that `setup.sh` fetches.
 

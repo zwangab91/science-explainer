@@ -1,0 +1,951 @@
+{
+"lines": [
+{
+"id": "h1",
+"t": 0.8,
+"e": 3.578,
+"s": [
+0.8
+],
+"text": [
+"These two are twins, born on the same morning."
+]
+},
+{
+"id": "h2",
+"t": 3.98,
+"e": 8.964,
+"s": [
+3.98
+],
+"text": [
+"But since they last hugged, Ben has had ten birthdays, and Ada has had six."
+]
+},
+{
+"id": "h4",
+"t": 10.182,
+"e": 15.398,
+"s": [
+10.182,
+13.166
+],
+"text": [
+"Nobody miscounted, and no clock was broken.",
+"Ada really is younger than her own twin."
+]
+},
+{
+"id": "h5",
+"t": 16.135,
+"e": 17.705,
+"s": [
+16.135
+],
+"text": [
+"And all she did was take a trip."
+]
+},
+{
+"id": "t1",
+"t": 23.755,
+"e": 26.906,
+"s": [
+23.755,
+24.655
+],
+"text": [
+"Here's the trip.",
+"There's a star, four light years away."
+]
+},
+{
+"id": "t2",
+"t": 27.279,
+"e": 33.2,
+"s": [
+27.279
+],
+"text": [
+"Ada flies there at eighty percent of the speed of light, turns around, and comes straight home, while Ben stays put."
+]
+},
+{
+"id": "t3",
+"t": 33.768,
+"e": 38.737,
+"s": [
+33.768,
+36.448
+],
+"text": [
+"On Earth, that journey takes ten years.",
+"But on Ada's ship, it takes only six."
+]
+},
+{
+"id": "t4",
+"t": 39.964,
+"e": 42.853,
+"s": [
+39.964
+],
+"text": [
+"So how can one trip take two different amounts of time?"
+]
+},
+{
+"id": "q1",
+"t": 43.803,
+"e": 55.135,
+"s": [
+43.803,
+46.056,
+47.916,
+53.114
+],
+"text": [
+"And there's an even stranger question.",
+"Motion is relative.",
+"Ada can say that she never moved, and that it was Ben who flew away, and came back.",
+"So why isn't Ben the younger one?"
+]
+},
+{
+"id": "a1",
+"t": 57.085,
+"e": 73.978,
+"s": [
+57.085,
+63.145,
+63.687,
+69.398,
+69.913
+],
+"text": [
+"To answer both, we only need two facts, and both of them come from experiments.",
+"One.",
+"If your ship is coasting smoothly, nothing on board can tell you that it's moving.",
+"Two.",
+"Light has the same speed for everyone, no matter how fast they're coasting."
+]
+},
+{
+"id": "c1",
+"t": 75.528,
+"e": 83.776,
+"s": [
+75.528
+],
+"text": [
+"Now picture the simplest clock there is: a flash of light, bouncing back and forth between two mirrors, where every bounce is a tick."
+]
+},
+{
+"id": "c2",
+"t": 84.792,
+"e": 101.649,
+"s": [
+84.792,
+87.071,
+88.921,
+92.548,
+94.462,
+99.717
+],
+"text": [
+"Put that clock on Ada's ship.",
+"For her, nothing looks odd.",
+"The light just goes straight up, and straight down.",
+"But now watch it from Earth.",
+"The mirrors keep moving while the light is on its way, so it has to travel on a slant.",
+"And a slant is a longer path."
+]
+},
+{
+"id": "c3",
+"t": 102.727,
+"e": 119.557,
+"s": [
+102.727,
+105.394,
+109.583,
+113.945,
+115.851
+],
+"text": [
+"You'd think the light could hurry, to make up for that.",
+"But it can't, because light has the same speed for everyone.",
+"So if the path is longer, every tick takes longer.",
+"Here are both clocks together.",
+"While Ben's clock ticks five times, Ada's only ticks three."
+]
+},
+{
+"id": "c4",
+"t": 121.207,
+"e": 163.959,
+"s": [
+121.207,
+124.202,
+126.17,
+134.729,
+139.499,
+148.069,
+151.358,
+152.575,
+155.975,
+159.989
+],
+"text": [
+"Why exactly five, and three?",
+"Let's look at a single tick.",
+"For Ben, while the light goes five steps along its slant, the ship goes four, because it's flying at eighty percent of the speed of light.",
+"And the clock stands straight up, so this corner is square.",
+"A triangle with a square corner, a long side of five, and a bottom of four: the upright has to be three.",
+"Would Ada agree that her clock is three steps tall?",
+"She has to.",
+"Imagine two equal poles, flying past each other.",
+"If motion shrank them, each pole would have to be the shorter one.",
+"But as they pass, you can simply look, and they can't both be shorter."
+]
+},
+{
+"id": "c5",
+"t": 165.864,
+"e": 182.202,
+"s": [
+165.864,
+167.331,
+174.435,
+178.421
+],
+"text": [
+"So now go on board.",
+"Here the clock isn't moving, so the very same flash goes straight up: just three steps.",
+"And every step of light takes the same time, for both of them.",
+"So while Ben's clock counts five, hers only counts three."
+]
+},
+{
+"id": "k1",
+"t": 184.252,
+"e": 196.535,
+"s": [
+184.252,
+187.077,
+191.067
+],
+"text": [
+"But that was a clock made of light.",
+"What if it's a ball, bouncing between two plates?",
+"A ball can have any speed it likes, so why should this clock run slow for Ben?"
+]
+},
+{
+"id": "k2",
+"t": 197.801,
+"e": 223.668,
+"s": [
+197.801,
+201.367,
+203.404,
+206.464,
+211.514,
+215.685,
+219.329,
+221.451
+],
+"text": [
+"Well, let's race it against a flash of light.",
+"They start together, in the middle.",
+"The light goes up, and the ball goes down.",
+"The light gets there and back twice, while the ball does it just once.",
+"And they're back together, at the very same spot.",
+"Now, that meeting is a fact.",
+"You could ring a bell with it.",
+"So it has to happen for Ben, too."
+]
+},
+{
+"id": "k3",
+"t": 224.962,
+"e": 250.729,
+"s": [
+224.962,
+230.885,
+235.63,
+241.165,
+245.903
+],
+"text": [
+"But for Ben, the light travels on a slant, so each of its trips takes longer.",
+"And that means the ball takes longer too.",
+"Pick another speed for the ball, and only the counts change.",
+"Put her own heart in place of the ball, and it works just the same.",
+"Everything on her ship runs slow together, and so she doesn't notice anything at all."
+]
+},
+{
+"id": "c6",
+"t": 252.479,
+"e": 268.287,
+"s": [
+252.479,
+254.434,
+260.404,
+263.766,
+266.08
+],
+"text": [
+"So now, back to the trip.",
+"For Ben, four light years, at eighty percent of the speed of light, takes five years.",
+"In that time, Ada's clock counts three.",
+"And the way home is just the same again.",
+"Ten years for Ben, and six for Ada."
+]
+},
+{
+"id": "d1",
+"t": 269.937,
+"e": 298.98,
+"s": [
+269.937,
+270.858,
+275.173,
+277.534,
+278.401,
+285.576,
+290.188,
+292.632,
+295.981
+],
+"text": [
+"But wait.",
+"The star is four light years away, and she got there in three years.",
+"Did she outrun light?",
+"No.",
+"On her own map, she's standing still, and it's the star that comes to her, at eighty percent of the speed of light.",
+"In three years, at that speed, it can't have come four light years.",
+"It only came two point four.",
+"So for her, the whole distance must be shorter.",
+"It has shrunk to sixty percent, just like her clock."
+]
+},
+{
+"id": "p1",
+"t": 300.93,
+"e": 303.02,
+"s": [
+300.93
+],
+"text": [
+"Now, back to that stranger question."
+]
+},
+{
+"id": "p2",
+"t": 303.375,
+"e": 308.063,
+"s": [
+303.375
+],
+"text": [
+"Out of Ada's window, her ship is standing still, and it's the Earth that's rushing away."
+]
+},
+{
+"id": "p3",
+"t": 308.744,
+"e": 320.701,
+"s": [
+308.744,
+311.456,
+314.346,
+317.552
+],
+"text": [
+"So she can turn the whole argument around.",
+"For Ben, Ada's clock is the slow one.",
+"For Ada, Ben's clock is the slow one.",
+"And as long as they're coasting apart, they're both right."
+]
+},
+{
+"id": "p4",
+"t": 321.877,
+"e": 327.623,
+"s": [
+321.877,
+326.334
+],
+"text": [
+"But when they stand side by side again, they can't both be the younger one.",
+"So what breaks the tie?"
+]
+},
+{
+"id": "f1",
+"t": 329.273,
+"e": 335.954,
+"s": [
+329.273,
+330.816,
+332.273
+],
+"text": [
+"Let's not argue about it.",
+"Let's just count.",
+"On every birthday, each twin sends the other one flash of light."
+]
+},
+{
+"id": "m1",
+"t": 337.304,
+"e": 343.049,
+"s": [
+337.304,
+339.518
+],
+"text": [
+"Here's the whole trip on Ben's map.",
+"Going across is distance, and going up is time."
+]
+},
+{
+"id": "m2",
+"t": 343.852,
+"e": 349.495,
+"s": [
+343.852
+],
+"text": [
+"Ben stays home, so his path goes straight up, while Ada's path goes out, and comes back."
+]
+},
+{
+"id": "m3",
+"t": 350.743,
+"e": 371.582,
+"s": [
+350.743,
+354.111,
+359.607,
+363.748,
+369.455,
+370.834
+],
+"text": [
+"First, watch Ben's flashes, on their way to Ada.",
+"While she's flying away, every flash has to chase her, so they arrive very slowly.",
+"By the time she gets to the star, she's seen just one.",
+"Then she turns around, and now she's flying into them, and they come thick and fast.",
+"Nine more.",
+"That makes ten."
+]
+},
+{
+"id": "m5",
+"t": 373.537,
+"e": 397.216,
+"s": [
+373.537,
+377.785,
+381.12,
+383.669,
+389.457,
+390.829,
+394.992,
+396.3
+],
+"text": [
+"Now the same years again, but with Ada's flashes, on their way to Ben.",
+"They arrive slowly too, because she's flying away.",
+"And when she turns, he can't see it yet.",
+"The news has to cross all that space, so for years, he just keeps getting the slow ones.",
+"Three of them.",
+"Only near the very end do the rest arrive, all in a rush.",
+"Three more.",
+"That makes six."
+]
+},
+{
+"id": "m6",
+"t": 398.395,
+"e": 401.735,
+"s": [
+398.395
+],
+"text": [
+"And they both agree: ten for him, and six for her."
+]
+},
+{
+"id": "g1",
+"t": 403.585,
+"e": 415.52,
+"s": [
+403.585,
+406.611,
+408.289,
+409.615,
+412.26,
+414.263
+],
+"text": [
+"So what broke the tie?",
+"The turn.",
+"Ada feels it.",
+"Ben feels nothing at all.",
+"Coasting is relative.",
+"Turning is not."
+]
+},
+{
+"id": "g2",
+"t": 417.336,
+"e": 423.158,
+"s": [
+417.336,
+420.385
+],
+"text": [
+"But the turn didn't do anything to her clock.",
+"What it did was put a corner in her path."
+]
+},
+{
+"id": "g3",
+"t": 425.108,
+"e": 433.307,
+"s": [
+425.108,
+428.4
+],
+"text": [
+"Think of two roads between the same two towns.",
+"If you drive the longer one, your car shows more miles, and nobody finds that strange."
+]
+},
+{
+"id": "g4",
+"t": 434.462,
+"e": 440.806,
+"s": [
+434.462,
+436.897
+],
+"text": [
+"Well, a clock is like that too.",
+"It measures the length of your own path, through space and time."
+]
+},
+{
+"id": "g5",
+"t": 442.532,
+"e": 454.215,
+"s": [
+442.532,
+444.207,
+449.329
+],
+"text": [
+"But there's a twist.",
+"Through space and time, it's the straight path that takes the most time.",
+"And the bigger your detour through space, the less time goes by on your own clock."
+]
+},
+{
+"id": "r2",
+"t": 456.165,
+"e": 477.114,
+"s": [
+456.165,
+458.241,
+465.039,
+472.457,
+475.747
+],
+"text": [
+"And this really happens.",
+"At CERN, tiny particles called muons were sent around and around a ring, at almost the speed of light.",
+"They kept coming back to where they started, just like Ada, and they lived nearly thirty times longer than muons at rest.",
+"The constant turning did nothing to their clocks.",
+"Only the speed mattered."
+]
+},
+{
+"id": "j1",
+"t": 479.564,
+"e": 511.025,
+"s": [
+479.564,
+482.657,
+486.124,
+492.116,
+498.687,
+501.583,
+504.519,
+509.005
+],
+"text": [
+"So that settles who is younger.",
+"But one puzzle is left, and it's Ada's.",
+"On her maps, Ben's clock is the slow one, all the way out, and all the way home.",
+"So while she counts three years going out, he only gets sixty percent of that: one point eight.",
+"Coming home, it's just as little again.",
+"That doesn't even make four years.",
+"And yet, when she opens the door, he's ten.",
+"So where did the rest of his years go?"
+]
+},
+{
+"id": "n1",
+"t": 512.875,
+"e": 523.401,
+"s": [
+512.875,
+518.458
+],
+"text": [
+"The answer is hiding in a word that we use all the time: now.",
+"What does it even mean, to ask what Ben is doing right now, when he's light years away?"
+]
+},
+{
+"id": "n2",
+"t": 525.201,
+"e": 545.329,
+"s": [
+525.201,
+526.944,
+534.288,
+542.068
+],
+"text": [
+"Here's a fair way to settle it.",
+"Put a second clock on the star, and start both clocks with one flash of light, set off exactly halfway between them.",
+"For Ben, the light reaches both at the same moment, so they start together, just as Ada leaves.",
+"And when she gets to the star, both clocks say five."
+]
+},
+{
+"id": "n3",
+"t": 546.979,
+"e": 567.426,
+"s": [
+546.979,
+553.076,
+557.524,
+563.873
+],
+"text": [
+"Now watch that same flash on Ada's map going out, where it's the clocks that are moving.",
+"The star's clock runs into the light, so it starts early.",
+"But Ben's clock is running away, so the light has to chase it, and it starts late.",
+"So for Ada, those two clocks never started together at all."
+]
+},
+{
+"id": "n4",
+"t": 569.276,
+"e": 595.481,
+"s": [
+569.276,
+572.857,
+579.485,
+583.679,
+589.108,
+592.104
+],
+"text": [
+"Now let the trip run, until the star reaches her.",
+"The clock beside her says five, and everyone has to agree on that, because it's right there.",
+"But Ben's clock started late, so it's still far behind.",
+"In her three years, it has only counted one point eight.",
+"And that's how both twins could be right.",
+"They never agreed on which moments happen at the same time."
+]
+},
+{
+"id": "i1",
+"t": 597.431,
+"e": 625.417,
+"s": [
+597.431,
+599.471,
+602.799,
+607.416,
+615.109,
+617.117,
+620.924
+],
+"text": [
+"Then she turns.",
+"The clock beside her still says five.",
+"But now she's on a new map, where everything moves the other way.",
+"So this time, it's Ben's clock that runs into the light, and starts early, and the star's clock that starts late.",
+"Before, he was behind.",
+"Now, he's ahead, by exactly as much.",
+"So when the clock beside her says five, his already says eight point two."
+]
+},
+{
+"id": "x4",
+"t": 627.367,
+"e": 656.742,
+"s": [
+627.367,
+629.922,
+633.204,
+638.125,
+641.888,
+645.429,
+647.355,
+651.907
+],
+"text": [
+"Here's the same trip on Ben's map.",
+"The white line is everything that Ada calls now.",
+"Just before she turns, it runs down to Ben at one point eight.",
+"Just after, it runs up to eight point two.",
+"And there are the missing years.",
+"But nothing happened to Ben.",
+"All that changed is which moment on Earth she calls now.",
+"And if she turned more gently, her now would just sweep through those same years."
+]
+},
+{
+"id": "v1",
+"t": 658.592,
+"e": 668.593,
+"s": [
+658.592,
+661.899,
+662.574
+],
+"text": [
+"So does she actually see him leap ahead?",
+"No.",
+"In her telescope, she just sees the birthdays that we counted: one on the way out, and nine on the way home."
+]
+},
+{
+"id": "e1",
+"t": 671.643,
+"e": 678.869,
+"s": [
+671.643,
+673.703,
+677.401
+],
+"text": [
+"So here's what to tell a friend.",
+"There is no single clock for the whole universe.",
+"Everyone carries their own."
+]
+},
+{
+"id": "e2",
+"t": 680.519,
+"e": 692.431,
+"s": [
+680.519,
+682.605,
+686.556,
+688.118,
+689.843,
+691.465
+],
+"text": [
+"Ben went straight through time.",
+"Ada turned, and took a detour through space.",
+"Same goodbye.",
+"Same reunion.",
+"Ten years for him.",
+"Six years for her."
+]
+},
+{
+"id": "e3",
+"t": 694.681,
+"e": 696.435,
+"s": [
+694.681
+],
+"text": [
+"Welcome home, little sister."
+]
+}
+],
+"marks": {
+"h3_0": 7.462,
+"s_rel": 46.056,
+"s_own": 47.916,
+"s_back": 51.6,
+"s_why": 53.114,
+"a_1": 63.145,
+"a_1b": 63.687,
+"a_2": 69.398,
+"a_2b": 69.913,
+"c1_1": 78.239,
+"c_in": 87.071,
+"c2_1": 92.548,
+"c_lng": 99.717,
+"c3_1": 106.512,
+"c3_2": 109.583,
+"c_two": 113.945,
+"c_run": 115.851,
+"c_r3": 118.259,
+"c_l": 126.17,
+"c_sl": 127.059,
+"c_s": 129.77,
+"c_h": 134.729,
+"c_sq": 139.499,
+"c_3b": 144.482,
+"c_pole": 148.069,
+"c_pole2": 152.575,
+"c_pole3": 159.989,
+"c_a": 165.864,
+"c_a1": 169.108,
+"c_a3": 171.775,
+"c_t1": 174.435,
+"c_60": 178.421,
+"k_a": 184.252,
+"k_ball": 187.077,
+"k_fix": 191.067,
+"k_race": 197.801,
+"k_u1": 201.367,
+"k_up": 203.404,
+"k_two": 206.464,
+"k_meet": 211.514,
+"k_fact": 215.685,
+"k_bell": 219.329,
+"k_too": 221.451,
+"k_b": 224.962,
+"k_slow": 230.885,
+"k_any": 235.63,
+"k_cnt": 237.814,
+"k_g": 241.165,
+"k_all": 245.903,
+"k_not": 248.71,
+"c_go": 252.479,
+"c_5": 254.434,
+"c_5y": 258.821,
+"c_in3": 260.404,
+"c_o3": 262.383,
+"c_home": 263.766,
+"c_ten": 266.08,
+"c_six": 267.327,
+"d_1": 269.937,
+"d_2": 275.173,
+"d_no": 277.534,
+"d_own": 278.401,
+"d_three": 285.576,
+"d_24": 290.188,
+"d_sh": 292.632,
+"d_60": 295.981,
+"p3_1": 314.346,
+"p3_2": 317.552,
+"p4_1": 326.334,
+"f1_1": 330.816,
+"f1_2": 332.273,
+"m1_1": 339.518,
+"m1_2": 341.54,
+"m2_1": 346.949,
+"m_a": 350.743,
+"m_a0": 354.111,
+"m_a1": 359.607,
+"m_a2": 363.748,
+"m_a3": 366.888,
+"m_a9": 369.455,
+"m_ten": 370.834,
+"m_b": 373.537,
+"m_b0": 377.785,
+"m_b1": 381.12,
+"m_b3": 389.457,
+"m_b4": 390.829,
+"m_b6": 394.992,
+"m_six": 396.3,
+"m_ag": 398.395,
+"g1_1": 406.611,
+"g1_2": 408.289,
+"g1_3": 409.615,
+"g_c": 412.26,
+"g_t": 414.263,
+"g2_1": 420.385,
+"g3_1": 428.4,
+"g4_1": 436.897,
+"g5_1": 444.207,
+"g5_2": 449.329,
+"r_go": 458.241,
+"r2_1": 468.065,
+"r_turn": 472.457,
+"j_na": 482.657,
+"j_obj": 486.124,
+"j_a": 492.116,
+"j_18": 496.804,
+"j_b": 498.687,
+"j_c": 501.583,
+"j_d": 504.519,
+"j_f": 509.005,
+"n1_1": 516.701,
+"n1_2": 518.458,
+"n_back": 525.201,
+"n_clock": 526.944,
+"n_flash": 528.793,
+"n_same": 534.288,
+"n_tog": 537.385,
+"n_zero": 538.83,
+"n_five": 542.068,
+"n_5b": 543.874,
+"o_map": 546.979,
+"o_mv": 550.369,
+"o_in": 553.076,
+"o_out": 557.524,
+"o_late": 561.223,
+"o_not": 563.873,
+"q_run": 569.276,
+"q_5": 572.857,
+"q_ag": 575.007,
+"q_far": 579.485,
+"q_b": 583.679,
+"q_b2": 586.131,
+"q_both": 589.108,
+"q_both2": 592.104,
+"i_turn": 597.431,
+"i_five": 599.471,
+"i_map": 602.799,
+"i_in": 607.416,
+"i_star": 611.725,
+"i_beh": 615.109,
+"i_ah": 617.117,
+"i_run": 620.924,
+"i_82": 623.504,
+"y_draw": 627.367,
+"y_line": 629.922,
+"y_18": 633.204,
+"y_jump": 638.125,
+"y_miss": 641.888,
+"y_noth": 645.429,
+"y_now": 647.355,
+"y_soft": 651.907,
+"w_go": 658.592,
+"w_no": 661.899,
+"w_see": 662.574,
+"w_one": 666.138,
+"w_nine": 667.336,
+"e1_1": 673.703,
+"e1_2": 677.401,
+"e2_1": 682.605,
+"e2_2": 686.556,
+"e2_3": 688.118,
+"e2_4": 689.843,
+"e2_5": 691.465
+},
+"cut": [
+583,
+703
+],
+"dur": 701.48
+}

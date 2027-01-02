@@ -2,7 +2,7 @@
 
 Everything needed to make this film again, frame by frame. The film is drawn by the code here. No video generation model was used.
 
-1. Download [twin-paradox-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/twin-paradox/opus5.6-medium/twin-paradox-rebuild.tar.gz) (96 MB, SHA-256 `423e984b3068768b4b2280ad10ab1da4ce504700c2df76b5cb260a8800d42e9d`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
+1. Download [twin-paradox-rebuild.tar.gz](https://storage.googleapis.com/science-explainer-films/physics/twin-paradox/opus5.6-medium/twin-paradox-rebuild.tar.gz) (96 MB, SHA-256 `2592e71e25b1e511b27b10fe3d291676234c772508e76d6512d61fae23a48a1f`) and unpack it. It holds the code you see in this folder plus the fonts, pictures, data and recorded sound.
 2. On an empty Ubuntu 24.04, run [prepare-ubuntu.sh](../../../shared/prepare-ubuntu.sh) once as root.
 3. Follow [BUILD.md](BUILD.md). It gives the commands in order, how long each step takes, what was tested against the published film, and what can differ.
 

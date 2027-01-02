@@ -25,8 +25,9 @@ fi
 
 if want render; then
   # The film is drawn in pieces of 1000 frames, four at a time, then joined. Finished pieces are kept, so an interrupted run can go on: delete src/r to start afresh.
+  # Pieces 16000 and 20000 were drawn from slightly earlier line timings, cues_early.json (see BUILD.md, "Two sets of timings").
   n=$(python3 -c "import json;print(int(json.load(open('events.json'))['dur']*30))")
-  seq 0 1000 $((n-1)) | xargs -P 4 -I{} bash -c 'i={}; e=$((i+1000)); [ $e -gt '$n' ] && e='$n'; f=r/$(printf %05d $i); [ -f $f.mp4 ] || { node shot.mjs video $i $e $f.part.mp4 && mv $f.part.mp4 $f.mp4; }'
+  seq 0 1000 $((n-1)) | xargs -P 4 -I{} bash -c 'i={}; e=$((i+1000)); [ $e -gt '$n' ] && e='$n'; f=r/$(printf %05d $i); [ -f $f.mp4 ] || { c=; case $i in 16000|20000) c=cues_early.json;; esac; CUES=$c node shot.mjs video $i $e $f.part.mp4 && mv $f.part.mp4 $f.mp4; }'
   ls r/[0-9]*.mp4 | grep -v part | sed "s#r/#file '#;s#\$#'#" > r/p.txt; ffmpeg -y -loglevel error -f concat -safe 0 -i r/p.txt -c copy r/p.mp4
 fi
 
