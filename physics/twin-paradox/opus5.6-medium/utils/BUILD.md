@@ -89,7 +89,7 @@ Frames against the finished mp4 (which is compressed, so 1.0 is not expected):
   pieces and encoded with `STEP=encode`, they give a film whose picture and sound streams are identical to the published ones
   (MD5 `ca520e5a0549b6cf2196dfbd618c5637` for the picture, `91e33fc21e15700ec49976d4d5bffce3` for the sound).
 
-Before `cues_early.json` was added, a full rebuild on an empty Ubuntu gave the same sound mix and captions, and 20,051 of 21,134 identical frames. The rest lay in or just after those two pieces. With that file, this film was installed from the public package on an empty Ubuntu 24.04 system on 2 January 2027, where all eight test frames matched the published film. The full rebuild with it is running.
+Before `cues_early.json` was added, a full rebuild on an empty Ubuntu gave the same sound mix and captions, and 20,051 of 21,134 identical frames. The rest lay in or just after those two pieces. With that file, this film was rebuilt in full on an empty Ubuntu 24.04 system, from the public package, on 2 January 2027, in 50 minutes. All 21,134 frames of the compressed picture came out identical, bit for bit, and so did the subtitles. The narration was put together again from the recorded takes, and the music and effects were made again: the sound mix came out identical. The last step, compressing the sound, came out very slightly different, because Ubuntu's build of ffmpeg differs a little from the one used for the film. The package includes the published compressed sound.
 
 Nothing needed to make the film is missing from this package, apart from the public downloads that `setup.sh` fetches.
 
