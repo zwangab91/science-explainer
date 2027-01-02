@@ -76,7 +76,7 @@ Frames against the finished mp4 (which is compressed, so 1.0 is not expected):
 
 - `REMAKE=1 STEP=sound`: the narration, `cues.json`, `events.json`, the final sound and the captions are all byte for byte the original.
 
-This film has not been rebuilt in full on a second machine.
+This film was later rebuilt in full on an empty Ubuntu 24.04 system, from the public package, on 1 and 2 January 2027, in 46 minutes. All 20,776 frames of the compressed picture came out identical, bit for bit, and so did the subtitles. The narration was put together again from the recorded takes, and the music and effects were made again: the sound mix came out identical. The last step, compressing the sound, came out very slightly different, because Ubuntu's build of ffmpeg differs a little from the one used for the film. The package includes the published compressed sound.
 
 Nothing needed to make the film is missing from this package, apart from the public downloads that `setup.sh` fetches.
 
