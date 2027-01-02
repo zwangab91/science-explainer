@@ -28,14 +28,14 @@ Before, the last two ratios were 1.07 and 1.055. The faster ball (3:56) and the 
 |---|---|---|
 | 1:54 to 2:01 | "5 against 3" stays longer | Done. Both counts stand from 1:59.4 to 2:00.9, and the voice says "three" just as they appear. |
 | 3:56 | The caption says "Played faster." | Done, and it fits on the screen. |
-| 9:47 and 10:03 | No captions on top of each other | Done. The old one is gone before the new one comes. |
+| 9:47 and 10:03 | No captions on top of each other | Done at both places. The old one is gone before the new one comes. |
 | 8:20 | "3 years × 60% = 1.8" moved | Done. It no longer reads as one line with "1.8". |
 | 10:52 | The number is hidden during the gentler turn | Done. The line still sweeps steadily through the years. |
 | 7:18 | "1 year" | Done, for both clocks. |
 | 6:57 to 7:03, 7:24, 10:47 | Key sentences slowed | Done. They ran at 211 to 229 words a minute and now run at 196, 209, 195 and 199. Speech recognition hears every word, and the numbers and words on screen still come in on time. |
 | 10:18 | Ada slides across the picture | Left as it is. That is fine: the ruler moves with her, and a caption says that the picture follows the clocks. |
 
-All 51 "Fixed" rows of `review-checklist.md` hold now.
+Of the 51 "Fixed" rows of `review-checklist.md`, 50 hold now. The one on captions that fade over each other holds with five short exceptions, listed below.
 
 ## Did anything else move?
 
@@ -46,10 +46,10 @@ No. I compared all 21,134 frames and the whole soundtrack with the first version
 - **Restarts:** I looked at every frame around 2:01, 3:41, 3:55 and 4:01. They fade cleanly, without a flicker. A program found no flash or foreign frame anywhere in the film.
 - **Captions:** the same words, 200 of them, none overlap, and the ones inside the film match the separate file.
 
-## Two trifles, no reason to render again
+## Trifles, no reason to render again
 
-- At 1:54.1 the fading line "longer path, same speed: a slower tick" still shows faintly for about five frames under the first "0 ticks".
-- In the same scene, Ada's ticks 1 and 3 are written on her path but tick 2 is not. The counter below shows all three.
+- In five places the old words are still fading while new ones appear over them, each for less than half a second: 1:54.1 ("a slower tick" and "0 ticks"), 3:07.2 (the question and the plates), 4:38.5 ("4 light-years, in 3 years?" and Ada's map), 4:50.4 ("the star comes to her" and "only 2.4 light-years") and 10:52.1 ("her now" and "6.4 years"). Only the one at 1:54 is new. I missed the other four in the first check.
+- At 1:54 to 2:01, Ada's ticks 1 and 3 are written on her path but tick 2 is not. The counter below shows all three.
 
 # First check of the 11:44 cut, 2 January 2027
 

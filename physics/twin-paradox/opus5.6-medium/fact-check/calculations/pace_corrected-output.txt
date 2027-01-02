@@ -1,0 +1,56 @@
+speech total words 1722
+the fastest sentences
+316 wpm 1.3s n2 8:45.2 Here's a fair way to settle it.
+312 wpm 1.5s h5 0:16.1 And all she did was take a trip.
+286 wpm 0.6s c4 2:31.4 She has to.
+280 wpm 1.5s e1 11:11.6 So here's what to tell a friend.
+277 wpm 0.7s t1 0:23.8 Here's the trip.
+275 wpm 1.3s c4 2:04.2 Let's look at a single tick.
+267 wpm 2.0s j1 8:29.0 So where did the rest of his years go?
+258 wpm 0.9s e2 11:31.5 Six years for her.
+257 wpm 0.7s m3 6:10.8 That makes ten.
+252 wpm 1.2s f1 5:29.3 Let's not argue about it.
+251 wpm 2.1s m5 6:21.1 And when she turns, he can't see it yet.
+249 wpm 2.6s c3 1:42.7 You'd think the light could hurry, to make up for that.
+246 wpm 4.6s c2 1:34.5 The mirrors keep moving while the light is on its way, so it has to travel on a slant.
+243 wpm 1.7s m1 5:37.3 Here's the whole trip on Ben's map.
+242 wpm 1.5s c6 4:12.5 So now, back to the trip.
+236 wpm 2.3s k2 3:23.4 The light goes up, and the ball goes down.
+236 wpm 2.3s c6 4:23.8 And the way home is just the same again.
+234 wpm 1.5s c2 1:32.5 But now watch it from Earth.
+233 wpm 1.3s p4 5:26.3 So what breaks the tie?
+226 wpm 2.9s t4 0:40.0 So how can one trip take two different amounts of time?
+222 wpm 2.2s k1 3:04.3 But that was a clock made of light.
+222 wpm 0.8s f1 5:30.8 Let's just count.
+the passages with the ball (k), the turn and the detour (g), and her "now" (x4)
+222 k1 3:04.3 pause 0.6  But that was a clock made of light.
+165 k1 3:07.1 pause 0.7  What if it's a ball, bouncing between two plates?
+192 k1 3:11.1 pause 0.4  A ball can have any speed it likes, so why should this clock run slow for Ben?
+189 k2 3:17.8 pause 0.7  Well, let's race it against a flash of light.
+207 k2 3:21.4 pause 0.3  They start together, in the middle.
+236 k2 3:23.4 pause 0.8  The light goes up, and the ball goes down.
+194 k2 3:26.5 pause 0.7  The light gets there and back twice, while the ball does it just once.
+189 k2 3:31.5 pause 1.3  And they're back together, at the very same spot.
+170 k2 3:35.7 pause 1.5  Now, that meeting is a fact.
+199 k2 3:39.3 pause 0.0  You could ring a bell with it.
+218 k2 3:41.5 pause 0.3  So it has to happen for Ben, too.
+196 k3 3:45.0 pause 1.0  But for Ben, the light travels on a slant, so each of its trips takes longer.
+101 k3 3:50.9 pause 0.0  And that means the ball takes longer too.
+119 k3 3:55.6 pause 0.0  Pick another speed for the ball, and only the counts change.
+189 k3 4:01.2 pause 0.0  Put her own heart in place of the ball, and it works just the same.
+187 k3 4:05.9 pause 0.3  Everything on her ship runs slow together, and so she doesn't notice anything at all.
+196 g2 6:57.3 pause 0.5  But the turn didn't do anything to her clock.
+209 g2 7:00.6 pause 0.5  What it did was put a corner in her path.
+188 g3 7:05.1 pause 0.4  Think of two roads between the same two towns.
+196 g3 7:08.4 pause 0.3  If you drive the longer one, your car shows more miles, and nobody finds that strange.
+142 g5 7:22.5 pause 0.0  But there's a twist.
+195 g5 7:24.2 pause 1.1  Through space and time, it's the straight path that takes the most time.
+198 g5 7:29.3 pause 0.3  And the bigger your detour through space, the less time goes by on your own clock.
+216 x4 10:27.4 pause 0.6  Here's the same trip on Ben's map.
+213 x4 10:29.9 pause 0.7  The white line is everything that Ada calls now.
+212 x4 10:33.2 pause 1.2  Just before she turns, it runs down to Ben at one point eight.
+144 x4 10:38.1 pause 0.0  Just after, it runs up to eight point two.
+195 x4 10:41.9 pause 1.7  And there are the missing years.
+159 x4 10:45.4 pause 0.0  But nothing happened to Ben.
+199 x4 10:47.4 pause 1.3  All that changed is which moment on Earth she calls now.
+187 x4 10:51.9 pause 0.3  And if she turned more gently, her now would just sweep through those same years.

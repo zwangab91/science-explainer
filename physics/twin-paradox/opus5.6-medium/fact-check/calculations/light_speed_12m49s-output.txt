@@ -1,0 +1,4 @@
+Ada light up px/s 121.3 (fit err 0.2, 44 frames)
+Ada ball up 6.3 (err 4.6, n 159)
+Ben light x 109.8 y 72.6 total 131.7 (np.float64(0.13302647115182253), 77) (np.float64(0.15448931436566227), 77)
+Ben ball x 106.5 y 2.6 (np.float64(4.015740791504754), 268) (np.float64(5.709054446628315), 268)

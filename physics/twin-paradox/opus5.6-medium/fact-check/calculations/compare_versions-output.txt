@@ -1,0 +1,20 @@
+frames in the corrected cut 21134 compared 21134
+1:42.77 2:01.20 frames 554 max 249 mean 5.42 px 6835 box 232 340 1916 980
+3:41.07 4:12.07 frames 930 max 250 mean 7.34 px 9031 box 100 120 1916 976
+7:00.40 7:01.67 frames 39 max 212 mean 1.40 px 1056 box 796 180 1688 980
+7:17.67 7:18.70 frames 32 max 143 mean 0.83 px 217 box 380 576 1548 604
+7:24.57 7:26.33 frames 50 max 241 mean 1.97 px 1224 box 720 88 1592 948
+8:16.83 8:24.90 frames 243 max 233 mean 1.42 px 597 box 764 648 1276 692
+8:38.67 8:38.87 frames 6 max 64 mean 0.97 px 196 box 804 172 1120 384
+9:46.93 9:47.50 frames 18 max 228 mean 0.96 px 133 box 344 652 472 684
+10:02.40 10:03.03 frames 20 max 225 mean 1.43 px 795 box 492 56 1440 648
+10:09.67 10:09.67 frames 1 max 31 mean 0.92 px 8 box 1136 368 1136 396
+10:11.67 10:11.67 frames 1 max 188 mean 0.93 px 105 box 752 544 828 584
+10:31.23 10:31.60 frames 2 max 60 mean 0.88 px 110 box 424 884 920 960
+10:32.77 10:32.77 frames 1 max 72 mean 0.89 px 83 box 888 764 1036 800
+10:33.33 10:33.43 frames 2 max 68 mean 0.83 px 80 box 648 720 1084 788
+10:34.03 10:35.43 frames 8 max 64 mean 0.92 px 98 box 432 560 1228 892
+10:38.67 10:39.67 frames 15 max 213 mean 1.02 px 289 box 428 364 828 748
+10:40.23 10:40.23 frames 1 max 62 mean 0.90 px 107 box 424 288 604 328
+10:51.97 10:58.17 frames 187 max 212 mean 1.15 px 249 box 424 260 608 876
+other frames 19024 max diff 30 mean 1.69

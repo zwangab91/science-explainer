@@ -1,0 +1,2 @@
+home map flash right         across 203.1 up 0.0 speed 203.1 (off line 0.4, n 48)
+scale of the map: 200 pixels a light-year, 6 years in 5.909 s, so light should move 203.1; ratio 1.000
